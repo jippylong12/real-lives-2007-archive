@@ -1,0 +1,7 @@
+
+int FUN_005aad24(int param_1)
+
+{
+  return *(int *)(param_1 + 0x4a88) - *(int *)(param_1 + 0x4a74);
+}
+

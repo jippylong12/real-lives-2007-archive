@@ -1,0 +1,10 @@
+
+undefined1 FUN_005eb94c(undefined4 param_1)
+
+{
+  uint uVar1;
+  
+  uVar1 = FUN_005eb868(param_1);
+  return (&DAT_008cc500)[(uVar1 & 0x7f) * 2];
+}
+

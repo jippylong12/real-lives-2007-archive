@@ -1,0 +1,240 @@
+
+void FUN_0074a5b4(undefined4 param_1)
+
+{
+  undefined1 *puVar1;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_218;
+  undefined1 *puStack_214;
+  undefined1 *puStack_210;
+  undefined1 local_20c [4];
+  undefined1 local_208 [8];
+  undefined1 local_200 [4];
+  undefined1 local_1fc [8];
+  undefined1 local_1f4 [4];
+  undefined1 local_1f0 [8];
+  undefined1 local_1e8 [4];
+  undefined1 local_1e4 [8];
+  undefined1 local_1dc [4];
+  undefined1 local_1d8 [8];
+  undefined1 local_1d0 [4];
+  undefined1 local_1cc [8];
+  undefined1 local_1c4 [12];
+  undefined1 local_1b8 [4];
+  undefined1 local_1b4 [8];
+  undefined1 local_1ac [4];
+  undefined1 local_1a8 [8];
+  undefined1 local_1a0 [4];
+  undefined1 local_19c [8];
+  undefined1 local_194 [4];
+  undefined1 local_190 [8];
+  undefined1 local_188 [4];
+  undefined1 local_184 [8];
+  undefined1 local_17c [4];
+  undefined1 local_178 [8];
+  undefined1 local_170 [4];
+  undefined1 local_16c [8];
+  undefined1 local_164 [4];
+  undefined1 local_160 [8];
+  undefined1 local_158 [4];
+  undefined1 local_154 [8];
+  undefined1 local_14c [4];
+  undefined1 local_148 [8];
+  undefined1 local_140 [4];
+  undefined1 local_13c [8];
+  undefined1 local_134 [4];
+  undefined1 local_130 [8];
+  undefined1 local_128 [4];
+  undefined1 local_124 [4];
+  undefined1 local_120 [4];
+  undefined1 local_11c [4];
+  undefined1 local_118 [8];
+  undefined1 local_110 [12];
+  undefined1 local_104 [4];
+  undefined1 local_100 [8];
+  undefined1 local_f8 [4];
+  undefined1 local_f4 [8];
+  undefined1 local_ec [4];
+  undefined1 local_e8 [8];
+  undefined1 local_e0 [4];
+  undefined1 local_dc [8];
+  undefined1 local_d4 [4];
+  undefined1 local_d0 [8];
+  undefined1 local_c8 [4];
+  undefined1 local_c4 [8];
+  undefined1 local_bc [4];
+  undefined1 local_b8 [8];
+  undefined1 local_b0 [4];
+  undefined1 local_ac [8];
+  undefined1 local_a4 [4];
+  undefined1 local_a0 [8];
+  undefined1 local_98 [4];
+  undefined1 local_94 [8];
+  undefined1 local_8c [4];
+  undefined1 local_88 [8];
+  undefined1 local_80 [4];
+  undefined1 local_7c [8];
+  undefined1 local_74 [4];
+  undefined1 local_70 [8];
+  undefined1 local_68 [4];
+  undefined1 local_64 [4];
+  undefined1 local_60 [4];
+  undefined1 local_5c [4];
+  undefined1 local_58 [8];
+  undefined1 local_50 [4];
+  undefined1 local_4c [8];
+  undefined1 local_44 [4];
+  undefined1 local_40 [8];
+  undefined1 local_38 [4];
+  undefined1 local_34 [8];
+  undefined1 local_2c [4];
+  undefined1 local_28 [8];
+  undefined1 local_20 [4];
+  undefined1 local_1c [8];
+  undefined1 local_14 [4];
+  undefined1 local_10 [8];
+  undefined4 local_8;
+  
+  puStack_210 = (undefined1 *)0x74a5d1;
+  local_8 = param_1;
+  FUN_004055d0(local_20c,PTR_DAT_006eadd8);
+  puStack_214 = &LAB_0074aa4b;
+  uStack_218 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_218;
+  puStack_210 = &stack0xfffffffc;
+  FUN_00404b74(local_20c);
+  FUN_00404b74(local_208);
+  FUN_00404b74(local_200);
+  FUN_00404b74(local_1fc);
+  FUN_00404b74(local_1f4);
+  FUN_00404b74(local_1f0);
+  FUN_00404b74(local_1e8);
+  FUN_00404b74(local_1e4);
+  FUN_00404b74(local_1dc);
+  FUN_00404b74(local_1d8);
+  FUN_00404b74(local_1d0);
+  FUN_00404b74(local_1cc);
+  FUN_00404b74(local_1c4);
+  FUN_00404b74(local_1b8);
+  FUN_00404b74(local_1b4);
+  FUN_00404b74(local_1ac);
+  FUN_00404b74(local_1a8);
+  FUN_00404b74(local_1a0);
+  FUN_00404b74(local_19c);
+  FUN_00404b74(local_194);
+  FUN_00404b74(local_190);
+  FUN_00404b74(local_188);
+  FUN_00404b74(local_184);
+  FUN_00404b74(local_17c);
+  FUN_00404b74(local_178);
+  FUN_00404b74(local_170);
+  FUN_00404b74(local_16c);
+  FUN_00404b74(local_164);
+  FUN_00404b74(local_160);
+  FUN_00404c0c(local_158,"About 97% of Pakistanis are Muslim.");
+  FUN_00404c0c(local_154,
+               "Sunni Muslims make up about four fifths of the population and Shiites one fifth. Small minorities of Hindus, Christians, Sikhs, Parsis, and Buddhists also live in Pakistan.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  if (*(char *)(*(int *)PTR_DAT_008de32c + 0x7d5) == '\0') {
+    FUN_00404c0c(local_14c,
+                 "Most rural Pakistanis are farmers or herders or work in nearby villages.");
+    FUN_00404c0c(local_148,
+                 "Women generally work in the home, sometimes helping with farm work.\r\rSources: Encarta 2007 and Worldbook Online."
+                );
+    FUN_00404c0c(local_140,"Rural women enjoy far less social freedom than men in Pakistan.");
+    FUN_00404c0c(local_13c,
+                 "Women avoid social contact outside of their own families and cover their faces with veils when in public."
+                );
+    FUN_00404c0c(local_134,"Rural Pakistanis typically wear the shalwar-gamiz.");
+    FUN_00404c0c(local_130,
+                 "The shalwar-gamiz consists of a long shirt or blouse and loose trousers. Women will sometimes wear a scarf over their heads called a dapatta. When they venture out in public they usually wear a burqa, a garment that covers the body from head to toe. Woolen or fur caps or turbans are popular among men.\r\rSources: Encarta 2007 and Worldbook Online."
+                );
+  }
+  else {
+    FUN_00404c0c(local_14c,
+                 "Most urban Pakistanis have little education and work as shopkeepers, handicrafts workers, or factory workers."
+                );
+    FUN_00404c0c(local_148,
+                 "Among poorer Pakistanis, customs may be little different from those of the villages. Many educated Pakistanis have adopted Western ideas and dress.\r\rSources: Encarta 2007 and Worldbook Online."
+                );
+    FUN_00404c0c(local_140,
+                 "Urban women, especially among richer, better educated Pakistanis, enjoy more social freedom than in their rural counterparts."
+                );
+    FUN_00404c0c(local_13c,
+                 "Many educated Pakistani women are involved in women\'s rights work social justice, and politics. Benazzir Bhutto, former President of Pakistan, was the Muslim world\'s first woman president.\r\rSources: Encarta 2007 and Worldbook Online."
+                );
+    FUN_00404b74(local_134);
+    FUN_00404b74(local_130);
+  }
+  FUN_00404c0c(local_128,
+               "In Pakistan, law enforcement officials have \"carried out arbitrary arrests, torture and extrajudicial executions with impunity.\""
+              );
+  FUN_00404c0c(local_124,
+               "Prisoners are executed after unfair trials. Human rights of women are particularly vulnerable. Hundreds of \"honor killings\", in which a girl or woman is killed for disgracing the family, go unpunished each year. Human rights workers, journalists, and religious minorities are also subject to human rights violation. While it has a long way to go in improving its human rights, Pakistan has made some progress in recent years.\r\rSource Amnesty International, "
+              );
+  FUN_00404c0c(local_120,"web.amnesty.org/report2006");
+  FUN_00404b74(local_11c);
+  FUN_00404b74(local_118);
+  FUN_00404b74(local_110);
+  FUN_00404b74(local_104);
+  FUN_00404b74(local_100);
+  FUN_00404b74(local_f8);
+  FUN_00404b74(local_f4);
+  FUN_00404b74(local_ec);
+  FUN_00404b74(local_e8);
+  FUN_00404b74(local_e0);
+  FUN_00404b74(local_dc);
+  FUN_00404b74(local_d4);
+  FUN_00404b74(local_d0);
+  FUN_00404b74(local_c8);
+  FUN_00404b74(local_c4);
+  FUN_00404b74(local_bc);
+  FUN_00404b74(local_b8);
+  FUN_00404b74(local_b0);
+  FUN_00404b74(local_ac);
+  FUN_00404c0c(local_a4,"Most of Pakistan has extremely hot summers and mild winters.");
+  FUN_00404c0c(local_a0,
+               "Temperatures in the summer can reach 120 degrees Fahrenheit in the Indus Valley. Temperatures in the mountains to the north are milder. Mountain temperatures fall below freezing in the winter and are mild in the Indus Valley. Most of Pakistan is quite arid. The Punjab region receives the greatest rainfall, but still gets only 20-30 inches of rain per year. Rain falls mostly during the summer months.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_98);
+  FUN_00404b74(local_94);
+  FUN_00404c0c(local_8c,"The Pakistani diet is based on wheat and other grains.");
+  FUN_00404c0c(local_88,
+               "Two basic dishes in Pakistan are chapattis (flat wheat bread) and pilau (rice mixed with a combination of meat, vegetables, raisins, and nuts. Curry, ginger, onions, and peppers are common seasonings. Fresh or dried fruits are often consumed for dessert.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_80);
+  FUN_00404b74(local_7c);
+  FUN_00404b74(local_74);
+  FUN_00404b74(local_70);
+  FUN_00404c0c(local_68,
+               "The separation in 1947 of British India into the Muslim state of Pakistan (with two sections West and East) and largely Hindu India was never satisfactorily resolved."
+              );
+  FUN_00404c0c(local_64,
+               "A third war between these countries in 1971 resulted in East Pakistan seceding and becoming the separate nation of Bangladesh. A dispute over the state of Kashmir is ongoing. In response to Indian nuclear weapons testing, Pakistan conducted its own tests in 1998.\r\rQuote from: World Factbook 2007, "
+              );
+  FUN_00404c0c(local_60,"education.yahoo.com/reference/factbook/pk/");
+  FUN_00404c0c(local_5c,"Pakistan is dominated by the Indus River and Indus River Valley.");
+  FUN_00404c0c(local_58,
+               "The Indus flows from the Northeast of Pakistan south to the Arabian Sea. It provides water to an otherwise dry region. The Indus River Valley is primarily to the east of the river. To the west lies the Baluchistan Highlands. Pakistan has a narrow coastal plain. The Thar desert straddles Pakistan\'s southeastern border with India. In the far north of Pakistan lie the Pamir and Karakoram Mountains, including K2, the world\'s second highest peak. Pakistan\'s largest city is Karachi, on the coast west of the Indus Delta. Other large cities include Islamabad, Lahore, and Hyderabad.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_50);
+  FUN_00404b74(local_4c);
+  FUN_00404b74(local_44);
+  FUN_00404b74(local_40);
+  FUN_00404b74(local_38);
+  FUN_00404b74(local_34);
+  FUN_00404b74(local_2c);
+  FUN_00404b74(local_28);
+  FUN_00404b74(local_20);
+  FUN_00404b74(local_1c);
+  FUN_00404b74(local_14);
+  FUN_00404b74(local_10);
+  FUN_006eb200(local_8,local_20c);
+  puVar1 = puStack_210;
+  *in_FS_OFFSET = uStack_218;
+  puStack_210 = &LAB_0074aa52;
+  puStack_214 = (undefined1 *)0x74aa4a;
+  FUN_004056a0(local_20c,PTR_DAT_006eadd8,puVar1);
+  return;
+}
+

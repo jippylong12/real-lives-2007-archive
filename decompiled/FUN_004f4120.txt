@@ -1,0 +1,27 @@
+
+void FUN_004f4120(int *param_1,int *param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  iVar1 = FUN_00420c98(param_1[0xba],param_2);
+  if (iVar1 == -1) {
+    if (param_2[0xd] == 0x20000000) {
+      uVar2 = FUN_004f40e8(param_1,1);
+      (**(code **)(*param_2 + 0x80))(param_2,uVar2);
+    }
+    param_2[0x1a] = (int)param_1;
+    if (((*(byte *)(param_2 + 7) & 0x10) == 0) || (param_2[0x29] != 0)) {
+      FUN_004f0378(param_2);
+    }
+    else {
+      uVar2 = (**(code **)(*param_2 + 0xd8))();
+      (**(code **)(*param_2 + 0xa4))(param_2,uVar2);
+    }
+    FUN_00420964(param_1[0xba],param_2);
+    (**(code **)(*param_1 + 0x7c))();
+  }
+  return;
+}
+

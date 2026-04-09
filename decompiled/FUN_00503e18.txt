@@ -1,0 +1,15 @@
+
+undefined4 FUN_00503e18(void)
+
+{
+  undefined4 local_14;
+  
+  if (DAT_008dfd54 == (code *)0x0) {
+    local_14 = 0x8000ffff;
+  }
+  else {
+    local_14 = (*DAT_008dfd54)();
+  }
+  return local_14;
+}
+

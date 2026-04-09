@@ -1,0 +1,25 @@
+
+void FUN_00495d18(int param_1)
+
+{
+  HWND pHVar1;
+  int iVar2;
+  undefined4 uVar3;
+  undefined4 uVar4;
+  tagPOINT local_10;
+  int local_8;
+  
+  local_8 = param_1;
+  pHVar1 = GetCapture();
+  if (pHVar1 == (HWND)0x0) {
+    GetCursorPos(&local_10);
+    iVar2 = FUN_0048c27c(&local_10,0);
+    if (iVar2 == local_8) {
+      uVar4 = 1;
+      uVar3 = FUN_00496bd0(local_8);
+      FUN_0048fb38(local_8,0x20,uVar3,uVar4);
+    }
+  }
+  return;
+}
+

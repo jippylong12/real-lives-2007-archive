@@ -1,0 +1,19 @@
+
+void FUN_004d7318(void)
+
+{
+  int iVar1;
+  byte extraout_DL;
+  
+  iVar1 = FUN_0040412c();
+  FUN_00403d60(*(undefined4 *)(iVar1 + 0x27c));
+  FUN_00499048(iVar1,extraout_DL & 0xfc);
+  FUN_00402838(*(undefined4 *)(iVar1 + 0x220));
+  FUN_00402838(*(undefined4 *)(iVar1 + 0x250));
+  FUN_00402838(*(undefined4 *)(iVar1 + 0x224));
+  if ('\0' < (char)extraout_DL) {
+    FUN_00404114(iVar1);
+  }
+  return;
+}
+

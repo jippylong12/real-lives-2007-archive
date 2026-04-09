@@ -1,0 +1,97 @@
+
+void FUN_0040f024(void)
+
+{
+  undefined1 *puVar1;
+  DWORD DVar2;
+  undefined4 *in_FS_OFFSET;
+  int in_stack_00000004;
+  undefined4 uVar3;
+  undefined4 *puVar4;
+  undefined1 *puStack_18c;
+  undefined1 *puStack_188;
+  undefined1 *puStack_184;
+  undefined4 local_180;
+  undefined4 local_17c;
+  undefined1 local_178;
+  undefined4 local_174;
+  undefined1 local_170;
+  undefined4 local_16c;
+  undefined1 local_168;
+  undefined4 local_164;
+  undefined4 local_160;
+  undefined4 local_15c;
+  undefined4 local_158;
+  undefined1 local_154;
+  undefined4 local_150;
+  undefined1 local_14c;
+  undefined4 local_148;
+  undefined1 local_144;
+  undefined4 local_140;
+  undefined1 local_13c;
+  CHAR local_135 [261];
+  _MEMORY_BASIC_INFORMATION local_30;
+  int local_14;
+  undefined4 local_10;
+  undefined4 local_c;
+  undefined4 local_8;
+  
+  puStack_184 = &stack0xfffffffc;
+  local_180 = 0;
+  local_15c = 0;
+  local_164 = 0;
+  local_160 = 0;
+  local_c = 0;
+  puStack_188 = &LAB_0040f1fa;
+  puStack_18c = (undefined1 *)*in_FS_OFFSET;
+  *in_FS_OFFSET = &puStack_18c;
+  local_14 = *(int *)(in_stack_00000004 + -4);
+  if (*(int *)(local_14 + 0x14) == 0) {
+    puStack_184 = &stack0xfffffffc;
+    FUN_00406ee0(PTR_PTR_008deddc,&local_c);
+  }
+  else {
+    FUN_00406ee0(PTR_PTR_008de9f0,&local_c);
+  }
+  local_10 = *(undefined4 *)(local_14 + 0x18);
+  VirtualQuery(*(LPCVOID *)(local_14 + 0xc),&local_30,0x1c);
+  if (local_30.State == 0x1000) {
+    DVar2 = GetModuleFileNameA(local_30.AllocationBase,local_135,0x105);
+    if (DVar2 != 0) {
+      local_158 = *(undefined4 *)(local_14 + 0xc);
+      local_154 = 5;
+      FUN_00404de4(&local_160,local_135,0x105);
+      FUN_0040ab50(local_160,&local_15c);
+      local_150 = local_15c;
+      local_14c = 0xb;
+      local_148 = local_c;
+      local_144 = 0xb;
+      local_140 = local_10;
+      local_13c = 5;
+      puVar4 = &local_158;
+      uVar3 = 3;
+      FUN_00406ee0(PTR_PTR_008deb58,&local_164);
+      local_8 = FUN_0040eb08(PTR_DAT_00409160,1,local_164,uVar3,puVar4);
+      goto LAB_0040f1c9;
+    }
+  }
+  local_17c = *(undefined4 *)(local_14 + 0xc);
+  local_178 = 5;
+  local_174 = local_c;
+  local_170 = 0xb;
+  local_16c = local_10;
+  local_168 = 5;
+  puVar4 = &local_17c;
+  uVar3 = 2;
+  FUN_00406ee0(PTR_PTR_008dea1c,&local_180);
+  local_8 = FUN_0040eb08(PTR_DAT_00409160,1,local_180,uVar3,puVar4);
+LAB_0040f1c9:
+  puVar1 = puStack_18c;
+  *in_FS_OFFSET = uVar3;
+  puStack_18c = &LAB_0040f201;
+  FUN_00404b74(&local_180,uVar3,puVar1);
+  FUN_00404b98(&local_164,3);
+  FUN_00404b74(&local_c);
+  return;
+}
+

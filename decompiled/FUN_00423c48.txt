@@ -1,0 +1,42 @@
+
+void FUN_00423c48(undefined4 param_1,uint param_2,uint param_3,code *param_4)
+
+{
+  int iVar1;
+  uint local_1c;
+  uint local_18;
+  uint local_14;
+  uint local_c;
+  
+  local_c = param_2;
+  do {
+    local_14 = local_c;
+    local_1c = local_c + param_3 >> 1;
+    local_18 = param_3;
+    do {
+      while (iVar1 = (*param_4)(param_1,local_14,local_1c), iVar1 < 0) {
+        local_14 = local_14 + 1;
+      }
+      while (iVar1 = (*param_4)(param_1,local_18,local_1c), 0 < iVar1) {
+        local_18 = local_18 - 1;
+      }
+      if ((int)local_14 <= (int)local_18) {
+        FUN_004237c8(param_1,local_14,local_18);
+        if (local_1c == local_14) {
+          local_1c = local_18;
+        }
+        else if (local_1c == local_18) {
+          local_1c = local_14;
+        }
+        local_14 = local_14 + 1;
+        local_18 = local_18 - 1;
+      }
+    } while ((int)local_14 <= (int)local_18);
+    if ((int)local_c < (int)local_18) {
+      FUN_00423c48(param_1,local_c,local_18,param_4);
+    }
+    local_c = local_14;
+  } while ((int)local_14 < (int)param_3);
+  return;
+}
+

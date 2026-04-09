@@ -1,0 +1,47 @@
+
+void FUN_005ea47c(undefined4 param_1,int param_2)
+
+{
+  char cVar1;
+  
+  cVar1 = FUN_00403eec(param_2,PTR_PTR_005da62c);
+  if (cVar1 == '\0') {
+    cVar1 = FUN_00403eec(param_2,DAT_008c50b0);
+    if (cVar1 == '\0') {
+      cVar1 = FUN_00403eec(param_2,PTR_PTR_004a6e18);
+      if (cVar1 == '\0') {
+        cVar1 = FUN_00403eec(param_2,PTR_LAB_0041e2d0);
+        if (cVar1 == '\0') {
+          cVar1 = FUN_00403eec(param_2,PTR_PTR_0042dbb0);
+          if (cVar1 == '\0') {
+            cVar1 = FUN_00403eec(param_2,PTR_PTR_0042d864);
+            if ((cVar1 != '\0') &&
+               (cVar1 = FUN_00403eec(*(undefined4 *)(param_2 + 0xc),PTR_PTR_0042dbb0), cVar1 != '\0'
+               )) {
+              FUN_005ea3cc(*(undefined4 *)(param_2 + 0xc));
+              return;
+            }
+            FUN_004215bc(param_1,param_2);
+          }
+          else {
+            FUN_005ea3cc(param_2);
+          }
+        }
+        else {
+          FUN_005ea42c(param_2);
+        }
+      }
+      else {
+        FUN_005ea7b8(param_1,param_2);
+      }
+    }
+    else {
+      FUN_005ea6b8(param_1,param_2);
+    }
+  }
+  else {
+    FUN_005ea670(param_1,param_2);
+  }
+  return;
+}
+

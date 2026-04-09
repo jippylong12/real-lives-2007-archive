@@ -1,0 +1,24 @@
+
+HANDLE FUN_0040a544(undefined4 param_1)
+
+{
+  LPCSTR lpFileName;
+  DWORD dwDesiredAccess;
+  DWORD dwShareMode;
+  LPSECURITY_ATTRIBUTES lpSecurityAttributes;
+  DWORD dwCreationDisposition;
+  DWORD dwFlagsAndAttributes;
+  HANDLE pvVar1;
+  
+  pvVar1 = (HANDLE)0x0;
+  dwFlagsAndAttributes = 0x80;
+  dwCreationDisposition = 2;
+  lpSecurityAttributes = (LPSECURITY_ATTRIBUTES)0x0;
+  dwShareMode = 0;
+  dwDesiredAccess = 0xc0000000;
+  lpFileName = (LPCSTR)FUN_00405050(param_1);
+  pvVar1 = CreateFileA(lpFileName,dwDesiredAccess,dwShareMode,lpSecurityAttributes,
+                       dwCreationDisposition,dwFlagsAndAttributes,pvVar1);
+  return pvVar1;
+}
+

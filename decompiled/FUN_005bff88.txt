@@ -1,0 +1,27 @@
+
+int FUN_005bff88(int param_1,int param_2,char param_3)
+
+{
+  char cVar1;
+  int iVar2;
+  int iVar3;
+  
+  iVar2 = *(int *)(param_1 + 0x460);
+  if (param_3 == '\x01') {
+    iVar3 = 1;
+    while (((iVar2 = iVar2 + 1, iVar3 < param_2 &&
+            (iVar2 <= *(int *)(*(int *)(param_1 + 0x2924) + 0xc))) &&
+           (cVar1 = FUN_00580f0c(*(undefined4 *)(param_1 + 0x2924),iVar2), cVar1 != '\0'))) {
+      iVar3 = iVar3 + 1;
+    }
+  }
+  else {
+    iVar3 = 1;
+    while (((iVar2 = iVar2 + -1, iVar3 < param_2 && (0 < iVar2)) &&
+           (cVar1 = FUN_00580f0c(*(undefined4 *)(param_1 + 0x2924),iVar2), cVar1 != '\0'))) {
+      iVar3 = iVar3 + 1;
+    }
+  }
+  return iVar3;
+}
+

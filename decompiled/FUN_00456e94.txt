@@ -1,0 +1,87 @@
+
+void FUN_00456e94(undefined4 *param_1,WPARAM param_2,int param_3)
+
+{
+  undefined1 *puVar1;
+  char cVar2;
+  HWND pHVar3;
+  undefined2 extraout_var;
+  undefined4 *in_FS_OFFSET;
+  UINT UVar4;
+  undefined4 uVar5;
+  WPARAM WVar6;
+  undefined1 **ppuVar7;
+  int lParam;
+  LPARAM LVar8;
+  undefined4 uStack_12c;
+  undefined1 *puStack_128;
+  undefined1 *puStack_124;
+  undefined4 local_11c;
+  undefined1 local_118 [256];
+  undefined1 *local_18;
+  undefined1 local_14;
+  int local_10;
+  WPARAM local_c;
+  undefined4 *local_8;
+  
+  puStack_124 = &stack0xfffffffc;
+  local_11c = 0;
+  puStack_128 = &LAB_0045700e;
+  uStack_12c = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_12c;
+  puVar1 = &stack0xfffffffc;
+  local_10 = param_3;
+  local_c = param_2;
+  local_8 = param_1;
+  if (param_3 < (int)param_2) {
+    FUN_00403cb0(*param_1,local_118);
+    local_18 = local_118;
+    local_14 = 4;
+    ppuVar7 = &local_18;
+    uVar5 = 0;
+    FUN_00406ee0(PTR_PTR_008de60c,&local_11c);
+    FUN_0040eb08(PTR_DAT_0041dd3c,1,local_11c,uVar5,ppuVar7);
+    FUN_0040452c();
+    puVar1 = puStack_124;
+  }
+  puStack_124 = puVar1;
+  if ((*(char *)(local_8 + 0x82) == '\0') &&
+     (((((int)local_c < 0 || (0xffff < (int)local_c)) || (local_10 < 0)) || (0xffff < local_10)))) {
+    FUN_00456b60();
+  }
+  if ((local_8[0x83] != local_c) || (local_8[0x84] != local_10)) {
+    cVar2 = FUN_004970a0(local_8);
+    if (cVar2 != '\0') {
+      if (*(char *)(local_8 + 0x82) == '\0') {
+        LVar8 = FUN_004081a4(local_c & 0xffff,CONCAT22(extraout_var,(undefined2)local_10));
+        WVar6 = 0;
+        UVar4 = 0x401;
+        pHVar3 = (HWND)FUN_00496bd0(local_8);
+        SendMessageA(pHVar3,UVar4,WVar6,LVar8);
+      }
+      else {
+        UVar4 = 0x406;
+        WVar6 = local_c;
+        lParam = local_10;
+        pHVar3 = (HWND)FUN_00496bd0(local_8);
+        SendMessageA(pHVar3,UVar4,WVar6,lParam);
+      }
+      if ((int)local_c < (int)local_8[0x83]) {
+        LVar8 = 0;
+        UVar4 = 0x402;
+        WVar6 = local_c;
+        pHVar3 = (HWND)FUN_00496bd0(local_8);
+        SendMessageA(pHVar3,UVar4,WVar6,LVar8);
+      }
+    }
+    local_8[0x83] = local_c;
+    local_8[0x84] = local_10;
+  }
+  puVar1 = puStack_124;
+  *in_FS_OFFSET = uStack_12c;
+  puStack_124 = &LAB_00457015;
+  puStack_128 = (undefined1 *)0x45700d;
+  FUN_00404b74(&local_11c,uStack_12c,puVar1);
+  return;
+}
+

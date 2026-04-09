@@ -1,0 +1,12 @@
+
+BOOL __stdcall PolyPolyline(HDC hdc,POINT *apt,DWORD *asz,DWORD csz)
+
+{
+  BOOL BVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x00407ab4. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  BVar1 = PolyPolyline(hdc,apt,asz,csz);
+  return BVar1;
+}
+

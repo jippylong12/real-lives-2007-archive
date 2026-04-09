@@ -1,0 +1,41 @@
+
+void FUN_00434a9c(int param_1)
+
+{
+  undefined1 *puVar1;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_18;
+  undefined1 *puStack_14;
+  undefined1 *puStack_10;
+  HDC local_c;
+  int local_8;
+  
+  if (*(int *)(param_1 + 4) != 0) {
+    puStack_10 = (undefined1 *)0x434aba;
+    local_8 = param_1;
+    FUN_0042fd44(param_1);
+    puStack_14 = &LAB_00434b41;
+    uStack_18 = *in_FS_OFFSET;
+    *in_FS_OFFSET = &uStack_18;
+    puStack_10 = &stack0xfffffffc;
+    if (*(int *)(local_8 + 0x5c) != 0) {
+      puStack_10 = &stack0xfffffffc;
+      SelectObject(*(HDC *)(local_8 + 4),*(HGDIOBJ *)(local_8 + 0x5c));
+    }
+    if (*(int *)(local_8 + 0x60) != 0) {
+      SelectPalette(*(HDC *)(local_8 + 4),*(HPALETTE *)(local_8 + 0x60),-1);
+    }
+    local_c = *(HDC *)(local_8 + 4);
+    FUN_00430410(local_8,0);
+    DeleteDC(local_c);
+    FUN_004212bc(DAT_008c595c,local_8);
+    puVar1 = puStack_10;
+    *in_FS_OFFSET = uStack_18;
+    puStack_10 = (undefined1 *)0x434b48;
+    puStack_14 = (undefined1 *)0x434b40;
+    FUN_004301a4(local_8,uStack_18,puVar1);
+    return;
+  }
+  return;
+}
+

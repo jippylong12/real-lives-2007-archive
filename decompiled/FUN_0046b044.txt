@@ -1,0 +1,46 @@
+
+void FUN_0046b044(void)
+
+{
+  char cVar1;
+  undefined2 extraout_var;
+  LPARAM LVar2;
+  HWND pHVar3;
+  undefined2 extraout_var_00;
+  int in_stack_00000004;
+  UINT UVar4;
+  WPARAM WVar5;
+  undefined4 local_8;
+  
+  if ((byte)(*(char *)(*(int *)(in_stack_00000004 + -4) + 0x238) - 3U) < 2) {
+    local_8 = FUN_0046b480(*(undefined4 *)(in_stack_00000004 + -4),
+                           *(undefined4 *)(*(int *)(in_stack_00000004 + -4) + 0x21c));
+  }
+  else {
+    LVar2 = FUN_00405050(*(undefined4 *)(*(int *)(in_stack_00000004 + -4) + 0x21c));
+    WVar5 = 0xffffffff;
+    UVar4 = 399;
+    pHVar3 = (HWND)FUN_00496bd0(*(undefined4 *)(in_stack_00000004 + -4));
+    local_8 = SendMessageA(pHVar3,UVar4,WVar5,LVar2);
+  }
+  if (local_8 != -1) {
+    if (*(char *)(*(int *)(in_stack_00000004 + -4) + 0x208) != '\0') {
+      (**(code **)(**(int **)(in_stack_00000004 + -4) + 0xdc))();
+      LVar2 = FUN_00408390(CONCAT22(extraout_var,(undefined2)local_8),
+                           CONCAT22(extraout_var_00,(undefined2)local_8));
+      WVar5 = 1;
+      UVar4 = 0x19b;
+      pHVar3 = (HWND)FUN_00496bd0(*(undefined4 *)(in_stack_00000004 + -4));
+      SendMessageA(pHVar3,UVar4,WVar5,LVar2);
+    }
+    (**(code **)(**(int **)(in_stack_00000004 + -4) + 0xd0))
+              (*(int **)(in_stack_00000004 + -4),local_8);
+    FUN_00403f5c(*(undefined4 *)(in_stack_00000004 + -4));
+  }
+  cVar1 = **(char **)(in_stack_00000004 + -8);
+  if (((cVar1 != '\b') && (cVar1 != '\r')) && (cVar1 != '\x1b')) {
+    **(undefined1 **)(in_stack_00000004 + -8) = 0;
+  }
+  return;
+}
+

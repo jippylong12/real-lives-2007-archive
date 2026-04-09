@@ -1,0 +1,21 @@
+
+void FUN_00520ba8(int param_1,byte *param_2)
+
+{
+  bool bVar1;
+  
+  bVar1 = *param_2 == 0xffffffff;
+  FUN_004032d8(param_2,param_1 + 0xc);
+  if (!bVar1) {
+    FUN_0040322c(param_1 + 0xc,param_2);
+    if (*(char *)(param_1 + 0x213) == '\0') {
+      bVar1 = *param_2 == 0xffffffff;
+      FUN_004032d8(param_2,&DAT_00520bf8);
+      if (!bVar1) {
+        FUN_0040322c(param_1 + 0x213,param_2);
+      }
+    }
+  }
+  return;
+}
+

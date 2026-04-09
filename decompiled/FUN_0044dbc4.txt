@@ -1,0 +1,14 @@
+
+void FUN_0044dbc4(void)
+
+{
+  byte local_5;
+  
+  local_5 = 0;
+  do {
+    FUN_00403d60(*(undefined4 *)(&DAT_008dfacc + (uint)local_5 * 4));
+    local_5 = local_5 + 1;
+  } while (local_5 != 0xb);
+  return;
+}
+

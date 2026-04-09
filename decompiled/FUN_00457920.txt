@@ -1,0 +1,29 @@
+
+void FUN_00457920(int param_1,int param_2)
+
+{
+  char cVar1;
+  HWND hWnd;
+  UINT Msg;
+  WPARAM wParam;
+  
+  FUN_00496b98(*(undefined4 *)(param_1 + 4));
+  cVar1 = FUN_004970a0(*(undefined4 *)(param_1 + 4));
+  if (cVar1 != '\0') {
+    cVar1 = FUN_00403f5c(*(undefined4 *)(param_1 + 4));
+    if (cVar1 != '\0') {
+      if (*(short *)(param_2 + 0x18) == 1) {
+        *(undefined2 *)(param_2 + 0x18) = 2;
+      }
+      else if (*(short *)(param_2 + 0x18) == 2) {
+        *(undefined2 *)(param_2 + 0x18) = 1;
+      }
+    }
+    wParam = 0;
+    Msg = 0x447;
+    hWnd = (HWND)FUN_00496bd0(*(undefined4 *)(param_1 + 4));
+    SendMessageA(hWnd,Msg,wParam,param_2);
+  }
+  return;
+}
+

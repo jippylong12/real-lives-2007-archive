@@ -1,0 +1,15 @@
+
+int FUN_00430a1c(short param_1)
+
+{
+  undefined4 local_c;
+  
+  if (((param_1 == 1) || (param_1 == 4)) || (param_1 == 8)) {
+    local_c = 1 << ((byte)param_1 & 0x1f);
+  }
+  else {
+    local_c = 0;
+  }
+  return local_c;
+}
+

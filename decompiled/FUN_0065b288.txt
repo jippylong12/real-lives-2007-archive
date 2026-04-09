@@ -1,0 +1,19 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+int FUN_0065b288(void)
+
+{
+  int *piVar1;
+  int iVar2;
+  int extraout_EDX;
+  
+  piVar1 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"ExchangeRate");
+  (**(code **)(*piVar1 + 0x54))();
+  iVar2 = FUN_00402dbc();
+  if (iVar2 >> 0x1f != extraout_EDX) {
+    iVar2 = thunk_FUN_00402974();
+  }
+  return iVar2;
+}
+

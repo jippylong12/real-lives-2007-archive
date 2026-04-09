@@ -1,0 +1,68 @@
+
+void FUN_0052ba8c(int param_1)
+
+{
+  undefined1 *puVar1;
+  char cVar2;
+  undefined4 uVar3;
+  undefined2 extraout_var;
+  undefined2 extraout_var_00;
+  undefined4 *in_FS_OFFSET;
+  undefined *puStack_12c;
+  undefined1 *puStack_128;
+  undefined1 *puStack_124;
+  undefined4 local_118;
+  undefined4 local_114;
+  undefined4 local_110;
+  undefined4 local_10c;
+  undefined4 local_108;
+  undefined1 local_104 [256];
+  
+  puStack_124 = &stack0xfffffffc;
+  local_118 = 0;
+  local_110 = 0;
+  local_114 = 0;
+  local_108 = 0;
+  local_10c = 0;
+  puStack_128 = &LAB_0052bc57;
+  puStack_12c = (undefined *)*in_FS_OFFSET;
+  *in_FS_OFFSET = &puStack_12c;
+  uVar3 = *(undefined4 *)(*(int *)(param_1 + 4) + 0x10c);
+  cVar2 = FUN_00582c18(uVar3,&DAT_0052bc6c);
+  if (cVar2 != '\0') {
+    FUN_0058261c(uVar3);
+    cVar2 = FUN_00582c18(uVar3,"AUTOINC");
+    if (cVar2 == '\0') {
+      FUN_00582b20(uVar3,&local_10c);
+      FUN_00404f10(&local_108,3);
+      puStack_124 = (undefined1 *)0x52bb5b;
+      FUN_00404e2c(local_104,local_108,0xff);
+      puStack_124 = local_104;
+      puStack_128 = &DAT_0052bc84;
+      puStack_12c = &DAT_0052bc84;
+      FUN_00594f8c(*(undefined4 *)PTR_DAT_008de2c4,CONCAT22(extraout_var,0x2ead),&DAT_0052bc84);
+    }
+    FUN_0058261c(uVar3);
+    cVar2 = FUN_00582c80(uVar3,6);
+    if (cVar2 == '\0') {
+      FUN_00582b20(uVar3,&local_114);
+      FUN_00404f10(&local_110,3);
+      puStack_124 = (undefined1 *)0x52bbf5;
+      FUN_00404e2c(local_104,local_110,0xff);
+      puStack_124 = local_104;
+      puStack_128 = &DAT_0052bc84;
+      puStack_12c = &DAT_0052bc84;
+      FUN_00594f8c(*(undefined4 *)PTR_DAT_008de2c4,CONCAT22(extraout_var_00,0x2ead),&DAT_0052bc84);
+    }
+    FUN_00582b20(uVar3,&local_118);
+    uVar3 = FUN_0040a1d8(local_118);
+    *(undefined4 *)(param_1 + 0x8bc) = uVar3;
+  }
+  puVar1 = puStack_124;
+  *in_FS_OFFSET = puStack_12c;
+  puStack_124 = &LAB_0052bc5e;
+  puStack_128 = (undefined1 *)0x52bc56;
+  FUN_00404b98(&local_118,5,puVar1);
+  return;
+}
+

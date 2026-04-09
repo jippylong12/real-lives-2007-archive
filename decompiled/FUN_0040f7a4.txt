@@ -1,0 +1,33 @@
+
+void FUN_0040f7a4(int param_1,int param_2,int *param_3,int *param_4)
+
+{
+  int iVar1;
+  uint uVar2;
+  int local_1c;
+  int local_14;
+  
+  iVar1 = FUN_00404e50(param_1);
+  local_14 = 1;
+  local_1c = 1;
+  while ((local_1c < iVar1 && (local_14 < param_2))) {
+    local_14 = local_14 + 1;
+    uVar2 = (uint)*(byte *)(param_1 + -1 + local_1c);
+    if ((*(byte *)((int)&DAT_008c511c + ((int)uVar2 >> 3)) >> (uVar2 & 7) & 1) == 0) {
+      local_1c = local_1c + 1;
+    }
+    else {
+      local_1c = FUN_0040f9e8(param_1,local_1c);
+    }
+  }
+  if (((local_14 == param_2) && (local_1c < iVar1)) &&
+     (uVar2 = (uint)*(byte *)(param_1 + -1 + local_1c),
+     (*(byte *)((int)&DAT_008c511c + ((int)uVar2 >> 3)) >> (uVar2 & 7) & 1) != 0)) {
+    local_1c = FUN_0040f9e8(param_1,local_1c);
+    local_1c = local_1c + -1;
+  }
+  *param_3 = local_14;
+  *param_4 = local_1c;
+  return;
+}
+

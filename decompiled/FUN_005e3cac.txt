@@ -1,0 +1,12 @@
+
+void FUN_005e3cac(int *param_1)
+
+{
+  FUN_004b8aa8(param_1);
+  if (param_1[0x5e] != 0) {
+    (**(code **)(*param_1 + 0x264))();
+    param_1[0x5e] = 0;
+  }
+  return;
+}
+

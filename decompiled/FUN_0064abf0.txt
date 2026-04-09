@@ -1,0 +1,16 @@
+
+void FUN_0064abf0(int param_1,int param_2)
+
+{
+  int iVar1;
+  
+  if (*(int *)(param_1 + 0x27c) != 0) {
+    iVar1 = FUN_00496bd0(*(undefined4 *)(param_1 + 0x27c));
+    if (iVar1 == *(int *)(param_2 + 4)) goto LAB_0064ac26;
+  }
+  FUN_0064aa5c(param_1);
+LAB_0064ac26:
+  FUN_004dd424(param_1,param_2);
+  return;
+}
+

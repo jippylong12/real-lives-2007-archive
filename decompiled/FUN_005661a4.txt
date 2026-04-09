@@ -1,0 +1,37 @@
+
+undefined4 FUN_005661a4(undefined4 param_1)
+
+{
+  int iVar1;
+  bool bVar2;
+  byte *pbVar3;
+  byte local_204 [256];
+  undefined1 local_104 [256];
+  
+  pbVar3 = local_204;
+  FUN_00567b78(local_204);
+  iVar1 = FUN_00402cb0(local_204,param_1);
+  if (iVar1 == 0) {
+    FUN_00567b60(local_204);
+    iVar1 = FUN_00402cb0(local_204,param_1);
+    if (iVar1 == 0) {
+      FUN_00567b84(local_204);
+      iVar1 = FUN_00402cb0(local_204,param_1);
+      if (iVar1 != 0) {
+        FUN_00567b84(local_204);
+        iVar1 = FUN_00402cb0(local_204,param_1);
+        FUN_004029b0(param_1,iVar1 + 1,1,pbVar3);
+        pbVar3 = local_204;
+        FUN_00567b60(local_104);
+        bVar2 = *pbVar3 == 0xffffffff;
+        FUN_004032d8(pbVar3,local_104);
+        if (bVar2) {
+          return 1;
+        }
+      }
+      return 0;
+    }
+  }
+  return 1;
+}
+

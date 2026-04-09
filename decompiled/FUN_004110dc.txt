@@ -1,0 +1,19 @@
+
+void FUN_004110dc(LCID param_1,LCTYPE param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  CHAR local_410 [1024];
+  undefined4 local_10;
+  LCTYPE local_c;
+  LCID local_8;
+  
+  local_410[0] = '\0';
+  local_10 = param_3;
+  local_c = param_2;
+  local_8 = param_1;
+  iVar1 = GetLocaleInfoA(param_1,param_2,local_410,0x400);
+  FUN_00404c64(local_10,local_410,iVar1 + -1);
+  return;
+}
+

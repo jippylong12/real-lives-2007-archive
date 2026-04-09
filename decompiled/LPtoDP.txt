@@ -1,0 +1,12 @@
+
+BOOL __stdcall LPtoDP(HDC hdc,LPPOINT lppt,int c)
+
+{
+  BOOL BVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x00407a7c. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  BVar1 = LPtoDP(hdc,lppt,c);
+  return BVar1;
+}
+

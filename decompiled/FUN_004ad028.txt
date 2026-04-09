@@ -1,0 +1,15 @@
+
+undefined4 FUN_004ad028(int *param_1)
+
+{
+  char cVar1;
+  undefined4 uVar2;
+  
+  cVar1 = (**(code **)(*param_1 + 0x98))();
+  if (cVar1 == '\0') {
+    FUN_004ad0dc(param_1);
+  }
+  uVar2 = FUN_00423934(param_1);
+  return uVar2;
+}
+

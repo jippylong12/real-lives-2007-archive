@@ -1,0 +1,47 @@
+
+void FUN_005ef84c(int param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  HWND hWnd;
+  UINT_PTR nIDEvent;
+  TIMERPROC lpTimerFunc;
+  undefined4 local_14;
+  undefined4 local_10;
+  undefined4 local_c;
+  
+  local_c = 0;
+  local_10 = 0;
+  if (*(int *)(param_1 + 0x274) < 0) {
+    local_c = -1;
+    local_10 = -*(int *)(param_1 + 0x274);
+  }
+  iVar1 = FUN_0048dacc(param_1);
+  if (iVar1 <= *(int *)(param_1 + 0x274)) {
+    local_c = 1;
+    iVar1 = FUN_0048dacc(param_1);
+    local_10 = (*(int *)(param_1 + 0x274) - iVar1) + 1;
+  }
+  if (local_c == 0) {
+    FUN_005ef7e8(param_1);
+  }
+  else {
+    uVar2 = FUN_004b62ac(*(undefined4 *)(param_1 + 0x218));
+    iVar1 = FUN_004bb474(uVar2,local_c);
+    if (iVar1 != 0) {
+      FUN_005ef580(param_1);
+    }
+    local_14 = local_10 * -0xf + 200;
+    if ((int)local_14 < 0) {
+      local_14 = 0;
+    }
+    lpTimerFunc = (TIMERPROC)0x0;
+    nIDEvent = 1;
+    hWnd = (HWND)FUN_00496bd0(param_1);
+    SetTimer(hWnd,nIDEvent,local_14,lpTimerFunc);
+    *(undefined1 *)(param_1 + 0x270) = 1;
+  }
+  return;
+}
+

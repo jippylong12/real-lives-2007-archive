@@ -1,0 +1,12 @@
+
+void FUN_004ee500(void)
+
+{
+  int in_stack_00000004;
+  
+  FUN_004ee464();
+  FUN_004eca04(*(undefined4 *)(in_stack_00000004 + -4),*(undefined4 *)(in_stack_00000004 + -8),
+               in_stack_00000004);
+  return;
+}
+

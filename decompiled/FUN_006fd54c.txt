@@ -1,0 +1,213 @@
+
+void FUN_006fd54c(undefined4 param_1)
+
+{
+  undefined1 *puVar1;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_218;
+  undefined1 *puStack_214;
+  undefined1 *puStack_210;
+  undefined1 local_20c [4];
+  undefined1 local_208 [8];
+  undefined1 local_200 [4];
+  undefined1 local_1fc [8];
+  undefined1 local_1f4 [4];
+  undefined1 local_1f0 [8];
+  undefined1 local_1e8 [4];
+  undefined1 local_1e4 [8];
+  undefined1 local_1dc [4];
+  undefined1 local_1d8 [8];
+  undefined1 local_1d0 [4];
+  undefined1 local_1cc [8];
+  undefined1 local_1c4 [4];
+  undefined1 local_1c0 [8];
+  undefined1 local_1b8 [4];
+  undefined1 local_1b4 [8];
+  undefined1 local_1ac [4];
+  undefined1 local_1a8 [8];
+  undefined1 local_1a0 [4];
+  undefined1 local_19c [8];
+  undefined1 local_194 [4];
+  undefined1 local_190 [8];
+  undefined1 local_188 [4];
+  undefined1 local_184 [8];
+  undefined1 local_17c [4];
+  undefined1 local_178 [8];
+  undefined1 local_170 [4];
+  undefined1 local_16c [8];
+  undefined1 local_164 [4];
+  undefined1 local_160 [8];
+  undefined1 local_158 [4];
+  undefined1 local_154 [8];
+  undefined1 local_14c [4];
+  undefined1 local_148 [8];
+  undefined1 local_140 [4];
+  undefined1 local_13c [8];
+  undefined1 local_134 [4];
+  undefined1 local_130 [8];
+  undefined1 local_128 [4];
+  undefined1 local_124 [8];
+  undefined1 local_11c [4];
+  undefined1 local_118 [8];
+  undefined1 local_110 [12];
+  undefined1 local_104 [4];
+  undefined1 local_100 [8];
+  undefined1 local_f8 [4];
+  undefined1 local_f4 [8];
+  undefined1 local_ec [4];
+  undefined1 local_e8 [8];
+  undefined1 local_e0 [4];
+  undefined1 local_dc [8];
+  undefined1 local_d4 [4];
+  undefined1 local_d0 [8];
+  undefined1 local_c8 [4];
+  undefined1 local_c4 [8];
+  undefined1 local_bc [4];
+  undefined1 local_b8 [8];
+  undefined1 local_b0 [4];
+  undefined1 local_ac [8];
+  undefined1 local_a4 [4];
+  undefined1 local_a0 [8];
+  undefined1 local_98 [4];
+  undefined1 local_94 [8];
+  undefined1 local_8c [4];
+  undefined1 local_88 [8];
+  undefined1 local_80 [4];
+  undefined1 local_7c [8];
+  undefined1 local_74 [4];
+  undefined1 local_70 [8];
+  undefined1 local_68 [4];
+  undefined1 local_64 [4];
+  undefined1 local_60 [4];
+  undefined1 local_5c [4];
+  undefined1 local_58 [8];
+  undefined1 local_50 [4];
+  undefined1 local_4c [8];
+  undefined1 local_44 [4];
+  undefined1 local_40 [8];
+  undefined1 local_38 [4];
+  undefined1 local_34 [8];
+  undefined1 local_2c [4];
+  undefined1 local_28 [8];
+  undefined1 local_20 [4];
+  undefined1 local_1c [8];
+  undefined1 local_14 [4];
+  undefined1 local_10 [8];
+  undefined4 local_8;
+  
+  puStack_210 = (undefined1 *)0x6fd569;
+  local_8 = param_1;
+  FUN_004055d0(local_20c,PTR_DAT_006eadd8);
+  puStack_214 = &LAB_006fd94e;
+  uStack_218 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_218;
+  puStack_210 = &stack0xfffffffc;
+  FUN_00404b74(local_20c);
+  FUN_00404b74(local_208);
+  FUN_00404b74(local_200);
+  FUN_00404b74(local_1fc);
+  FUN_00404b74(local_1f4);
+  FUN_00404b74(local_1f0);
+  FUN_00404b74(local_1e8);
+  FUN_00404b74(local_1e4);
+  FUN_00404b74(local_1dc);
+  FUN_00404b74(local_1d8);
+  FUN_00404b74(local_1d0);
+  FUN_00404b74(local_1cc);
+  FUN_00404b74(local_1c4);
+  FUN_00404b74(local_1c0);
+  FUN_00404b74(local_1b8);
+  FUN_00404b74(local_1b4);
+  FUN_00404b74(local_1ac);
+  FUN_00404b74(local_1a8);
+  FUN_00404b74(local_1a0);
+  FUN_00404b74(local_19c);
+  FUN_00404b74(local_194);
+  FUN_00404b74(local_190);
+  FUN_00404b74(local_188);
+  FUN_00404b74(local_184);
+  FUN_00404b74(local_17c);
+  FUN_00404b74(local_178);
+  FUN_00404b74(local_170);
+  FUN_00404b74(local_16c);
+  FUN_00404b74(local_164);
+  FUN_00404b74(local_160);
+  FUN_00404c0c(local_158,"Muslims, Serbs, and Croats all live in Bosnia and Herzegovina. ");
+  FUN_00404c0c(local_154,
+               "1.2 million Bosnians were displaced from their homes during fighting in the early 90s. The country is now divided into Serbian and Muslim-Croat zones. 17,000 people are still unaccounted from since the end of the war in 1995.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_14c);
+  FUN_00404b74(local_148);
+  FUN_00404b74(local_140);
+  FUN_00404b74(local_13c);
+  FUN_00404b74(local_134);
+  FUN_00404b74(local_130);
+  FUN_00404b74(local_128);
+  FUN_00404b74(local_124);
+  FUN_00404b74(local_11c);
+  FUN_00404b74(local_118);
+  FUN_00404b74(local_110);
+  FUN_00404b74(local_104);
+  FUN_00404b74(local_100);
+  FUN_00404b74(local_f8);
+  FUN_00404b74(local_f4);
+  FUN_00404b74(local_ec);
+  FUN_00404b74(local_e8);
+  FUN_00404b74(local_e0);
+  FUN_00404b74(local_dc);
+  FUN_00404b74(local_d4);
+  FUN_00404b74(local_d0);
+  FUN_00404b74(local_c8);
+  FUN_00404b74(local_c4);
+  FUN_00404b74(local_bc);
+  FUN_00404b74(local_b8);
+  FUN_00404b74(local_b0);
+  FUN_00404b74(local_ac);
+  FUN_00404c0c(local_a4,"Bosnia and Herzegovina have hot summers and cold, snowy winters.");
+  FUN_00404c0c(local_a0,
+               "In mountainous areas, winters can be extremely cold. Little rain falls in the far south in the summertime. Heavy rain falls in the north of the country during the summer\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_98);
+  FUN_00404b74(local_94);
+  FUN_00404c0c(local_8c,"Bosnian cooking is influenced by Turkish cooking.");
+  FUN_00404c0c(local_88,
+               "Specialties include bosanski lonac (Bosnian meat and vegetable stew), lokum (Turkish delight), musaka (roasted meat and eggplant) and kapama (mutton with spinach and green onions), and halva (crushed sesame seeds in honey).\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_80);
+  FUN_00404b74(local_7c);
+  FUN_00404b74(local_74);
+  FUN_00404b74(local_70);
+  FUN_00404c0c(local_68,
+               "Bosnia and Herzegovina\'s declaration of sovereignty in October of 1991, was followed by a referendum for independence from the former Yugoslavia in February of 1992."
+              );
+  FUN_00404c0c(local_64,
+               "The Bosnian Serbs - supported by neighboring Serbia - responded with armed resistance aimed at partitioning the republic along ethnic lines and joining Serb-held areas to form a \"greater Serbia.\" In March 1994, Bosnia\'s Bosniaks and Croats reduced the number of warring factions from three to two by signing an agreement creating a joint Bosniak/Croat Federation of Bosnia and Herzegovina. On 21 November 1995, in Dayton, Ohio, the warring parties signed a peace agreement that brought to a halt the three years of interethnic civil strife (the final agreement was signed in Paris on 14 December 1995). The Dayton Agreement divides Bosnia and Herzegovina roughly equally between the Federation of Bosnia and Herzegovina and the Bosnian Serb Republika Srpska. In 1995-96, a NATO-led international peacekeeping force (IFOR) of 60,000 troops served in Bosnia to implement and monitor the military aspects of the agreement. IFOR was succeeded by a smaller, NATO-led Stabilization Force (SFOR) whose mission is to deter renewed hostilities. SFOR remains in place, with troop levels to be reduced to about 19,000 by spring 2000.\r\rQuote from: World Factbook 2007, "
+              );
+  FUN_00404c0c(local_60,"education.yahoo.com/reference/factbook/bk/");
+  FUN_00404c0c(local_5c,
+               "Bosnia, in the north of the country, if mountainous and forested. Herzegovina, in the south, is hilly with flat, fertile farmlands."
+              );
+  FUN_00404c0c(local_58,
+               "Bosnia and Herzegovina are divided into a Serbian-held portion, in the east and north of the country, and a Muslim-Croat portion in the center, south, and west. The UN ensures that new fighting does not break out.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_50);
+  FUN_00404b74(local_4c);
+  FUN_00404b74(local_44);
+  FUN_00404b74(local_40);
+  FUN_00404b74(local_38);
+  FUN_00404b74(local_34);
+  FUN_00404b74(local_2c);
+  FUN_00404b74(local_28);
+  FUN_00404b74(local_20);
+  FUN_00404b74(local_1c);
+  FUN_00404b74(local_14);
+  FUN_00404b74(local_10);
+  FUN_006eb200(local_8,local_20c);
+  puVar1 = puStack_210;
+  *in_FS_OFFSET = uStack_218;
+  puStack_210 = &LAB_006fd955;
+  puStack_214 = (undefined1 *)0x6fd94d;
+  FUN_004056a0(local_20c,PTR_DAT_006eadd8,puVar1);
+  return;
+}
+

@@ -1,0 +1,26 @@
+
+void FUN_0043b2e4(int param_1)
+
+{
+  DOCINFOA local_1c;
+  int local_8;
+  
+  local_8 = param_1;
+  FUN_0043b25c(param_1,0);
+  FUN_0043b0dc(local_8,2);
+  FUN_0043b7a8(local_8);
+  FUN_0042fe50();
+  FUN_0043b7a8(local_8);
+  FUN_0043af88();
+  *(undefined1 *)(local_8 + 0x1c) = 1;
+  *(undefined1 *)(local_8 + 0x1d) = 0;
+  *(undefined4 *)(local_8 + 0xc) = 1;
+  FUN_00403348(&local_1c,0x14,0);
+  local_1c.cbSize = 0x14;
+  local_1c.lpszDocName = (LPCSTR)FUN_00405050(*(undefined4 *)(local_8 + 0x18));
+  SetAbortProc(*(HDC *)(local_8 + 0x20),FUN_0043ac38);
+  StartDocA(*(HDC *)(local_8 + 0x20),&local_1c);
+  StartPage(*(HDC *)(local_8 + 0x20));
+  return;
+}
+

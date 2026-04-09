@@ -1,0 +1,25 @@
+
+int FUN_00500ef8(undefined4 param_1)
+
+{
+  char cVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  
+  iVar2 = FUN_004f16ac(param_1);
+  iVar3 = FUN_004f16ac(param_1);
+  if (-1 < iVar3 + -1) {
+    iVar4 = 0;
+    do {
+      cVar1 = FUN_00500f84(param_1,iVar4);
+      if (cVar1 != '\0') {
+        iVar2 = iVar2 + -1;
+      }
+      iVar4 = iVar4 + 1;
+      iVar3 = iVar3 + -1;
+    } while (iVar3 != 0);
+  }
+  return iVar2;
+}
+

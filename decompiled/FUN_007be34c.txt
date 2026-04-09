@@ -1,0 +1,356 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_007be34c(int param_1)
+
+{
+  float10 fVar1;
+  char *pcVar2;
+  undefined1 *puVar3;
+  undefined1 uVar4;
+  char cVar5;
+  int *piVar6;
+  uint uVar7;
+  undefined2 extraout_var;
+  int iVar8;
+  int unaff_EBX;
+  float *in_FS_OFFSET;
+  bool bVar9;
+  float10 in_ST0;
+  float10 in_ST1;
+  float10 in_ST2;
+  float10 in_ST3;
+  float10 in_ST4;
+  float10 in_ST5;
+  undefined4 local_68;
+  char *local_64;
+  undefined *local_60;
+  char *local_5c;
+  char *local_58;
+  char *local_54;
+  char *local_50;
+  undefined *local_4c;
+  char *local_48;
+  char *local_44;
+  undefined *local_40;
+  char *pcStack_3c;
+  undefined *puStack_38;
+  char *pcStack_34;
+  char *local_30;
+  undefined4 uStack_2c;
+  undefined2 uStack_28;
+  undefined2 uStack_26;
+  char *local_24;
+  undefined4 uStack_20;
+  undefined1 *local_1c;
+  undefined1 *local_18;
+  
+  local_18 = &stack0xfffffffc;
+  iVar8 = 0xc;
+  do {
+    iVar8 = iVar8 + -1;
+  } while (iVar8 != 0);
+  local_1c = &LAB_007beaab;
+  uStack_20 = *in_FS_OFFSET;
+  *in_FS_OFFSET = (float)&uStack_20;
+  local_24 = (char *)0x7be385;
+  piVar6 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"Unemployment");
+  local_24 = (char *)0x7be38d;
+  (**(code **)(*piVar6 + 0x60))(piVar6,&local_24);
+  local_24 = (char *)0x7be39a;
+  FUN_00404e58(&local_24,&DAT_007bead8);
+  if (param_1 == DAT_008e0e74) goto LAB_007bea70;
+  if ((*(char *)(param_1 + 0x6c5) == '\0') && (0 < *(int *)(param_1 + 0x6dc))) {
+    uVar7 = *(int *)(param_1 + 0x6dc) - 1;
+    if (0xb < uVar7) {
+      local_24 = (char *)0x7be3dd;
+      uVar7 = thunk_FUN_00402974();
+    }
+    if (*(int *)(param_1 + 0x20 + (uVar7 + 1) * 4) != 0) {
+      uVar7 = *(int *)(param_1 + 0x6dc) - 1;
+      if (0xb < uVar7) {
+        local_24 = (char *)0x7be3fc;
+        uVar7 = thunk_FUN_00402974();
+      }
+      if (*(int *)(*(int *)(param_1 + 0x20 + (uVar7 + 1) * 4) + 8) < 2) {
+        *(undefined1 *)(param_1 + 0x6f0) = 1;
+      }
+      else {
+        uVar7 = *(int *)(param_1 + 0x6dc) - 1;
+        if (0xb < uVar7) {
+          local_24 = (char *)0x7be42a;
+          uVar7 = thunk_FUN_00402974();
+        }
+        if (*(int *)(*(int *)(param_1 + 0x20 + (uVar7 + 1) * 4) + 8) < 0xc) {
+          uVar7 = *(int *)(param_1 + 0x6dc) - 1;
+          if (0xb < uVar7) {
+            local_24 = (char *)0x7be44c;
+            uVar7 = thunk_FUN_00402974();
+          }
+          if (*(char *)(*(int *)(param_1 + 0x20 + (uVar7 + 1) * 4) + 0x68d) == '\0') {
+            *(undefined1 *)(param_1 + 0x6f0) = 1;
+          }
+        }
+      }
+    }
+  }
+  local_24 = (char *)0x7be479;
+  FUN_004b8728(*(undefined4 *)(*(int *)PTR_DAT_008de6e4 + 0x304));
+  local_24 = (char *)0x7be48b;
+  FUN_004bb2e8(*(undefined4 *)(*(int *)PTR_DAT_008de6e4 + 0x304));
+  local_24 = (char *)0x7be4a6;
+  FUN_0064e560(*(undefined4 *)PTR_DAT_008dec8c,param_1,&stack0xffffffec);
+  bVar9 = unaff_EBX == 0;
+  if (bVar9) goto LAB_007bea70;
+  local_24 = (char *)0x7be4bd;
+  FUN_00404f9c(unaff_EBX,"unemployed");
+  if (bVar9) goto LAB_007bea70;
+  local_24 = (char *)0x7be4d0;
+  FUN_00404f9c(unaff_EBX,"domestic chores");
+  if (bVar9) goto LAB_007bea70;
+  local_24 = (char *)0x7be4e3;
+  FUN_00404f9c(unaff_EBX,"retired");
+  if (bVar9) goto LAB_007bea70;
+  local_24 = (char *)0x7be500;
+  piVar6 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"Unemployment");
+  local_24 = (char *)0x7be505;
+  (**(code **)(*piVar6 + 0x54))();
+  in_ST0 = in_ST0 / (float10)_DAT_007beb18;
+  local_30 = SUB104(in_ST0,0);
+  uStack_2c = (undefined4)((unkuint10)in_ST0 >> 0x20);
+  uStack_28 = (undefined2)((unkuint10)in_ST0 >> 0x40);
+  local_24 = (char *)0x7be514;
+  FUN_00403384();
+  fVar1 = (float10)CONCAT28(uStack_28,CONCAT44(uStack_2c,local_30));
+  if (fVar1 >= in_ST1) goto LAB_007bea70;
+  local_24 = (char *)CONCAT31((int3)(CONCAT22(extraout_var,
+                                              (ushort)(fVar1 < in_ST1) << 8 |
+                                              (ushort)(NAN(fVar1) || NAN(in_ST1)) << 10 |
+                                              (ushort)(fVar1 == in_ST1) << 0xe) >> 8),DAT_007beb1c);
+  uStack_28 = 0xe537;
+  uStack_26 = 0x7b;
+  FUN_0041784c(&local_40,unaff_EBX);
+  uStack_28 = 0xe554;
+  uStack_26 = 0x7b;
+  uVar4 = (**(code **)(**(int **)(*(int *)PTR_DAT_008de6e4 + 0x304) + 0x244))
+                    (*(int **)(*(int *)PTR_DAT_008de6e4 + 0x304),"JobName",&local_40);
+  uStack_20 = (float)CONCAT13(uVar4,(undefined3)uStack_20);
+  uStack_28 = 0xe56e;
+  uStack_26 = 0x7b;
+  piVar6 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de6e4 + 0x304),"Salary");
+  uStack_28 = 0xe573;
+  uStack_26 = 0x7b;
+  (**(code **)(*piVar6 + 0x54))();
+  local_18 = (undefined1 *)((float)in_ST2 / _DAT_007beb40);
+  uStack_28 = 0xe59b;
+  uStack_26 = 0x7b;
+  piVar6 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),&DAT_007beb4c);
+  uStack_28 = 0xe5a0;
+  uStack_26 = 0x7b;
+  (**(code **)(*piVar6 + 0x54))();
+  local_18 = (undefined1 *)(float)((in_ST3 * (float10)(float)local_18) / (float10)_DAT_008de218);
+  uStack_28 = 0xe5c4;
+  uStack_26 = 0x7b;
+  piVar6 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"ExchangeRate");
+  uStack_28 = 0xe5c9;
+  uStack_26 = 0x7b;
+  (**(code **)(*piVar6 + 0x54))();
+  local_18 = (undefined1 *)(float)((in_ST4 * (float10)(float)local_18) / (float10)_DAT_008de21c);
+  if (*(char *)(param_1 + 0x6c5) == '\0') {
+    local_18 = (undefined1 *)
+               ((_DAT_007beb68 -
+                (_DAT_007beb68 - *(float *)(DAT_008e0e74 + 0xb4)) *
+                (_DAT_007beb68 - *(float *)(DAT_008e0e74 + 0xb4))) * (float)local_18);
+  }
+  if (*(int *)(param_1 + 8) < 0x37) {
+    local_18 = (undefined1 *)(((float)*(int *)(param_1 + 8) * (float)local_18) / _DAT_007beb6c);
+  }
+  if ((*(int *)(param_1 + 8) < 0x12) || (0x41 < *(int *)(param_1 + 8))) {
+    local_18 = (undefined1 *)((float)local_18 / _DAT_007beb70);
+  }
+  if (*(char *)(param_1 + 0x6f0) != '\0') {
+    local_18 = (undefined1 *)((float)local_18 / _DAT_007beb74);
+  }
+  uStack_20 = (float)local_18;
+  local_24 = (char *)0x7be674;
+  FUN_00640fb8(3);
+  local_18 = (undefined1 *)(float)in_ST5;
+  if ((float10)(float)local_18 <= _DAT_007beb78 * (float10)*(float *)(param_1 + 0x684))
+  goto LAB_007bea70;
+  *(undefined1 **)(param_1 + 0x684) = local_18;
+  local_24 = (char *)0x7be6b0;
+  FUN_00404c0c(&local_1c,*(undefined4 *)(param_1 + 0x690));
+  local_24 = (char *)0x7be6c0;
+  FUN_00404bc8(param_1 + 0x690,unaff_EBX);
+  if (*(char *)(param_1 + 0x6f0) != '\0') {
+    local_24 = (char *)0x7be6e7;
+    FUN_00404e9c(param_1 + 0x690,"part-time ",*(undefined4 *)(param_1 + 0x690));
+  }
+  local_24 = (char *)0x7be6fe;
+  piVar6 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de6e4 + 0x304),"SelfEmployed");
+  local_24 = (char *)0x7be703;
+  cVar5 = (**(code **)(*piVar6 + 0x44))();
+  bVar9 = cVar5 == '\x01';
+  if (bVar9) {
+    *(undefined1 *)(param_1 + 0x739) = 1;
+  }
+  else {
+    *(undefined1 *)(param_1 + 0x739) = 0;
+  }
+  *(undefined1 *)(param_1 + 0x7f4) = 1;
+  local_24 = (char *)0x7be738;
+  FUN_00404f9c(*(undefined4 *)(param_1 + 0x690),local_1c);
+  if (((bVar9) || (*(char *)(param_1 + 0xc) != '\0')) || (*(char *)(param_1 + 0x6a8) == '\0'))
+  goto LAB_007bea70;
+  bVar9 = local_1c == (undefined1 *)0x0;
+  if (bVar9) {
+LAB_007be915:
+    bVar9 = true;
+    local_24 = (char *)0x7be928;
+    FUN_00404f9c(*(undefined4 *)(param_1 + 0x690),"temporary odd jobs");
+    if (bVar9) {
+      local_24 = "www.indexmundi.com";
+      uStack_28 = 0xebf0;
+      uStack_26 = 0x7b;
+      uStack_2c = *(undefined4 *)(param_1 + 0x660);
+      local_30 = " will be working doing temporary odd jobs.";
+      pcStack_34 = "\r";
+      puStack_38 = &DAT_007bec34;
+      pcStack_3c = "www.indexmundi.com";
+      local_40 = &DAT_007bec40;
+      local_44 = *(char **)(*(int *)PTR_DAT_008de520 + 0x888);
+      local_48 = "\'s economically active population is unemployed.";
+      local_4c = &DAT_007bec34;
+      local_50 = "\r";
+      local_54 = "Source: Indexmundi.com";
+      local_58 = (char *)0x7be986;
+      FUN_00404f10(&local_58,0xc);
+      local_5c = "Your ";
+      local_60 = *(undefined **)(param_1 + 0x660);
+      local_64 = " has found a job.";
+      local_68 = 0x7be9aa;
+      FUN_00404f10(&local_5c,3);
+      pcVar2 = local_24;
+      local_24 = (char *)0x7be9ba;
+      FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_5c,pcVar2);
+    }
+    else {
+      local_24 = "www.indexmundi.com";
+      uStack_28 = 0xebf0;
+      uStack_26 = 0x7b;
+      uStack_2c = *(undefined4 *)(param_1 + 0x660);
+      local_30 = " will be working as ";
+      pcStack_34 = (char *)0x7be9e8;
+      FUN_00640e88(*(undefined4 *)(param_1 + 0x690),&local_64);
+      pcStack_34 = local_64;
+      puStack_38 = &DAT_007becec;
+      pcStack_3c = "\r";
+      local_40 = &DAT_007bec34;
+      local_44 = local_24;
+      local_48 = " of ";
+      local_4c = *(undefined **)(*(int *)PTR_DAT_008de520 + 0x888);
+      local_50 = "\'s economically active population is unemployed.";
+      local_54 = "\r";
+      local_58 = "\r";
+      local_5c = "Source: Indexmundi.com";
+      local_60 = (undefined *)0x7bea30;
+      FUN_00404f10(&local_60,0xe);
+      local_64 = "Your ";
+      local_68 = *(undefined4 *)(param_1 + 0x660);
+      FUN_00404f10(&local_68,3);
+      pcVar2 = local_24;
+      local_24 = (char *)0x7bea64;
+      FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_68,pcVar2);
+    }
+  }
+  else {
+    local_24 = (char *)0x7be772;
+    FUN_00404f9c(local_1c,"unemployed");
+    if (bVar9) goto LAB_007be915;
+    local_24 = (char *)0x7be785;
+    FUN_00404f9c(local_1c,"domestic chores");
+    if ((bVar9) || (bVar9 = *(char *)(param_1 + 0x6a8) == '\0', bVar9)) goto LAB_007be915;
+    local_24 = (char *)0x7be7a8;
+    FUN_00404f9c(local_1c,"retired");
+    if (bVar9) goto LAB_007be915;
+    local_24 = (char *)0x7be7bb;
+    FUN_00404f9c(local_1c,"temporary odd jobs");
+    if (bVar9) goto LAB_007be915;
+    local_24 = (char *)0x7be7d4;
+    FUN_00404f9c(*(undefined4 *)(param_1 + 0x690),"temporary odd jobs");
+    if (bVar9) {
+      local_24 = "www.indexmundi.com";
+      uStack_28 = 0xebf0;
+      uStack_26 = 0x7b;
+      uStack_2c = *(undefined4 *)(param_1 + 0x660);
+      local_30 = " will be working doing temporary odd jobs.";
+      pcStack_34 = "\r";
+      puStack_38 = &DAT_007bec34;
+      pcStack_3c = "www.indexmundi.com";
+      local_40 = &DAT_007bec40;
+      local_44 = *(char **)(*(int *)PTR_DAT_008de520 + 0x888);
+      local_48 = "\'s economically active population is unemployed.";
+      local_4c = &DAT_007bec34;
+      local_50 = "\r";
+      local_54 = "Source: Indexmundi.com";
+      local_58 = (char *)0x7be832;
+      FUN_00404f10(&local_44,0xc);
+      local_58 = local_44;
+      local_5c = "Your ";
+      local_60 = *(undefined **)(param_1 + 0x660);
+      local_64 = " has found a new job.";
+      local_68 = 0x7be856;
+      FUN_00404f10(&local_48,3);
+      pcVar2 = local_24;
+      local_24 = (char *)0x7be866;
+      FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_48,pcVar2);
+    }
+    else {
+      local_24 = "www.indexmundi.com";
+      uStack_28 = 0xebf0;
+      uStack_26 = 0x7b;
+      uStack_2c = *(undefined4 *)(param_1 + 0x660);
+      local_30 = " will be working as ";
+      pcStack_34 = (char *)0x7be894;
+      FUN_00640e88(*(undefined4 *)(param_1 + 0x690),&local_50);
+      pcStack_34 = local_50;
+      puStack_38 = &DAT_007becec;
+      pcStack_3c = "\r";
+      local_40 = &DAT_007bec34;
+      local_44 = local_24;
+      local_48 = " of ";
+      local_4c = *(undefined **)(*(int *)PTR_DAT_008de520 + 0x888);
+      local_50 = "\'s economically active population is unemployed.";
+      local_54 = "\r";
+      local_58 = "\r";
+      local_5c = "Source: Indexmundi.com";
+      local_60 = (undefined *)0x7be8dc;
+      FUN_00404f10(&local_4c,0xe);
+      local_60 = local_4c;
+      local_64 = "Your ";
+      local_68 = *(undefined4 *)(param_1 + 0x660);
+      FUN_00404f10(&local_54,3);
+      pcVar2 = local_24;
+      local_24 = (char *)0x7be910;
+      FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_54,pcVar2);
+    }
+  }
+  local_24 = (char *)0x7bea70;
+  FUN_0065bffc(*(undefined4 *)PTR_DAT_008de688);
+LAB_007bea70:
+  puVar3 = local_18;
+  *in_FS_OFFSET = uStack_20;
+  local_18 = &LAB_007beab2;
+  local_1c = (undefined1 *)0x7bea8a;
+  FUN_00404b98(&local_68,10,puVar3);
+  local_1c = (undefined1 *)0x7bea92;
+  FUN_00413204(&local_40);
+  local_1c = (undefined1 *)0x7bea9a;
+  FUN_00404b74(&local_24);
+  local_1c = (undefined1 *)0x7beaa2;
+  FUN_00404b74(&local_1c);
+  local_1c = (undefined1 *)0x7beaaa;
+  FUN_00404b74(&stack0xffffffec);
+  return;
+}
+

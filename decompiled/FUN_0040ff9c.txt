@@ -1,0 +1,13 @@
+
+undefined4 FUN_0040ff9c(void)
+
+{
+  bool bVar1;
+  
+  bVar1 = DAT_008df748 < 0x1f;
+  if (DAT_008df748 < 0x20) {
+    bVar1 = ((byte)(&DAT_008c5318)[(int)DAT_008df748 >> 3] >> (DAT_008df748 & 7) & 1) != 0;
+  }
+  return CONCAT31((int3)(DAT_008df748 >> 8),bVar1);
+}
+

@@ -1,0 +1,11 @@
+
+undefined4 FUN_004395fc(int *param_1)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = (**(code **)(*param_1 + 8))();
+  FUN_004209dc(param_1[1],*(int *)(param_1[1] + 8) + -1);
+  return uVar1;
+}
+

@@ -1,0 +1,12 @@
+
+void FUN_005a6fdc(int param_1)
+
+{
+  int *piVar1;
+  
+  piVar1 = *(int **)(param_1 + 300);
+  (**(code **)(*piVar1 + 0x88))();
+  FUN_0059d158(piVar1);
+  return;
+}
+

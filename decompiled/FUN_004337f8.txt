@@ -1,0 +1,25 @@
+
+void FUN_004337f8(int param_1,undefined4 *param_2)
+
+{
+  UINT cchBuffer;
+  LPSTR lpDescription;
+  undefined4 uVar1;
+  
+  FUN_00404b74(param_2);
+  if ((*(int *)(param_1 + 0x28) != 0) && (*(int *)(*(int *)(param_1 + 0x28) + 8) != 0)) {
+    cchBuffer = GetEnhMetaFileDescriptionA
+                          (*(HENHMETAFILE *)(*(int *)(param_1 + 0x28) + 8),0,(LPSTR)0x0);
+    if (0 < (int)cchBuffer) {
+      FUN_004051dc(param_2,cchBuffer);
+      lpDescription = (LPSTR)FUN_00405050(*param_2);
+      GetEnhMetaFileDescriptionA
+                (*(HENHMETAFILE *)(*(int *)(param_1 + 0x28) + 8),cchBuffer,lpDescription);
+      FUN_00405050(*param_2);
+      uVar1 = FUN_0040ad20();
+      FUN_004051dc(param_2,uVar1);
+    }
+  }
+  return;
+}
+

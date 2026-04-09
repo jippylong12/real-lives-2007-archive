@@ -1,0 +1,35 @@
+
+void FUN_00506bb8(int *param_1,int param_2)
+
+{
+  HWND pHVar1;
+  tagPAINTSTRUCT *ptVar2;
+  RECT local_60;
+  tagPAINTSTRUCT local_50;
+  HDC local_10;
+  int local_c;
+  int *local_8;
+  
+  local_c = param_2;
+  local_8 = param_1;
+  if ((*(byte *)((int)param_1 + 0x23d) & 4) == 0) {
+    FUN_00494238(param_1,param_2);
+  }
+  else {
+    local_10 = *(HDC *)(param_2 + 4);
+    if (local_10 == (HDC)0x0) {
+      ptVar2 = &local_50;
+      pHVar1 = (HWND)FUN_00496bd0(param_1);
+      local_10 = BeginPaint(pHVar1,ptVar2);
+    }
+    (**(code **)(*local_8 + 0x44))(local_8,&local_60);
+    OleDraw((LPUNKNOWN)local_8[0x86],1,local_10,&local_60);
+    if (*(int *)(local_c + 4) == 0) {
+      ptVar2 = &local_50;
+      pHVar1 = (HWND)FUN_00496bd0(local_8);
+      EndPaint(pHVar1,ptVar2);
+    }
+  }
+  return;
+}
+

@@ -1,0 +1,25 @@
+
+undefined4 FUN_00468144(int param_1)
+
+{
+  char cVar1;
+  undefined1 uVar2;
+  int iVar3;
+  undefined3 uVar4;
+  
+  cVar1 = FUN_0046d8fc(param_1);
+  if (cVar1 != '\0') {
+    cVar1 = (**(code **)(**(int **)(param_1 + 0x28) + 200))();
+    iVar3 = FUN_00403f10(*(undefined4 *)(param_1 + 0x10),PTR_PTR_0046cb08);
+    if (cVar1 == *(char *)(iVar3 + 0x69)) {
+      uVar4 = (undefined3)((uint)iVar3 >> 8);
+      uVar2 = 1;
+      goto LAB_00468186;
+    }
+  }
+  uVar2 = 0;
+  uVar4 = 0;
+LAB_00468186:
+  return CONCAT31(uVar4,uVar2);
+}
+

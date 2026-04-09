@@ -1,0 +1,31 @@
+
+undefined1 FUN_004c1310(undefined4 param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  
+  iVar1 = FUN_00409960(param_2,"UPPER");
+  if (((((((iVar1 != 0) && (iVar1 = FUN_00409960(param_2,"LOWER"), iVar1 != 0)) &&
+         (iVar1 = FUN_00409960(param_2,"SUBSTRING"), iVar1 != 0)) &&
+        ((iVar1 = FUN_00409960(param_2,&DAT_004c14ec), iVar1 != 0 &&
+         (iVar1 = FUN_00409960(param_2,"TRIMLEFT"), iVar1 != 0)))) &&
+       (((iVar1 = FUN_00409960(param_2,"TRIMRIGHT"), iVar1 != 0 &&
+         ((iVar1 = FUN_00409960(param_2,&DAT_004c1524), iVar1 != 0 &&
+          (iVar1 = FUN_00409960(param_2,"MONTH"), iVar1 != 0)))) &&
+        (iVar1 = FUN_00409960(param_2,&DAT_004c1544), iVar1 != 0)))) &&
+      ((((iVar1 = FUN_00409960(param_2,&DAT_004c1550), iVar1 != 0 &&
+         (iVar1 = FUN_00409960(param_2,"MINUTE"), iVar1 != 0)) &&
+        (iVar1 = FUN_00409960(param_2,"SECOND"), iVar1 != 0)) &&
+       (((iVar1 = FUN_00409960(param_2,"GETDATE"), iVar1 != 0 &&
+         (iVar1 = FUN_00409960(param_2,&DAT_004c1590), iVar1 != 0)) &&
+        ((iVar1 = FUN_00409960(param_2,&DAT_004c15a0), iVar1 != 0 &&
+         ((iVar1 = FUN_00409960(param_2,&DAT_004c15b0), iVar1 != 0 &&
+          (iVar1 = FUN_00409960(param_2,&DAT_004c15bc), iVar1 != 0)))))))))) &&
+     ((iVar1 = FUN_00409960(param_2,&DAT_004c15c8), iVar1 != 0 &&
+      ((iVar1 = FUN_00409960(param_2,&DAT_004c15d4), iVar1 != 0 &&
+       (iVar1 = FUN_00409960(param_2,"COUNT"), iVar1 != 0)))))) {
+    return 0;
+  }
+  return 1;
+}
+

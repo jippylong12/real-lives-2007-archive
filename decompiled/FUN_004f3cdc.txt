@@ -1,0 +1,36 @@
+
+void FUN_004f3cdc(void)
+
+{
+  int iVar1;
+  int iVar2;
+  uint uVar3;
+  int iVar4;
+  int iVar5;
+  int in_stack_00000004;
+  
+  iVar4 = *(int *)(*(int *)(*(int *)(in_stack_00000004 + -4) + 0x2e8) + 8);
+  if (-1 < iVar4 + -1) {
+    iVar5 = 0;
+    do {
+      iVar1 = FUN_004f36f4(*(undefined4 *)(in_stack_00000004 + -4),iVar5);
+      if (*(char *)(iVar1 + 0x30) != '\0') {
+        iVar2 = *(int *)(*(int *)(in_stack_00000004 + -4) + 0x340) * *(int *)(iVar1 + 0xf4);
+        *(int *)(iVar1 + 0xfc) = iVar2;
+        iVar2 = *(int *)(*(int *)(in_stack_00000004 + -4) + 0x340) + iVar2;
+        *(int *)(iVar1 + 0x104) = iVar2;
+        uVar3 = *(int *)(iVar1 + 0xfc) + iVar2;
+        iVar2 = (int)uVar3 >> 1;
+        if (iVar2 < 0) {
+          iVar2 = iVar2 + (uint)((uVar3 & 1) != 0);
+        }
+        *(int *)(iVar1 + 0x100) = iVar2;
+        *(int *)(*(int *)(iVar1 + 100) + 0x2c) = iVar2;
+      }
+      iVar5 = iVar5 + 1;
+      iVar4 = iVar4 + -1;
+    } while (iVar4 != 0);
+  }
+  return;
+}
+

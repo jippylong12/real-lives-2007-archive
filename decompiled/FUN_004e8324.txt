@@ -1,0 +1,33 @@
+
+void FUN_004e8324(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  undefined1 *puVar1;
+  HRSRC pHVar2;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_118;
+  undefined1 *puStack_114;
+  undefined1 *puStack_110;
+  undefined4 local_108;
+  CHAR local_104 [256];
+  
+  puStack_110 = &stack0xfffffffc;
+  local_108 = 0;
+  puStack_114 = &LAB_004e83b8;
+  uStack_118 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_118;
+  FUN_0040ae00(local_104,param_1);
+  pHVar2 = FindResourceA(*(HMODULE *)(param_4 + -4),local_104,(LPCSTR)0x2);
+  if (pHVar2 != (HRSRC)0x0) {
+    FUN_00404de4(&local_108,local_104,0x100);
+    FUN_0043669c(*(undefined4 *)(*(int *)(param_4 + -8) + 4),*(undefined4 *)(param_4 + -4),local_108
+                );
+  }
+  puVar1 = puStack_110;
+  *in_FS_OFFSET = uStack_118;
+  puStack_110 = &LAB_004e83bf;
+  puStack_114 = (undefined1 *)0x4e83b7;
+  FUN_00404b74(&local_108,uStack_118,puVar1);
+  return;
+}
+

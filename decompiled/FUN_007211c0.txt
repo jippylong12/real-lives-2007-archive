@@ -1,0 +1,223 @@
+
+void FUN_007211c0(undefined4 param_1)
+
+{
+  undefined1 *puVar1;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_218;
+  undefined1 *puStack_214;
+  undefined1 *puStack_210;
+  undefined1 local_20c [4];
+  undefined1 local_208 [8];
+  undefined1 local_200 [4];
+  undefined1 local_1fc [8];
+  undefined1 local_1f4 [4];
+  undefined1 local_1f0 [8];
+  undefined1 local_1e8 [4];
+  undefined1 local_1e4 [8];
+  undefined1 local_1dc [4];
+  undefined1 local_1d8 [8];
+  undefined1 local_1d0 [4];
+  undefined1 local_1cc [8];
+  undefined1 local_1c4 [12];
+  undefined1 local_1b8 [4];
+  undefined1 local_1b4 [8];
+  undefined1 local_1ac [4];
+  undefined1 local_1a8 [8];
+  undefined1 local_1a0 [4];
+  undefined1 local_19c [8];
+  undefined1 local_194 [4];
+  undefined1 local_190 [8];
+  undefined1 local_188 [4];
+  undefined1 local_184 [8];
+  undefined1 local_17c [4];
+  undefined1 local_178 [8];
+  undefined1 local_170 [4];
+  undefined1 local_16c [8];
+  undefined1 local_164 [4];
+  undefined1 local_160 [8];
+  undefined1 local_158 [4];
+  undefined1 local_154 [8];
+  undefined1 local_14c [4];
+  undefined1 local_148 [8];
+  undefined1 local_140 [4];
+  undefined1 local_13c [8];
+  undefined1 local_134 [4];
+  undefined1 local_130 [4];
+  undefined1 local_12c [4];
+  undefined1 local_128 [4];
+  undefined1 local_124 [8];
+  undefined1 local_11c [4];
+  undefined1 local_118 [8];
+  undefined1 local_110 [12];
+  undefined1 local_104 [4];
+  undefined1 local_100 [8];
+  undefined1 local_f8 [4];
+  undefined1 local_f4 [8];
+  undefined1 local_ec [4];
+  undefined1 local_e8 [8];
+  undefined1 local_e0 [4];
+  undefined1 local_dc [8];
+  undefined1 local_d4 [4];
+  undefined1 local_d0 [8];
+  undefined1 local_c8 [4];
+  undefined1 local_c4 [8];
+  undefined1 local_bc [4];
+  undefined1 local_b8 [8];
+  undefined1 local_b0 [4];
+  undefined1 local_ac [8];
+  undefined1 local_a4 [4];
+  undefined1 local_a0 [8];
+  undefined1 local_98 [4];
+  undefined1 local_94 [8];
+  undefined1 local_8c [4];
+  undefined1 local_88 [8];
+  undefined1 local_80 [4];
+  undefined1 local_7c [8];
+  undefined1 local_74 [4];
+  undefined1 local_70 [8];
+  undefined1 local_68 [4];
+  undefined1 local_64 [4];
+  undefined1 local_60 [4];
+  undefined1 local_5c [4];
+  undefined1 local_58 [8];
+  undefined1 local_50 [4];
+  undefined1 local_4c [8];
+  undefined1 local_44 [4];
+  undefined1 local_40 [8];
+  undefined1 local_38 [4];
+  undefined1 local_34 [8];
+  undefined1 local_2c [4];
+  undefined1 local_28 [8];
+  undefined1 local_20 [4];
+  undefined1 local_1c [8];
+  undefined1 local_14 [4];
+  undefined1 local_10 [8];
+  undefined4 local_8;
+  
+  puStack_210 = (undefined1 *)0x7211dd;
+  local_8 = param_1;
+  FUN_004055d0(local_20c,PTR_DAT_006eadd8);
+  puStack_214 = &LAB_007215e5;
+  uStack_218 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_218;
+  puStack_210 = &stack0xfffffffc;
+  FUN_00404b74(local_20c);
+  FUN_00404b74(local_208);
+  FUN_00404b74(local_200);
+  FUN_00404b74(local_1fc);
+  FUN_00404b74(local_1f4);
+  FUN_00404b74(local_1f0);
+  FUN_00404b74(local_1e8);
+  FUN_00404b74(local_1e4);
+  FUN_00404b74(local_1dc);
+  FUN_00404b74(local_1d8);
+  FUN_00404b74(local_1d0);
+  FUN_00404b74(local_1cc);
+  FUN_00404b74(local_1c4);
+  FUN_00404b74(local_1b8);
+  FUN_00404b74(local_1b4);
+  FUN_00404b74(local_1ac);
+  FUN_00404b74(local_1a8);
+  FUN_00404b74(local_1a0);
+  FUN_00404b74(local_19c);
+  FUN_00404b74(local_194);
+  FUN_00404b74(local_190);
+  FUN_00404b74(local_188);
+  FUN_00404b74(local_184);
+  FUN_00404b74(local_17c);
+  FUN_00404b74(local_178);
+  FUN_00404b74(local_170);
+  FUN_00404b74(local_16c);
+  FUN_00404b74(local_164);
+  FUN_00404b74(local_160);
+  FUN_00404c0c(local_158,"Most of Haiti\'s population struggles to survive.");
+  FUN_00404c0c(local_154,
+               "The country is the poorest in the western hemisphere. A wealthy elite that comprises about 10% of the population resists change in the structure of society.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_14c,"Haiti\'s incidence of disease is alarmingly high.");
+  FUN_00404c0c(local_148,
+               "The average life span is only 51 years. Rates of intestinal parasites and AIDS are extremely high.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_140,"Most Haitians are Roman Catholic.");
+  FUN_00404c0c(local_13c,
+               "Many mix voodoo beliefs and practices with the religion.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_134,"Recent years have been marked by an increase in corruption in Haiti.");
+  FUN_00404c0c(local_130,
+               "Electoral fraud is common and the independence of the police and courts have eroded. Vigilante killings have become common as a result of lack of faith in the criminal justice system.\r\rSource: Amnesty International, "
+              );
+  FUN_00404c0c(local_12c,"web.amnesty.org/report2006");
+  FUN_00404b74(local_128);
+  FUN_00404b74(local_124);
+  FUN_00404b74(local_11c);
+  FUN_00404b74(local_118);
+  FUN_00404b74(local_110);
+  FUN_00404b74(local_104);
+  FUN_00404b74(local_100);
+  FUN_00404b74(local_f8);
+  FUN_00404b74(local_f4);
+  FUN_00404b74(local_ec);
+  FUN_00404b74(local_e8);
+  FUN_00404b74(local_e0);
+  FUN_00404b74(local_dc);
+  FUN_00404b74(local_d4);
+  FUN_00404b74(local_d0);
+  FUN_00404b74(local_c8);
+  FUN_00404b74(local_c4);
+  FUN_00404b74(local_bc);
+  FUN_00404b74(local_b8);
+  FUN_00404b74(local_b0);
+  FUN_00404b74(local_ac);
+  FUN_00404c0c(local_a4,
+               "Haiti\'s climate is tropical, with higher temperatures along the coast than in the mountains."
+              );
+  FUN_00404c0c(local_a0,
+               "Rainfall varies considerably from place to place because of the rugged topography and the prevailing winds. The western tip of the southern peninsula gets over 140 inches of rain per year. The southwest coast of the northern peninsula gets only about 24 inches. Haiti is subject to occasional destructive hurricanes.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_98,
+               "Typical Haitian houses have a single room made from sticks and mud with a thatched roof."
+              );
+  FUN_00404c0c(local_94,
+               "Most Haitians farm for a living and barely get enough to survive. The plots most families farm are usually less than 2 acres.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_8c);
+  FUN_00404b74(local_88);
+  FUN_00404b74(local_80);
+  FUN_00404b74(local_7c);
+  FUN_00404b74(local_74);
+  FUN_00404b74(local_70);
+  FUN_00404c0c(local_68,
+               "One of the poorest countries in the Western Hemisphere, Haiti has been plagued by political violence for most of its history."
+              );
+  FUN_00404c0c(local_64,
+               "Over three decades of dictatorship followed by military rule ended in 1990 when Jean-Bertrand Aristide was elected president. Most of his term was usurped by a military takeover, but he was able to return to office in 1994 and oversee the installation of a close associate to the presidency in 1996.\r\rQuote from: World Factbook 2007, "
+              );
+  FUN_00404c0c(local_60,"education.yahoo.com/reference/factbook/ha/");
+  FUN_00404c0c(local_5c,
+               "Haiti occupies the western end of the island of Hispaniola, which it shares with the Dominican Republic."
+              );
+  FUN_00404c0c(local_58,
+               "Two long, mountainous peninsulas, one in the north, one in the south, protrude from the west coast of Haiti. These two peninsula, the latter 200 miles long, comprise most of Haiti\'s territory. Haiti\'s largest cities, including the capital of Port-au-Prince, are on the coast.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_50);
+  FUN_00404b74(local_4c);
+  FUN_00404b74(local_44);
+  FUN_00404b74(local_40);
+  FUN_00404b74(local_38);
+  FUN_00404b74(local_34);
+  FUN_00404b74(local_2c);
+  FUN_00404b74(local_28);
+  FUN_00404b74(local_20);
+  FUN_00404b74(local_1c);
+  FUN_00404b74(local_14);
+  FUN_00404b74(local_10);
+  FUN_006eb200(local_8,local_20c);
+  puVar1 = puStack_210;
+  *in_FS_OFFSET = uStack_218;
+  puStack_210 = &LAB_007215ec;
+  puStack_214 = (undefined1 *)0x7215e4;
+  FUN_004056a0(local_20c,PTR_DAT_006eadd8,puVar1);
+  return;
+}
+

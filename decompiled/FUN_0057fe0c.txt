@@ -1,0 +1,152 @@
+
+void FUN_0057fe0c(int param_1,int param_2,int param_3)
+
+{
+  char cVar1;
+  uint uVar2;
+  float10 in_ST0;
+  float10 in_ST1;
+  ushort local_2c;
+  ushort local_2a;
+  byte local_28;
+  ushort local_26;
+  ushort local_24;
+  ushort local_22;
+  ushort local_20;
+  ushort local_1e;
+  ushort local_1c [2];
+  undefined4 local_18;
+  undefined4 local_14;
+  
+  if (*(char *)(param_2 + 0x22c) == '\0') {
+    local_2c = 0;
+    local_2a = 0;
+    local_28 = 0;
+    local_26 = 0;
+    uVar2 = 0;
+    local_24 = 0;
+    local_22 = 0;
+    local_20 = 0;
+    local_1e = 0;
+    local_1c[0] = 0;
+    cVar1 = *(char *)(param_1 + 0xd);
+    if (cVar1 == '6') {
+      cVar1 = *(char *)(param_2 + 0x236);
+      if (cVar1 == '\x02') {
+        local_14 = **(undefined4 **)(param_2 + 0x228);
+        local_18 = 0;
+        FUN_0040c320(&local_18);
+        uVar2 = FUN_00564e50();
+      }
+      else if (cVar1 == '\n') {
+        local_14 = 0;
+        local_18 = **(undefined4 **)(param_2 + 0x228);
+        FUN_0040c320(&local_18);
+        uVar2 = FUN_00564e50();
+      }
+      else if (cVar1 == '\v') {
+        FUN_0040c35c(&local_18,param_2,param_3,(longlong)ROUND(**(double **)(param_2 + 0x228)));
+        FUN_0040c320(&local_18);
+        uVar2 = FUN_00564e50();
+      }
+    }
+    else if (cVar1 == '7') {
+      cVar1 = *(char *)(param_2 + 0x236);
+      if (cVar1 == '\x02') {
+        local_14 = **(undefined4 **)(param_2 + 0x228);
+        local_18 = 0;
+        FUN_0040c320(&local_18);
+        local_24 = FUN_00564e78();
+      }
+      else if (cVar1 == '\n') {
+        local_14 = 0;
+        local_18 = **(undefined4 **)(param_2 + 0x228);
+        FUN_0040c320(&local_18);
+        local_24 = FUN_00564e78();
+      }
+      else if (cVar1 == '\v') {
+        FUN_0040c35c(&local_18,param_2,param_3,(longlong)ROUND(**(double **)(param_2 + 0x228)));
+        FUN_0040c320(&local_18);
+        local_24 = FUN_00564e78();
+      }
+    }
+    else if (cVar1 == '4') {
+      cVar1 = *(char *)(param_2 + 0x236);
+      if (cVar1 == '\x02') {
+        local_14 = **(undefined4 **)(param_2 + 0x228);
+        local_18 = 0;
+        FUN_0040c320(&local_18);
+        local_28 = FUN_00564f48();
+      }
+      else if (cVar1 == '\n') {
+        local_14 = 0;
+        local_18 = **(undefined4 **)(param_2 + 0x228);
+        FUN_0040c320(&local_18);
+        local_28 = FUN_00564f48();
+      }
+      else if (cVar1 == '\v') {
+        FUN_0040c35c(&local_18,param_2,param_3,(longlong)ROUND(**(double **)(param_2 + 0x228)));
+        FUN_0040c320(&local_18);
+        local_28 = FUN_00564f48();
+      }
+    }
+    else {
+      cVar1 = *(char *)(param_2 + 0x236);
+      if (cVar1 == '\x02') {
+        local_14 = **(undefined4 **)(param_2 + 0x228);
+        local_18 = 0;
+        FUN_0040c320(&local_18);
+        FUN_0040c7b8(&local_2c,&local_2a,&local_26,(double)in_ST0);
+      }
+      else if (cVar1 == '\n') {
+        local_14 = 0;
+        local_18 = **(undefined4 **)(param_2 + 0x228);
+        FUN_0040c320(&local_18);
+        FUN_0040c458(&local_22,&local_20,&local_1e,local_1c,(double)in_ST0);
+      }
+      else if (cVar1 == '\v') {
+        FUN_0040c35c(&local_18,param_2,param_3,(longlong)ROUND(**(double **)(param_2 + 0x228)));
+        FUN_0040c320(&local_18);
+        FUN_0040c7b8(&local_2c,&local_2a,&local_26,(double)in_ST0);
+        FUN_0040c320(&local_18);
+        FUN_0040c458(&local_22,&local_20,&local_1e,local_1c,(double)in_ST1);
+      }
+    }
+    switch(*(undefined1 *)(param_1 + 0xd)) {
+    case 0x32:
+      **(uint **)(param_3 + 0x228) = (uint)local_2c;
+      break;
+    case 0x33:
+      **(uint **)(param_3 + 0x228) = (uint)local_2a;
+      break;
+    case 0x34:
+      **(uint **)(param_3 + 0x228) = (uint)local_28;
+      break;
+    case 0x35:
+      **(uint **)(param_3 + 0x228) = (uint)local_26;
+      break;
+    case 0x36:
+      **(uint **)(param_3 + 0x228) = uVar2 & 0xff;
+      break;
+    case 0x37:
+      **(uint **)(param_3 + 0x228) = (uint)local_24;
+      break;
+    case 0x38:
+      **(uint **)(param_3 + 0x228) = (uint)local_22;
+      break;
+    case 0x39:
+      **(uint **)(param_3 + 0x228) = (uint)local_20;
+      break;
+    case 0x3a:
+      **(uint **)(param_3 + 0x228) = (uint)local_1e;
+      break;
+    case 0x3b:
+      **(uint **)(param_3 + 0x228) = (uint)local_1c[0];
+    }
+  }
+  else {
+    *(undefined1 *)(param_3 + 0x22c) = 1;
+  }
+  return;
+}
+

@@ -1,0 +1,242 @@
+
+void FUN_005f58b0(undefined4 param_1,char param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  uint uVar3;
+  
+  DAT_008e0d90 = 0x50;
+  DAT_008e0d94 = 0x36;
+  DAT_008e0d8c = 0x57;
+  FUN_00404bc8(&DAT_008e042c,&DAT_005f64e8);
+  FUN_00404bc8(&DAT_008e0430,"Alter");
+  FUN_00404bc8(&DAT_008e0434,&DAT_005f6508);
+  FUN_00404bc8(&DAT_008e0438,"Antshel");
+  FUN_00404bc8(&DAT_008e043c,"Arion");
+  FUN_00404bc8(&DAT_008e0440,&DAT_005f6538);
+  FUN_00404bc8(&DAT_008e0444,"Asher");
+  FUN_00404bc8(&DAT_008e0448,&DAT_005f6558);
+  FUN_00404bc8(&DAT_008e044c,"Aviel");
+  FUN_00404bc8(&DAT_008e0450,"Aviram");
+  FUN_00404bc8(&DAT_008e0454,"Baram");
+  FUN_00404bc8(&DAT_008e0458,"Benzion");
+  FUN_00404bc8(&DAT_008e045c,&DAT_005f65a4);
+  FUN_00404bc8(&DAT_008e0460,&DAT_005f65b0);
+  FUN_00404bc8(&DAT_008e0464,"Beynish");
+  FUN_00404bc8(&DAT_008e0468,"Bunem");
+  FUN_00404bc8(&DAT_008e046c,"Chaim");
+  FUN_00404bc8(&DAT_008e0470,"Chalil");
+  FUN_00404bc8(&DAT_008e0474,"Daniel");
+  FUN_00404bc8(&DAT_008e0478,"David");
+  FUN_00404bc8(&DAT_008e047c,"Dayan");
+  FUN_00404bc8(&DAT_008e0480,"Deron");
+  FUN_00404bc8(&DAT_008e0484,"Doron");
+  FUN_00404bc8(&DAT_008e0488,&DAT_005f6650);
+  FUN_00404bc8(&DAT_008e048c,"Duriel");
+  FUN_00404bc8(&DAT_008e0490,"Efraim");
+  FUN_00404bc8(&DAT_008e0494,&DAT_005f667c);
+  FUN_00404bc8(&DAT_008e0498,&DAT_005f668c);
+  FUN_00404bc8(&DAT_008e049c,"Faivish");
+  FUN_00404bc8(&DAT_008e04a0,&DAT_005f66ac);
+  FUN_00404bc8(&DAT_008e04a4,"Guriel");
+  FUN_00404bc8(&DAT_008e04a8,"Gurion");
+  FUN_00404bc8(&DAT_008e04ac,"Harel");
+  FUN_00404bc8(&DAT_008e04b0,"Hiram");
+  FUN_00404bc8(&DAT_008e04b4,"Hirsch");
+  FUN_00404bc8(&DAT_008e04b8,&DAT_005f670c);
+  FUN_00404bc8(&DAT_008e04bc,"Kedem");
+  FUN_00404bc8(&DAT_008e04c0,"Kefir");
+  FUN_00404bc8(&DAT_008e04c4,"Leben");
+  FUN_00404bc8(&DAT_008e04c8,&DAT_005f6748);
+  FUN_00404bc8(&DAT_008e04cc,&DAT_005f6754);
+  FUN_00404bc8(&DAT_008e04d0,&DAT_005f6764);
+  FUN_00404bc8(&DAT_008e04d4,"Madron");
+  FUN_00404bc8(&DAT_008e04d8,&DAT_005f6784);
+  FUN_00404bc8(&DAT_008e04dc,"Melek");
+  FUN_00404bc8(&DAT_008e04e0,"Mendel");
+  FUN_00404bc8(&DAT_008e04e4,"Moritz");
+  FUN_00404bc8(&DAT_008e04e8,"Moshe");
+  FUN_00404bc8(&DAT_008e04ec,&DAT_005f67d4);
+  FUN_00404bc8(&DAT_008e04f0,&DAT_005f67e4);
+  FUN_00404bc8(&DAT_008e04f4,&DAT_005f67f4);
+  FUN_00404bc8(&DAT_008e04f8,"Perach");
+  FUN_00404bc8(&DAT_008e04fc,&DAT_005f6814);
+  FUN_00404bc8(&DAT_008e0500,"Ronel");
+  FUN_00404bc8(&DAT_008e0504,"Ruben");
+  FUN_00404bc8(&DAT_008e0508,&DAT_005f6844);
+  FUN_00404bc8(&DAT_008e050c,"Sender");
+  FUN_00404bc8(&DAT_008e0510,"Shabtai");
+  FUN_00404bc8(&DAT_008e0514,"Shalev");
+  FUN_00404bc8(&DAT_008e0518,"Shalom");
+  FUN_00404bc8(&DAT_008e051c,"Shamir");
+  FUN_00404bc8(&DAT_008e0520,"Shevuel");
+  FUN_00404bc8(&DAT_008e0524,"Shmiel");
+  FUN_00404bc8(&DAT_008e0528,"Shmuel");
+  FUN_00404bc8(&DAT_008e052c,"Shneur");
+  FUN_00404bc8(&DAT_008e0530,&DAT_005f68e4);
+  FUN_00404bc8(&DAT_008e0534,"Todos");
+  FUN_00404bc8(&DAT_008e0538,&DAT_005f6900);
+  FUN_00404bc8(&DAT_008e053c,"Vidal");
+  FUN_00404bc8(&DAT_008e0540,&DAT_005f691c);
+  FUN_00404bc8(&DAT_008e0544,"Yadid");
+  FUN_00404bc8(&DAT_008e0548,"Yakov");
+  FUN_00404bc8(&DAT_008e054c,"Yegar");
+  FUN_00404bc8(&DAT_008e0550,"Yehudi");
+  FUN_00404bc8(&DAT_008e0554,"Zelig");
+  FUN_00404bc8(&DAT_008e0558,&DAT_005f697c);
+  FUN_00404bc8(&DAT_008e055c,"Zevon");
+  FUN_00404bc8(&DAT_008e0560,"Zimra");
+  FUN_00404bc8(&DAT_008e0564,"Zubin");
+  FUN_00404bc8(&DAT_008dff7c,"Abdielle");
+  FUN_00404bc8(&DAT_008dff80,"Adina");
+  FUN_00404bc8(&DAT_008dff84,"Afrit");
+  FUN_00404bc8(&DAT_008dff88,"Akiva");
+  FUN_00404bc8(&DAT_008dff8c,"Alisa");
+  FUN_00404bc8(&DAT_008dff90,"Alona");
+  FUN_00404bc8(&DAT_008dff94,&DAT_005f6a1c);
+  FUN_00404bc8(&DAT_008dff98,"Avivit");
+  FUN_00404bc8(&DAT_008dff9c,"Badane");
+  FUN_00404bc8(&DAT_008dffa0,&DAT_005f6a4c);
+  FUN_00404bc8(&DAT_008dffa4,"Blume");
+  FUN_00404bc8(&DAT_008dffa8,"Carmela");
+  FUN_00404bc8(&DAT_008dffac,"Cherna");
+  FUN_00404bc8(&DAT_008dffb0,"Dalia");
+  FUN_00404bc8(&DAT_008dffb4,"Daniela");
+  FUN_00404bc8(&DAT_008dffb8,&DAT_005f6aac);
+  FUN_00404bc8(&DAT_008dffbc,&DAT_005f6abc);
+  FUN_00404bc8(&DAT_008dffc0,"Devash");
+  FUN_00404bc8(&DAT_008dffc4,"Devorah");
+  FUN_00404bc8(&DAT_008dffc8,&DAT_005f6aec);
+  FUN_00404bc8(&DAT_008dffcc,"Dobre");
+  FUN_00404bc8(&DAT_008dffd0,"Dorit");
+  FUN_00404bc8(&DAT_008dffd4,"Freida");
+  FUN_00404bc8(&DAT_008dffd8,"Gavrila");
+  FUN_00404bc8(&DAT_008dffdc,"Ginat");
+  FUN_00404bc8(&DAT_008dffe0,"Gisel");
+  FUN_00404bc8(&DAT_008dffe4,&DAT_005f6b5c);
+  FUN_00404bc8(&DAT_008dffe8,&DAT_005f6b6c);
+  FUN_00404bc8(&DAT_008dffec,"Ilana");
+  FUN_00404bc8(&DAT_008dfff0,"Jaffa");
+  FUN_00404bc8(&DAT_008dfff4,"Kefira");
+  FUN_00404bc8(&DAT_008dfff8,&DAT_005f6bac);
+  FUN_00404bc8(&DAT_008dfffc,&DAT_005f6bbc);
+  FUN_00404bc8(&DAT_008e0000,"Livana");
+  FUN_00404bc8(&DAT_008e0004,"Menuha");
+  FUN_00404bc8(&DAT_008e0008,"Michal");
+  FUN_00404bc8(&DAT_008e000c,"Mindela");
+  FUN_00404bc8(&DAT_008e0010,"Miryam");
+  FUN_00404bc8(&DAT_008e0014,&DAT_005f6c1c);
+  FUN_00404bc8(&DAT_008e0018,"Raisa");
+  FUN_00404bc8(&DAT_008e001c,"Ramona");
+  FUN_00404bc8(&DAT_008e0020,&DAT_005f6c48);
+  FUN_00404bc8(&DAT_008e0024,&DAT_005f6c58);
+  FUN_00404bc8(&DAT_008e0028,"Sabra");
+  FUN_00404bc8(&DAT_008e002c,"Samara");
+  FUN_00404bc8(&DAT_008e0030,"Sarah");
+  FUN_00404bc8(&DAT_008e0034,"Silka");
+  FUN_00404bc8(&DAT_008e0038,"Simka");
+  FUN_00404bc8(&DAT_008e003c,"Tisha");
+  FUN_00404bc8(&DAT_008e0040,"Tivona");
+  FUN_00404bc8(&DAT_008e0044,"Zehira");
+  FUN_00404bc8(&DAT_008e0048,"Zelda");
+  FUN_00404bc8(&DAT_008e004c,&DAT_005f6cf8);
+  FUN_00404bc8(&DAT_008e0050,&DAT_005f6d08);
+  FUN_00404bc8(&DAT_008e08dc,"Abrams");
+  FUN_00404bc8(&DAT_008e08e0,"Adler");
+  FUN_00404bc8(&DAT_008e08e4,"Altman");
+  FUN_00404bc8(&DAT_008e08e8,"Apfel");
+  FUN_00404bc8(&DAT_008e08ec,"Ascher");
+  FUN_00404bc8(&DAT_008e08f0,"Auerbach");
+  FUN_00404bc8(&DAT_008e08f4,&DAT_005f6d7c);
+  FUN_00404bc8(&DAT_008e08f8,"Bamberger");
+  FUN_00404bc8(&DAT_008e08fc,&DAT_005f6da0);
+  FUN_00404bc8(&DAT_008e0900,"Becker");
+  FUN_00404bc8(&DAT_008e0904,"Berlin");
+  FUN_00404bc8(&DAT_008e0908,&DAT_005f6dd0);
+  FUN_00404bc8(&DAT_008e090c,"Bomberg");
+  FUN_00404bc8(&DAT_008e0910,"Cassel");
+  FUN_00404bc8(&DAT_008e0914,"Dreyfuss");
+  FUN_00404bc8(&DAT_008e0918,"Dukes");
+  FUN_00404bc8(&DAT_008e091c,"Ehrenburg");
+  FUN_00404bc8(&DAT_008e0920,"Einstein");
+  FUN_00404bc8(&DAT_008e0924,"Eisen");
+  FUN_00404bc8(&DAT_008e0928,"Eisner");
+  FUN_00404bc8(&DAT_008e092c,"Epstein");
+  FUN_00404bc8(&DAT_008e0930,"Farber");
+  FUN_00404bc8(&DAT_008e0934,"Fiedler");
+  FUN_00404bc8(&DAT_008e0938,"Fishman");
+  FUN_00404bc8(&DAT_008e093c,"Friedlander");
+  FUN_00404bc8(&DAT_008e0940,"Gerber");
+  FUN_00404bc8(&DAT_008e0944,"Ginsberg");
+  FUN_00404bc8(&DAT_008e0948,"Gould");
+  FUN_00404bc8(&DAT_008e094c,"Grunwald");
+  FUN_00404bc8(&DAT_008e0950,"Hartog");
+  FUN_00404bc8(&DAT_008e0954,"Herzl");
+  FUN_00404bc8(&DAT_008e0958,"Horowitz");
+  FUN_00404bc8(&DAT_008e095c,"Jacobsen");
+  FUN_00404bc8(&DAT_008e0960,"Kagan");
+  FUN_00404bc8(&DAT_008e0964,&DAT_005f6f60);
+  FUN_00404bc8(&DAT_008e0968,"Kaplan");
+  FUN_00404bc8(&DAT_008e096c,"Landau");
+  FUN_00404bc8(&DAT_008e0970,"Lasker");
+  FUN_00404bc8(&DAT_008e0974,"Lehrer");
+  FUN_00404bc8(&DAT_008e0978,"Levin");
+  FUN_00404bc8(&DAT_008e097c,"Levinsky");
+  FUN_00404bc8(&DAT_008e0980,&DAT_005f6fd4);
+  FUN_00404bc8(&DAT_008e0984,"Perlman");
+  FUN_00404bc8(&DAT_008e0988,"Rabinowicz");
+  FUN_00404bc8(&DAT_008e098c,"Rubinstein");
+  FUN_00404bc8(&DAT_008e0990,"Schiff");
+  FUN_00404bc8(&DAT_008e0994,"Schiller");
+  FUN_00404bc8(&DAT_008e0998,"Shameel");
+  FUN_00404bc8(&DAT_008e099c,"Shapiro");
+  FUN_00404bc8(&DAT_008e09a0,"Shmerkin");
+  FUN_00404bc8(&DAT_008e09a4,"Shulman");
+  FUN_00404bc8(&DAT_008e09a8,"Singer");
+  FUN_00404bc8(&DAT_008e09ac,"Sokolov");
+  FUN_00404bc8(&DAT_008e09b0,"Wallach");
+  FUN_00404bc8(&DAT_008e09b4,"Wassermann");
+  FUN_00404bc8(&DAT_008e09b8,"Wechsler");
+  FUN_00404bc8(&DAT_008e09bc,"Weizmann");
+  FUN_00404bc8(&DAT_008e09c0,"Wiezman");
+  FUN_00404bc8(&DAT_008e09c4,"Wirth");
+  FUN_00404bc8(&DAT_008e09c8,"Zahavy");
+  FUN_00404bc8(&DAT_008e09cc,"Zeiman");
+  if (param_2 == '\0') {
+    iVar1 = FUN_00403368(DAT_008e0d94);
+    iVar2 = iVar1 + 1;
+    if (SCARRY4(iVar1,1)) {
+      iVar2 = thunk_FUN_00402974();
+    }
+    uVar3 = iVar2 - 1;
+    if (299 < uVar3) {
+      uVar3 = thunk_FUN_00402974();
+    }
+    FUN_00404bc8(&DAT_008e0d98,(&DAT_008dff78)[uVar3 + 1]);
+  }
+  else {
+    iVar1 = FUN_00403368(DAT_008e0d90);
+    iVar2 = iVar1 + 1;
+    if (SCARRY4(iVar1,1)) {
+      iVar2 = thunk_FUN_00402974();
+    }
+    uVar3 = iVar2 - 1;
+    if (299 < uVar3) {
+      uVar3 = thunk_FUN_00402974();
+    }
+    FUN_00404bc8(&DAT_008e0d98,*(undefined4 *)(&DAT_008e0428 + (uVar3 + 1) * 4));
+  }
+  iVar1 = FUN_00403368(DAT_008e0d8c);
+  iVar2 = iVar1 + 1;
+  if (SCARRY4(iVar1,1)) {
+    iVar2 = thunk_FUN_00402974();
+  }
+  uVar3 = iVar2 - 1;
+  if (299 < uVar3) {
+    uVar3 = thunk_FUN_00402974();
+  }
+  FUN_00404bc8(&DAT_008e0d9c,*(undefined4 *)(&DAT_008e08d8 + (uVar3 + 1) * 4));
+  return;
+}
+

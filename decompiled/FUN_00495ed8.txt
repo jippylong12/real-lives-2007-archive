@@ -1,0 +1,30 @@
+
+void FUN_00495ed8(undefined4 param_1,int param_2)
+
+{
+  undefined4 uVar1;
+  undefined1 local_18 [8];
+  int local_10;
+  int local_c;
+  undefined4 local_8;
+  
+  local_10 = *(int *)(param_2 + 8);
+  local_c = param_2;
+  local_8 = param_1;
+  if (*(byte *)(param_2 + 4) < 4) {
+    if (*(int *)(local_10 + 0xc) != 0) {
+      FUN_0048f428(*(undefined4 *)(local_10 + 0xc),param_2);
+    }
+  }
+  else if (*(byte *)(param_2 + 4) == 5) {
+    uVar1 = 0;
+    FUN_0048dc00(param_1,local_10,local_18,0);
+    uVar1 = FUN_00493728(local_8,local_18,0,uVar1);
+    *(undefined4 *)(local_c + 0xc) = uVar1;
+    if (*(int *)(local_c + 0xc) == 0) {
+      *(undefined4 *)(local_c + 0xc) = local_8;
+    }
+  }
+  return;
+}
+

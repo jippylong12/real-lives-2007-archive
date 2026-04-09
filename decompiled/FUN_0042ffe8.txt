@@ -1,0 +1,42 @@
+
+void FUN_0042ffe8(int *param_1,LONG *param_2,int param_3,undefined4 param_4,int param_5)
+
+{
+  char cVar1;
+  int iVar2;
+  UINT c;
+  LPCSTR lpString;
+  INT *lpDx;
+  RECT local_20;
+  uint local_10;
+  int local_c;
+  int *local_8;
+  
+  local_20.left = *param_2;
+  local_20.top = param_2[1];
+  local_20.right = param_2[2];
+  local_20.bottom = param_2[3];
+  local_c = param_3;
+  local_8 = param_1;
+  (**(code **)(*param_1 + 0x10))();
+  FUN_0043048c(local_8,DAT_00430098);
+  local_10 = local_8[0x15] | 4;
+  cVar1 = FUN_0042f86c(local_8[5]);
+  if (cVar1 != '\x01') {
+    local_10 = local_10 | 2;
+  }
+  if ((*(byte *)(local_8 + 0x15) & 0x80) != 0) {
+    cVar1 = FUN_0042ff0c(local_8);
+    if (cVar1 == '\x01') {
+      iVar2 = FUN_004300f4(local_8,param_4);
+      local_c = local_c + iVar2 + 1;
+    }
+  }
+  lpDx = (INT *)0x0;
+  c = FUN_00404e50(param_4);
+  lpString = (LPCSTR)FUN_00405050(param_4);
+  ExtTextOutA((HDC)local_8[1],local_c,param_5,local_10,&local_20,lpString,c,lpDx);
+  (**(code **)(*local_8 + 0xc))();
+  return;
+}
+

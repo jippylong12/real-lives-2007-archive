@@ -1,0 +1,51 @@
+
+void FUN_005efaac(int param_1,int param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  FUN_00404b74(param_1 + 0x250);
+  iVar1 = FUN_004b62ac(*(undefined4 *)(param_1 + 0x218));
+  if (iVar1 != 0) {
+    uVar2 = FUN_004b62ac(*(undefined4 *)(param_1 + 0x218));
+    switch(*(undefined2 *)(param_2 + 4)) {
+    case 0:
+      FUN_004bb474(uVar2,-1 - *(int *)(param_1 + 0x260));
+      break;
+    case 1:
+      FUN_004bb474(uVar2,*(int *)(param_1 + 0x264) - *(int *)(param_1 + 0x260));
+      break;
+    case 2:
+      FUN_004bb474(uVar2,(-*(int *)(param_1 + 0x264) - *(int *)(param_1 + 0x260)) + 1);
+      break;
+    case 3:
+      FUN_004bb474(uVar2,(*(int *)(param_1 + 0x264) - *(int *)(param_1 + 0x260)) +
+                         *(int *)(param_1 + 0x264) + -2);
+      break;
+    case 4:
+      switch(*(undefined2 *)(param_2 + 6)) {
+      case 0:
+        FUN_004bb2e8(uVar2);
+        break;
+      case 1:
+        FUN_004bb474(uVar2,(-*(int *)(param_1 + 0x264) - *(int *)(param_1 + 0x260)) + 1);
+        break;
+      case 3:
+        FUN_004bb474(uVar2,(*(int *)(param_1 + 0x264) - *(int *)(param_1 + 0x260)) +
+                           *(int *)(param_1 + 0x264) + -2);
+        break;
+      case 4:
+        FUN_004bb3d8(uVar2);
+      }
+      break;
+    case 6:
+      FUN_004bb2e8(uVar2);
+      break;
+    case 7:
+      FUN_004bb3d8(uVar2);
+    }
+  }
+  return;
+}
+

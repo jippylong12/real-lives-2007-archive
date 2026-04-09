@@ -1,0 +1,154 @@
+
+void FUN_006305e4(undefined4 param_1,char param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  uint uVar3;
+  
+  DAT_008e0d90 = 0x17;
+  DAT_008e0d94 = 0x1c;
+  DAT_008e0d8c = 0x37;
+  FUN_00404bc8(&DAT_008e042c,"Aaron");
+  FUN_00404bc8(&DAT_008e0430,"Benjamin");
+  FUN_00404bc8(&DAT_008e0434,"Charles");
+  FUN_00404bc8(&DAT_008e0438,"Christopher");
+  FUN_00404bc8(&DAT_008e043c,"Daniel");
+  FUN_00404bc8(&DAT_008e0440,"David");
+  FUN_00404bc8(&DAT_008e0444,"Douglas");
+  FUN_00404bc8(&DAT_008e0448,"Edward");
+  FUN_00404bc8(&DAT_008e044c,"George");
+  FUN_00404bc8(&DAT_008e0450,"Henry");
+  FUN_00404bc8(&DAT_008e0454,"James");
+  FUN_00404bc8(&DAT_008e0458,&DAT_00630dac);
+  FUN_00404bc8(&DAT_008e045c,"Jonathan");
+  FUN_00404bc8(&DAT_008e0460,"Joseph");
+  FUN_00404bc8(&DAT_008e0464,"Michael");
+  FUN_00404bc8(&DAT_008e0468,&DAT_00630df0);
+  FUN_00404bc8(&DAT_008e046c,"Peter");
+  FUN_00404bc8(&DAT_008e0470,"Richard");
+  FUN_00404bc8(&DAT_008e0474,"Robert");
+  FUN_00404bc8(&DAT_008e0478,"Samuel");
+  FUN_00404bc8(&DAT_008e047c,"Steven");
+  FUN_00404bc8(&DAT_008e0480,"Thomas");
+  FUN_00404bc8(&DAT_008e0484,"William");
+  FUN_00404bc8(&DAT_008dff7c,&DAT_00630e70);
+  FUN_00404bc8(&DAT_008dff80,&DAT_00630e80);
+  FUN_00404bc8(&DAT_008dff84,"Christina");
+  FUN_00404bc8(&DAT_008dff88,"Christine");
+  FUN_00404bc8(&DAT_008dff8c,"Dianne");
+  FUN_00404bc8(&DAT_008dff90,"Elizabeth");
+  FUN_00404bc8(&DAT_008dff94,"Emily");
+  FUN_00404bc8(&DAT_008dff98,"Evelyn");
+  FUN_00404bc8(&DAT_008dff9c,"Gloria");
+  FUN_00404bc8(&DAT_008dffa0,"Irene");
+  FUN_00404bc8(&DAT_008dffa4,&DAT_00630f1c);
+  FUN_00404bc8(&DAT_008dffa8,&DAT_00630f2c);
+  FUN_00404bc8(&DAT_008dffac,"Jessica");
+  FUN_00404bc8(&DAT_008dffb0,&DAT_00630f4c);
+  FUN_00404bc8(&DAT_008dffb4,"Joyce");
+  FUN_00404bc8(&DAT_008dffb8,"Julia");
+  FUN_00404bc8(&DAT_008dffbc,"Julie");
+  FUN_00404bc8(&DAT_008dffc0,"Kathleen");
+  FUN_00404bc8(&DAT_008dffc4,&DAT_00630fa0);
+  FUN_00404bc8(&DAT_008dffc8,"Maria");
+  FUN_00404bc8(&DAT_008dffcc,"Marie");
+  FUN_00404bc8(&DAT_008dffd0,"Martha");
+  FUN_00404bc8(&DAT_008dffd4,&DAT_00630fe0);
+  FUN_00404bc8(&DAT_008dffd8,"Nancy");
+  FUN_00404bc8(&DAT_008dffdc,"Rebecca");
+  FUN_00404bc8(&DAT_008dffe0,&DAT_00631010);
+  FUN_00404bc8(&DAT_008dffe4,"Sarah");
+  FUN_00404bc8(&DAT_008dffe8,"Susan");
+  FUN_00404bc8(&DAT_008e08dc,"Akii-Bua");
+  FUN_00404bc8(&DAT_008e08e0,"Babla");
+  FUN_00404bc8(&DAT_008e08e4,"Baiya");
+  FUN_00404bc8(&DAT_008e08e8,"Barasai");
+  FUN_00404bc8(&DAT_008e08ec,"Barsosio");
+  FUN_00404bc8(&DAT_008e08f0,&DAT_00631098);
+  FUN_00404bc8(&DAT_008e08f4,"Bitok");
+  FUN_00404bc8(&DAT_008e08f8,&DAT_006310b8);
+  FUN_00404bc8(&DAT_008e08fc,"Cheromei");
+  FUN_00404bc8(&DAT_008e0900,"Cheruiyot");
+  FUN_00404bc8(&DAT_008e0904,"Chipende");
+  FUN_00404bc8(&DAT_008e0908,"Ereng");
+  FUN_00404bc8(&DAT_008e090c,"Gachukia");
+  FUN_00404bc8(&DAT_008e0910,"Gikonyo");
+  FUN_00404bc8(&DAT_008e0914,"Gitonga");
+  FUN_00404bc8(&DAT_008e0918,"Kaigwa");
+  FUN_00404bc8(&DAT_008e091c,"Kamau");
+  FUN_00404bc8(&DAT_008e0920,"Kapkobi");
+  FUN_00404bc8(&DAT_008e0924,"Kariuki");
+  FUN_00404bc8(&DAT_008e0928,"Keino");
+  FUN_00404bc8(&DAT_008e092c,"Kemai");
+  FUN_00404bc8(&DAT_008e0930,"Kenyatta");
+  FUN_00404bc8(&DAT_008e0934,"Keter");
+  FUN_00404bc8(&DAT_008e0938,"Kibitok");
+  FUN_00404bc8(&DAT_008e093c,"Kimaiyo");
+  FUN_00404bc8(&DAT_008e0940,"Kimutai");
+  FUN_00404bc8(&DAT_008e0944,"Kipketer");
+  FUN_00404bc8(&DAT_008e0948,"Kipkoech");
+  FUN_00404bc8(&DAT_008e094c,"Kipkorir");
+  FUN_00404bc8(&DAT_008e0950,"Kiprotich");
+  FUN_00404bc8(&DAT_008e0954,"Kiptanui");
+  FUN_00404bc8(&DAT_008e0958,"Kirui");
+  FUN_00404bc8(&DAT_008e095c,"Koech");
+  FUN_00404bc8(&DAT_008e0960,"Komen");
+  FUN_00404bc8(&DAT_008e0964,"Korir");
+  FUN_00404bc8(&DAT_008e0968,"Kororia");
+  FUN_00404bc8(&DAT_008e096c,"Koskei");
+  FUN_00404bc8(&DAT_008e0970,&DAT_006312c0);
+  FUN_00404bc8(&DAT_008e0974,"Loroupe");
+  FUN_00404bc8(&DAT_008e0978,"Lusweti");
+  FUN_00404bc8(&DAT_008e097c,"Masya");
+  FUN_00404bc8(&DAT_008e0980,"Mboya");
+  FUN_00404bc8(&DAT_008e0984,"Muzorewa");
+  FUN_00404bc8(&DAT_008e0988,"Ngotho");
+  FUN_00404bc8(&DAT_008e098c,"Nyaga");
+  FUN_00404bc8(&DAT_008e0990,"Odinga");
+  FUN_00404bc8(&DAT_008e0994,"Ongeri");
+  FUN_00404bc8(&DAT_008e0998,"Osano");
+  FUN_00404bc8(&DAT_008e099c,"Osewe");
+  FUN_00404bc8(&DAT_008e09a0,&DAT_00631384);
+  FUN_00404bc8(&DAT_008e09a4,"Rotich");
+  FUN_00404bc8(&DAT_008e09a8,"Shikuku");
+  FUN_00404bc8(&DAT_008e09ac,"Tanui");
+  FUN_00404bc8(&DAT_008e09b0,"Tergat");
+  FUN_00404bc8(&DAT_008e09b4,"Wakihuri");
+  if (param_2 == '\0') {
+    iVar1 = FUN_00403368(DAT_008e0d94);
+    iVar2 = iVar1 + 1;
+    if (SCARRY4(iVar1,1)) {
+      iVar2 = thunk_FUN_00402974();
+    }
+    uVar3 = iVar2 - 1;
+    if (299 < uVar3) {
+      uVar3 = thunk_FUN_00402974();
+    }
+    FUN_00404bc8(&DAT_008e0d98,(&DAT_008dff78)[uVar3 + 1]);
+  }
+  else {
+    iVar1 = FUN_00403368(DAT_008e0d90);
+    iVar2 = iVar1 + 1;
+    if (SCARRY4(iVar1,1)) {
+      iVar2 = thunk_FUN_00402974();
+    }
+    uVar3 = iVar2 - 1;
+    if (299 < uVar3) {
+      uVar3 = thunk_FUN_00402974();
+    }
+    FUN_00404bc8(&DAT_008e0d98,*(undefined4 *)(&DAT_008e0428 + (uVar3 + 1) * 4));
+  }
+  iVar1 = FUN_00403368(DAT_008e0d8c);
+  iVar2 = iVar1 + 1;
+  if (SCARRY4(iVar1,1)) {
+    iVar2 = thunk_FUN_00402974();
+  }
+  uVar3 = iVar2 - 1;
+  if (299 < uVar3) {
+    uVar3 = thunk_FUN_00402974();
+  }
+  FUN_00404bc8(&DAT_008e0d9c,*(undefined4 *)(&DAT_008e08d8 + (uVar3 + 1) * 4));
+  return;
+}
+

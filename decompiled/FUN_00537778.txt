@@ -1,0 +1,23 @@
+
+void FUN_00537778(void)
+
+{
+  uint uVar1;
+  int in_stack_00000004;
+  
+  if (*(char *)(in_stack_00000004 + -0x1001) != '\0') {
+    FUN_00403d60(*(undefined4 *)(*(int *)(in_stack_00000004 + -0x1008) + 0x45c));
+    *(undefined4 *)(*(int *)(in_stack_00000004 + -0x1008) + 0x45c) = 0;
+  }
+  uVar1 = (uint)*(ushort *)(*(int *)(*(int *)(in_stack_00000004 + -0x1008) + 0x664) + 0x3a40);
+  if (uVar1 != 0) {
+    in_stack_00000004 = in_stack_00000004 + -0x1000;
+    do {
+      FUN_0058cc34(in_stack_00000004);
+      in_stack_00000004 = in_stack_00000004 + 4;
+      uVar1 = uVar1 - 1;
+    } while (uVar1 != 0);
+  }
+  return;
+}
+

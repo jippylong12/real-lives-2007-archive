@@ -1,0 +1,30 @@
+
+uint FUN_0050031c(void)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  undefined4 uVar3;
+  uint uVar4;
+  int iVar5;
+  int in_stack_00000004;
+  
+  uVar4 = 0;
+  uVar1 = *(undefined4 *)(*(int *)(in_stack_00000004 + -4) + 0x68);
+  iVar2 = FUN_004f4344(uVar1);
+  if (-1 < iVar2 + -1) {
+    iVar5 = 0;
+    do {
+      uVar3 = FUN_004f36f4(uVar1,iVar5);
+      uVar4 = FUN_00403eec(uVar3,PTR_PTR_004faf30);
+      uVar4 = uVar4 ^ 1;
+      if ((char)uVar4 == '\0') {
+        return uVar4;
+      }
+      iVar5 = iVar5 + 1;
+      iVar2 = iVar2 + -1;
+    } while (iVar2 != 0);
+  }
+  return uVar4;
+}
+

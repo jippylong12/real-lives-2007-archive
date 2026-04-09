@@ -1,0 +1,50 @@
+
+void FUN_0040e9ac(undefined4 param_1,undefined4 param_2)
+
+{
+  DWORD DVar1;
+  HANDLE pvVar2;
+  HINSTANCE hInstance;
+  CHAR *pCVar3;
+  undefined *lpBuffer;
+  UINT uID;
+  DWORD *pDVar4;
+  LPOVERLAPPED p_Var5;
+  int cchBufferMax;
+  CHAR local_450 [1024];
+  CHAR local_50 [64];
+  DWORD local_10;
+  undefined4 local_c;
+  undefined4 local_8;
+  
+  local_c = param_2;
+  local_8 = param_1;
+  FUN_0040e7f4(param_1,param_2,local_450,0x400);
+  if (*PTR_DAT_008deb0c == '\0') {
+    cchBufferMax = 0x40;
+    pCVar3 = local_50;
+    uID = *(UINT *)(PTR_PTR_008de4f0 + 4);
+    hInstance = (HINSTANCE)FUN_0040641c(DAT_008df668);
+    LoadStringA(hInstance,uID,pCVar3,cchBufferMax);
+    MessageBoxA((HWND)0x0,local_450,local_50,0x2010);
+  }
+  else {
+    FUN_0040318c(PTR_DAT_008de590);
+    FUN_00402980();
+    CharToOemA(local_450,local_450);
+    p_Var5 = (LPOVERLAPPED)0x0;
+    pDVar4 = &local_10;
+    DVar1 = FUN_0040ad20(local_450);
+    pCVar3 = local_450;
+    pvVar2 = GetStdHandle(0xfffffff4);
+    WriteFile(pvVar2,pCVar3,DVar1,pDVar4,p_Var5);
+    p_Var5 = (LPOVERLAPPED)0x0;
+    pDVar4 = &local_10;
+    DVar1 = 2;
+    lpBuffer = &DAT_0040ea84;
+    pvVar2 = GetStdHandle(0xfffffff4);
+    WriteFile(pvVar2,lpBuffer,DVar1,pDVar4,p_Var5);
+  }
+  return;
+}
+

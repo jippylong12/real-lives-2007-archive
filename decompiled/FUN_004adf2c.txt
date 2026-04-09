@@ -1,0 +1,19 @@
+
+bool FUN_004adf2c(void)
+
+{
+  int iVar1;
+  int in_stack_00000004;
+  bool local_5;
+  
+  if (*(int *)(*(int *)(in_stack_00000004 + -4) + 0x20) == 0) {
+    iVar1 = *(int *)(*(int *)(in_stack_00000004 + -8) + 0x7c);
+  }
+  else {
+    iVar1 = FUN_00409960(*(undefined4 *)(*(int *)(in_stack_00000004 + -8) + 0x7c),
+                         *(undefined4 *)(*(int *)(*(int *)(in_stack_00000004 + -4) + 0x20) + 0x7c));
+  }
+  local_5 = iVar1 != 0;
+  return local_5;
+}
+

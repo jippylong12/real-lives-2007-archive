@@ -1,0 +1,15 @@
+
+undefined1 FUN_0049cee8(void)
+
+{
+  undefined1 local_d;
+  
+  if (DAT_008c6300 == 0) {
+    local_d = 0;
+  }
+  else {
+    local_d = (*DAT_008dfc1c)();
+  }
+  return local_d;
+}
+

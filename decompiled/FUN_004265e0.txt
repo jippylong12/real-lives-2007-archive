@@ -1,0 +1,29 @@
+
+int FUN_004265e0(undefined4 param_1)
+
+{
+  char cVar1;
+  short local_10;
+  char local_d;
+  int local_c;
+  undefined4 local_8;
+  
+  local_8 = param_1;
+  cVar1 = FUN_004275b0(param_1);
+  if (cVar1 == '\x02') {
+    FUN_004259cc(local_8,&local_d,1);
+    local_c = (int)local_d;
+  }
+  else if (cVar1 == '\x03') {
+    FUN_004259cc(local_8,&local_10,2);
+    local_c = (int)local_10;
+  }
+  else if (cVar1 == '\x04') {
+    FUN_004259cc(local_8,&local_c,4);
+  }
+  else {
+    FUN_00425364();
+  }
+  return local_c;
+}
+

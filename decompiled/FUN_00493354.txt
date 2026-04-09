@@ -1,0 +1,15 @@
+
+void FUN_00493354(int param_1)
+
+{
+  char cVar1;
+  
+  cVar1 = FUN_00403f5c(param_1);
+  FUN_004932c0(param_1);
+  FUN_004934b8(param_1);
+  if ((cVar1 != '\0') && (*(int *)(param_1 + 0x180) != 0)) {
+    SetFocus(*(HWND *)(param_1 + 0x180));
+  }
+  return;
+}
+

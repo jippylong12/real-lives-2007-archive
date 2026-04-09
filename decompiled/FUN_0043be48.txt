@@ -1,0 +1,19 @@
+
+int FUN_0043be48(void)
+
+{
+  byte bVar1;
+  int iVar2;
+  
+  if (DAT_008df97c != (code *)0x0) {
+    iVar2 = (*DAT_008df97c)();
+    if (iVar2 != 0) {
+      bVar1 = 1;
+      goto LAB_0043be69;
+    }
+  }
+  bVar1 = 0;
+LAB_0043be69:
+  return -(uint)bVar1;
+}
+

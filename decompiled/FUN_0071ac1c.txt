@@ -1,0 +1,216 @@
+
+void FUN_0071ac1c(undefined4 param_1)
+
+{
+  undefined1 *puVar1;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_218;
+  undefined1 *puStack_214;
+  undefined1 *puStack_210;
+  undefined1 local_20c [4];
+  undefined1 local_208 [8];
+  undefined1 local_200 [4];
+  undefined1 local_1fc [8];
+  undefined1 local_1f4 [4];
+  undefined1 local_1f0 [8];
+  undefined1 local_1e8 [4];
+  undefined1 local_1e4 [8];
+  undefined1 local_1dc [4];
+  undefined1 local_1d8 [8];
+  undefined1 local_1d0 [4];
+  undefined1 local_1cc [8];
+  undefined1 local_1c4 [12];
+  undefined1 local_1b8 [4];
+  undefined1 local_1b4 [8];
+  undefined1 local_1ac [4];
+  undefined1 local_1a8 [8];
+  undefined1 local_1a0 [4];
+  undefined1 local_19c [8];
+  undefined1 local_194 [4];
+  undefined1 local_190 [8];
+  undefined1 local_188 [4];
+  undefined1 local_184 [8];
+  undefined1 local_17c [4];
+  undefined1 local_178 [8];
+  undefined1 local_170 [4];
+  undefined1 local_16c [8];
+  undefined1 local_164 [4];
+  undefined1 local_160 [8];
+  undefined1 local_158 [4];
+  undefined1 local_154 [8];
+  undefined1 local_14c [4];
+  undefined1 local_148 [8];
+  undefined1 local_140 [4];
+  undefined1 local_13c [8];
+  undefined1 local_134 [4];
+  undefined1 local_130 [8];
+  undefined1 local_128 [4];
+  undefined1 local_124 [8];
+  undefined1 local_11c [4];
+  undefined1 local_118 [8];
+  undefined1 local_110 [12];
+  undefined1 local_104 [4];
+  undefined1 local_100 [8];
+  undefined1 local_f8 [4];
+  undefined1 local_f4 [8];
+  undefined1 local_ec [4];
+  undefined1 local_e8 [8];
+  undefined1 local_e0 [4];
+  undefined1 local_dc [8];
+  undefined1 local_d4 [4];
+  undefined1 local_d0 [8];
+  undefined1 local_c8 [4];
+  undefined1 local_c4 [8];
+  undefined1 local_bc [4];
+  undefined1 local_b8 [8];
+  undefined1 local_b0 [4];
+  undefined1 local_ac [8];
+  undefined1 local_a4 [4];
+  undefined1 local_a0 [8];
+  undefined1 local_98 [4];
+  undefined1 local_94 [8];
+  undefined1 local_8c [4];
+  undefined1 local_88 [8];
+  undefined1 local_80 [4];
+  undefined1 local_7c [8];
+  undefined1 local_74 [4];
+  undefined1 local_70 [8];
+  undefined1 local_68 [4];
+  undefined1 local_64 [4];
+  undefined1 local_60 [4];
+  undefined1 local_5c [4];
+  undefined1 local_58 [8];
+  undefined1 local_50 [4];
+  undefined1 local_4c [8];
+  undefined1 local_44 [4];
+  undefined1 local_40 [8];
+  undefined1 local_38 [4];
+  undefined1 local_34 [8];
+  undefined1 local_2c [4];
+  undefined1 local_28 [8];
+  undefined1 local_20 [4];
+  undefined1 local_1c [8];
+  undefined1 local_14 [4];
+  undefined1 local_10 [8];
+  undefined4 local_8;
+  
+  puStack_210 = (undefined1 *)0x71ac39;
+  local_8 = param_1;
+  FUN_004055d0(local_20c,PTR_DAT_006eadd8);
+  puStack_214 = &LAB_0071b027;
+  uStack_218 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_218;
+  puStack_210 = &stack0xfffffffc;
+  FUN_00404b74(local_20c);
+  FUN_00404b74(local_208);
+  FUN_00404b74(local_200);
+  FUN_00404b74(local_1fc);
+  FUN_00404b74(local_1f4);
+  FUN_00404b74(local_1f0);
+  FUN_00404b74(local_1e8);
+  FUN_00404b74(local_1e4);
+  FUN_00404b74(local_1dc);
+  FUN_00404b74(local_1d8);
+  FUN_00404b74(local_1d0);
+  FUN_00404b74(local_1cc);
+  FUN_00404b74(local_1c4);
+  FUN_00404b74(local_1b8);
+  FUN_00404b74(local_1b4);
+  FUN_00404b74(local_1ac);
+  FUN_00404b74(local_1a8);
+  FUN_00404b74(local_1a0);
+  FUN_00404b74(local_19c);
+  FUN_00404b74(local_194);
+  FUN_00404b74(local_190);
+  FUN_00404b74(local_188);
+  FUN_00404b74(local_184);
+  FUN_00404b74(local_17c);
+  FUN_00404b74(local_178);
+  FUN_00404b74(local_170);
+  FUN_00404b74(local_16c);
+  FUN_00404b74(local_164);
+  FUN_00404b74(local_160);
+  FUN_00404c0c(local_158,"Germany\'s population is about 38% Protestant and 33% Roman Catholic.");
+  FUN_00404c0c(local_154,
+               "Most German Protestants are Lutheran. Approximately 2% of Germany\'s population is Muslim. Many of the remaining quarter of the population do not profess a religion.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_14c,
+               "No part of Germany has great disparities in wealth and crime rates are low.");
+  FUN_00404c0c(local_148,
+               "Gun possession is strictly controlled in Germany. Violence has increased somewhat during recent years, associated in particular with attacks on foreigners and rowdiness at football (soccer) matches. Fear of foreigners has caused much concern in Germany.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_140);
+  FUN_00404b74(local_13c);
+  FUN_00404b74(local_134);
+  FUN_00404b74(local_130);
+  FUN_00404b74(local_128);
+  FUN_00404b74(local_124);
+  FUN_00404b74(local_11c);
+  FUN_00404b74(local_118);
+  FUN_00404b74(local_110);
+  FUN_00404b74(local_104);
+  FUN_00404b74(local_100);
+  FUN_00404b74(local_f8);
+  FUN_00404b74(local_f4);
+  FUN_00404b74(local_ec);
+  FUN_00404b74(local_e8);
+  FUN_00404b74(local_e0);
+  FUN_00404b74(local_dc);
+  FUN_00404b74(local_d4);
+  FUN_00404b74(local_d0);
+  FUN_00404b74(local_c8);
+  FUN_00404b74(local_c4);
+  FUN_00404b74(local_bc);
+  FUN_00404b74(local_b8);
+  FUN_00404b74(local_b0);
+  FUN_00404b74(local_ac);
+  FUN_00404c0c(local_a4,"Germany has a mild continental climate.");
+  FUN_00404c0c(local_a0,
+               "Winters are cool in Germany and summers warm. Precipitation is greater in the south than in the north.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_98);
+  FUN_00404b74(local_94);
+  FUN_00404c0c(local_8c,"Most Germans eat their main meal at mid-day.");
+  FUN_00404c0c(local_88,
+               "A typical mid-day meal consists of meat and vegetables. Breakfasts are usually rolls or pastries with milk or coffee. The evening meal is typically fairly light and often includes bread with cheese or sausages or both. Germany is famous for its sausages. Wine and beer are very popular in Germany and are of high quality.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_80);
+  FUN_00404b74(local_7c);
+  FUN_00404c0c(local_74,"Football (soccer) is Germany\'s most popular organized sport.");
+  FUN_00404c0c(local_70,
+               "Many Germans enjoy spending free time outdoors hiking, gardening, or traveling. Skiing is very popular in the winter time. Most Germans enjoy a large amount of leisure time. \r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_68,
+               "As Western Europe\'s richest and most populous nation, Germany remains a key member of the continent\'s economic, political, and defense organizations."
+              );
+  FUN_00404c0c(local_64,
+               "European power struggles immersed the country in two devastating World Wars in the first half of the 20th century and left the country occupied by the victorious Allied powers of the US, UK, France, and the Soviet Union in 1945. With the advent of the Cold War, two German states were formed in 1949: the western Federal Republic of Germany (FRG) and the eastern German Democratic Republic (GDR). The democratic FRG embedded itself in key Western economic and security organizations, the EC and NATO, while the communist GDR was on the front line of the Soviet-led Warsaw Pact. The decline of the USSR and the end of the Cold War allowed for German unification in 1990. Since then Germany has expended considerable funds to bring eastern productivity and wages up to western standards. In January 1999, Germany and 10 other EU countries formed a common European currency, the euro.\r\rQuote from: World Factbook 2007, "
+              );
+  FUN_00404c0c(local_60,"education.yahoo.com/reference/factbook/gm/");
+  FUN_00404c0c(local_5c,
+               "Germany has three main natural regions, the North German Plain, the central upland, and the alpine zone."
+              );
+  FUN_00404c0c(local_58,
+               "The North German Plain is a low-lying, relatively flat region that is bounded in the north by the North and the Baltic Seas. The cities of Bremen Hannover, Hamburg, and Berlin are in this plain. South of the North German Plain is the central upland, which is made up of modest mountain ranges separated by river valleys. This region includes the Ruhr cities of Dusseldorf, Cologne, and Essen, along with Dortmund, Frankfurt, and Dresden. The alpine zone includes the cities of Munich and Stuttgart.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_50);
+  FUN_00404b74(local_4c);
+  FUN_00404b74(local_44);
+  FUN_00404b74(local_40);
+  FUN_00404b74(local_38);
+  FUN_00404b74(local_34);
+  FUN_00404b74(local_2c);
+  FUN_00404b74(local_28);
+  FUN_00404b74(local_20);
+  FUN_00404b74(local_1c);
+  FUN_00404b74(local_14);
+  FUN_00404b74(local_10);
+  FUN_006eb200(local_8,local_20c);
+  puVar1 = puStack_210;
+  *in_FS_OFFSET = uStack_218;
+  puStack_210 = &LAB_0071b02e;
+  puStack_214 = (undefined1 *)0x71b026;
+  FUN_004056a0(local_20c,PTR_DAT_006eadd8,puVar1);
+  return;
+}
+

@@ -1,0 +1,129 @@
+
+void FUN_00556bec(int param_1)
+
+{
+  undefined4 *in_FS_OFFSET;
+  float10 in_ST0;
+  float10 in_ST1;
+  float10 in_ST2;
+  undefined4 uVar1;
+  undefined *puVar2;
+  char *pcVar3;
+  char *pcVar4;
+  double dVar5;
+  double dVar6;
+  undefined4 uStack_19c;
+  undefined1 *puStack_198;
+  undefined1 *puStack_194;
+  undefined4 uStack_190;
+  undefined4 uStack_18c;
+  undefined4 uStack_188;
+  undefined *puStack_184;
+  undefined4 uStack_180;
+  undefined *puStack_17c;
+  undefined4 uStack_178;
+  undefined4 uStack_174;
+  undefined4 uStack_170;
+  undefined4 uStack_16c;
+  undefined1 *puStack_168;
+  char *pcStack_164;
+  undefined4 uStack_160;
+  char *pcStack_15c;
+  undefined8 local_158;
+  undefined4 uStack_150;
+  undefined1 *puStack_14c;
+  undefined1 *puStack_148;
+  undefined4 uStack_144;
+  undefined1 *puStack_140;
+  undefined1 *puStack_13c;
+  undefined4 local_124;
+  undefined4 local_120;
+  undefined4 local_11c;
+  undefined4 local_118;
+  undefined4 local_114;
+  undefined4 local_110;
+  undefined1 local_10c [259];
+  char local_9;
+  int local_8;
+  
+  puStack_13c = &stack0xfffffffc;
+  local_120 = 0;
+  local_124 = 0;
+  local_118 = 0;
+  local_11c = 0;
+  local_110 = 0;
+  local_114 = 0;
+  puStack_140 = &LAB_00556f51;
+  uStack_144 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_144;
+  puStack_148 = (undefined1 *)0x556c54;
+  local_8 = param_1;
+  FUN_0055f0cc(*(undefined4 *)(*(int *)(param_1 + 0x40) + 0x404),param_1 + 0x44,1);
+  puStack_14c = &LAB_00556f2c;
+  uStack_150 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_150;
+  local_158 = (double)CONCAT44(0x556c67,(undefined4)local_158);
+  puStack_148 = &stack0xfffffffc;
+  FUN_0040c908();
+  local_158 = (double)in_ST0;
+  pcStack_15c = "Scheduled event ";
+  uStack_160 = 0x556c84;
+  FUN_00404dd8(&local_114,local_8 + 0x44);
+  uStack_160 = local_114;
+  pcStack_164 = " started";
+  puStack_168 = (undefined1 *)0x556c9f;
+  FUN_00404f10(&local_110,3);
+  puStack_168 = (undefined1 *)0x556cb5;
+  FUN_00404e2c(local_10c,local_110,0xff);
+  puStack_168 = local_10c;
+  uStack_16c = 0;
+  uStack_170 = 0x9d08;
+  uStack_174 = 0;
+  uStack_178 = 0;
+  puStack_17c = &DAT_00556f90;
+  uStack_180 = 0;
+  puStack_184 = &DAT_00556f90;
+  uStack_188 = 0;
+  uStack_18c = 0;
+  uStack_190 = 0;
+  puStack_194 = (undefined1 *)0x556ce8;
+  FUN_0055743c(*(undefined4 *)(local_8 + 0x40),0,0xf);
+  local_9 = '\0';
+  puStack_198 = &LAB_00556e5a;
+  uStack_19c = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_19c;
+  puStack_194 = &stack0xfffffffc;
+  FUN_0059b374(*(undefined4 *)PTR_DAT_008de2c4,local_8 + 0x44,&local_9);
+  if (local_9 == '\0') {
+    FUN_0040c908();
+    FUN_00404dd8(&local_124,local_8 + 0x44);
+    FUN_00404f10(&local_120,3);
+    FUN_00404e2c(local_10c,local_120,0xff);
+    puVar2 = &DAT_00556f90;
+    uVar1 = 0;
+    FUN_0055743c(*(undefined4 *)(local_8 + 0x40),1,0xf,0,0,0,&DAT_00556f90,0,&DAT_00556f90,0,0,
+                 0x9d08,0,local_10c);
+  }
+  else {
+    FUN_0040c908();
+    dVar6 = (double)in_ST1;
+    FUN_0055f194(*(undefined4 *)(*(int *)(local_8 + 0x40) + 0x404),local_8 + 0x44);
+    FUN_0040c908();
+    dVar5 = (double)in_ST2;
+    pcVar4 = "Scheduled event ";
+    FUN_00404dd8(&local_11c,local_8 + 0x44);
+    pcVar3 = " completed";
+    uVar1 = local_11c;
+    FUN_00404f10(&local_118,3);
+    FUN_00404e2c(local_10c,local_118,0xff,pcVar3,uVar1,pcVar4,dVar5,dVar6);
+    puVar2 = &DAT_00556f90;
+    uVar1 = 0;
+    FUN_0055743c(*(undefined4 *)(local_8 + 0x40),0,0xf,0,0,0,&DAT_00556f90,0,&DAT_00556f90,0,0,
+                 0x9d08,0,local_10c);
+  }
+  *in_FS_OFFSET = uVar1;
+  *in_FS_OFFSET = puVar2;
+  FUN_0055f0cc(*(undefined4 *)(*(int *)(local_8 + 0x40) + 0x404),local_8 + 0x44,0,&LAB_00556f33);
+  return;
+}
+

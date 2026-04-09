@@ -1,0 +1,8 @@
+
+void FUN_005a6198(int param_1)
+
+{
+  *(short *)(param_1 + 10) = *(short *)(param_1 + 10) + 1;
+  return;
+}
+

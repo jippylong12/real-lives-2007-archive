@@ -1,0 +1,135 @@
+
+void FUN_00459f6c(int param_1)
+
+{
+  char cVar1;
+  int iVar2;
+  HDC pHVar3;
+  undefined4 uVar4;
+  undefined4 uVar5;
+  tagRECT *ptVar6;
+  undefined4 uVar7;
+  UINT UVar8;
+  undefined4 uVar9;
+  undefined4 uVar10;
+  UINT UVar11;
+  undefined1 local_30 [12];
+  tagRECT local_24;
+  int local_14;
+  undefined4 local_10;
+  undefined4 local_c;
+  int local_8;
+  
+  if (*(int *)(param_1 + 0x184) != 0) {
+    local_8 = param_1;
+    if ((((*(char *)(param_1 + 0x17d) == '\x02') &&
+         (*(char *)(*(int *)(param_1 + 0x184) + 0x229) == '\0')) &&
+        (*(char *)(*(int *)(param_1 + 0x184) + 0x2d9) == '\0')) &&
+       (iVar2 = FUN_00452e18(), iVar2 == 0x50050)) {
+      local_c = *(undefined4 *)(local_8 + 0x160);
+      if (*(char *)(local_8 + 0x16a) == '\0') {
+        FUN_00407214(*(int *)(local_8 + 0x48) + -0xe,1,*(undefined4 *)(local_8 + 0x48),&local_24,
+                     *(undefined4 *)(local_8 + 0x4c));
+        UVar11 = 0xe;
+        UVar8 = 1;
+        ptVar6 = &local_24;
+        pHVar3 = (HDC)FUN_00430358(local_c);
+        DrawEdge(pHVar3,ptVar6,UVar8,UVar11);
+        local_24.top = 0;
+        UVar11 = 1;
+        UVar8 = 6;
+        ptVar6 = &local_24;
+        pHVar3 = (HDC)FUN_00430358(local_c);
+        DrawEdge(pHVar3,ptVar6,UVar8,UVar11);
+      }
+      else {
+        FUN_00407214(*(int *)(local_8 + 0x48) + -0xd,0xffffffff,*(undefined4 *)(local_8 + 0x48),
+                     &local_24,*(undefined4 *)(local_8 + 0x4c));
+        UVar11 = 0xe;
+        UVar8 = 10;
+        ptVar6 = &local_24;
+        pHVar3 = (HDC)FUN_00430358(local_c);
+        DrawEdge(pHVar3,ptVar6,UVar8,UVar11);
+        UVar11 = 1;
+        UVar8 = 6;
+        ptVar6 = &local_24;
+        pHVar3 = (HDC)FUN_00430358(local_c);
+        DrawEdge(pHVar3,ptVar6,UVar8,UVar11);
+      }
+    }
+    if (*(char *)(local_8 + 0x17d) == '\x04') {
+      local_10 = *(undefined4 *)(local_8 + 0x160);
+      iVar2 = (int)*(uint *)(local_8 + 0x48) >> 1;
+      if (iVar2 < 0) {
+        iVar2 = iVar2 + (uint)((*(uint *)(local_8 + 0x48) & 1) != 0);
+      }
+      FUN_00407214(iVar2 + -1,0,*(undefined4 *)(local_8 + 0x48),&local_24,
+                   *(undefined4 *)(local_8 + 0x4c));
+      FUN_00460524();
+      cVar1 = FUN_00460650();
+      if (cVar1 == '\0') {
+        UVar11 = 1;
+        UVar8 = 6;
+        ptVar6 = &local_24;
+        pHVar3 = (HDC)FUN_00430358(local_10);
+        DrawEdge(pHVar3,ptVar6,UVar8,UVar11);
+      }
+      else {
+        uVar4 = FUN_00460524();
+        FUN_00460c18(uVar4,0x1a,local_30);
+        ptVar6 = &local_24;
+        uVar9 = 0;
+        uVar4 = FUN_00430358(local_10);
+        uVar5 = FUN_00460524();
+        FUN_004607b8(uVar5,uVar4,local_30,uVar9,ptVar6);
+      }
+    }
+    if ((*(byte *)(local_8 + 0x1c) & 0x10) != 0) {
+      if ((byte)(*(char *)(local_8 + 0x17d) - 3U) < 2) {
+        local_14 = *(int *)(local_8 + 0x160);
+        FUN_0042f4a4(*(undefined4 *)(local_14 + 0x10),2);
+        FUN_0042f454(*(undefined4 *)(local_14 + 0x10),0xe);
+        FUN_0042f350(*(undefined4 *)(local_14 + 0x10),0xffd8ce);
+        FUN_0042f888(*(undefined4 *)(local_14 + 0x14),1);
+        uVar4 = FUN_0048da78(local_8);
+        uVar5 = FUN_0048dacc(local_8);
+        FUN_0042fdfc(local_14,0,0,uVar5,uVar4);
+      }
+      else {
+        if (*(char *)(*(int *)(local_8 + 0x184) + 0x229) == '\0') {
+          FUN_00460524();
+          cVar1 = FUN_00460650();
+          if (cVar1 == '\0') {
+            return;
+          }
+        }
+        if (*(char *)(local_8 + 0x16a) == '\0') {
+          FUN_00407214(0,0,*(undefined4 *)(local_8 + 0x48),&local_24,*(undefined4 *)(local_8 + 0x4c)
+                      );
+          FUN_00460524();
+          cVar1 = FUN_00460650();
+          if (cVar1 == '\0') {
+            UVar11 = 0xf;
+            UVar8 = 4;
+            ptVar6 = &local_24;
+            pHVar3 = (HDC)FUN_00430358(*(undefined4 *)(local_8 + 0x160));
+            DrawEdge(pHVar3,ptVar6,UVar8,UVar11);
+          }
+          else {
+            uVar4 = FUN_00460524();
+            FUN_00460c18(uVar4,3,local_30);
+            ptVar6 = &local_24;
+            uVar10 = 4;
+            uVar7 = 0xf;
+            uVar9 = 0;
+            uVar4 = FUN_00430358(*(undefined4 *)(local_8 + 0x160));
+            uVar5 = FUN_00460524();
+            FUN_00460768(uVar5,uVar4,local_30,uVar9,uVar7,uVar10,ptVar6);
+          }
+        }
+      }
+    }
+  }
+  return;
+}
+

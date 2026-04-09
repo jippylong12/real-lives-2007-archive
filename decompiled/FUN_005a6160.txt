@@ -1,0 +1,10 @@
+
+undefined4 FUN_005a6160(int param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = *(int *)(*(int *)(param_1 + 4) + 0x104);
+  return CONCAT31((int3)((uint)iVar1 >> 8),*(undefined1 *)(iVar1 + 0x11b));
+}
+

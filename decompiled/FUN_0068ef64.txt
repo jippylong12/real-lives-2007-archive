@@ -1,0 +1,534 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_0068ef64(undefined4 param_1,int param_2)
+
+{
+  int *piVar1;
+  int iVar2;
+  float fVar3;
+  int iVar4;
+  uint uVar5;
+  int extraout_EDX;
+  int extraout_EDX_00;
+  uint uVar6;
+  float *in_FS_OFFSET;
+  float10 in_ST0;
+  float10 in_ST1;
+  float10 fVar7;
+  float10 in_ST2;
+  float10 in_ST3;
+  float10 in_ST4;
+  float10 in_ST5;
+  float10 in_ST6;
+  undefined4 uVar8;
+  char *pcVar9;
+  undefined4 uVar10;
+  char *pcVar11;
+  char *pcVar12;
+  undefined *puVar13;
+  undefined *puVar14;
+  char *pcVar15;
+  undefined4 uVar16;
+  char *pcVar17;
+  undefined4 uVar18;
+  char *pcVar19;
+  undefined2 uVar20;
+  char *pcVar21;
+  undefined4 uVar22;
+  undefined4 uVar23;
+  undefined4 uVar24;
+  undefined4 uVar25;
+  undefined4 uVar26;
+  undefined4 uVar27;
+  undefined4 uVar28;
+  undefined4 uVar29;
+  undefined4 uVar30;
+  undefined4 uVar31;
+  undefined4 uVar32;
+  undefined4 uVar33;
+  undefined4 uVar34;
+  undefined4 uVar35;
+  undefined4 uVar36;
+  undefined4 uVar37;
+  undefined4 uVar38;
+  undefined4 uVar39;
+  undefined4 uVar40;
+  undefined4 uVar41;
+  undefined4 uVar42;
+  undefined4 uVar43;
+  undefined4 uVar44;
+  undefined4 uVar45;
+  undefined4 uVar46;
+  undefined4 uVar47;
+  undefined4 uVar48;
+  undefined4 uVar49;
+  undefined4 uVar50;
+  undefined4 uVar51;
+  undefined4 uVar52;
+  undefined4 uVar53;
+  undefined4 uVar54;
+  undefined4 uVar55;
+  undefined4 uVar56;
+  undefined4 uVar57;
+  undefined4 uVar58;
+  undefined4 uVar59;
+  undefined4 uVar60;
+  undefined4 uVar61;
+  undefined4 uVar62;
+  undefined4 uVar63;
+  undefined4 uVar64;
+  undefined4 uVar65;
+  undefined4 uVar66;
+  undefined4 uVar67;
+  undefined4 uVar68;
+  undefined4 uVar69;
+  undefined4 uVar70;
+  undefined4 uVar71;
+  undefined4 uVar72;
+  undefined4 uVar73;
+  undefined4 uVar74;
+  undefined4 uVar75;
+  undefined4 uVar76;
+  undefined4 uVar77;
+  undefined4 uVar78;
+  undefined4 uVar79;
+  undefined4 uVar80;
+  undefined4 uVar81;
+  undefined4 uVar82;
+  undefined4 uVar83;
+  undefined4 uVar84;
+  undefined4 uVar85;
+  undefined4 uVar86;
+  undefined4 uVar87;
+  undefined4 uVar88;
+  undefined4 uVar89;
+  undefined4 uVar90;
+  undefined4 uVar91;
+  undefined4 uVar92;
+  undefined4 uVar93;
+  undefined4 uVar94;
+  undefined4 uVar95;
+  undefined4 uVar96;
+  undefined4 uVar97;
+  undefined4 uVar98;
+  undefined4 uVar99;
+  undefined4 uVar100;
+  undefined4 uVar101;
+  undefined4 uVar102;
+  undefined4 uVar103;
+  undefined4 uVar104;
+  undefined4 uVar105;
+  undefined4 uVar106;
+  undefined4 uVar107;
+  undefined4 uVar108;
+  undefined4 local_88;
+  undefined4 local_84;
+  undefined4 local_80;
+  undefined4 local_7c;
+  undefined4 local_78;
+  undefined4 local_74;
+  undefined4 local_70;
+  undefined4 local_6c;
+  undefined4 local_68;
+  undefined4 local_64;
+  undefined4 local_60;
+  undefined4 local_5c;
+  undefined4 local_58;
+  undefined4 local_54;
+  undefined4 local_50;
+  undefined4 local_4c;
+  undefined4 local_48;
+  undefined4 local_44;
+  undefined4 local_40;
+  undefined4 local_3c;
+  undefined4 local_38;
+  undefined4 local_34;
+  undefined4 local_30;
+  undefined4 local_2c;
+  undefined4 uStack_28;
+  float local_24;
+  float local_20;
+  float local_1c;
+  undefined1 *local_18;
+  undefined1 *local_14;
+  int local_10;
+  int local_c;
+  undefined4 local_8;
+  
+  local_14 = &stack0xfffffffc;
+  local_10 = 0x10;
+  do {
+    local_10 = local_10 + -1;
+  } while (local_10 != 0);
+  local_18 = &LAB_0068fb33;
+  local_1c = *in_FS_OFFSET;
+  *in_FS_OFFSET = (float)&local_1c;
+  local_20 = (float)DAT_008d2d74;
+  local_24 = (float)DAT_008d2d78;
+  uStack_28 = DAT_008d2d7c;
+  local_2c = DAT_008d2d80;
+  local_30 = DAT_008d2d84;
+  local_34 = DAT_008d2d88;
+  local_38 = DAT_008d2d8c;
+  local_3c = DAT_008d2d90;
+  local_40 = DAT_008d2d94;
+  local_44 = DAT_008d2d98;
+  local_48 = DAT_008d2dc8;
+  local_4c = DAT_008d2dcc;
+  local_50 = DAT_008d2dd0;
+  local_54 = DAT_008d2dd4;
+  local_58 = DAT_008d2dd8;
+  local_5c = DAT_008d2ddc;
+  local_60 = DAT_008d2de0;
+  local_64 = DAT_008d2de4;
+  local_68 = DAT_008d2de8;
+  local_6c = DAT_008d2dec;
+  local_70 = DAT_008d2e1c;
+  local_74 = DAT_008d2e20;
+  local_78 = DAT_008d2e24;
+  local_7c = DAT_008d2e28;
+  local_80 = DAT_008d2e2c;
+  local_84 = DAT_008d2e30;
+  local_88 = DAT_008d2e34;
+  local_c = param_2;
+  local_8 = param_1;
+  FUN_0065ee84(param_1,param_2,0,DAT_008d2fe4,DAT_008d2fe0,DAT_008d2fdc,DAT_008d2fd8,DAT_008d2fd4,
+               DAT_008d2fd0,DAT_008d2fcc,DAT_008d2fc8,DAT_008d2fc4,DAT_008d2fc0,DAT_008d2f90,
+               DAT_008d2f8c,DAT_008d2f88,DAT_008d2f84,DAT_008d2f80,DAT_008d2f7c,DAT_008d2f78,
+               DAT_008d2f74,DAT_008d2f70,DAT_008d2f6c,DAT_008d2f3c,DAT_008d2f38,DAT_008d2f34,
+               DAT_008d2f30,DAT_008d2f2c,DAT_008d2f28,DAT_008d2f24,DAT_008d2f20,DAT_008d2f1c,
+               DAT_008d2f18,DAT_008d2ee8,DAT_008d2ee4,DAT_008d2ee0,DAT_008d2edc,DAT_008d2ed8,
+               DAT_008d2ed4,DAT_008d2ed0,DAT_008d2ecc,DAT_008d2ec8,DAT_008d2ec4,DAT_008d2e94,
+               DAT_008d2e90,DAT_008d2e8c,DAT_008d2e88,DAT_008d2e84,DAT_008d2e80,DAT_008d2e7c,
+               DAT_008d2e78,DAT_008d2e74,DAT_008d2e70,DAT_008d2e40,DAT_008d2e3c,DAT_008d2e38);
+  local_20 = (float)in_ST0;
+  uVar29 = DAT_008d300c;
+  uVar30 = DAT_008d3008;
+  uVar31 = DAT_008d3004;
+  uVar32 = DAT_008d3000;
+  uVar33 = DAT_008d2ffc;
+  uVar34 = DAT_008d2ff8;
+  uVar35 = DAT_008d2ff4;
+  uVar36 = DAT_008d2ff0;
+  uVar37 = DAT_008d2fec;
+  uVar38 = DAT_008d2fe8;
+  uVar39 = DAT_008d2fb8;
+  uVar40 = DAT_008d2fb4;
+  uVar41 = DAT_008d2fb0;
+  uVar42 = DAT_008d2fac;
+  uVar43 = DAT_008d2fa8;
+  uVar44 = DAT_008d2fa4;
+  uVar45 = DAT_008d2fa0;
+  uVar46 = DAT_008d2f9c;
+  uVar47 = DAT_008d2f98;
+  uVar48 = DAT_008d2f94;
+  uVar49 = DAT_008d2f64;
+  uVar50 = DAT_008d2f60;
+  uVar51 = DAT_008d2f5c;
+  uVar52 = DAT_008d2f58;
+  uVar53 = DAT_008d2f54;
+  uVar54 = DAT_008d2f50;
+  uVar55 = DAT_008d2f4c;
+  uVar56 = DAT_008d2f48;
+  uVar57 = DAT_008d2f44;
+  uVar58 = DAT_008d2f40;
+  uVar59 = DAT_008d2f10;
+  uVar60 = DAT_008d2f0c;
+  uVar61 = DAT_008d2f08;
+  uVar62 = DAT_008d2f04;
+  uVar63 = DAT_008d2f00;
+  uVar64 = DAT_008d2efc;
+  uVar65 = DAT_008d2ef8;
+  uVar66 = DAT_008d2ef4;
+  uVar67 = DAT_008d2ef0;
+  uVar68 = DAT_008d2eec;
+  uVar69 = DAT_008d2ebc;
+  uVar70 = DAT_008d2eb8;
+  uVar71 = DAT_008d2eb4;
+  uVar72 = DAT_008d2eb0;
+  uVar73 = DAT_008d2eac;
+  uVar74 = DAT_008d2ea8;
+  uVar75 = DAT_008d2ea4;
+  uVar76 = DAT_008d2ea0;
+  uVar77 = DAT_008d2e9c;
+  uVar78 = DAT_008d2e98;
+  uVar79 = DAT_008d2e68;
+  uVar80 = DAT_008d2e64;
+  uVar81 = DAT_008d2e60;
+  uVar82 = DAT_008d2e5c;
+  uVar83 = DAT_008d2e58;
+  uVar84 = DAT_008d2e54;
+  uVar85 = DAT_008d2e50;
+  uVar86 = DAT_008d2e4c;
+  uVar87 = DAT_008d2e48;
+  uVar88 = DAT_008d2e44;
+  uVar89 = DAT_008d2e14;
+  uVar90 = DAT_008d2e10;
+  uVar91 = DAT_008d2e0c;
+  uVar92 = DAT_008d2e08;
+  uVar93 = DAT_008d2e04;
+  uVar94 = DAT_008d2e00;
+  uVar95 = DAT_008d2dfc;
+  uVar96 = DAT_008d2df8;
+  uVar97 = DAT_008d2df4;
+  uVar98 = DAT_008d2df0;
+  uVar99 = DAT_008d2dc0;
+  uVar100 = DAT_008d2dbc;
+  uVar101 = DAT_008d2db8;
+  uVar102 = DAT_008d2db4;
+  uVar103 = DAT_008d2db0;
+  uVar104 = DAT_008d2dac;
+  uVar105 = DAT_008d2da8;
+  uVar106 = DAT_008d2da4;
+  uVar107 = DAT_008d2da0;
+  uVar108 = DAT_008d2d9c;
+  FUN_0065f990(local_8,local_c);
+  fVar3 = DAT_008d3010;
+  local_24 = (float)in_ST1;
+  uVar23 = DAT_008d2f68;
+  uVar24 = DAT_008d2f14;
+  uVar25 = DAT_008d2ec0;
+  uVar26 = DAT_008d2e6c;
+  uVar27 = DAT_008d2e18;
+  uVar28 = DAT_008d2dc4;
+  FUN_00660284(local_8,local_c);
+  local_18 = (undefined1 *)(float)in_ST2;
+  FUN_00403384();
+  local_1c = (float)(((float10)_DAT_0068fb40 - (float10)*(float *)(local_c + 0x714)) + in_ST3);
+  local_20 = (local_20 * local_1c) / _DAT_008d2d70;
+  local_24 = local_24 * local_1c;
+  if ((local_20 == _DAT_0068fb44) && (*(char *)(local_c + 0x5d7) == '\0')) goto LAB_0068fb08;
+  if (*(int *)PTR_DAT_008de32c == local_c) {
+    FUN_00404c0c(&local_10,"You have ");
+    FUN_00404c0c(&local_14,"I have ");
+  }
+  else {
+    FUN_00404f10(&local_10,3);
+    FUN_00404f10(&local_14,3);
+  }
+  if (*(char *)(local_c + 0x5d7) == '\0') {
+    if ((*(char *)(*(int *)(local_c + 0x6c8) + 0x603) != '\0') ||
+       (*(char *)(*(int *)(local_c + 0x6c8) + 0x60b) != '\0')) {
+      DAT_008e0e04 = *(int *)(local_c + 0x618);
+      DAT_008e0e08 = *(int *)(local_c + 0x72c);
+      iVar4 = FUN_00402dbc();
+      if (iVar4 >> 0x1f != extraout_EDX) {
+        iVar4 = thunk_FUN_00402974();
+      }
+      *(int *)(local_c + 0x618) = iVar4;
+      fVar7 = (float10)*(int *)(local_c + 0x72c) / _DAT_0068ff84;
+      iVar4 = FUN_00402dbc();
+      if (iVar4 >> 0x1f != extraout_EDX_00) {
+        iVar4 = thunk_FUN_00402974();
+      }
+      *(int *)(local_c + 0x72c) = iVar4;
+      uVar5 = DAT_008e0e04 - *(int *)(*(int *)PTR_DAT_008de32c + 0x618);
+      if (SBORROW4(DAT_008e0e04,*(int *)(*(int *)PTR_DAT_008de32c + 0x618))) {
+        uVar5 = thunk_FUN_00402974();
+      }
+      uVar6 = (int)uVar5 >> 0x1f;
+      iVar4 = (uVar5 ^ uVar6) - uVar6;
+      if (SBORROW4(uVar5 ^ uVar6,uVar6)) {
+        iVar4 = thunk_FUN_00402974();
+      }
+      piVar1 = (int *)(local_c + 0xac);
+      iVar2 = *piVar1;
+      *piVar1 = *piVar1 + iVar4;
+      if (SCARRY4(iVar2,iVar4)) {
+        thunk_FUN_00402974();
+      }
+      uVar5 = DAT_008e0e08 - *(int *)(*(int *)PTR_DAT_008de32c + 0x72c);
+      if (SBORROW4(DAT_008e0e08,*(int *)(*(int *)PTR_DAT_008de32c + 0x72c))) {
+        uVar5 = thunk_FUN_00402974();
+      }
+      uVar6 = (int)uVar5 >> 0x1f;
+      iVar4 = (uVar5 ^ uVar6) - uVar6;
+      if (SBORROW4(uVar5 ^ uVar6,uVar6)) {
+        iVar4 = thunk_FUN_00402974();
+      }
+      piVar1 = (int *)(local_c + 0xb0);
+      iVar2 = *piVar1;
+      *piVar1 = *piVar1 + iVar4;
+      if (SCARRY4(iVar2,iVar4)) {
+        thunk_FUN_00402974();
+      }
+      FUN_00403384();
+      if ((float10)local_24 / (_DAT_0068fb98 + (float10)local_20 * (float10)_DAT_008d2d70) <= fVar7)
+      {
+        if (*(char *)(local_c + 0xc) == '\0') {
+          FUN_0040c0a0("###,###,##0",&local_80);
+          FUN_00404f10(&local_7c,0xb);
+          uVar18 = local_7c;
+          FUN_00404e9c(&local_84,local_10,"been born with congenital syphilis.");
+          FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_84,uVar18);
+          if (*(int *)PTR_DAT_008de32c == local_c) {
+            FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"I have congenital syphilis.");
+          }
+          else {
+            FUN_00404e9c(&local_88,local_14,"congenital syphilis.");
+            FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_88);
+          }
+        }
+        *(undefined1 *)(local_c + 0x5d7) = 1;
+      }
+      else {
+        *(undefined4 *)(local_c + 0x618) = 0;
+        if (*(char *)(local_c + 0xc) == '\0') {
+          uVar22 = 0;
+          pcVar21 = 
+          "Women who have syphilis and are not treated pass the disease to their fetus. About half of these fetuses will die in utero, in childbirth, or during the first year of life. Complications include rashes, pneumonia, skeletal abnormalities, blindness, deafness, perforation of the palate, inflammation of the liver, and involvement of the central nervous system.\r\rAbout 1 in every "
+          ;
+          FUN_0040c0a0("###,###,##0",&local_60);
+          uVar20 = (undefined2)local_60;
+          pcVar19 = " people in your ";
+          uVar18 = *(undefined4 *)(local_c + 0x660);
+          pcVar17 = "\'s age group, sex, and socio-economic class in ";
+          pcVar15 = " dies from congenital syphilis each year.";
+          puVar14 = &DAT_0068fdd0;
+          puVar13 = &DAT_0068fdd0;
+          pcVar12 = 
+          "Calculated estimate based on sources: Encyclopedia Britannica CD 1999, (c) 1994-1999 Encyclopedia Britannica, Inc. "
+          ;
+          pcVar11 = 
+          "and Global Health Statistics by Christopher J. L. Murray and Alan D. Lopez, (c) 1996 World Health Organization"
+          ;
+          uVar16 = DAT_008e0e0c;
+          FUN_00404f10(&local_5c,0xb);
+          pcVar9 = "died at age ";
+          iVar4 = local_10;
+          uVar10 = local_5c;
+          FUN_0040a09c(*(undefined4 *)(local_c + 8),&local_68);
+          uVar8 = local_68;
+          FUN_00404f10(&local_64,4);
+          FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_64," from congenital syphilis.",uVar8,
+                       pcVar9,iVar4,uVar10,pcVar11,pcVar12,puVar13,puVar14,pcVar15,uVar16,pcVar17,
+                       uVar18,pcVar19,uVar20,pcVar21,uVar22);
+          if (*(int *)PTR_DAT_008de32c == local_c) {
+            FUN_0040a09c(*(undefined4 *)(local_c + 8),&local_70);
+            FUN_00404f10(&local_6c,3);
+            FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_6c);
+          }
+          else {
+            FUN_0040a09c(*(undefined4 *)(local_c + 8),&local_78);
+            FUN_00404f10(&local_74,4);
+            FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_74);
+          }
+        }
+        FUN_00793c54(local_c);
+      }
+    }
+  }
+  else {
+    FUN_00403384();
+    if ((float10)local_24 / (_DAT_0068fb98 + (float10)local_20 * (float10)_DAT_008d2d70) <= in_ST4)
+    {
+      FUN_00403384();
+      if (in_ST5 <= (float10)(float)local_18) {
+LAB_0068f5f7:
+        FUN_00403384();
+        if (((float10)_DAT_0068fb40 / (float10)(float)local_18 <= in_ST6) ||
+           ((float)local_18 <= _DAT_0068fb40)) goto LAB_0068faa8;
+      }
+      else if (_DAT_0068fb40 <= (float)local_18) goto LAB_0068f5f7;
+      *(undefined1 *)(local_c + 0x5d7) = 0;
+      piVar1 = (int *)(local_c + 0x618);
+      iVar4 = *piVar1;
+      *piVar1 = *piVar1 + *(int *)(local_c + 0xac);
+      if (SCARRY4(iVar4,*(int *)(local_c + 0xac))) {
+        thunk_FUN_00402974();
+      }
+      *(undefined4 *)(local_c + 0xac) = 0;
+      piVar1 = (int *)(local_c + 0x72c);
+      iVar4 = *piVar1;
+      *piVar1 = *piVar1 + *(int *)(local_c + 0xb0);
+      if (SCARRY4(iVar4,*(int *)(local_c + 0xb0))) {
+        thunk_FUN_00402974();
+      }
+      *(undefined4 *)(local_c + 0xb0) = 0;
+      if (100 < *(int *)(local_c + 0x618)) {
+        *(undefined4 *)(local_c + 0x618) = 100;
+      }
+      if (*(char *)(local_c + 0xc) == '\0') {
+        FUN_0040c0a0("###,###,##0",&local_50);
+        FUN_00404f10(&local_4c,0xb);
+        uVar18 = local_4c;
+        FUN_00404e9c(&local_54,local_10,"been cured of congenital syphilis.");
+        FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_54,uVar18);
+        FUN_00404e9c(&local_58,local_14,"been cured of congenital syphilis.");
+        FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_58);
+      }
+    }
+    else {
+      *(undefined4 *)(local_c + 0x618) = 0;
+      if (*(char *)(local_c + 0xc) == '\0') {
+        uVar22 = 0;
+        pcVar21 = 
+        "Women who have syphilis and are not treated pass the disease to their fetus. About half of these fetuses will die in utero, in childbirth, or during the first year of life. Complications include rashes, pneumonia, skeletal abnormalities, blindness, deafness, perforation of the palate, inflammation of the liver, and involvement of the central nervous system.\r\rAbout 1 in every "
+        ;
+        FUN_0040c0a0("###,###,##0",&local_30);
+        uVar20 = (undefined2)local_30;
+        pcVar19 = " people in your ";
+        uVar18 = *(undefined4 *)(local_c + 0x660);
+        pcVar17 = "\'s age group, sex, and socio-economic class in ";
+        pcVar15 = " dies from congenital syphilis each year.";
+        puVar14 = &DAT_0068fdd0;
+        puVar13 = &DAT_0068fdd0;
+        pcVar12 = 
+        "Calculated estimate based on sources: Encyclopedia Britannica CD 1999, (c) 1994-1999 Encyclopedia Britannica, Inc. "
+        ;
+        pcVar11 = 
+        "and Global Health Statistics by Christopher J. L. Murray and Alan D. Lopez, (c) 1996 World Health Organization"
+        ;
+        uVar16 = DAT_008e0e0c;
+        FUN_00404f10(&local_2c,0xb);
+        pcVar9 = "died at age ";
+        iVar4 = local_10;
+        uVar10 = local_2c;
+        FUN_0040a09c(*(undefined4 *)(local_c + 8),&local_38);
+        uVar8 = local_38;
+        FUN_00404f10(&local_34,4);
+        FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_34," from congenital syphilis.",uVar8,
+                     pcVar9,iVar4,uVar10,pcVar11,pcVar12,puVar13,puVar14,pcVar15,uVar16,pcVar17,
+                     uVar18,pcVar19,uVar20,pcVar21,uVar22);
+        if (*(int *)PTR_DAT_008de32c == local_c) {
+          FUN_0040a09c(*(undefined4 *)(local_c + 8),&local_40);
+          FUN_00404f10(&local_3c,3);
+          FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_3c);
+        }
+        else {
+          FUN_0040a09c(*(undefined4 *)(local_c + 8),&local_48);
+          FUN_00404f10(&local_44,4);
+          FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_44);
+        }
+      }
+      FUN_00793c54(local_c);
+    }
+  }
+LAB_0068faa8:
+  if (100 < *(int *)(local_c + 0x618)) {
+    *(undefined4 *)(local_c + 0x618) = 100;
+  }
+  if (*(int *)(local_c + 0x618) < 0) {
+    *(undefined4 *)(local_c + 0x618) = 0;
+  }
+  if (100 < *(int *)(local_c + 0x72c)) {
+    *(undefined4 *)(local_c + 0x72c) = 100;
+  }
+  if (*(int *)(local_c + 0x72c) < 0) {
+    *(undefined4 *)(local_c + 0x72c) = 0;
+  }
+LAB_0068fb08:
+  *in_FS_OFFSET = fVar3;
+  FUN_00404b98(&local_88,0x18,uVar23,&LAB_0068fb3a,uVar24,uVar25,uVar26,uVar27,uVar28,uVar29,uVar30,
+               uVar31,uVar32,uVar33,uVar34,uVar35,uVar36,uVar37,uVar38,uVar39,uVar40,uVar41,uVar42,
+               uVar43,uVar44,uVar45,uVar46,uVar47,uVar48,uVar49,uVar50,uVar51,uVar52,uVar53,uVar54,
+               uVar55,uVar56,uVar57,uVar58,uVar59,uVar60,uVar61,uVar62,uVar63,uVar64,uVar65,uVar66,
+               uVar67,uVar68,uVar69,uVar70,uVar71,uVar72,uVar73,uVar74,uVar75,uVar76,uVar77,uVar78,
+               uVar79,uVar80,uVar81,uVar82,uVar83,uVar84,uVar85,uVar86,uVar87,uVar88,uVar89,uVar90,
+               uVar91,uVar92,uVar93,uVar94,uVar95,uVar96,uVar97,uVar98,uVar99,uVar100,uVar101,
+               uVar102,uVar103,uVar104,uVar105,uVar106,uVar107,uVar108);
+  FUN_00404b98(&local_14,2);
+  return;
+}
+

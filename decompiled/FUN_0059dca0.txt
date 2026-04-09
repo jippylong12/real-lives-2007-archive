@@ -1,0 +1,58 @@
+
+void FUN_0059dca0(undefined4 param_1)
+
+{
+  short sVar1;
+  undefined4 uVar2;
+  undefined1 *puVar3;
+  undefined1 *puVar4;
+  undefined1 *puVar5;
+  undefined1 *puVar6;
+  undefined1 *puVar7;
+  undefined1 *puVar8;
+  undefined1 *puVar9;
+  undefined1 *puVar10;
+  undefined1 local_904;
+  undefined1 local_903 [255];
+  undefined1 local_804;
+  undefined1 local_803 [255];
+  undefined1 local_704;
+  undefined1 local_703 [255];
+  undefined1 local_604;
+  undefined1 local_603 [255];
+  undefined1 local_504;
+  undefined1 local_503 [255];
+  undefined1 local_404;
+  undefined1 local_403 [255];
+  undefined1 local_304;
+  undefined1 local_303 [255];
+  undefined1 local_204;
+  undefined1 local_203 [255];
+  undefined1 local_104 [256];
+  
+  puVar10 = &local_904;
+  sVar1 = FUN_005a0148(param_1);
+  if (sVar1 != 0) {
+    local_904 = FUN_0059dbb8(param_1,local_903);
+    local_804 = FUN_0059dbb8(param_1,local_803);
+    local_704 = FUN_0059dbb8(param_1,local_703);
+    local_604 = FUN_0059dbb8(param_1,local_603);
+    local_504 = FUN_0059dbb8(param_1,local_503);
+    local_404 = FUN_0059dbb8(param_1,local_403);
+    local_304 = FUN_0059dbb8(param_1,local_303);
+    local_204 = FUN_0059dbb8(param_1,local_203);
+    puVar9 = &local_804;
+    puVar8 = &local_704;
+    puVar7 = &local_604;
+    puVar6 = &local_504;
+    puVar5 = &local_404;
+    puVar4 = &local_304;
+    puVar3 = &local_204;
+    FUN_0059eb90(param_1,local_104);
+    uVar2 = FUN_005a0148(param_1);
+    FUN_00594f8c(DAT_008cc4d4,uVar2,local_104,puVar3,puVar4,puVar5,puVar6,puVar7,puVar8,puVar9,
+                 puVar10);
+  }
+  return;
+}
+

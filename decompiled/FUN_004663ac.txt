@@ -1,0 +1,74 @@
+
+void FUN_004663ac(int *param_1,LPRECT param_2,uint param_3)
+
+{
+  undefined1 *puVar1;
+  char cVar2;
+  int iVar3;
+  LPCSTR pCVar4;
+  HDC pHVar5;
+  undefined4 *in_FS_OFFSET;
+  LPRECT ptVar6;
+  uint uVar7;
+  undefined4 uStack_24;
+  undefined1 *puStack_20;
+  undefined1 *puStack_1c;
+  char *local_14;
+  uint local_10;
+  LPRECT local_c;
+  int *local_8;
+  
+  puStack_1c = &stack0xfffffffc;
+  local_14 = (char *)0x0;
+  puStack_20 = &LAB_00466540;
+  uStack_24 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_24;
+  local_10 = param_3;
+  local_c = param_2;
+  local_8 = param_1;
+  (**(code **)(*param_1 + 0x90))(param_1,&local_14);
+  if (((local_10 & 0x400) != 0) &&
+     ((local_14 == (char *)0x0 ||
+      ((((char)local_8[0x5c] != '\0' && (*local_14 == '&')) && (local_14[1] == '\0')))))) {
+    FUN_00404e58(&local_14,&LAB_00466554);
+  }
+  if ((char)local_8[0x5c] == '\0') {
+    local_10 = local_10 | 0x800;
+  }
+  local_10 = FUN_004912b4(local_8,local_10);
+  FUN_004301d4(local_8[0x58],local_8[0x1a]);
+  cVar2 = (**(code **)(*local_8 + 0x50))();
+  if (cVar2 == '\0') {
+    OffsetRect(local_c,1,1);
+    FUN_0042ed60(*(undefined4 *)(local_8[0x58] + 0xc),0xff000014);
+    ptVar6 = local_c;
+    uVar7 = local_10;
+    iVar3 = FUN_00404e50(local_14);
+    pCVar4 = (LPCSTR)FUN_00405050(local_14);
+    pHVar5 = (HDC)FUN_00430358(local_8[0x58]);
+    DrawTextA(pHVar5,pCVar4,iVar3,ptVar6,uVar7);
+    OffsetRect(local_c,-1,-1);
+    FUN_0042ed60(*(undefined4 *)(local_8[0x58] + 0xc),0xff000010);
+    ptVar6 = local_c;
+    uVar7 = local_10;
+    iVar3 = FUN_00404e50(local_14);
+    pCVar4 = (LPCSTR)FUN_00405050(local_14);
+    pHVar5 = (HDC)FUN_00430358(local_8[0x58]);
+    DrawTextA(pHVar5,pCVar4,iVar3,ptVar6,uVar7);
+  }
+  else {
+    ptVar6 = local_c;
+    uVar7 = local_10;
+    iVar3 = FUN_00404e50(local_14);
+    pCVar4 = (LPCSTR)FUN_00405050(local_14);
+    pHVar5 = (HDC)FUN_00430358(local_8[0x58]);
+    DrawTextA(pHVar5,pCVar4,iVar3,ptVar6,uVar7);
+  }
+  puVar1 = puStack_1c;
+  *in_FS_OFFSET = uStack_24;
+  puStack_1c = &LAB_00466547;
+  puStack_20 = (undefined1 *)0x46653f;
+  FUN_00404b74(&local_14,uStack_24,puVar1);
+  return;
+}
+

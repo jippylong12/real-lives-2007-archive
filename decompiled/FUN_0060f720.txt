@@ -1,0 +1,223 @@
+
+void FUN_0060f720(undefined4 param_1,char param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  uint uVar3;
+  
+  DAT_008e0d90 = 0x2c;
+  DAT_008e0d94 = 0x35;
+  DAT_008e0d8c = 0x4e;
+  FUN_00404bc8(&DAT_008e042c,"Alexandros");
+  FUN_00404bc8(&DAT_008e0430,"Anakletos");
+  FUN_00404bc8(&DAT_008e0434,"Anastasios");
+  FUN_00404bc8(&DAT_008e0438,"Angelos");
+  FUN_00404bc8(&DAT_008e043c,"Aniketos");
+  FUN_00404bc8(&DAT_008e0440,"Apolo");
+  FUN_00404bc8(&DAT_008e0444,"Aristides");
+  FUN_00404bc8(&DAT_008e0448,"Aristides");
+  FUN_00404bc8(&DAT_008e044c,"Aristotelis");
+  FUN_00404bc8(&DAT_008e0450,"Athanasios");
+  FUN_00404bc8(&DAT_008e0454,"Basileios");
+  FUN_00404bc8(&DAT_008e0458,"Carolos");
+  FUN_00404bc8(&DAT_008e045c,"Damianos");
+  FUN_00404bc8(&DAT_008e0460,"Demetrios");
+  FUN_00404bc8(&DAT_008e0464,"Dionysios");
+  FUN_00404bc8(&DAT_008e0468,"Eneas");
+  FUN_00404bc8(&DAT_008e046c,"Eugenios");
+  FUN_00404bc8(&DAT_008e0470,"Ignatios");
+  FUN_00404bc8(&DAT_008e0474,"Ioannis");
+  FUN_00404bc8(&DAT_008e0478,"Iorgos");
+  FUN_00404bc8(&DAT_008e047c,"Isidoros");
+  FUN_00404bc8(&DAT_008e0480,"Kirillos");
+  FUN_00404bc8(&DAT_008e0484,"Konstantinos");
+  FUN_00404bc8(&DAT_008e0488,"Kristion");
+  FUN_00404bc8(&DAT_008e048c,"Kristos");
+  FUN_00404bc8(&DAT_008e0490,"Leandros");
+  FUN_00404bc8(&DAT_008e0494,"Loukanos");
+  FUN_00404bc8(&DAT_008e0498,"Lysander");
+  FUN_00404bc8(&DAT_008e049c,"Makarios");
+  FUN_00404bc8(&DAT_008e04a0,"Markos");
+  FUN_00404bc8(&DAT_008e04a4,"Martinos");
+  FUN_00404bc8(&DAT_008e04a8,"Michalis");
+  FUN_00404bc8(&DAT_008e04ac,"Mikis");
+  FUN_00404bc8(&DAT_008e04b0,"Nikodemos");
+  FUN_00404bc8(&DAT_008e04b4,"Nikos");
+  FUN_00404bc8(&DAT_008e04b8,"Panos");
+  FUN_00404bc8(&DAT_008e04bc,"Paulos");
+  FUN_00404bc8(&DAT_008e04c0,"Philippos");
+  FUN_00404bc8(&DAT_008e04c4,"Seimon");
+  FUN_00404bc8(&DAT_008e04c8,"Spyridon");
+  FUN_00404bc8(&DAT_008e04cc,"Stefanos");
+  FUN_00404bc8(&DAT_008e04d0,"Theodor");
+  FUN_00404bc8(&DAT_008e04d4,"Viktor");
+  FUN_00404bc8(&DAT_008e04d8,"Yanni");
+  FUN_00404bc8(&DAT_008dff7c,"Agathi");
+  FUN_00404bc8(&DAT_008dff80,"Alecia");
+  FUN_00404bc8(&DAT_008dff84,"Alethea");
+  FUN_00404bc8(&DAT_008dff88,"Alexandra");
+  FUN_00404bc8(&DAT_008dff8c,&DAT_0061059c);
+  FUN_00404bc8(&DAT_008dff90,"Alida");
+  FUN_00404bc8(&DAT_008dff94,"Althaia");
+  FUN_00404bc8(&DAT_008dff98,"Ambrosina");
+  FUN_00404bc8(&DAT_008dff9c,"Anastasia");
+  FUN_00404bc8(&DAT_008dffa0,"Andromeda");
+  FUN_00404bc8(&DAT_008dffa4,"Angela");
+  FUN_00404bc8(&DAT_008dffa8,"Ariadne");
+  FUN_00404bc8(&DAT_008dffac,"Aspasia");
+  FUN_00404bc8(&DAT_008dffb0,"Atalante");
+  FUN_00404bc8(&DAT_008dffb4,"Berna");
+  FUN_00404bc8(&DAT_008dffb8,"Calandra");
+  FUN_00404bc8(&DAT_008dffbc,"Chloe");
+  FUN_00404bc8(&DAT_008dffc0,"Christa");
+  FUN_00404bc8(&DAT_008dffc4,"Cloris");
+  FUN_00404bc8(&DAT_008dffc8,"Cosima");
+  FUN_00404bc8(&DAT_008dffcc,"Cressa");
+  FUN_00404bc8(&DAT_008dffd0,"Cypria");
+  FUN_00404bc8(&DAT_008dffd4,"Damalas");
+  FUN_00404bc8(&DAT_008dffd8,"Damaris");
+  FUN_00404bc8(&DAT_008dffdc,"Daria");
+  FUN_00404bc8(&DAT_008dffe0,"Delfine");
+  FUN_00404bc8(&DAT_008dffe4,"Demetra");
+  FUN_00404bc8(&DAT_008dffe8,"Diona");
+  FUN_00404bc8(&DAT_008dffec,"Dorca");
+  FUN_00404bc8(&DAT_008dfff0,"Dorea");
+  FUN_00404bc8(&DAT_008dfff4,"Ekaterine");
+  FUN_00404bc8(&DAT_008dfff8,"Elena");
+  FUN_00404bc8(&DAT_008dfffc,"Eudokia");
+  FUN_00404bc8(&DAT_008e0000,"Eulalia");
+  FUN_00404bc8(&DAT_008e0004,"Fedora");
+  FUN_00404bc8(&DAT_008e0008,"Helena");
+  FUN_00404bc8(&DAT_008e000c,&DAT_006107b4);
+  FUN_00404bc8(&DAT_008e0010,"Irene");
+  FUN_00404bc8(&DAT_008e0014,"Irisa");
+  FUN_00404bc8(&DAT_008e0018,"Kassandra");
+  FUN_00404bc8(&DAT_008e001c,"Korinna");
+  FUN_00404bc8(&DAT_008e0020,"Magdelene");
+  FUN_00404bc8(&DAT_008e0024,&DAT_0061081c);
+  FUN_00404bc8(&DAT_008e0028,"Odele");
+  FUN_00404bc8(&DAT_008e002c,"Petra");
+  FUN_00404bc8(&DAT_008e0030,"Pippa");
+  FUN_00404bc8(&DAT_008e0034,"Sibyl");
+  FUN_00404bc8(&DAT_008e0038,"Sofia");
+  FUN_00404bc8(&DAT_008e003c,"Tekla");
+  FUN_00404bc8(&DAT_008e0040,"Teresa");
+  FUN_00404bc8(&DAT_008e0044,&DAT_0061089c);
+  FUN_00404bc8(&DAT_008e0048,"Vasiliki");
+  FUN_00404bc8(&DAT_008e004c,&DAT_006108c0);
+  FUN_00404bc8(&DAT_008e08dc,"Anastassiou");
+  FUN_00404bc8(&DAT_008e08e0,"Andreou");
+  FUN_00404bc8(&DAT_008e08e4,"Andriopoulos");
+  FUN_00404bc8(&DAT_008e08e8,"Andros");
+  FUN_00404bc8(&DAT_008e08ec,"Angelou");
+  FUN_00404bc8(&DAT_008e08f0,"Balanos");
+  FUN_00404bc8(&DAT_008e08f4,"Borbokis");
+  FUN_00404bc8(&DAT_008e08f8,"Chakiris");
+  FUN_00404bc8(&DAT_008e08fc,"Christos");
+  FUN_00404bc8(&DAT_008e0900,"Constantinis");
+  FUN_00404bc8(&DAT_008e0904,"Deligiorgis");
+  FUN_00404bc8(&DAT_008e0908,"Dellas");
+  FUN_00404bc8(&DAT_008e090c,"Dimas");
+  FUN_00404bc8(&DAT_008e0910,"Dimitriades");
+  FUN_00404bc8(&DAT_008e0914,"Dimitris");
+  FUN_00404bc8(&DAT_008e0918,"Dukakis");
+  FUN_00404bc8(&DAT_008e091c,"Eliades");
+  FUN_00404bc8(&DAT_008e0920,"Farakos");
+  FUN_00404bc8(&DAT_008e0924,"Galonopoulas");
+  FUN_00404bc8(&DAT_008e0928,"Gatsioudis");
+  FUN_00404bc8(&DAT_008e092c,"Gennadios");
+  FUN_00404bc8(&DAT_008e0930,"Glezos");
+  FUN_00404bc8(&DAT_008e0934,"Gounaris");
+  FUN_00404bc8(&DAT_008e0938,"Iakovakis");
+  FUN_00404bc8(&DAT_008e093c,"Iatrides");
+  FUN_00404bc8(&DAT_008e0940,"Ioannidis");
+  FUN_00404bc8(&DAT_008e0944,"Kalvos");
+  FUN_00404bc8(&DAT_008e0948,"Kanaris");
+  FUN_00404bc8(&DAT_008e094c,"Kanellopoulos");
+  FUN_00404bc8(&DAT_008e0950,"Karamanlis");
+  FUN_00404bc8(&DAT_008e0954,"Klaras");
+  FUN_00404bc8(&DAT_008e0958,"Koskotas");
+  FUN_00404bc8(&DAT_008e095c,"Kostopulos");
+  FUN_00404bc8(&DAT_008e0960,"Dariotis");
+  FUN_00404bc8(&DAT_008e0964,"Kritopoulos");
+  FUN_00404bc8(&DAT_008e0968,"Lambrakis");
+  FUN_00404bc8(&DAT_008e096c,"Leonidis");
+  FUN_00404bc8(&DAT_008e0970,"Louganis");
+  FUN_00404bc8(&DAT_008e0974,"Louvaris");
+  FUN_00404bc8(&DAT_008e0978,"Maharis");
+  FUN_00404bc8(&DAT_008e097c,"Markoulides");
+  FUN_00404bc8(&DAT_008e0980,"Mavrokordatos");
+  FUN_00404bc8(&DAT_008e0984,"Mavroudis");
+  FUN_00404bc8(&DAT_008e0988,"Melikis");
+  FUN_00404bc8(&DAT_008e098c,"Kazantzakis");
+  FUN_00404bc8(&DAT_008e0990,"Merukides");
+  FUN_00404bc8(&DAT_008e0994,"Moscolpolis");
+  FUN_00404bc8(&DAT_008e0998,"Negris");
+  FUN_00404bc8(&DAT_008e099c,"Nicolaides");
+  FUN_00404bc8(&DAT_008e09a0,"Onassis");
+  FUN_00404bc8(&DAT_008e09a4,"Pallis");
+  FUN_00404bc8(&DAT_008e09a8,"Panagiopoulou");
+  FUN_00404bc8(&DAT_008e09ac,"Panagoulias");
+  FUN_00404bc8(&DAT_008e09b0,"Papandreou");
+  FUN_00404bc8(&DAT_008e09b4,"Pappas");
+  FUN_00404bc8(&DAT_008e09b8,"Pavlakakis");
+  FUN_00404bc8(&DAT_008e09bc,"Philipousis");
+  FUN_00404bc8(&DAT_008e09c0,"Pietris");
+  FUN_00404bc8(&DAT_008e09c4,"Pratkanis");
+  FUN_00404bc8(&DAT_008e09c8,"Samos");
+  FUN_00404bc8(&DAT_008e09cc,"Sampras");
+  FUN_00404bc8(&DAT_008e09d0,"Sartzetakis");
+  FUN_00404bc8(&DAT_008e09d4,"Savalos");
+  FUN_00404bc8(&DAT_008e09d8,"Skiotis");
+  FUN_00404bc8(&DAT_008e09dc,"Stavrianakis");
+  FUN_00404bc8(&DAT_008e09e0,"Trikoupis");
+  FUN_00404bc8(&DAT_008e09e4,"Tsatsos");
+  FUN_00404bc8(&DAT_008e09e8,"Tsirimokos");
+  FUN_00404bc8(&DAT_008e09ec,"Tsouderos");
+  FUN_00404bc8(&DAT_008e09f0,"Tzivas");
+  FUN_00404bc8(&DAT_008e09f4,"Vaphiadis");
+  FUN_00404bc8(&DAT_008e09f8,"Vassilides");
+  FUN_00404bc8(&DAT_008e09fc,"Vasiliou");
+  FUN_00404bc8(&DAT_008e0a00,"Xanthos");
+  FUN_00404bc8(&DAT_008e0a04,"Yannopoulos");
+  FUN_00404bc8(&DAT_008e0a08,"Zafiropoulos");
+  FUN_00404bc8(&DAT_008e0a0c,"Zarikos");
+  FUN_00404bc8(&DAT_008e0a10,"Zindilis");
+  if (param_2 == '\0') {
+    iVar1 = FUN_00403368(DAT_008e0d94);
+    iVar2 = iVar1 + 1;
+    if (SCARRY4(iVar1,1)) {
+      iVar2 = thunk_FUN_00402974();
+    }
+    uVar3 = iVar2 - 1;
+    if (299 < uVar3) {
+      uVar3 = thunk_FUN_00402974();
+    }
+    FUN_00404bc8(&DAT_008e0d98,(&DAT_008dff78)[uVar3 + 1]);
+  }
+  else {
+    iVar1 = FUN_00403368(DAT_008e0d90);
+    iVar2 = iVar1 + 1;
+    if (SCARRY4(iVar1,1)) {
+      iVar2 = thunk_FUN_00402974();
+    }
+    uVar3 = iVar2 - 1;
+    if (299 < uVar3) {
+      uVar3 = thunk_FUN_00402974();
+    }
+    FUN_00404bc8(&DAT_008e0d98,*(undefined4 *)(&DAT_008e0428 + (uVar3 + 1) * 4));
+  }
+  iVar1 = FUN_00403368(DAT_008e0d8c);
+  iVar2 = iVar1 + 1;
+  if (SCARRY4(iVar1,1)) {
+    iVar2 = thunk_FUN_00402974();
+  }
+  uVar3 = iVar2 - 1;
+  if (299 < uVar3) {
+    uVar3 = thunk_FUN_00402974();
+  }
+  FUN_00404bc8(&DAT_008e0d9c,*(undefined4 *)(&DAT_008e08d8 + (uVar3 + 1) * 4));
+  return;
+}
+

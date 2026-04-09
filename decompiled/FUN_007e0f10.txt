@@ -1,0 +1,823 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_007e0f10(int param_1)
+
+{
+  bool bVar1;
+  char *pcVar2;
+  float10 fVar3;
+  float10 fVar4;
+  char cVar5;
+  int *piVar6;
+  int iVar7;
+  uint uVar8;
+  undefined4 uVar9;
+  char *unaff_EBX;
+  undefined4 *in_FS_OFFSET;
+  undefined1 uVar10;
+  float10 in_ST0;
+  float10 fVar11;
+  float10 in_ST1;
+  float10 in_ST2;
+  float10 in_ST3;
+  float10 in_ST4;
+  float10 in_ST5;
+  float10 in_ST6;
+  float10 in_ST7;
+  undefined4 local_c8;
+  undefined4 local_c4;
+  undefined1 local_c0 [4];
+  char *local_bc;
+  undefined1 local_b8 [4];
+  undefined4 local_b4;
+  undefined1 local_b0 [16];
+  undefined4 local_a0;
+  undefined1 local_9c [4];
+  char *local_98;
+  undefined1 local_94 [16];
+  undefined4 local_84;
+  int *local_80;
+  undefined1 local_7c [4];
+  undefined4 local_78;
+  undefined4 local_74;
+  char *local_70;
+  int *local_6c;
+  undefined4 local_68;
+  char *local_64;
+  undefined4 local_60;
+  int *local_5c;
+  char *local_58;
+  int *local_54;
+  char *local_50;
+  char *local_4c;
+  char *local_48;
+  int *local_44;
+  char *local_40;
+  int *local_3c;
+  char *pcStack_38;
+  undefined2 uStack_34;
+  undefined2 uStack_32;
+  int *local_30;
+  char *local_2c;
+  char *local_28;
+  char *local_24;
+  int *local_20;
+  char *local_1c;
+  int *local_18;
+  int local_10;
+  short local_a;
+  int local_8;
+  
+  local_18 = (int *)&stack0xfffffffc;
+  local_10 = 0x18;
+  do {
+    local_10 = local_10 + -1;
+  } while (local_10 != 0);
+  uVar10 = 1;
+  local_1c = &LAB_007e1feb;
+  local_20 = (int *)*in_FS_OFFSET;
+  *in_FS_OFFSET = &local_20;
+  local_a = 6;
+  local_24 = (char *)0x7e0f4f;
+  local_8 = param_1;
+  piVar6 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"Unemployment");
+  local_24 = (char *)0x7e0f57;
+  (**(code **)(*piVar6 + 0x60))(piVar6,&stack0xffffffec);
+  local_24 = (char *)0x7e0f64;
+  FUN_00404e58(&stack0xffffffec,&DAT_007e2018);
+  local_24 = (char *)0x7e0f71;
+  FUN_00404f9c(unaff_EBX,&DAT_007e2018);
+  if ((bool)uVar10) {
+    local_24 = (char *)0x7e0f80;
+    FUN_00404c0c(&stack0xffffffec,"An unknown percentage");
+  }
+  if ((((*(char *)(local_8 + 0x6c5) == '\0') || (*(char *)(local_8 + 0x68d) != '\0')) ||
+      (*(char *)(local_8 + 0x68e) != '\0')) ||
+     ((*(char *)(local_8 + 0x683) != '\0' ||
+      (uVar10 = *(char *)(local_8 + 0x689) == '\0', !(bool)uVar10)))) goto LAB_007e1f85;
+  local_24 = (char *)0x7e0fe3;
+  FUN_00404f9c(*(undefined4 *)(local_8 + 0x690),"soldier");
+  if (!(bool)uVar10) {
+    local_24 = (char *)0x7e0ffc;
+    FUN_00404f9c(*(undefined4 *)(local_8 + 0x690),"subsistence farmer");
+    if (!(bool)uVar10) {
+      local_24 = (char *)0x7e1019;
+      piVar6 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                                   "MilitaryConscription");
+      local_24 = (char *)0x7e101e;
+      cVar5 = (**(code **)(*piVar6 + 0x44))();
+      if ((cVar5 == '\0') || (*(int *)(local_8 + 0x810) != 0)) goto LAB_007e1f85;
+      local_24 = (char *)0x7e104d;
+      piVar6 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"MilitaryAge");
+      local_24 = (char *)0x7e1052;
+      iVar7 = (**(code **)(*piVar6 + 0x58))();
+      if ((*(int *)(local_8 + 8) < iVar7) || (*(int *)(local_8 + 0x618) < 0x1f)) goto LAB_007e1f85;
+      if (local_8 != DAT_008e0e74) {
+        if (*(char *)(local_8 + 0xc) == '\0') {
+          local_24 = "http://www.rb.se/eng/Programme/Childreninarmed/Childsoldiers/";
+          local_28 = "In ";
+          local_2c = *(char **)(*(int *)PTR_DAT_008de520 + 0x888);
+          local_30 = (int *)0x7e2958;
+          uStack_34 = 0x1a96;
+          uStack_32 = 0x7e;
+          piVar6 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                                       "MonthsService");
+          uStack_34 = 0x1a9b;
+          uStack_32 = 0x7e;
+          uVar9 = (**(code **)(*piVar6 + 0x58))();
+          uStack_34 = 0x1aa6;
+          uStack_32 = 0x7e;
+          FUN_0040a09c(uVar9,local_9c);
+          uStack_34 = local_9c._0_2_;
+          uStack_32 = local_9c._2_2_;
+          pcStack_38 = " months.";
+          local_3c = (int *)&DAT_007e223c;
+          local_40 = "\r";
+          local_44 = (int *)0x7e2994;
+          local_48 = (char *)0x0;
+          local_4c = (char *)0x7e1ad2;
+          FUN_00404f10(&local_98,9);
+          local_4c = local_98;
+          local_50 = "Your ";
+          local_54 = *(int **)(local_8 + 0x660);
+          local_58 = " has been drafted into the military.";
+          local_5c = (int *)0x7e1afc;
+          FUN_00404f10(&local_a0,3);
+          pcVar2 = local_24;
+          local_24 = (char *)0x7e1b0f;
+          FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_a0,pcVar2);
+        }
+        local_24 = (char *)0x7e1b21;
+        FUN_00404bc8(local_8 + 0x690,"soldier");
+        local_24 = (char *)0x7e1b34;
+        FUN_00796830(local_8,local_8 + 0x7a4,0);
+        local_24 = (char *)0x7e1b47;
+        FUN_00796830(local_8,local_8 + 0x79c,1);
+        local_24 = (char *)0x7e1b5a;
+        FUN_00796830(local_8,local_8 + 0x798,1);
+        local_24 = (char *)0x7e1b6d;
+        FUN_00796830(local_8,local_8 + 0x794,0);
+        local_24 = (char *)0x7e1b7f;
+        uVar9 = FUN_004b8728(*(undefined4 *)(*(int *)PTR_DAT_008de6e4 + 0x304));
+        local_24 = (char *)CONCAT31((int3)((uint)uVar9 >> 8),DAT_007e2904);
+        local_28 = (char *)0x7e1b99;
+        FUN_0041784c(local_b0,*(undefined4 *)(local_8 + 0x690));
+        local_28 = (char *)0x7e1bb9;
+        (**(code **)(**(int **)(*(int *)PTR_DAT_008de6e4 + 0x304) + 0x244))
+                  (*(int **)(*(int *)PTR_DAT_008de6e4 + 0x304),"JobName",local_b0);
+        local_28 = (char *)0x7e1bd0;
+        piVar6 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de6e4 + 0x304),"Salary");
+        local_28 = (char *)0x7e1bd5;
+        (**(code **)(*piVar6 + 0x54))();
+        *(float *)(local_8 + 0x684) = (float)in_ST0;
+        *(float *)(local_8 + 0x684) = *(float *)(local_8 + 0x684) / _DAT_007e2928;
+        local_28 = (char *)0x7e1c0f;
+        piVar6 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),&DAT_007e2934
+                                    );
+        local_28 = (char *)0x7e1c14;
+        (**(code **)(*piVar6 + 0x54))();
+        *(float *)(local_8 + 0x684) =
+             (float)((in_ST1 * (float10)*(float *)(local_8 + 0x684)) / (float10)_DAT_008de224);
+        local_28 = (char *)0x7e1c44;
+        piVar6 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                                     "ExchangeRate");
+        local_28 = (char *)0x7e1c49;
+        (**(code **)(*piVar6 + 0x54))();
+        *(float *)(local_8 + 0x684) =
+             (float)((in_ST2 * (float10)*(float *)(local_8 + 0x684)) / (float10)_DAT_008de228);
+        local_20 = *(int **)(local_8 + 0x684);
+        local_24 = (char *)0x7e1c75;
+        FUN_00640fb8(3);
+        *(float *)(local_8 + 0x684) = (float)in_ST3;
+        local_24 = (char *)0x7e1c8b;
+        FUN_0065bffc(*(undefined4 *)PTR_DAT_008de688);
+        goto LAB_007e1f85;
+      }
+      local_24 = (char *)0x7e1089;
+      local_18 = (int *)FUN_00403d30(PTR_PTR_0041e400,1);
+      local_24 = (char *)0x7e1099;
+      (**(code **)(*local_18 + 0x38))(local_18,"Report for training as ordered.");
+      local_24 = (char *)0x7e10a6;
+      (**(code **)(*local_18 + 0x38))(local_18,"Ignore the draft notice.");
+      local_24 = (char *)0x7e10b3;
+      (**(code **)(*local_18 + 0x38))(local_18,"Try to buy your way out.");
+      local_24 = "hH!~";
+      (**(code **)(*local_18 + 0x38))(local_18,"Apply for conscientious objector status.");
+      local_24 = "In ";
+      local_28 = *(char **)(*(int *)PTR_DAT_008de520 + 0x888);
+      local_2c = " military duty is required for ";
+      local_30 = (int *)0x7e10ee;
+      piVar6 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"MonthsService"
+                                  );
+      local_30 = (int *)0x7e10f6;
+      (**(code **)(*piVar6 + 0x60))(piVar6,&local_20);
+      local_30 = local_20;
+      uStack_34 = 0x2194;
+      uStack_32 = 0x7e;
+      pcStack_38 = (char *)0x7e1115;
+      piVar6 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"MilitaryAge");
+      pcStack_38 = (char *)0x7e111d;
+      (**(code **)(*piVar6 + 0x60))(piVar6,&local_24);
+      pcStack_38 = local_24;
+      local_3c = (int *)0x7e21ac;
+      local_40 = 
+      "If you are enrolled in school then military duty is deferred until you leave school.";
+      local_44 = (int *)&DAT_007e223c;
+      local_48 = "\r";
+      local_4c = "Sources:  Radda Barnen, Child War, ";
+      local_50 = (char *)0x0;
+      local_54 = (int *)0x7e1148;
+      FUN_00404f10(&local_1c,0xc);
+      pcVar2 = local_1c;
+      local_18 = (int *)local_1c;
+      local_1c = "http://www.rb.se/eng/Programme/Childreninarmed/Childsoldiers/";
+      local_20 = &local_10;
+      local_24 = (char *)0x7e1169;
+      uVar8 = FUN_006e2f3c(*(undefined4 *)PTR_DAT_008de8d0,
+                           "You have been drafted. What action will you take?",pcVar2);
+      if (0xffff < uVar8) {
+        local_24 = (char *)0x7e1175;
+        uVar8 = thunk_FUN_00402974();
+      }
+      local_a = (short)uVar8;
+      if (local_10 == 0) {
+        local_24 = "http://www.rb.se/eng/Programme/Childreninarmed/Childsoldiers/";
+        local_28 = "In ";
+        local_2c = *(char **)(*(int *)PTR_DAT_008de520 + 0x888);
+        local_30 = (int *)0x7e2154;
+        uStack_34 = 0x11cd;
+        uStack_32 = 0x7e;
+        piVar6 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                                     "MonthsService");
+        uStack_34 = 0x11d5;
+        uStack_32 = 0x7e;
+        (**(code **)(*piVar6 + 0x60))(piVar6,&local_2c);
+        uStack_34 = SUB42(local_2c,0);
+        uStack_32 = (undefined2)((uint)local_2c >> 0x10);
+        pcStack_38 = " months at age ";
+        local_3c = (int *)0x7e11f4;
+        piVar6 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"MilitaryAge"
+                                    );
+        local_3c = (int *)0x7e11fc;
+        (**(code **)(*piVar6 + 0x60))(piVar6,&local_30);
+        local_3c = local_30;
+        local_40 = ", unless you are enrolled in school. ";
+        local_44 = (int *)0x7e21dc;
+        local_48 = "\r";
+        local_4c = "\r";
+        local_50 = "Sources:  Radda Barnen, Child War, ";
+        local_54 = (int *)0x0;
+        local_58 = (char *)0x7e1227;
+        FUN_00404f10(&local_28,0xc);
+        local_24 = (char *)0x7e123b;
+        FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,"You\'ve been inducted into the military.",
+                     local_28);
+        uVar10 = local_8 + 0x690 == 0;
+        local_24 = (char *)0x7e124d;
+        FUN_00404bc8(local_8 + 0x690,"soldier");
+        local_24 = (char *)0x7e125e;
+        FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Inducted into the military.");
+        fVar11 = in_ST3;
+      }
+      else if (local_10 == 1) {
+        local_24 = (char *)0x7e127a;
+        piVar6 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"Corruption")
+        ;
+        local_24 = (char *)0x7e127f;
+        (**(code **)(*piVar6 + 0x54))();
+        bVar1 = in_ST0 < (float10)_DAT_007e2358;
+        in_ST0 = in_ST1;
+        fVar3 = in_ST2;
+        fVar4 = in_ST3;
+        fVar11 = in_ST4;
+        if (bVar1) {
+          local_24 = (char *)0x7e12a5;
+          piVar6 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                                       "Corruption");
+          local_24 = (char *)0x7e12aa;
+          fVar11 = in_ST6;
+          (**(code **)(*piVar6 + 0x54))();
+          in_ST1 = SQRT(in_ST1);
+          local_3c = SUB104(in_ST1,0);
+          pcStack_38 = (char *)((unkuint10)in_ST1 >> 0x20);
+          uStack_34 = (undefined2)((unkuint10)in_ST1 >> 0x40);
+          local_24 = (char *)0x7e12b5;
+          in_ST1 = in_ST5;
+          FUN_00403384();
+          in_ST0 = in_ST3;
+          fVar3 = in_ST4;
+          fVar4 = in_ST1;
+          if ((float10)CONCAT28(uStack_34,CONCAT44(pcStack_38,local_3c)) < in_ST2) {
+            local_24 = "www.ti-israel.org/eng/cpi2000a.html";
+            local_28 = *(char **)(*(int *)PTR_DAT_008de520 + 0x888);
+            local_2c = "\'s corruption index is ";
+            local_30 = (int *)0x7e12f1;
+            piVar6 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                                         "Corruption");
+            local_30 = (int *)0x7e12f9;
+            (**(code **)(*piVar6 + 0x60))(piVar6,&local_44);
+            local_30 = local_44;
+            uStack_34 = 0x23b0;
+            uStack_32 = 0x7e;
+            pcStack_38 = "\r";
+            local_3c = (int *)&DAT_007e223c;
+            local_40 = "Source: Corruption perception index 1998, Transparency International, ";
+            local_44 = (int *)0x0;
+            local_48 = (char *)0x7e131f;
+            FUN_00404f10(&local_40,8);
+            local_48 = local_40;
+            local_4c = "Due to corruption and inefficiency in ";
+            local_50 = *(char **)(*(int *)PTR_DAT_008de520 + 0x888);
+            local_54 = (int *)0x7e247c;
+            local_58 = "by ignoring your draft notice.";
+            local_5c = (int *)0x7e134c;
+            FUN_00404f10(&local_48,4);
+            pcVar2 = local_24;
+            local_24 = (char *)0x7e135c;
+            FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_48,pcVar2);
+            local_24 = (char *)0x7e136d;
+            FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Avoided being drafted.");
+            local_24 = (char *)0x7e1372;
+            in_ST0 = in_ST4;
+            in_ST2 = fVar11;
+            FUN_00403384();
+            uVar10 = in_ST3 == (float10)_DAT_007e2518;
+            fVar11 = in_ST7;
+            if (in_ST3 < (float10)_DAT_007e2518) {
+              *(undefined4 *)(local_8 + 0x810) = 100;
+            }
+            goto LAB_007e1868;
+          }
+        }
+        in_ST2 = fVar4;
+        in_ST1 = fVar3;
+        local_24 = "http://www.rb.se/eng/Programme/Childreninarmed/Childsoldiers/";
+        local_28 = "In ";
+        local_2c = *(char **)(*(int *)PTR_DAT_008de520 + 0x888);
+        local_30 = (int *)0x7e2154;
+        uStack_34 = 0x13c6;
+        uStack_32 = 0x7e;
+        piVar6 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                                     "MonthsService");
+        uStack_34 = 0x13ce;
+        uStack_32 = 0x7e;
+        (**(code **)(*piVar6 + 0x60))(piVar6,&local_50);
+        uStack_34 = SUB42(local_50,0);
+        uStack_32 = (undefined2)((uint)local_50 >> 0x10);
+        pcStack_38 = " months at age ";
+        local_3c = (int *)0x7e13ed;
+        piVar6 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"MilitaryAge"
+                                    );
+        local_3c = (int *)0x7e13f5;
+        (**(code **)(*piVar6 + 0x60))(piVar6,&local_54);
+        local_3c = local_54;
+        local_40 = ", unless you are enrolled in school. ";
+        local_44 = (int *)0x7e21dc;
+        local_48 = "\r";
+        local_4c = "\r";
+        local_50 = "Sources:  Radda Barnen, Child War, ";
+        local_54 = (int *)0x0;
+        local_58 = (char *)0x7e1420;
+        FUN_00404f10(&local_4c,0xc);
+        local_24 = (char *)0x7e1434;
+        FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,
+                     "The government has caught up with you and you\'ve been inducted into the military."
+                     ,local_4c);
+        uVar10 = local_8 + 0x690 == 0;
+        local_24 = (char *)0x7e1446;
+        FUN_00404bc8(local_8 + 0x690,"soldier");
+        local_24 = (char *)0x7e1457;
+        FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Inducted into the military.");
+      }
+      else if (local_10 == 2) {
+        local_24 = (char *)0x7e146f;
+        FUN_00796830(local_8,local_8 + 0x794,0);
+        local_24 = (char *)0x7e1486;
+        piVar6 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"Corruption")
+        ;
+        local_24 = (char *)0x7e148b;
+        (**(code **)(*piVar6 + 0x54))();
+        in_ST0 = SQRT(in_ST0);
+        local_3c = SUB104(in_ST0,0);
+        pcStack_38 = (char *)((unkuint10)in_ST0 >> 0x20);
+        uStack_34 = (undefined2)((unkuint10)in_ST0 >> 0x40);
+        local_24 = (char *)0x7e1496;
+        in_ST0 = in_ST2;
+        FUN_00403384();
+        if (in_ST1 <= (float10)CONCAT28(uStack_34,CONCAT44(pcStack_38,local_3c))) {
+          local_24 = "www.ti-israel.org/eng/cpi2000a.html";
+          local_28 = *(char **)(*(int *)PTR_DAT_008de520 + 0x888);
+          local_2c = "\'s corruption index is ";
+          local_30 = (int *)0x7e15b4;
+          piVar6 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                                       "Corruption");
+          local_30 = (int *)0x7e15bc;
+          (**(code **)(*piVar6 + 0x60))(piVar6,&local_6c);
+          local_30 = local_6c;
+          uStack_34 = 0x23b0;
+          uStack_32 = 0x7e;
+          pcStack_38 = "\r";
+          local_3c = (int *)&DAT_007e223c;
+          local_40 = "Source: Corruption perception index 1998, Transparency International, ";
+          local_44 = (int *)0x0;
+          local_48 = (char *)0x7e15e2;
+          FUN_00404f10(&local_68,8);
+          local_24 = (char *)0x7e15f6;
+          FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,
+                       "Your attempt to buy off an official has failed and you\'ve been inducted into the military."
+                       ,local_68);
+          local_24 = (char *)0x7e1607;
+          FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Inducted into the military.");
+          uVar10 = local_8 + 0x690 == 0;
+          local_24 = (char *)0x7e1619;
+          FUN_00404bc8(local_8 + 0x690,"soldier");
+          in_ST1 = in_ST3;
+          in_ST2 = in_ST4;
+          fVar11 = in_ST5;
+        }
+        else {
+          local_24 = "www.ti-israel.org/eng/cpi2000a.html";
+          local_28 = *(char **)(*(int *)PTR_DAT_008de520 + 0x888);
+          local_2c = "\'s corruption index is ";
+          local_30 = (int *)0x7e14d2;
+          piVar6 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                                       "Corruption");
+          local_30 = (int *)0x7e14da;
+          (**(code **)(*piVar6 + 0x60))(piVar6,&local_5c);
+          local_30 = local_5c;
+          uStack_34 = 0x23b0;
+          uStack_32 = 0x7e;
+          pcStack_38 = "\r";
+          local_3c = (int *)&DAT_007e223c;
+          local_40 = "Source: Corruption perception index 1998, Transparency International, ";
+          local_44 = (int *)0x0;
+          local_48 = (char *)0x7e1500;
+          FUN_00404f10(&local_58,8);
+          local_48 = local_58;
+          local_4c = "Due to a little luck and a corrupt official in the ";
+          local_50 = (char *)0x7e1520;
+          piVar6 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"Adjective"
+                                      );
+          local_50 = (char *)0x7e1528;
+          (**(code **)(*piVar6 + 0x60))(piVar6,&local_64);
+          local_50 = local_64;
+          local_54 = (int *)0x7e25d0;
+          local_58 = (char *)0x7e153d;
+          FUN_00404f10(&local_60,3);
+          pcVar2 = local_24;
+          local_24 = (char *)0x7e154d;
+          FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_60,pcVar2);
+          local_24 = (char *)0x7e155e;
+          FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Avoided being drafted.");
+          local_24 = (char *)0x7e1563;
+          FUN_00403384();
+          uVar10 = _DAT_007e2610 == in_ST0;
+          bVar1 = in_ST0 < _DAT_007e2610;
+          in_ST0 = in_ST3;
+          in_ST1 = in_ST4;
+          in_ST2 = in_ST5;
+          fVar11 = in_ST6;
+          if (bVar1) {
+            *(undefined4 *)(local_8 + 0x810) = 100;
+          }
+        }
+      }
+      else if (local_10 == 3) {
+        local_24 = (char *)0x7e1631;
+        FUN_00796830(local_8,local_8 + 0x794,1);
+        local_24 = (char *)0x7e1648;
+        piVar6 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                                     "AlternativeService");
+        local_24 = (char *)0x7e164d;
+        cVar5 = (**(code **)(*piVar6 + 0x44))();
+        uVar10 = cVar5 == '\0';
+        if ((bool)uVar10) {
+          local_24 = (char *)0x0;
+          local_28 = "The constitution of ";
+          local_2c = *(char **)(*(int *)PTR_DAT_008de520 + 0x888);
+          local_30 = (int *)0x7e26c4;
+          uStack_34 = 0x26e8;
+          uStack_32 = 0x7e;
+          pcStack_38 = "\r";
+          local_3c = (int *)&DAT_007e223c;
+          local_40 = 
+          "Source: War Resisters International, Refusing to Bear Arms, wri-irg.org/co/rtba/index.html"
+          ;
+          local_44 = (int *)0x0;
+          local_48 = (char *)0x7e1691;
+          FUN_00404f10(&local_70,8);
+          local_48 = local_70;
+          local_4c = "Alternative service for conscientious objectors is not available in ";
+          local_50 = *(char **)(*(int *)PTR_DAT_008de520 + 0x888);
+          local_54 = (int *)0x7e27d4;
+          local_58 = "serve?";
+          local_5c = (int *)0x7e16be;
+          FUN_00404f10(&local_74,4);
+          pcVar2 = local_24;
+          local_24 = (char *)0x7e16ce;
+          uVar8 = FUN_006dc398(*(undefined4 *)PTR_DAT_008de48c,local_74,pcVar2);
+          if (0xffff < uVar8) {
+            local_24 = (char *)0x7e16da;
+            uVar8 = thunk_FUN_00402974();
+          }
+          local_a = (short)uVar8;
+          uVar10 = local_a == 6;
+          if ((bool)uVar10) {
+            local_24 = "http://www.rb.se/eng/Programme/Childreninarmed/Childsoldiers/";
+            local_28 = "In ";
+            local_2c = *(char **)(*(int *)PTR_DAT_008de520 + 0x888);
+            local_30 = (int *)0x7e2154;
+            uStack_34 = 0x171c;
+            uStack_32 = 0x7e;
+            piVar6 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                                         "MonthsService");
+            uStack_34 = 0x1724;
+            uStack_32 = 0x7e;
+            (**(code **)(*piVar6 + 0x60))(piVar6,local_7c);
+            uStack_34 = local_7c._0_2_;
+            uStack_32 = local_7c._2_2_;
+            pcStack_38 = " months at age ";
+            local_3c = (int *)0x7e1743;
+            piVar6 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                                         "MilitaryAge");
+            local_3c = (int *)0x7e174b;
+            (**(code **)(*piVar6 + 0x60))(piVar6,&local_80);
+            local_3c = local_80;
+            local_40 = ", unless you are enrolled in school. ";
+            local_44 = (int *)0x7e21dc;
+            local_48 = "\r";
+            local_4c = "\r";
+            local_50 = "Sources:  Radda Barnen, Child War, ";
+            local_54 = (int *)0x0;
+            local_58 = (char *)0x7e1776;
+            FUN_00404f10(&local_78,0xc);
+            local_24 = (char *)0x7e178a;
+            FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,"You\'ve been inducted into the military.",
+                         local_78);
+            uVar10 = local_8 + 0x690 == 0;
+            local_24 = (char *)0x7e179c;
+            FUN_00404bc8(local_8 + 0x690,"soldier");
+            local_24 = (char *)0x7e17ad;
+            FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Inducted into the military.");
+            fVar11 = in_ST3;
+          }
+          else {
+            local_24 = (char *)0x7e17c3;
+            FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,
+                         "Sent to prison over conscientious objection to military service.");
+            local_24 = (char *)0x7e17d6;
+            FUN_00796830(local_8,local_8 + 0x794,1);
+            local_24 = (char *)0x7e17e3;
+            FUN_007e2c10(local_8,2);
+            *(undefined4 *)(local_8 + 0x810) = 100;
+            fVar11 = in_ST3;
+          }
+        }
+        else {
+          local_24 = (char *)0x0;
+          local_28 = "The constitution of ";
+          local_2c = *(char **)(*(int *)PTR_DAT_008de520 + 0x888);
+          local_30 = (int *)0x7e287c;
+          uStack_34 = 0x26e8;
+          uStack_32 = 0x7e;
+          pcStack_38 = "\r";
+          local_3c = (int *)&DAT_007e223c;
+          local_40 = 
+          "Source: War Resisters International, Refusing to Bear Arms, wri-irg.org/co/rtba/index.html"
+          ;
+          local_44 = (int *)0x0;
+          local_48 = (char *)0x7e182e;
+          FUN_00404f10(&local_84,8);
+          local_24 = (char *)0x7e1842;
+          FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,
+                       "You will be allowed to do alternative service.",local_84);
+          local_24 = (char *)0x7e1853;
+          FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,
+                       "Began alternative service in place of military service.");
+          local_24 = (char *)0x7e185b;
+          FUN_007be34c(local_8);
+          *(undefined4 *)(local_8 + 0x810) = 100;
+          fVar11 = in_ST3;
+        }
+      }
+      else {
+        uVar10 = 0;
+        fVar11 = in_ST3;
+      }
+LAB_007e1868:
+      local_24 = (char *)0x7e1870;
+      FUN_00403d60(local_18);
+      local_24 = (char *)0x7e1883;
+      FUN_00404f9c(*(undefined4 *)(local_8 + 0x690),"soldier");
+      if ((bool)uVar10) {
+        local_24 = (char *)0x7e189b;
+        uVar9 = FUN_004b8728(*(undefined4 *)(*(int *)PTR_DAT_008de6e4 + 0x304));
+        local_24 = (char *)CONCAT31((int3)((uint)uVar9 >> 8),DAT_007e2904);
+        local_28 = (char *)0x7e18b5;
+        FUN_0041784c(local_94,*(undefined4 *)(local_8 + 0x690));
+        local_28 = (char *)0x7e18d5;
+        (**(code **)(**(int **)(*(int *)PTR_DAT_008de6e4 + 0x304) + 0x244))
+                  (*(int **)(*(int *)PTR_DAT_008de6e4 + 0x304),"JobName",local_94);
+        local_28 = (char *)0x7e18ec;
+        piVar6 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de6e4 + 0x304),"Salary");
+        local_28 = (char *)0x7e18f1;
+        (**(code **)(*piVar6 + 0x54))();
+        *(float *)(local_8 + 0x684) = (float)in_ST0;
+        *(float *)(local_8 + 0x684) = *(float *)(local_8 + 0x684) / _DAT_007e2928;
+        local_28 = (char *)0x7e192b;
+        piVar6 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),&DAT_007e2934
+                                    );
+        local_28 = (char *)0x7e1930;
+        (**(code **)(*piVar6 + 0x54))();
+        *(float *)(local_8 + 0x684) =
+             (float)((in_ST1 * (float10)*(float *)(local_8 + 0x684)) / (float10)_DAT_008de224);
+        local_28 = (char *)0x7e1960;
+        piVar6 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                                     "ExchangeRate");
+        local_28 = (char *)0x7e1965;
+        (**(code **)(*piVar6 + 0x54))();
+        *(float *)(local_8 + 0x684) =
+             (float)((in_ST2 * (float10)*(float *)(local_8 + 0x684)) / (float10)_DAT_008de228);
+        local_20 = *(int **)(local_8 + 0x684);
+        local_24 = (char *)0x7e1991;
+        FUN_00640fb8(3);
+        *(float *)(local_8 + 0x684) = (float)fVar11;
+        local_24 = (char *)0x7e19a7;
+        FUN_0065bffc(*(undefined4 *)PTR_DAT_008de688);
+        local_24 = (char *)0x7e19b5;
+        FUN_008b5728(*(undefined4 *)PTR_DAT_008de520,0);
+        local_24 = (char *)0x7e19c9;
+        FUN_00483cc4(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x410),1);
+        local_24 = (char *)0x7e19dd;
+        FUN_00483cc4(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x438),1);
+        local_24 = (char *)0x7e19f1;
+        FUN_00483cc4(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x3f8),1);
+        local_24 = (char *)0x7e1a05;
+        FUN_00483cc4(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x40c),1);
+        local_24 = (char *)0x7e1a18;
+        FUN_00796830(local_8,local_8 + 0x7a4,0);
+        local_24 = (char *)0x7e1a2b;
+        FUN_00796830(local_8,local_8 + 0x79c,1);
+        local_24 = (char *)0x7e1a3e;
+        FUN_00796830(local_8,local_8 + 0x798,1);
+        local_24 = (char *)0x7e1a51;
+        FUN_00796830(local_8,local_8 + 0x794,0);
+      }
+      goto LAB_007e1f85;
+    }
+  }
+  local_24 = (char *)0x7e1ca3;
+  FUN_00404f9c(*(undefined4 *)(local_8 + 0x690),"soldier");
+  if ((bool)uVar10) {
+    piVar6 = (int *)(local_8 + 0x810);
+    iVar7 = *piVar6;
+    *piVar6 = *piVar6 + 1;
+    if (SCARRY4(iVar7,1)) {
+      local_24 = (char *)0x7e1cba;
+      thunk_FUN_00402974();
+    }
+    local_24 = (char *)0x7e1cd1;
+    piVar6 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"MonthsService");
+    local_24 = (char *)0x7e1cd6;
+    iVar7 = (**(code **)(*piVar6 + 0x58))();
+    if (iVar7 / 0xc < *(int *)(local_8 + 0x810)) {
+      if (local_8 == DAT_008e0e74) {
+        local_24 = (char *)0x0;
+        local_28 = "In ";
+        local_2c = *(char **)(*(int *)PTR_DAT_008de520 + 0x888);
+        local_30 = (int *)0x7e2958;
+        uStack_34 = 0x1d2c;
+        uStack_32 = 0x7e;
+        piVar6 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                                     "MonthsService");
+        uStack_34 = 0x1d31;
+        uStack_32 = 0x7e;
+        uVar9 = (**(code **)(*piVar6 + 0x58))();
+        uStack_34 = 0x1d3c;
+        uStack_32 = 0x7e;
+        FUN_0040a09c(uVar9,local_b8);
+        uStack_34 = local_b8._0_2_;
+        uStack_32 = local_b8._2_2_;
+        pcStack_38 = " months.";
+        local_3c = (int *)&DAT_007e223c;
+        local_40 = "\r";
+        local_44 = (int *)0x7e2a00;
+        local_48 = (char *)0x0;
+        local_4c = (char *)0x7e1d68;
+        FUN_00404f10(&local_b4,9);
+        local_24 = (char *)0x7e1d7f;
+        uVar8 = FUN_006dc398(*(undefined4 *)PTR_DAT_008de48c,
+                             "You have completed your tour of military duty. Will you re-enlist?",
+                             local_b4);
+        if (0xffff < uVar8) {
+          local_24 = (char *)0x7e1d8b;
+          uVar8 = thunk_FUN_00402974();
+        }
+        local_a = (short)uVar8;
+        local_24 = (char *)0x7e1da2;
+        FUN_00796830(local_8,local_8 + 0x7a4,1);
+      }
+      else {
+        local_24 = (char *)0x7e1db9;
+        FUN_00404bc8(local_8 + 0x690,"unemployed");
+        *(undefined4 *)(local_8 + 0x684) = 0;
+        if (*(char *)(local_8 + 0xc) == '\0') {
+          local_24 = "http://www.rb.se/eng/Programme/Childreninarmed/Childsoldiers/";
+          local_28 = "In ";
+          local_2c = *(char **)(*(int *)PTR_DAT_008de520 + 0x888);
+          local_30 = (int *)0x7e2958;
+          uStack_34 = 0x1e04;
+          uStack_32 = 0x7e;
+          piVar6 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                                       "MonthsService");
+          uStack_34 = 0x1e09;
+          uStack_32 = 0x7e;
+          uVar9 = (**(code **)(*piVar6 + 0x58))();
+          uStack_34 = 0x1e14;
+          uStack_32 = 0x7e;
+          FUN_0040a09c(uVar9,local_c0);
+          uStack_34 = local_c0._0_2_;
+          uStack_32 = local_c0._2_2_;
+          pcStack_38 = " months.";
+          local_3c = (int *)&DAT_007e223c;
+          local_40 = "\r";
+          local_44 = (int *)0x7e2994;
+          local_48 = (char *)0x0;
+          local_4c = (char *)0x7e1e40;
+          FUN_00404f10(&local_bc,9);
+          local_4c = local_bc;
+          local_50 = "Your ";
+          local_54 = *(int **)(local_8 + 0x660);
+          local_58 = "\'s tour of military service is over.";
+          local_5c = (int *)0x7e1e6a;
+          FUN_00404f10(&local_c4,3);
+          pcVar2 = local_24;
+          local_24 = (char *)0x7e1e7d;
+          FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_c4,pcVar2);
+        }
+        local_24 = (char *)0x7e1e90;
+        FUN_00796830(local_8,local_8 + 0x7a4,1);
+        local_24 = (char *)0x7e1e98;
+        FUN_007be34c(local_8);
+        local_24 = (char *)0x7e1ea4;
+        FUN_0065bffc(*(undefined4 *)PTR_DAT_008de688);
+      }
+      if ((local_a == 7) && (local_8 == DAT_008e0e74)) {
+        local_24 = "www.unicef.org/sowc07/statistics/tables.php";
+        local_2c = " of ";
+        local_30 = *(int **)(*(int *)PTR_DAT_008de520 + 0x888);
+        uStack_34 = 0x2b3c;
+        uStack_32 = 0x7e;
+        pcStack_38 = "\r";
+        local_3c = (int *)&DAT_007e223c;
+        local_40 = "Source: UNICEF, State of the World\'s Children 2007";
+        local_44 = (int *)0x7e1efc;
+        local_28 = unaff_EBX;
+        FUN_00404f10(&local_c8,7);
+        local_24 = (char *)0x7e1f13;
+        uVar8 = FUN_006dc398(*(undefined4 *)PTR_DAT_008de48c,
+                             "You have left the military. Would you like to look for a job?",
+                             local_c8);
+        if (0xffff < uVar8) {
+          local_24 = (char *)0x7e1f1f;
+          uVar8 = thunk_FUN_00402974();
+        }
+        local_a = (short)uVar8;
+        local_24 = (char *)0x7e1f35;
+        FUN_00404bc8(local_8 + 0x690,"unemployed");
+        *(undefined4 *)(local_8 + 0x684) = 0;
+        local_24 = (char *)0x7e1f51;
+        FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Left the military.");
+        if (local_a == 6) {
+          local_24 = (char *)0x7e1f66;
+          FUN_008acaac(*(undefined4 *)PTR_DAT_008de520,0);
+        }
+        local_24 = (char *)0x7e1f79;
+        FUN_00796830(local_8,local_8 + 0x7a4,1);
+        local_24 = (char *)0x7e1f85;
+        FUN_0065bffc(*(undefined4 *)PTR_DAT_008de688);
+      }
+    }
+  }
+LAB_007e1f85:
+  piVar6 = local_18;
+  *in_FS_OFFSET = local_20;
+  local_18 = (int *)&LAB_007e1ff2;
+  local_1c = (char *)0x7e1fa2;
+  FUN_00404b98(&local_c8,6,piVar6);
+  local_1c = (char *)0x7e1fad;
+  FUN_00413204(local_b0);
+  local_1c = (char *)0x7e1fbd;
+  FUN_00404b98(&local_a0,3);
+  local_1c = (char *)0x7e1fc8;
+  FUN_00413204(local_94);
+  local_1c = (char *)0x7e1fd5;
+  FUN_00404b98(&local_84,0x12);
+  local_1c = (char *)0x7e1fe2;
+  FUN_00404b98(&local_30,6);
+  local_1c = (char *)0x7e1fea;
+  FUN_00404b74(&stack0xffffffec);
+  return;
+}
+

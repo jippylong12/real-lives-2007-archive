@@ -1,0 +1,606 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_0068d0a8(undefined4 param_1,int param_2)
+
+{
+  int *piVar1;
+  int iVar2;
+  float fVar3;
+  float fVar4;
+  int iVar5;
+  uint uVar6;
+  int extraout_EDX;
+  int extraout_EDX_00;
+  uint uVar7;
+  int extraout_EDX_01;
+  int extraout_EDX_02;
+  int extraout_EDX_03;
+  int extraout_EDX_04;
+  float *in_FS_OFFSET;
+  float10 in_ST0;
+  float10 in_ST1;
+  float10 fVar8;
+  float10 fVar9;
+  float10 in_ST2;
+  float10 in_ST3;
+  undefined4 uVar10;
+  char *pcVar11;
+  undefined4 uVar12;
+  char *pcVar13;
+  char *pcVar14;
+  undefined *puVar15;
+  undefined *puVar16;
+  char *pcVar17;
+  undefined4 uVar18;
+  char *pcVar19;
+  undefined4 uVar20;
+  char *pcVar21;
+  undefined2 uVar22;
+  char *pcVar23;
+  char *pcVar24;
+  undefined4 uVar25;
+  undefined4 uVar26;
+  undefined4 uVar27;
+  undefined4 uVar28;
+  undefined4 uVar29;
+  undefined4 uVar30;
+  undefined4 uVar31;
+  undefined4 uVar32;
+  undefined4 uVar33;
+  undefined4 uVar34;
+  undefined4 uVar35;
+  undefined4 uVar36;
+  undefined4 uVar37;
+  undefined4 uVar38;
+  undefined4 uVar39;
+  undefined4 uVar40;
+  undefined4 uVar41;
+  undefined4 uVar42;
+  undefined4 uVar43;
+  undefined4 uVar44;
+  undefined4 uVar45;
+  undefined4 uVar46;
+  undefined4 uVar47;
+  undefined4 uVar48;
+  undefined4 uVar49;
+  undefined4 uVar50;
+  undefined4 uVar51;
+  undefined4 uVar52;
+  undefined4 uVar53;
+  undefined4 uVar54;
+  undefined4 uVar55;
+  undefined4 uVar56;
+  undefined4 uVar57;
+  undefined4 uVar58;
+  undefined4 uVar59;
+  undefined4 uVar60;
+  undefined4 uVar61;
+  undefined4 uVar62;
+  undefined4 uVar63;
+  undefined4 uVar64;
+  undefined4 uVar65;
+  undefined4 uVar66;
+  undefined4 uVar67;
+  undefined4 uVar68;
+  undefined4 uVar69;
+  undefined4 uVar70;
+  undefined4 uVar71;
+  undefined4 uVar72;
+  undefined4 uVar73;
+  undefined4 uVar74;
+  undefined4 uVar75;
+  undefined4 uVar76;
+  undefined4 uVar77;
+  undefined4 uVar78;
+  undefined4 uVar79;
+  undefined4 uVar80;
+  undefined4 uVar81;
+  undefined4 uVar82;
+  undefined4 uVar83;
+  undefined4 uVar84;
+  undefined4 uVar85;
+  undefined4 uVar86;
+  undefined4 uVar87;
+  undefined4 uVar88;
+  undefined4 uVar89;
+  undefined4 uVar90;
+  undefined4 uVar91;
+  undefined4 uVar92;
+  undefined4 uVar93;
+  undefined4 uVar94;
+  undefined4 uVar95;
+  undefined4 uVar96;
+  undefined4 uVar97;
+  undefined4 uVar98;
+  undefined4 uVar99;
+  undefined4 uVar100;
+  undefined4 uVar101;
+  undefined4 uVar102;
+  undefined4 uVar103;
+  undefined4 uVar104;
+  undefined4 uVar105;
+  undefined4 uVar106;
+  undefined4 uVar107;
+  undefined4 uVar108;
+  undefined4 uVar109;
+  undefined4 uVar110;
+  undefined4 local_78;
+  undefined4 local_74;
+  undefined4 local_70;
+  undefined4 local_6c;
+  undefined4 local_68;
+  undefined4 local_64;
+  undefined4 local_60;
+  undefined4 local_5c;
+  undefined4 local_58;
+  undefined4 local_54;
+  undefined4 local_50;
+  undefined4 local_4c;
+  undefined4 local_48;
+  undefined4 local_44;
+  undefined4 local_40;
+  undefined4 local_3c;
+  undefined4 local_38;
+  undefined4 local_34;
+  undefined4 local_30;
+  undefined4 local_2c;
+  undefined4 uStack_28;
+  undefined4 uStack_24;
+  float local_20;
+  float local_1c;
+  undefined1 *local_18;
+  undefined1 *local_14;
+  int local_10;
+  int local_c;
+  undefined4 local_8;
+  
+  local_14 = &stack0xfffffffc;
+  local_10 = 0xe;
+  do {
+    local_10 = local_10 + -1;
+  } while (local_10 != 0);
+  local_18 = &LAB_0068dd9b;
+  local_1c = *in_FS_OFFSET;
+  *in_FS_OFFSET = (float)&local_1c;
+  local_20 = (float)DAT_008d2a4c;
+  uStack_24 = DAT_008d2a50;
+  uStack_28 = DAT_008d2a54;
+  local_2c = DAT_008d2a58;
+  local_30 = DAT_008d2a5c;
+  local_34 = DAT_008d2a60;
+  local_38 = DAT_008d2a64;
+  local_3c = DAT_008d2a68;
+  local_40 = DAT_008d2a6c;
+  local_44 = DAT_008d2a70;
+  local_48 = DAT_008d2aa0;
+  local_4c = DAT_008d2aa4;
+  local_50 = DAT_008d2aa8;
+  local_54 = DAT_008d2aac;
+  local_58 = DAT_008d2ab0;
+  local_5c = DAT_008d2ab4;
+  local_60 = DAT_008d2ab8;
+  local_64 = DAT_008d2abc;
+  local_68 = DAT_008d2ac0;
+  local_6c = DAT_008d2ac4;
+  local_70 = DAT_008d2af4;
+  local_74 = DAT_008d2af8;
+  local_78 = DAT_008d2afc;
+  local_c = param_2;
+  local_8 = param_1;
+  FUN_0065ee84(param_1,param_2,0,DAT_008d2cbc,DAT_008d2cb8,DAT_008d2cb4,DAT_008d2cb0,DAT_008d2cac,
+               DAT_008d2ca8,DAT_008d2ca4,DAT_008d2ca0,DAT_008d2c9c,DAT_008d2c98,DAT_008d2c68,
+               DAT_008d2c64,DAT_008d2c60,DAT_008d2c5c,DAT_008d2c58,DAT_008d2c54,DAT_008d2c50,
+               DAT_008d2c4c,DAT_008d2c48,DAT_008d2c44,DAT_008d2c14,DAT_008d2c10,DAT_008d2c0c,
+               DAT_008d2c08,DAT_008d2c04,DAT_008d2c00,DAT_008d2bfc,DAT_008d2bf8,DAT_008d2bf4,
+               DAT_008d2bf0,DAT_008d2bc0,DAT_008d2bbc,DAT_008d2bb8,DAT_008d2bb4,DAT_008d2bb0,
+               DAT_008d2bac,DAT_008d2ba8,DAT_008d2ba4,DAT_008d2ba0,DAT_008d2b9c,DAT_008d2b6c,
+               DAT_008d2b68,DAT_008d2b64,DAT_008d2b60,DAT_008d2b5c,DAT_008d2b58,DAT_008d2b54,
+               DAT_008d2b50,DAT_008d2b4c,DAT_008d2b48,DAT_008d2b18,DAT_008d2b14,DAT_008d2b10,
+               DAT_008d2b0c,DAT_008d2b08,DAT_008d2b04,DAT_008d2b00);
+  local_1c = (float)in_ST0;
+  uVar31 = DAT_008d2ce4;
+  uVar32 = DAT_008d2ce0;
+  uVar33 = DAT_008d2cdc;
+  uVar34 = DAT_008d2cd8;
+  uVar35 = DAT_008d2cd4;
+  uVar36 = DAT_008d2cd0;
+  uVar37 = DAT_008d2ccc;
+  uVar38 = DAT_008d2cc8;
+  uVar39 = DAT_008d2cc4;
+  uVar40 = DAT_008d2cc0;
+  uVar41 = DAT_008d2c90;
+  uVar42 = DAT_008d2c8c;
+  uVar43 = DAT_008d2c88;
+  uVar44 = DAT_008d2c84;
+  uVar45 = DAT_008d2c80;
+  uVar46 = DAT_008d2c7c;
+  uVar47 = DAT_008d2c78;
+  uVar48 = DAT_008d2c74;
+  uVar49 = DAT_008d2c70;
+  uVar50 = DAT_008d2c6c;
+  uVar51 = DAT_008d2c3c;
+  uVar52 = DAT_008d2c38;
+  uVar53 = DAT_008d2c34;
+  uVar54 = DAT_008d2c30;
+  uVar55 = DAT_008d2c2c;
+  uVar56 = DAT_008d2c28;
+  uVar57 = DAT_008d2c24;
+  uVar58 = DAT_008d2c20;
+  uVar59 = DAT_008d2c1c;
+  uVar60 = DAT_008d2c18;
+  uVar61 = DAT_008d2be8;
+  uVar62 = DAT_008d2be4;
+  uVar63 = DAT_008d2be0;
+  uVar64 = DAT_008d2bdc;
+  uVar65 = DAT_008d2bd8;
+  uVar66 = DAT_008d2bd4;
+  uVar67 = DAT_008d2bd0;
+  uVar68 = DAT_008d2bcc;
+  uVar69 = DAT_008d2bc8;
+  uVar70 = DAT_008d2bc4;
+  uVar71 = DAT_008d2b94;
+  uVar72 = DAT_008d2b90;
+  uVar73 = DAT_008d2b8c;
+  uVar74 = DAT_008d2b88;
+  uVar75 = DAT_008d2b84;
+  uVar76 = DAT_008d2b80;
+  uVar77 = DAT_008d2b7c;
+  uVar78 = DAT_008d2b78;
+  uVar79 = DAT_008d2b74;
+  uVar80 = DAT_008d2b70;
+  uVar81 = DAT_008d2b40;
+  uVar82 = DAT_008d2b3c;
+  uVar83 = DAT_008d2b38;
+  uVar84 = DAT_008d2b34;
+  uVar85 = DAT_008d2b30;
+  uVar86 = DAT_008d2b2c;
+  uVar87 = DAT_008d2b28;
+  uVar88 = DAT_008d2b24;
+  uVar89 = DAT_008d2b20;
+  uVar90 = DAT_008d2b1c;
+  uVar91 = DAT_008d2aec;
+  uVar92 = DAT_008d2ae8;
+  uVar93 = DAT_008d2ae4;
+  uVar94 = DAT_008d2ae0;
+  uVar95 = DAT_008d2adc;
+  uVar96 = DAT_008d2ad8;
+  uVar97 = DAT_008d2ad4;
+  uVar98 = DAT_008d2ad0;
+  uVar99 = DAT_008d2acc;
+  uVar100 = DAT_008d2ac8;
+  uVar101 = DAT_008d2a98;
+  uVar102 = DAT_008d2a94;
+  uVar103 = DAT_008d2a90;
+  uVar104 = DAT_008d2a8c;
+  uVar105 = DAT_008d2a88;
+  uVar106 = DAT_008d2a84;
+  uVar107 = DAT_008d2a80;
+  uVar108 = DAT_008d2a7c;
+  uVar109 = DAT_008d2a78;
+  uVar110 = DAT_008d2a74;
+  FUN_0065f990(local_8,local_c);
+  fVar4 = DAT_008d2ce8;
+  local_20 = (float)in_ST1;
+  uVar25 = DAT_008d2c40;
+  uVar26 = DAT_008d2bec;
+  uVar27 = DAT_008d2b98;
+  uVar28 = DAT_008d2b44;
+  uVar29 = DAT_008d2af0;
+  uVar30 = DAT_008d2a9c;
+  FUN_00660284(local_8,local_c);
+  local_18 = (undefined1 *)(float)in_ST2;
+  if (*(int *)(local_c + 8) == 0) {
+    local_1c = 0.0;
+  }
+  if (*(char *)(local_c + 0xd) == '\0') {
+    if (*(char *)(local_c + 0xb8) == '\0') {
+      local_1c = (float)(_DAT_0068ddac * (float10)local_1c);
+    }
+  }
+  else {
+    local_1c = local_1c * _DAT_0068dda8;
+  }
+  if ((local_1c != _DAT_0068ddb8) || (*(char *)(local_c + 0x5d5) != '\0')) {
+    if (*(int *)PTR_DAT_008de32c == local_c) {
+      FUN_00404c0c(&local_10,"You have ");
+      FUN_00404c0c(&local_14,"I have ");
+    }
+    else {
+      FUN_00404f10(&local_10,3);
+      FUN_00404f10(&local_14,3);
+    }
+    if (*(char *)(local_c + 0x620) == '\0') {
+      local_18 = (undefined1 *)((float)local_18 * _DAT_0068dda8);
+    }
+    else {
+      local_18 = (undefined1 *)((float)local_18 / _DAT_0068dda8);
+    }
+    fVar3 = _DAT_0068dda8;
+    if (*(char *)(local_c + 0x7d5) != '\0') {
+      local_20 = local_20 / _DAT_0068dda8;
+      fVar3 = _DAT_0068de0c;
+    }
+    local_1c = local_1c / fVar3;
+    local_20 = local_20 * _DAT_0068dda8;
+    if (*(char *)(local_c + 0x5d5) == '\0') {
+      FUN_00403384();
+      if (in_ST3 < (float10)local_1c / (float10)_DAT_0068e168) {
+        DAT_008e0e04 = *(int *)(local_c + 0x618);
+        DAT_008e0e08 = *(int *)(local_c + 0x72c);
+        iVar5 = FUN_00402dbc();
+        if (iVar5 >> 0x1f != extraout_EDX_03) {
+          iVar5 = thunk_FUN_00402974();
+        }
+        *(int *)(local_c + 0x618) = iVar5;
+        fVar8 = (float10)*(int *)(local_c + 0x72c) / _DAT_0068de1c;
+        iVar5 = FUN_00402dbc();
+        if (iVar5 >> 0x1f != extraout_EDX_04) {
+          iVar5 = thunk_FUN_00402974();
+        }
+        *(int *)(local_c + 0x72c) = iVar5;
+        uVar6 = DAT_008e0e04 - *(int *)(*(int *)PTR_DAT_008de32c + 0x618);
+        if (SBORROW4(DAT_008e0e04,*(int *)(*(int *)PTR_DAT_008de32c + 0x618))) {
+          uVar6 = thunk_FUN_00402974();
+        }
+        uVar7 = (int)uVar6 >> 0x1f;
+        iVar5 = (uVar6 ^ uVar7) - uVar7;
+        if (SBORROW4(uVar6 ^ uVar7,uVar7)) {
+          iVar5 = thunk_FUN_00402974();
+        }
+        piVar1 = (int *)(local_c + 0xac);
+        iVar2 = *piVar1;
+        *piVar1 = *piVar1 + iVar5;
+        if (SCARRY4(iVar2,iVar5)) {
+          thunk_FUN_00402974();
+        }
+        uVar6 = DAT_008e0e08 - *(int *)(*(int *)PTR_DAT_008de32c + 0x72c);
+        if (SBORROW4(DAT_008e0e08,*(int *)(*(int *)PTR_DAT_008de32c + 0x72c))) {
+          uVar6 = thunk_FUN_00402974();
+        }
+        uVar7 = (int)uVar6 >> 0x1f;
+        iVar5 = (uVar6 ^ uVar7) - uVar7;
+        if (SBORROW4(uVar6 ^ uVar7,uVar7)) {
+          iVar5 = thunk_FUN_00402974();
+        }
+        piVar1 = (int *)(local_c + 0xb0);
+        iVar2 = *piVar1;
+        *piVar1 = *piVar1 + iVar5;
+        if (SCARRY4(iVar2,iVar5)) {
+          thunk_FUN_00402974();
+        }
+        FUN_00403384();
+        if ((float10)local_20 / (_DAT_0068de28 + (float10)local_1c * (float10)_DAT_008d2a48) <=
+            fVar8) {
+          if (*(char *)(local_c + 0xc) == '\0') {
+            FUN_0040c0a0("###,###,##0",&local_70);
+            FUN_00404f10(&local_6c,0xb);
+            uVar20 = local_6c;
+            FUN_00404e9c(&local_74,local_10,"developed cirrhosis of the liver.");
+            FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_74,uVar20);
+            if (*(int *)PTR_DAT_008de32c == local_c) {
+              FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"I have cirrhosis of the liver.");
+            }
+            else {
+              FUN_00404e9c(&local_78,local_14,"cirrhosis of the liver.");
+              FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_78);
+            }
+          }
+          *(undefined1 *)(local_c + 0x5d5) = 1;
+        }
+        else {
+          *(undefined4 *)(local_c + 0x618) = 0;
+          if (*(char *)(local_c + 0xc) == '\0') {
+            pcVar24 = "www.mayoclinic.com/invoke.cfm?id=DS00373";
+            pcVar23 = 
+            "Cirrhosis is damage and scarring of liver tissue. It is caused by alcohol abuse, infection, toxins, or other diseases. When a liver is damaged by cirrhosis it has fewer healthy cells to carry out its functions, including processing nutrients, manufacturing bile to help digest fats, helping getting rid of the body\'s waste materials, and regulating the amount of various nutrients that enter the bloodstream. There is no cure for the disease as the damage to the liver is permanent. Signs and symptoms of cirrhosis include lack of appetite, weight loss, nausea, appearance of small, spidery red blood vessels under the skin, weakness, jaundice, intestinal bleeding, itching of the hands and feet, swelling of the legs, and mental confusion.\r\rAbout 1 in every "
+            ;
+            FUN_0040c0a0("###,###,##0",&local_50);
+            uVar22 = (undefined2)local_50;
+            pcVar21 = " people in your ";
+            uVar20 = *(undefined4 *)(local_c + 0x660);
+            pcVar19 = "\'s age group, sex, and socio-economic class in ";
+            pcVar17 = " dies from cirrhosis of the liver each year.";
+            puVar16 = &DAT_0068e214;
+            puVar15 = &DAT_0068e214;
+            pcVar14 = 
+            "Calculated estimate based on sources: Global Health Statistics by Christopher J. L. Murray and Alan D. Lopez, (c) 1996 World Health Organization "
+            ;
+            pcVar13 = "and the Mayo Clinic, ";
+            uVar18 = DAT_008e0e0c;
+            FUN_00404f10(&local_4c,0xb);
+            pcVar11 = "died at age ";
+            iVar5 = local_10;
+            uVar12 = local_4c;
+            FUN_0040a09c(*(undefined4 *)(local_c + 8),&local_58);
+            uVar10 = local_58;
+            FUN_00404f10(&local_54,4);
+            FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_54," from cirrhosis of the liver.",
+                         uVar10,pcVar11,iVar5,uVar12,pcVar13,pcVar14,puVar15,puVar16,pcVar17,uVar18,
+                         pcVar19,uVar20,pcVar21,uVar22,pcVar23,pcVar24);
+            if (*(int *)PTR_DAT_008de32c == local_c) {
+              FUN_0040a09c(*(undefined4 *)(local_c + 8),&local_60);
+              FUN_00404f10(&local_5c,3);
+              FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_5c);
+            }
+            else {
+              FUN_0040a09c(*(undefined4 *)(local_c + 8),&local_68);
+              FUN_00404f10(&local_64,4);
+              FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_64);
+            }
+          }
+          FUN_00793c54(local_c);
+        }
+      }
+    }
+    else {
+      if (*(char *)(local_c + 0x620) == '\0') {
+        DAT_008e0e04 = *(int *)(local_c + 0x618);
+        DAT_008e0e08 = *(int *)(local_c + 0x72c);
+        fVar8 = (float10)*(int *)(local_c + 0x618) / _DAT_0068de1c;
+        iVar5 = FUN_00402dbc();
+        if (iVar5 >> 0x1f != extraout_EDX_01) {
+          iVar5 = thunk_FUN_00402974();
+        }
+        *(int *)(local_c + 0x618) = iVar5;
+        fVar9 = (float10)*(int *)(local_c + 0x72c) / _DAT_0068de1c;
+        iVar5 = FUN_00402dbc();
+        if (iVar5 >> 0x1f != extraout_EDX_02) {
+          iVar5 = thunk_FUN_00402974();
+        }
+        *(int *)(local_c + 0x72c) = iVar5;
+        uVar6 = DAT_008e0e04 - *(int *)(*(int *)PTR_DAT_008de32c + 0x618);
+        if (SBORROW4(DAT_008e0e04,*(int *)(*(int *)PTR_DAT_008de32c + 0x618))) {
+          uVar6 = thunk_FUN_00402974();
+        }
+        uVar7 = (int)uVar6 >> 0x1f;
+        iVar5 = (uVar6 ^ uVar7) - uVar7;
+        if (SBORROW4(uVar6 ^ uVar7,uVar7)) {
+          iVar5 = thunk_FUN_00402974();
+        }
+        piVar1 = (int *)(local_c + 0xac);
+        iVar2 = *piVar1;
+        *piVar1 = *piVar1 + iVar5;
+        if (SCARRY4(iVar2,iVar5)) {
+          thunk_FUN_00402974();
+        }
+        uVar6 = DAT_008e0e08 - *(int *)(*(int *)PTR_DAT_008de32c + 0x72c);
+        if (SBORROW4(DAT_008e0e08,*(int *)(*(int *)PTR_DAT_008de32c + 0x72c))) {
+          uVar6 = thunk_FUN_00402974();
+        }
+        uVar7 = (int)uVar6 >> 0x1f;
+        iVar5 = (uVar6 ^ uVar7) - uVar7;
+        if (SBORROW4(uVar6 ^ uVar7,uVar7)) {
+          iVar5 = thunk_FUN_00402974();
+        }
+        piVar1 = (int *)(local_c + 0xb0);
+        iVar2 = *piVar1;
+        *piVar1 = *piVar1 + iVar5;
+        if (SCARRY4(iVar2,iVar5)) {
+          thunk_FUN_00402974();
+        }
+      }
+      else {
+        DAT_008e0e04 = *(int *)(local_c + 0x618);
+        DAT_008e0e08 = *(int *)(local_c + 0x72c);
+        fVar8 = (float10)*(int *)(local_c + 0x618) / _DAT_0068de10;
+        iVar5 = FUN_00402dbc();
+        if (iVar5 >> 0x1f != extraout_EDX) {
+          iVar5 = thunk_FUN_00402974();
+        }
+        *(int *)(local_c + 0x618) = iVar5;
+        fVar9 = (float10)*(int *)(local_c + 0x72c) / _DAT_0068de1c;
+        iVar5 = FUN_00402dbc();
+        if (iVar5 >> 0x1f != extraout_EDX_00) {
+          iVar5 = thunk_FUN_00402974();
+        }
+        *(int *)(local_c + 0x72c) = iVar5;
+        uVar6 = DAT_008e0e04 - *(int *)(*(int *)PTR_DAT_008de32c + 0x618);
+        if (SBORROW4(DAT_008e0e04,*(int *)(*(int *)PTR_DAT_008de32c + 0x618))) {
+          uVar6 = thunk_FUN_00402974();
+        }
+        uVar7 = (int)uVar6 >> 0x1f;
+        iVar5 = (uVar6 ^ uVar7) - uVar7;
+        if (SBORROW4(uVar6 ^ uVar7,uVar7)) {
+          iVar5 = thunk_FUN_00402974();
+        }
+        piVar1 = (int *)(local_c + 0xac);
+        iVar2 = *piVar1;
+        *piVar1 = *piVar1 + iVar5;
+        if (SCARRY4(iVar2,iVar5)) {
+          thunk_FUN_00402974();
+        }
+        uVar6 = DAT_008e0e08 - *(int *)(*(int *)PTR_DAT_008de32c + 0x72c);
+        if (SBORROW4(DAT_008e0e08,*(int *)(*(int *)PTR_DAT_008de32c + 0x72c))) {
+          uVar6 = thunk_FUN_00402974();
+        }
+        uVar7 = (int)uVar6 >> 0x1f;
+        iVar5 = (uVar6 ^ uVar7) - uVar7;
+        if (SBORROW4(uVar6 ^ uVar7,uVar7)) {
+          iVar5 = thunk_FUN_00402974();
+        }
+        piVar1 = (int *)(local_c + 0xb0);
+        iVar2 = *piVar1;
+        *piVar1 = *piVar1 + iVar5;
+        if (SCARRY4(iVar2,iVar5)) {
+          thunk_FUN_00402974();
+        }
+      }
+      FUN_00403384();
+      if ((float10)local_20 / (_DAT_0068de28 + (float10)local_1c * (float10)_DAT_008d2a48) <= fVar9)
+      {
+        FUN_00403384();
+        if ((fVar8 <= (float10)(float)local_18) || (_DAT_0068e32c <= (float)local_18)) {
+          FUN_00403384();
+        }
+      }
+      else {
+        *(undefined4 *)(local_c + 0x618) = 0;
+        if (*(char *)(local_c + 0xc) == '\0') {
+          pcVar24 = "www.mayoclinic.com/invoke.cfm?id=DS00373";
+          pcVar23 = 
+          "Cirrhosis is damage and scarring of liver tissue. It is caused by alcohol abuse, infection, toxins, or other diseases. When a liver is damaged by cirrhosis it has fewer healthy cells to carry out its functions, including processing nutrients, manufacturing bile to help digest fats, helping getting rid of the body\'s waste materials, and regulating the amount of various nutrients that enter the bloodstream. There is no cure for the disease as the damage to the liver is permanent. Signs and symptoms of cirrhosis include lack of appetite, weight loss, nausea, appearance of small, spidery red blood vessels under the skin, weakness, jaundice, intestinal bleeding, itching of the hands and feet, swelling of the legs, and mental confusion.\r\rAbout 1 in every "
+          ;
+          FUN_0040c0a0("###,###,##0",&local_30);
+          uVar22 = (undefined2)local_30;
+          pcVar21 = " people in your ";
+          uVar20 = *(undefined4 *)(local_c + 0x660);
+          pcVar19 = "\'s age group, sex, and socio-economic class in ";
+          pcVar17 = " dies from cirrhosis of the liver each year.";
+          puVar16 = &DAT_0068e214;
+          puVar15 = &DAT_0068e214;
+          pcVar14 = 
+          "Calculated estimate based on sources: Global Health Statistics by Christopher J. L. Murray and Alan D. Lopez, (c) 1996 World Health Organization "
+          ;
+          pcVar13 = "and the Mayo Clinic, ";
+          uVar18 = DAT_008e0e0c;
+          FUN_00404f10(&local_2c,0xb);
+          pcVar11 = "died at age ";
+          iVar5 = local_10;
+          uVar12 = local_2c;
+          FUN_0040a09c(*(undefined4 *)(local_c + 8),&local_38);
+          uVar10 = local_38;
+          FUN_00404f10(&local_34,4);
+          FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_34," from cirrhosis of the liver.",
+                       uVar10,pcVar11,iVar5,uVar12,pcVar13,pcVar14,puVar15,puVar16,pcVar17,uVar18,
+                       pcVar19,uVar20,pcVar21,uVar22,pcVar23,pcVar24);
+          if (*(int *)PTR_DAT_008de32c == local_c) {
+            FUN_0040a09c(*(undefined4 *)(local_c + 8),&local_40);
+            FUN_00404f10(&local_3c,3);
+            FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_3c);
+          }
+          else {
+            FUN_0040a09c(*(undefined4 *)(local_c + 8),&local_48);
+            FUN_00404f10(&local_44,4);
+            FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_44);
+          }
+        }
+        FUN_00793c54(local_c);
+      }
+    }
+    if (100 < *(int *)(local_c + 0x618)) {
+      *(undefined4 *)(local_c + 0x618) = 100;
+    }
+    if (*(int *)(local_c + 0x618) < 0) {
+      *(undefined4 *)(local_c + 0x618) = 0;
+    }
+    if (100 < *(int *)(local_c + 0x72c)) {
+      *(undefined4 *)(local_c + 0x72c) = 100;
+    }
+    if (*(int *)(local_c + 0x72c) < 0) {
+      *(undefined4 *)(local_c + 0x72c) = 0;
+    }
+  }
+  *in_FS_OFFSET = fVar4;
+  FUN_00404b98(&local_78,0x14,uVar25,&LAB_0068dda2,uVar26,uVar27,uVar28,uVar29,uVar30,uVar31,uVar32,
+               uVar33,uVar34,uVar35,uVar36,uVar37,uVar38,uVar39,uVar40,uVar41,uVar42,uVar43,uVar44,
+               uVar45,uVar46,uVar47,uVar48,uVar49,uVar50,uVar51,uVar52,uVar53,uVar54,uVar55,uVar56,
+               uVar57,uVar58,uVar59,uVar60,uVar61,uVar62,uVar63,uVar64,uVar65,uVar66,uVar67,uVar68,
+               uVar69,uVar70,uVar71,uVar72,uVar73,uVar74,uVar75,uVar76,uVar77,uVar78,uVar79,uVar80,
+               uVar81,uVar82,uVar83,uVar84,uVar85,uVar86,uVar87,uVar88,uVar89,uVar90,uVar91,uVar92,
+               uVar93,uVar94,uVar95,uVar96,uVar97,uVar98,uVar99,uVar100,uVar101,uVar102,uVar103,
+               uVar104,uVar105,uVar106,uVar107,uVar108,uVar109,uVar110);
+  FUN_00404b98(&local_14,2);
+  return;
+}
+

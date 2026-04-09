@@ -1,0 +1,21 @@
+
+undefined4 FUN_00428f34(void)
+
+{
+  char cVar1;
+  int in_stack_00000004;
+  undefined4 local_c;
+  
+  local_c = 0;
+  if (*(char *)(*(int *)(in_stack_00000004 + 8) + -9) != '\0') {
+    local_c = FUN_0041c2f4(*(undefined4 *)(*(int *)(in_stack_00000004 + 8) + -0x10),
+                           *(undefined4 *)(*(int *)(in_stack_00000004 + 8) + -8));
+    cVar1 = FUN_00428ed8(local_c,*(undefined4 *)(in_stack_00000004 + -4));
+    if (cVar1 != '\0') {
+      local_c = *(int *)(in_stack_00000004 + -4);
+    }
+  }
+  return CONCAT31((int3)((uint)*(int *)(in_stack_00000004 + -4) >> 8),
+                  *(int *)(in_stack_00000004 + -4) == local_c);
+}
+

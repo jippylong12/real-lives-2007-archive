@@ -1,0 +1,39 @@
+
+void FUN_005686ac(LCID param_1,LPCSTR param_2,LPSTR param_3)
+
+{
+  int iVar1;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uVar2;
+  undefined1 *puVar3;
+  LPSTR local_8;
+  
+  puVar3 = &stack0xfffffffc;
+  local_8 = param_3;
+  if (*(char *)(*(int *)PTR_DAT_008de2c4 + 0xc) == '\0') {
+    if (param_1 == 0) {
+      FUN_00409be4(param_2);
+    }
+    else {
+      iVar1 = FUN_0040ad20(param_2);
+      LCMapStringA(param_1,0x200,param_2,-1,param_2,iVar1 + 1);
+    }
+  }
+  else {
+    if (param_1 != 0) {
+      iVar1 = FUN_0040ad20(param_2);
+      local_8 = (LPSTR)FUN_0040977c(iVar1 + 1);
+      uVar2 = *in_FS_OFFSET;
+      *in_FS_OFFSET = &stack0xffffffe4;
+      iVar1 = FUN_0040ad20(param_2);
+      LCMapStringA(param_1,0x200,param_2,-1,local_8,iVar1 + 1);
+      FUN_0040ad78(param_2,local_8);
+      *in_FS_OFFSET = uVar2;
+      FUN_0058cc34(&local_8,uVar2,puVar3);
+      return;
+    }
+    FUN_00409be4(param_2);
+  }
+  return;
+}
+

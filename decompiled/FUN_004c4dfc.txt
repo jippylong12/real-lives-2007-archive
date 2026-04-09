@@ -1,0 +1,26 @@
+
+undefined4 FUN_004c4dfc(void)
+
+{
+  HANDLE hMutex;
+  LONG LVar1;
+  
+  if (DAT_008c71a4 == 0) {
+    InterlockedIncrement((LONG *)&DAT_008c71a8);
+    hMutex = (HANDLE)FUN_0040753c();
+    if (DAT_008c71a4 == 0) {
+      FUN_004c4dc4();
+    }
+    LVar1 = InterlockedDecrement((LONG *)&DAT_008c71a8);
+    if (LVar1 == 0) {
+      ReleaseMutex(hMutex);
+      CloseHandle(hMutex);
+    }
+    else {
+      ReleaseMutex(hMutex);
+    }
+  }
+  EnterCriticalSection((LPCRITICAL_SECTION)&DAT_008dfc84);
+  return 1;
+}
+

@@ -1,0 +1,48 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_00796ea0(int param_1)
+
+{
+  int *piVar1;
+  float10 in_ST2;
+  float10 in_ST3;
+  float local_c;
+  
+  piVar1 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),&DAT_00796fe0);
+  (**(code **)(*piVar1 + 0x54))();
+  piVar1 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"ExchangeRate");
+  (**(code **)(*piVar1 + 0x54))();
+  if (*(float *)(DAT_008e0e74 + 0x62c) * _DAT_00797004 <= _DAT_00797008) {
+    local_c = 0.98;
+  }
+  else {
+    FUN_006410a8();
+    local_c = (float)((float10)_DAT_0079700c - in_ST2);
+    in_ST2 = in_ST3;
+  }
+  if (*(char *)(param_1 + 0x7d5) == '\0') {
+    piVar1 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"SanitationRural"
+                                );
+    (**(code **)(*piVar1 + 0x54))();
+    if (in_ST2 <= (float10)local_c * (float10)_DAT_00797000) {
+      *(undefined1 *)(param_1 + 0x1c) = 0;
+    }
+    else {
+      *(undefined1 *)(param_1 + 0x1c) = 1;
+    }
+  }
+  else {
+    piVar1 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"SanitationUrban"
+                                );
+    (**(code **)(*piVar1 + 0x54))();
+    if (in_ST2 <= (float10)local_c * (float10)_DAT_00797000) {
+      *(undefined1 *)(param_1 + 0x1c) = 0;
+    }
+    else {
+      *(undefined1 *)(param_1 + 0x1c) = 1;
+    }
+  }
+  return;
+}
+

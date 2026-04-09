@@ -1,0 +1,39 @@
+
+void FUN_004ca3a8(int param_1,char param_2)
+
+{
+  undefined4 uVar1;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStackY_18;
+  
+  if (*(char *)(param_1 + 0x4f) != param_2) {
+    if (param_2 != '\0') {
+      FUN_004c8964(param_1);
+      FUN_004cac54(param_1,*(undefined4 *)(param_1 + 4),1);
+      *(undefined4 *)(param_1 + 0x58) = 0xffffffff;
+      EnterCriticalSection((LPCRITICAL_SECTION)&DAT_008dfcb4);
+      uStackY_18 = *in_FS_OFFSET;
+      *in_FS_OFFSET = &uStackY_18;
+      uVar1 = FUN_004214c8(*(undefined4 *)(DAT_008dfca8 + 8));
+      *(undefined4 *)(param_1 + 0x58) = uVar1;
+      FUN_00421484(*(undefined4 *)(DAT_008dfca8 + 8),*(undefined4 *)(param_1 + 0x58),1);
+      *in_FS_OFFSET = uStackY_18;
+      uStackY_18 = 0x4ca446;
+      LeaveCriticalSection((LPCRITICAL_SECTION)&DAT_008dfcb4);
+      return;
+    }
+    if (-1 < *(int *)(param_1 + 0x58)) {
+      EnterCriticalSection((LPCRITICAL_SECTION)&DAT_008dfcb4);
+      uStackY_18 = *in_FS_OFFSET;
+      *in_FS_OFFSET = &uStackY_18;
+      FUN_00421484(*(undefined4 *)(DAT_008dfca8 + 8),*(undefined4 *)(param_1 + 0x58),0);
+      *in_FS_OFFSET = uStackY_18;
+      uStackY_18 = 0x4ca4a5;
+      LeaveCriticalSection((LPCRITICAL_SECTION)&DAT_008dfcb4);
+      return;
+    }
+    *(undefined1 *)(param_1 + 0x4f) = 0;
+  }
+  return;
+}
+

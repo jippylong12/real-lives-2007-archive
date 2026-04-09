@@ -1,0 +1,57 @@
+
+void FUN_0064fd64(int *param_1)
+
+{
+  longlong lVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  int extraout_EDX;
+  int extraout_EDX_00;
+  
+  FUN_0064febc(param_1);
+  if (*(char *)(*(int *)PTR_DAT_008de520 + 0xe04) != '\0') {
+    FUN_00445d1c(param_1[199],DAT_008e0de8 % 10);
+    FUN_00445d1c(param_1[0xc5],(DAT_008e0de8 % 100) / 10);
+    FUN_00445d1c(param_1[0xc9],(DAT_008e0de8 % 1000) / 100);
+    FUN_00445d1c(param_1[0xcb],DAT_008e0de8 / 1000);
+    return;
+  }
+  DAT_008e0de8 = 0;
+  (**(code **)(*param_1 + 0xec))();
+  FUN_0065818c(param_1);
+  FUN_0065bffc(*(undefined4 *)PTR_DAT_008de688);
+  FUN_0065a384(*(undefined4 *)PTR_DAT_008decb0);
+  lVar1 = (longlong)*(int *)(param_1[0xcb] + 0x218) * 1000;
+  iVar2 = (int)lVar1;
+  if (iVar2 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+  }
+  lVar1 = (longlong)*(int *)(param_1[0xc9] + 0x218) * 100;
+  iVar4 = (int)lVar1;
+  if (iVar4 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+    iVar4 = extraout_EDX;
+  }
+  iVar3 = iVar2 + iVar4;
+  if (SCARRY4(iVar2,iVar4)) {
+    iVar3 = thunk_FUN_00402974();
+  }
+  lVar1 = (longlong)*(int *)(param_1[0xc5] + 0x218) * 10;
+  iVar2 = (int)lVar1;
+  if (iVar2 != lVar1) {
+    iVar3 = thunk_FUN_00402974();
+    iVar2 = extraout_EDX_00;
+  }
+  iVar4 = iVar3 + iVar2;
+  if (SCARRY4(iVar3,iVar2)) {
+    iVar4 = thunk_FUN_00402974();
+  }
+  iVar2 = iVar4 + *(int *)(param_1[199] + 0x218);
+  if (SCARRY4(iVar4,*(int *)(param_1[199] + 0x218))) {
+    iVar2 = thunk_FUN_00402974();
+  }
+  DAT_008e0de8 = iVar2;
+  return;
+}
+

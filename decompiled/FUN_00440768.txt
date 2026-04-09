@@ -1,0 +1,26 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_00440768(void)
+
+{
+  LPCSTR lpString;
+  undefined4 uVar1;
+  undefined4 local_34;
+  undefined1 local_30;
+  DWORD local_2c;
+  undefined1 local_28;
+  undefined1 local_24 [32];
+  
+  DAT_008dfa7c = RegisterWindowMessageA("commdlg_help");
+  _DAT_008dfa80 = RegisterWindowMessageA("commdlg_FindReplace");
+  uVar1 = 1;
+  local_34 = DAT_008df668;
+  local_30 = 0;
+  local_2c = GetCurrentThreadId();
+  local_28 = 0;
+  lpString = (LPCSTR)FUN_0040b4c4(local_24,"WndProcPtr%.8X%.8X",&local_34,uVar1);
+  DAT_008c59dc = GlobalAddAtomA(lpString);
+  return;
+}
+

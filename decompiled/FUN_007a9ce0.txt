@@ -1,0 +1,1980 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_007a9ce0(int param_1)
+
+{
+  undefined1 *puVar1;
+  float fVar2;
+  char cVar3;
+  short sVar4;
+  int *piVar5;
+  uint uVar6;
+  float *in_FS_OFFSET;
+  bool bVar7;
+  float10 in_ST0;
+  float10 fVar8;
+  float10 fVar9;
+  float10 fVar10;
+  float10 fVar11;
+  float10 fVar12;
+  float10 fVar13;
+  float10 fVar14;
+  float10 fVar15;
+  float10 fVar16;
+  float10 in_ST1;
+  float10 in_ST2;
+  float10 in_ST3;
+  float10 in_ST4;
+  float10 in_ST5;
+  float10 in_ST6;
+  float10 in_ST7;
+  undefined1 local_198 [4];
+  undefined4 local_194;
+  undefined1 local_190 [4];
+  undefined4 local_18c;
+  undefined1 local_188 [4];
+  undefined4 local_184;
+  undefined1 local_180 [4];
+  undefined4 local_17c;
+  undefined1 local_178 [4];
+  undefined4 local_174;
+  undefined1 local_170 [4];
+  undefined4 local_16c;
+  undefined1 local_168 [4];
+  char *local_164;
+  undefined1 local_160 [4];
+  undefined4 local_15c;
+  undefined1 local_158 [4];
+  undefined1 local_154 [4];
+  undefined4 local_150;
+  char *local_14c;
+  undefined1 local_148 [4];
+  undefined4 local_144;
+  undefined1 local_140 [4];
+  char *local_13c;
+  undefined1 local_138 [4];
+  undefined4 local_134;
+  undefined1 local_130 [4];
+  undefined1 local_12c [4];
+  undefined4 local_128;
+  char *local_124;
+  undefined1 local_120 [4];
+  undefined4 local_11c;
+  undefined1 local_118 [4];
+  char *local_114;
+  undefined1 local_110 [4];
+  undefined4 local_10c;
+  undefined1 local_108 [4];
+  undefined1 local_104 [4];
+  undefined4 local_100;
+  char *local_fc;
+  undefined1 local_f8 [4];
+  undefined4 local_f4;
+  undefined1 local_f0 [4];
+  char *local_ec;
+  undefined1 local_e8 [4];
+  undefined4 local_e4;
+  undefined1 local_e0 [4];
+  undefined1 local_dc [4];
+  undefined4 local_d8;
+  char *local_d4;
+  int local_d0;
+  undefined1 local_cc [4];
+  undefined4 local_c8;
+  undefined1 local_c4 [4];
+  char *local_c0;
+  undefined1 local_bc [4];
+  undefined4 local_b8;
+  undefined1 local_b4 [4];
+  undefined1 local_b0 [4];
+  undefined4 local_ac;
+  char *local_a8;
+  undefined1 local_a4 [4];
+  undefined4 local_a0;
+  undefined1 local_9c [4];
+  char *local_98;
+  undefined1 local_94 [4];
+  undefined4 local_90;
+  undefined1 local_8c [4];
+  undefined1 local_88 [4];
+  undefined4 local_84;
+  char *local_80;
+  undefined1 local_7c [4];
+  undefined4 local_78;
+  undefined1 local_74 [4];
+  char *local_70;
+  undefined1 local_6c [4];
+  undefined4 local_68;
+  undefined1 local_64 [4];
+  undefined4 local_60;
+  char *local_5c;
+  char *local_58;
+  char *local_54;
+  undefined *local_50;
+  undefined *local_4c;
+  undefined2 local_48;
+  undefined2 uStack_46;
+  undefined2 local_44;
+  undefined2 uStack_42;
+  char *local_40;
+  undefined2 local_3c;
+  undefined2 uStack_3a;
+  char *local_38;
+  char *local_34;
+  char *local_30;
+  undefined4 local_2c;
+  undefined4 local_28;
+  char *local_24;
+  char *local_20;
+  float local_1c;
+  undefined4 uStack_18;
+  undefined1 *local_14;
+  float local_10;
+  float local_c;
+  int local_8;
+  
+  local_14 = &stack0xfffffffc;
+  local_10 = 7.00649e-44;
+  do {
+    local_10 = (float)((int)local_10 + -1);
+  } while (local_10 != 0.0);
+  local_1c = *in_FS_OFFSET;
+  *in_FS_OFFSET = (float)&local_1c;
+  puVar1 = &stack0xfffffffc;
+  fVar2 = 0.0;
+  local_8 = param_1;
+  if (*(int *)(param_1 + 8) < 6) goto LAB_007ac1c2;
+  uStack_18._0_2_ = 0xc1f0;
+  uStack_18._2_2_ = 6;
+  local_20 = (char *)0x7a9d2b;
+  piVar5 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"ExchangeRate");
+  local_20 = (char *)0x7a9d30;
+  (**(code **)(*piVar5 + 0x54))();
+  local_2c = (float)(in_ST0 / (float10)_DAT_008de208);
+  local_20 = (char *)0x7a9d51;
+  fVar12 = in_ST7;
+  piVar5 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"ProdPerCapita");
+  local_20 = (char *)0x7a9d56;
+  (**(code **)(*piVar5 + 0x54))();
+  local_28 = (float)in_ST1;
+  local_20 = (char *)0x7a9d71;
+  fVar13 = fVar12;
+  piVar5 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),&DAT_007ac234);
+  local_20 = (char *)0x7a9d76;
+  (**(code **)(*piVar5 + 0x54))();
+  local_c = (float)(in_ST2 / (float10)_DAT_007ac23c);
+  local_10 = (float)*(int *)(local_8 + 0x794) / _DAT_007ac23c;
+  if (*(float *)(local_8 + 0x628) == _DAT_007ac240) {
+    local_1c = local_28 / _DAT_007ac244;
+    local_20 = (char *)0x7a9dc1;
+    FUN_00640fb8(3);
+  }
+  else {
+    local_1c = *(float *)(local_8 + 0x628) * _DAT_007ac248;
+    local_20 = (char *)0x7a9de7;
+    FUN_00640fb8(3);
+  }
+  local_1c = (float)in_ST3;
+  local_14 = (undefined1 *)
+             (_DAT_007ac24c / ((local_1c + *(float *)(local_8 + 0x640)) / (local_28 * local_2c)));
+  local_20 = (char *)0x7a9e77;
+  fVar14 = fVar13;
+  fVar15 = fVar13;
+  FUN_00403384();
+  if (in_ST4 < (float10)(float)local_20) {
+    local_20 = (char *)0x7a9e98;
+    cVar3 = (**(code **)(**(int **)(*(int *)PTR_DAT_008de3fc + 0x350) + 200))();
+    if (cVar3 != '\0') {
+      if (4 < *(int *)(local_8 + 8)) {
+        if (*(int *)(local_8 + 8) < 10) {
+          local_20 = "ruljis.leidenuniv.nl/group/jfcr/www/icvs/Index.htm";
+          local_24 = "Worldwide incidence of theft victimization is about ";
+          fVar8 = (float10)_DAT_008de1e0 * (float10)_DAT_007ac23c;
+          local_30 = SUB104(fVar8,0);
+          local_2c._0_2_ = (undefined2)((unkuint10)fVar8 >> 0x20);
+          local_2c._2_2_ = (undefined2)((unkuint10)fVar8 >> 0x30);
+          local_28._0_2_ = (undefined2)((unkuint10)fVar8 >> 0x40);
+          local_34 = (char *)0x7a9ee4;
+          FUN_0040c0a0("###.#",&local_34);
+          local_28._0_2_ = SUB42(local_34,0);
+          local_28._2_2_ = (undefined2)((uint)local_34 >> 0x10);
+          local_2c._0_2_ = 0xc2f8;
+          local_2c._2_2_ = 0x7a;
+          local_30 = 
+          "Property crimes are more frequent in cities and in countries where income is more unequally distributed. "
+          ;
+          local_34 = 
+          "The distribution of income is measured by the GINI index with a high index indicating a more "
+          ;
+          local_38 = 
+          "unequal distribution. The highest GINI index in the world (indicating the most inequality) "
+          ;
+          local_3c = 0xc460;
+          uStack_3a = 0x7a;
+          local_40 = (char *)0x7a9f17;
+          piVar5 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"Country");
+          local_40 = (char *)0x7a9f1f;
+          (**(code **)(*piVar5 + 0x60))(piVar5,&local_38);
+          local_40 = local_38;
+          local_44 = 0xc4ac;
+          uStack_42 = 0x7a;
+          fVar8 = (float10)local_c;
+          local_50 = SUB104(fVar8,0);
+          local_4c = (undefined *)((unkuint10)fVar8 >> 0x20);
+          local_48 = (undefined2)((unkuint10)fVar8 >> 0x40);
+          local_54 = (char *)0x7a9f3e;
+          FUN_0040c0a0(&DAT_007ac4c8,&local_3c);
+          local_48 = local_3c;
+          uStack_46 = uStack_3a;
+          local_4c = &DAT_007ac4d8;
+          local_50 = &DAT_007ac4e4;
+          local_54 = "\r";
+          local_58 = "Sources: UNICEF, State of the World\'s Children 2007 ";
+          local_5c = "and the International Crime Victim Survey, UNICRI, Rome";
+          local_60 = 0x7a9f67;
+          FUN_00404f10(&local_30,0xf);
+          local_20 = (char *)0x7a9f7b;
+          uVar6 = FUN_006dc398(*(undefined4 *)PTR_DAT_008de48c,
+                               "You have the opportunity to steal a toy that you very much want. Many other children in your country have such a toy. Will you steal it?"
+                               ,local_30);
+          if (0xffff < uVar6) {
+            local_20 = (char *)0x7a9f87;
+            uVar6 = thunk_FUN_00402974();
+          }
+          uStack_18._2_2_ = (short)uVar6;
+        }
+        else {
+          local_20 = "ruljis.leidenuniv.nl/group/jfcr/www/icvs/Index.htm";
+          local_24 = "Worldwide incidence of theft victimization is about ";
+          fVar8 = (float10)_DAT_008de1e0 * (float10)_DAT_007ac23c;
+          local_30 = SUB104(fVar8,0);
+          local_2c._0_2_ = (undefined2)((unkuint10)fVar8 >> 0x20);
+          local_2c._2_2_ = (undefined2)((unkuint10)fVar8 >> 0x30);
+          local_28._0_2_ = (undefined2)((unkuint10)fVar8 >> 0x40);
+          local_34 = (char *)0x7a9fba;
+          FUN_0040c0a0("###.#",&local_44);
+          local_28._0_2_ = local_44;
+          local_28._2_2_ = uStack_42;
+          local_2c._0_2_ = 0xc2f8;
+          local_2c._2_2_ = 0x7a;
+          local_30 = 
+          "Property crimes are more frequent in cities and in countries where income is more unequally distributed. "
+          ;
+          local_34 = 
+          "The distribution of income is measured by the GINI index with a high index indicating a more "
+          ;
+          local_38 = 
+          "unequal distribution. The highest GINI index in the world (indicating the most inequality) "
+          ;
+          local_3c = 0xc460;
+          uStack_3a = 0x7a;
+          local_40 = (char *)0x7a9fed;
+          piVar5 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"Country");
+          local_40 = (char *)0x7a9ff5;
+          (**(code **)(*piVar5 + 0x60))(piVar5,&local_48);
+          local_40 = (char *)CONCAT22(uStack_46,local_48);
+          local_44 = 0xc4ac;
+          uStack_42 = 0x7a;
+          fVar8 = (float10)local_c;
+          local_50 = SUB104(fVar8,0);
+          local_4c = (undefined *)((unkuint10)fVar8 >> 0x20);
+          local_48 = (undefined2)((unkuint10)fVar8 >> 0x40);
+          local_54 = (char *)0x7aa014;
+          FUN_0040c0a0(&DAT_007ac4c8,&local_4c);
+          local_48 = SUB42(local_4c,0);
+          uStack_46 = (undefined2)((uint)local_4c >> 0x10);
+          local_4c = &DAT_007ac4d8;
+          local_50 = &DAT_007ac4e4;
+          local_54 = "\r";
+          local_58 = "Sources: UNICEF, State of the World\'s Children 2007 ";
+          local_5c = "and the International Crime Victim Survey, UNICRI, Rome";
+          local_60 = 0x7aa03d;
+          FUN_00404f10(&local_40,0xf);
+          local_20 = (char *)0x7aa051;
+          uVar6 = FUN_006dc398(*(undefined4 *)PTR_DAT_008de48c,
+                               "You have the opportunity to steal some merchandise of considerable value. Others in your community have a lot more money than you do. Stealing might help your finances. Will you steal the merchandise?"
+                               ,local_40);
+          if (0xffff < uVar6) {
+            local_20 = (char *)0x7aa05d;
+            uVar6 = thunk_FUN_00402974();
+          }
+          uStack_18._2_2_ = (short)uVar6;
+        }
+      }
+      if (uStack_18._2_2_ == 6) {
+        local_20 = (char *)0x7aa08a;
+        FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Decided to steal.");
+        local_20 = (char *)0x7aa09d;
+        FUN_00796830(local_8,local_8 + 0x794,0);
+        if (0xc < *(int *)(local_8 + 8)) {
+          local_20 = (char *)0x7aa0af;
+          FUN_00403384();
+          if (_DAT_007ac6ec <= in_ST5) {
+            local_1c = 0.0;
+            local_24 = (char *)0x7aa1ea;
+            FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,"You\'ve been caught stealing.",0);
+            local_24 = (char *)0x7aa1fb;
+            FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Caught stealing.");
+            if ((*(char *)(local_8 + 100) == '\0') || (*(int *)(local_8 + 8) < 0x12)) {
+              local_1c = 0.0;
+              local_28._0_2_ = 0xa231;
+              local_28._2_2_ = 0x7a;
+              FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,
+                           "Because this was your first offense you will not be sent to prison. You have been sentenced to two years of probation and will need to make restitution to the victim."
+                           ,0);
+              local_28._0_2_ = 0xa242;
+              local_28._2_2_ = 0x7a;
+              FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Sentenced to two years of probation.");
+              *(undefined1 *)(local_8 + 100) = 1;
+              local_28._0_2_ = 0xa25c;
+              local_28._2_2_ = 0x7a;
+              FUN_00796830(local_8,local_8 + 0x7a4,0);
+              in_ST5 = in_ST6;
+              in_ST6 = in_ST7;
+              in_ST7 = fVar12;
+              fVar12 = fVar13;
+              fVar13 = fVar14;
+              fVar14 = fVar15;
+            }
+            else {
+              local_24 = (char *)0x7aa21a;
+              FUN_007e2c10(local_8,3);
+              in_ST5 = in_ST6;
+              in_ST6 = in_ST7;
+              in_ST7 = fVar12;
+              fVar12 = fVar13;
+              fVar13 = fVar14;
+              fVar14 = fVar15;
+            }
+          }
+          else {
+            local_20 = (char *)0x7aa0c5;
+            fVar8 = fVar15;
+            FUN_00403384();
+            *(float *)(local_8 + 0x64c) =
+                 *(float *)(local_8 + 0x64c) +
+                 (float)(((float10)local_28 * (float10)local_2c +
+                         (float10)*(float *)(local_8 + 0x628)) * in_ST6);
+            local_20 = (char *)0x0;
+            local_24 = "Your theft has netted ";
+            fVar9 = (float10)1.1275318e-38;
+            local_30 = SUB104(fVar9,0);
+            local_2c._0_2_ = (undefined2)((unkuint10)fVar9 >> 0x20);
+            local_2c._2_2_ = (undefined2)((unkuint10)fVar9 >> 0x30);
+            local_28._0_2_ = (undefined2)((unkuint10)fVar9 >> 0x40);
+            local_34 = (char *)0x7aa10e;
+            FUN_0040c0a0("###,###,###,##0",&local_54);
+            local_28._0_2_ = SUB42(local_54,0);
+            local_28._2_2_ = (undefined2)((uint)local_54 >> 0x10);
+            local_2c._0_2_ = 51000;
+            local_2c._2_2_ = 0x7a;
+            local_30 = (char *)0x7aa12d;
+            piVar5 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                                         "CurrencyPlural");
+            local_30 = (char *)0x7aa135;
+            (**(code **)(*piVar5 + 0x60))(piVar5,&local_58);
+            local_30 = local_58;
+            local_34 = ".";
+            local_38 = (char *)0x7aa14a;
+            FUN_00404f10(&local_50,5);
+            local_38 = (char *)0x7aa15b;
+            FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_50,0);
+            local_38 = "Stole goods worth ";
+            fVar9 = (float10)(float)local_24;
+            local_44 = SUB102(fVar9,0);
+            uStack_42 = (undefined2)((unkuint10)fVar9 >> 0x10);
+            local_40 = (char *)((unkuint10)fVar9 >> 0x20);
+            local_3c = (undefined2)((unkuint10)fVar9 >> 0x40);
+            local_48 = 0xa177;
+            uStack_46 = 0x7a;
+            FUN_0040c0a0("###,###,###,##0",&local_60);
+            local_3c = (undefined2)local_60;
+            uStack_3a = (undefined2)((uint)local_60 >> 0x10);
+            local_40 = " ";
+            local_44 = 0xa196;
+            uStack_42 = 0x7a;
+            piVar5 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                                         "CurrencyPlural");
+            local_44 = 0xa19e;
+            uStack_42 = 0x7a;
+            (**(code **)(*piVar5 + 0x60))(piVar5,local_64);
+            local_44 = local_64._0_2_;
+            uStack_42 = local_64._2_2_;
+            local_48 = 0xc4d8;
+            uStack_46 = 0x7a;
+            local_4c = (undefined *)0x7aa1b3;
+            FUN_00404f10(&local_5c,5);
+            local_20 = (char *)0x7aa1c2;
+            FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_5c);
+            local_20 = (char *)0x7aa1d0;
+            FUN_006de790(*(undefined4 *)PTR_DAT_008dea04,0);
+            in_ST5 = in_ST7;
+            in_ST6 = fVar12;
+            in_ST7 = fVar13;
+            fVar12 = fVar14;
+            fVar13 = fVar15;
+            fVar14 = fVar8;
+          }
+        }
+      }
+      else if (uStack_18._2_2_ == 7) {
+        local_20 = (char *)0x7aa271;
+        FUN_00796830(local_8,local_8 + 0x794,1);
+      }
+    }
+  }
+  local_20 = (char *)0x7aa2f8;
+  fVar15 = fVar14;
+  fVar8 = fVar14;
+  FUN_00403384();
+  if (in_ST5 < (float10)(float)local_20) {
+    local_20 = (char *)0x7aa319;
+    cVar3 = (**(code **)(**(int **)(*(int *)PTR_DAT_008de3fc + 0x368) + 200))();
+    if ((cVar3 != '\0') && (0xe < *(int *)(local_8 + 8))) {
+      local_20 = "ruljis.leidenuniv.nl/group/jfcr/www/icvs/Index.htm";
+      local_24 = "Worldwide incidence of robbery victimization is about ";
+      fVar9 = (float10)_DAT_008de1e4 * (float10)_DAT_007ac23c;
+      local_30 = SUB104(fVar9,0);
+      local_2c._0_2_ = (undefined2)((unkuint10)fVar9 >> 0x20);
+      local_2c._2_2_ = (undefined2)((unkuint10)fVar9 >> 0x30);
+      local_28._0_2_ = (undefined2)((unkuint10)fVar9 >> 0x40);
+      local_34 = (char *)0x7aa358;
+      FUN_0040c0a0("###.#",local_6c);
+      local_28._0_2_ = local_6c._0_2_;
+      local_28._2_2_ = local_6c._2_2_;
+      local_2c._0_2_ = 0xc2f8;
+      local_2c._2_2_ = 0x7a;
+      local_30 = 
+      "Property crimes are more frequent in cities and in countries where income is more unequally distributed. "
+      ;
+      local_34 = 
+      "The distribution of income is measured by the GINI index with a high index indicating a more "
+      ;
+      local_38 = 
+      "unequal distribution. The highest GINI index in the world (indicating the most inequality) ";
+      local_3c = 0xc460;
+      uStack_3a = 0x7a;
+      local_40 = (char *)0x7aa38b;
+      piVar5 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"Country");
+      local_40 = (char *)0x7aa393;
+      (**(code **)(*piVar5 + 0x60))(piVar5,&local_70);
+      local_40 = local_70;
+      local_44 = 0xc4ac;
+      uStack_42 = 0x7a;
+      fVar9 = (float10)local_c;
+      local_50 = SUB104(fVar9,0);
+      local_4c = (undefined *)((unkuint10)fVar9 >> 0x20);
+      local_48 = (undefined2)((unkuint10)fVar9 >> 0x40);
+      local_54 = (char *)0x7aa3b2;
+      fVar9 = fVar8;
+      FUN_0040c0a0(&DAT_007ac4c8,local_74);
+      local_48 = local_74._0_2_;
+      uStack_46 = local_74._2_2_;
+      local_4c = &DAT_007ac4d8;
+      local_50 = &DAT_007ac4e4;
+      local_54 = "\r";
+      local_58 = "Sources: UNICEF, State of the World\'s Children 2007 ";
+      local_5c = "and the International Crime Victim Survey, UNICRI, Rome";
+      local_60 = 0x7aa3db;
+      FUN_00404f10(&local_68,0xf);
+      local_20 = (char *)0x7aa3ef;
+      uVar6 = FUN_006dc398(*(undefined4 *)PTR_DAT_008de48c,
+                           "Some people and shops in your area seem vulnerable to a well planned robbery. There is some wealth in your community that you could really use a share of. Will you attempt rob someone to get some money and ease your financial plight?"
+                           ,local_68);
+      if (0xffff < uVar6) {
+        local_20 = (char *)0x7aa3fb;
+        uVar6 = thunk_FUN_00402974();
+      }
+      uStack_18._2_2_ = (short)uVar6;
+      if (uStack_18._2_2_ == 6) {
+        local_20 = (char *)0x7aa428;
+        FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Decided to commit a robbery.");
+        local_20 = (char *)0x7aa43b;
+        FUN_00796830(local_8,local_8 + 0x794,0);
+        if (0xc < *(int *)(local_8 + 8)) {
+          local_20 = (char *)0x7aa44d;
+          FUN_00403384();
+          if ((float10)_DAT_007ac9f0 <= in_ST6) {
+            local_1c = 0.0;
+            local_24 = (char *)0x7aa595;
+            FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,"You\'ve been caught attempting a robbery."
+                         ,0);
+            local_24 = (char *)0x7aa5a6;
+            FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Caught attempting a robbery.");
+            if (*(char *)(local_8 + 100) == '\0') {
+              local_24 = (char *)0x7aa5cb;
+              FUN_007e2c10(local_8,5);
+              *(undefined1 *)(local_8 + 100) = 1;
+              local_24 = (char *)0x7aa5e5;
+              FUN_00796830(local_8,local_8 + 0x7a4,0);
+              in_ST6 = in_ST7;
+              in_ST7 = fVar12;
+              fVar12 = fVar13;
+              fVar13 = fVar14;
+              fVar14 = fVar15;
+              fVar15 = fVar8;
+            }
+            else {
+              local_24 = (char *)0x7aa5bc;
+              FUN_007e2c10(local_8,10);
+              in_ST6 = in_ST7;
+              in_ST7 = fVar12;
+              fVar12 = fVar13;
+              fVar13 = fVar14;
+              fVar14 = fVar15;
+              fVar15 = fVar8;
+            }
+          }
+          else {
+            local_20 = (char *)0x7aa461;
+            FUN_00403384();
+            *(float *)(local_8 + 0x64c) =
+                 *(float *)(local_8 + 0x64c) +
+                 (float)(((float10)(float)CONCAT22(local_28._2_2_,(undefined2)local_28) *
+                          (float10)(float)CONCAT22(local_2c._2_2_,(undefined2)local_2c) +
+                         (float10)*(float *)(local_8 + 0x628)) * in_ST7 * (float10)_DAT_007ac9f4);
+            local_20 = (char *)0x0;
+            local_24 = "Your robbery has netted ";
+            fVar10 = (float10)1.1276394e-38;
+            local_30 = SUB104(fVar10,0);
+            local_2c._0_2_ = (undefined2)((unkuint10)fVar10 >> 0x20);
+            local_2c._2_2_ = (undefined2)((unkuint10)fVar10 >> 0x30);
+            local_28._0_2_ = (undefined2)((unkuint10)fVar10 >> 0x40);
+            local_34 = (char *)0x7aa4b0;
+            FUN_0040c0a0("###,###,###,##0",local_7c);
+            local_28._0_2_ = local_7c._0_2_;
+            local_28._2_2_ = local_7c._2_2_;
+            local_2c._0_2_ = 51000;
+            local_2c._2_2_ = 0x7a;
+            local_30 = (char *)0x7aa4cf;
+            piVar5 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                                         "CurrencyPlural");
+            local_30 = (char *)0x7aa4d7;
+            (**(code **)(*piVar5 + 0x60))(piVar5,&local_80);
+            local_30 = local_80;
+            local_34 = ".";
+            local_38 = (char *)0x7aa4ec;
+            FUN_00404f10(&local_78,5);
+            local_38 = (char *)0x7aa4fd;
+            FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_78,0);
+            local_38 = "Got ";
+            fVar10 = (float10)(float)local_24;
+            local_44 = SUB102(fVar10,0);
+            uStack_42 = (undefined2)((unkuint10)fVar10 >> 0x10);
+            local_40 = (char *)((unkuint10)fVar10 >> 0x20);
+            local_3c = (undefined2)((unkuint10)fVar10 >> 0x40);
+            local_48 = 0xa51c;
+            uStack_46 = 0x7a;
+            FUN_0040c0a0("###,###,###,##0",local_88);
+            local_3c = local_88._0_2_;
+            uStack_3a = local_88._2_2_;
+            local_40 = " ";
+            local_44 = 0xa53e;
+            uStack_42 = 0x7a;
+            piVar5 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                                         "CurrencyPlural");
+            local_44 = 0xa549;
+            uStack_42 = 0x7a;
+            (**(code **)(*piVar5 + 0x60))(piVar5,local_8c);
+            local_44 = local_8c._0_2_;
+            uStack_42 = local_8c._2_2_;
+            local_48 = 0xca34;
+            uStack_46 = 0x7a;
+            local_4c = (undefined *)0x7aa561;
+            FUN_00404f10(&local_84,5);
+            local_20 = (char *)0x7aa570;
+            FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_84);
+            local_20 = (char *)0x7aa57e;
+            FUN_006de790(*(undefined4 *)PTR_DAT_008dea04,0);
+            in_ST6 = fVar12;
+            in_ST7 = fVar13;
+            fVar12 = fVar14;
+            fVar13 = fVar15;
+            fVar14 = fVar8;
+            fVar15 = fVar9;
+          }
+        }
+      }
+      else if (uStack_18._2_2_ == 7) {
+        local_20 = (char *)0x7aa5fa;
+        FUN_00796830(local_8,local_8 + 0x794,1);
+      }
+    }
+  }
+  local_20 = (char *)0x7aa681;
+  fVar8 = fVar15;
+  fVar9 = fVar15;
+  FUN_00403384();
+  if (in_ST6 < (float10)(float)local_20) {
+    local_20 = (char *)0x7aa6a2;
+    cVar3 = (**(code **)(**(int **)(*(int *)PTR_DAT_008de3fc + 0x350) + 200))();
+    if ((cVar3 != '\0') && (0x10 < *(int *)(local_8 + 8))) {
+      local_20 = "ruljis.leidenuniv.nl/group/jfcr/www/icvs/Index.htm";
+      local_24 = "Worldwide incidence of burglary victimization is about ";
+      fVar10 = (float10)_DAT_008de1e8 * (float10)_DAT_007ac23c;
+      local_30 = SUB104(fVar10,0);
+      local_2c._0_2_ = (undefined2)((unkuint10)fVar10 >> 0x20);
+      local_2c._2_2_ = (undefined2)((unkuint10)fVar10 >> 0x30);
+      local_28._0_2_ = (undefined2)((unkuint10)fVar10 >> 0x40);
+      local_34 = (char *)0x7aa6e4;
+      FUN_0040c0a0("###.#",local_94);
+      local_28._0_2_ = local_94._0_2_;
+      local_28._2_2_ = local_94._2_2_;
+      local_2c._0_2_ = 0xc2f8;
+      local_2c._2_2_ = 0x7a;
+      local_30 = 
+      "Property crimes are more frequent in cities and in countries where income is more unequally distributed. "
+      ;
+      local_34 = 
+      "The distribution of income is measured by the GINI index with a high index indicating a more "
+      ;
+      local_38 = 
+      "unequal distribution. The highest GINI index in the world (indicating the most inequality) ";
+      local_3c = 0xc460;
+      uStack_3a = 0x7a;
+      local_40 = (char *)0x7aa71a;
+      piVar5 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"Country");
+      local_40 = (char *)0x7aa725;
+      (**(code **)(*piVar5 + 0x60))(piVar5,&local_98);
+      local_40 = local_98;
+      local_44 = 0xc4ac;
+      uStack_42 = 0x7a;
+      fVar10 = (float10)local_c;
+      local_50 = SUB104(fVar10,0);
+      local_4c = (undefined *)((unkuint10)fVar10 >> 0x20);
+      local_48 = (undefined2)((unkuint10)fVar10 >> 0x40);
+      local_54 = (char *)0x7aa74a;
+      FUN_0040c0a0(&DAT_007ac4c8,local_9c);
+      local_48 = local_9c._0_2_;
+      uStack_46 = local_9c._2_2_;
+      local_4c = &DAT_007ac4d8;
+      local_50 = &DAT_007ac4e4;
+      local_54 = "\r";
+      local_58 = "Sources: UNICEF, State of the World\'s Children 2007 ";
+      local_5c = "and the International Crime Victim Survey, UNICRI, Rome";
+      local_60 = 0x7aa779;
+      FUN_00404f10(&local_90,0xf);
+      local_20 = (char *)0x7aa790;
+      uVar6 = FUN_006dc398(*(undefined4 *)PTR_DAT_008de48c,
+                           "Some homes and shops in your area seem vulnerable to a burglary. The owners have a lot more money than you do. Will you attempt break into a house or shop to get some money to ease your financial plight?"
+                           ,local_90);
+      if (0xffff < uVar6) {
+        local_20 = (char *)0x7aa79c;
+        uVar6 = thunk_FUN_00402974();
+      }
+      uStack_18._2_2_ = (short)uVar6;
+      if (uStack_18._2_2_ == 6) {
+        local_20 = (char *)0x7aa7c9;
+        FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Decided to commit a burglary.");
+        local_20 = (char *)0x7aa7dc;
+        FUN_00796830(local_8,local_8 + 0x794,0);
+        if (0xc < *(int *)(local_8 + 8)) {
+          local_20 = (char *)0x7aa7ee;
+          FUN_00403384();
+          if (_DAT_007ac250 <= in_ST7) {
+            local_1c = 0.0;
+            local_24 = (char *)0x7aa950;
+            FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,
+                         "You\'ve been caught attempting a burglary.",0);
+            local_24 = (char *)0x7aa961;
+            FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Caught attempting a burglary.");
+            if (*(char *)(local_8 + 100) == '\0') {
+              local_24 = (char *)0x7aa986;
+              FUN_007e2c10(local_8,3);
+              *(undefined1 *)(local_8 + 100) = 1;
+              local_24 = (char *)0x7aa9a0;
+              FUN_00796830(local_8,local_8 + 0x7a4,0);
+              in_ST7 = fVar12;
+              fVar12 = fVar13;
+              fVar13 = fVar14;
+              fVar14 = fVar15;
+              fVar15 = fVar8;
+              fVar8 = fVar9;
+            }
+            else {
+              local_24 = (char *)0x7aa977;
+              FUN_007e2c10(local_8,5);
+              in_ST7 = fVar12;
+              fVar12 = fVar13;
+              fVar13 = fVar14;
+              fVar14 = fVar15;
+              fVar15 = fVar8;
+              fVar8 = fVar9;
+            }
+          }
+          else {
+            local_20 = (char *)0x7aa804;
+            fVar10 = fVar9;
+            FUN_00403384();
+            *(float *)(local_8 + 0x64c) =
+                 *(float *)(local_8 + 0x64c) +
+                 (float)(((float10)(float)CONCAT22(local_28._2_2_,(undefined2)local_28) *
+                          (float10)(float)CONCAT22(local_2c._2_2_,(undefined2)local_2c) +
+                         (float10)*(float *)(local_8 + 0x628)) * fVar12 * (float10)_DAT_007ac9f4);
+            local_20 = (char *)0x0;
+            local_24 = "Your burglary has netted ";
+            fVar12 = (float10)1.1277073e-38;
+            local_30 = SUB104(fVar12,0);
+            local_2c._0_2_ = (undefined2)((unkuint10)fVar12 >> 0x20);
+            local_2c._2_2_ = (undefined2)((unkuint10)fVar12 >> 0x30);
+            local_28._0_2_ = (undefined2)((unkuint10)fVar12 >> 0x40);
+            local_34 = (char *)0x7aa856;
+            FUN_0040c0a0("###,###,###,##0",local_a4);
+            local_28._0_2_ = local_a4._0_2_;
+            local_28._2_2_ = local_a4._2_2_;
+            local_2c._0_2_ = 51000;
+            local_2c._2_2_ = 0x7a;
+            local_30 = (char *)0x7aa878;
+            piVar5 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                                         "CurrencyPlural");
+            local_30 = (char *)0x7aa883;
+            (**(code **)(*piVar5 + 0x60))(piVar5,&local_a8);
+            local_30 = local_a8;
+            local_34 = ".";
+            local_38 = (char *)0x7aa89e;
+            FUN_00404f10(&local_a0,5);
+            local_38 = (char *)0x7aa8b2;
+            FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_a0,0);
+            local_38 = "Got ";
+            fVar12 = (float10)(float)local_24;
+            local_44 = SUB102(fVar12,0);
+            uStack_42 = (undefined2)((unkuint10)fVar12 >> 0x10);
+            local_40 = (char *)((unkuint10)fVar12 >> 0x20);
+            local_3c = (undefined2)((unkuint10)fVar12 >> 0x40);
+            local_48 = 0xa8d1;
+            uStack_46 = 0x7a;
+            FUN_0040c0a0("###,###,###,##0",local_b0);
+            local_3c = local_b0._0_2_;
+            uStack_3a = local_b0._2_2_;
+            local_40 = " ";
+            local_44 = 0xa8f3;
+            uStack_42 = 0x7a;
+            piVar5 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                                         "CurrencyPlural");
+            local_44 = 0xa8fe;
+            uStack_42 = 0x7a;
+            (**(code **)(*piVar5 + 0x60))(piVar5,local_b4);
+            local_44 = local_b4._0_2_;
+            uStack_42 = local_b4._2_2_;
+            local_48 = 0xcc08;
+            uStack_46 = 0x7a;
+            local_4c = (undefined *)0x7aa919;
+            FUN_00404f10(&local_ac,5);
+            local_20 = (char *)0x7aa92b;
+            FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_ac);
+            local_20 = (char *)0x7aa939;
+            FUN_006de790(*(undefined4 *)PTR_DAT_008dea04,0);
+            in_ST7 = fVar13;
+            fVar12 = fVar14;
+            fVar13 = fVar15;
+            fVar14 = fVar8;
+            fVar15 = fVar9;
+            fVar8 = fVar10;
+          }
+        }
+      }
+      else if (uStack_18._2_2_ == 7) {
+        local_20 = (char *)0x7aa9b5;
+        FUN_00796830(local_8,local_8 + 0x794,1);
+      }
+    }
+  }
+  local_20 = (char *)0x7aaa3c;
+  fVar9 = fVar8;
+  fVar10 = fVar8;
+  FUN_00403384();
+  if (in_ST7 < (float10)(float)local_20) {
+    local_20 = (char *)0x7aaa5d;
+    cVar3 = (**(code **)(**(int **)(*(int *)PTR_DAT_008de3fc + 0x35c) + 200))();
+    if ((cVar3 != '\0') && (0xf < *(int *)(local_8 + 8))) {
+      local_20 = "ruljis.leidenuniv.nl/group/jfcr/www/icvs/Index.htm";
+      local_24 = "Worldwide incidence of car theft victimization is about ";
+      fVar11 = (float10)_DAT_008de1ec * (float10)_DAT_007ac23c;
+      local_30 = SUB104(fVar11,0);
+      local_2c._0_2_ = (undefined2)((unkuint10)fVar11 >> 0x20);
+      local_2c._2_2_ = (undefined2)((unkuint10)fVar11 >> 0x30);
+      local_28._0_2_ = (undefined2)((unkuint10)fVar11 >> 0x40);
+      local_34 = (char *)0x7aaa9f;
+      FUN_0040c0a0("###.#",local_bc);
+      local_28._0_2_ = local_bc._0_2_;
+      local_28._2_2_ = local_bc._2_2_;
+      local_2c._0_2_ = 0xc2f8;
+      local_2c._2_2_ = 0x7a;
+      local_30 = 
+      "Property crimes are more frequent in cities and in countries where income is more unequally distributed. "
+      ;
+      local_34 = 
+      "The distribution of income is measured by the GINI index with a high index indicating a more "
+      ;
+      local_38 = 
+      "unequal distribution. The highest GINI index in the world (indicating the most inequality) ";
+      local_3c = 0xc460;
+      uStack_3a = 0x7a;
+      local_40 = (char *)0x7aaad5;
+      piVar5 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"Country");
+      local_40 = (char *)0x7aaae0;
+      (**(code **)(*piVar5 + 0x60))(piVar5,&local_c0);
+      local_40 = local_c0;
+      local_44 = 0xc4ac;
+      uStack_42 = 0x7a;
+      fVar11 = (float10)local_c;
+      local_50 = SUB104(fVar11,0);
+      local_4c = (undefined *)((unkuint10)fVar11 >> 0x20);
+      local_48 = (undefined2)((unkuint10)fVar11 >> 0x40);
+      local_54 = (char *)0x7aab05;
+      FUN_0040c0a0(&DAT_007ac4c8,local_c4);
+      local_48 = local_c4._0_2_;
+      uStack_46 = local_c4._2_2_;
+      local_4c = &DAT_007ac4d8;
+      local_50 = &DAT_007ac4e4;
+      local_54 = "\r";
+      local_58 = "Sources: UNICEF, State of the World\'s Children 2007 ";
+      local_5c = "and the International Crime Victim Survey, UNICRI, Rome";
+      local_60 = 0x7aab34;
+      FUN_00404f10(&local_b8,0xf);
+      local_20 = (char *)0x7aab4b;
+      uVar6 = FUN_006dc398(*(undefined4 *)PTR_DAT_008de48c,
+                           "Some cars in your neighborhood are easily broken into and stolen. Some of these cars have been left unlocked. Will you attempt get into a car and steal it to ease your financial plight?"
+                           ,local_b8);
+      if (0xffff < uVar6) {
+        local_20 = (char *)0x7aab57;
+        uVar6 = thunk_FUN_00402974();
+      }
+      uStack_18._2_2_ = (short)uVar6;
+      if (uStack_18._2_2_ == 6) {
+        local_20 = (char *)0x7aab84;
+        FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Decided to steal a car.");
+        local_20 = (char *)0x7aab97;
+        FUN_00796830(local_8,local_8 + 0x794,0);
+        if (0xf < *(int *)(local_8 + 8)) {
+          local_20 = (char *)0x7aaba9;
+          FUN_00403384();
+          if (_DAT_007acd9c <= fVar12) {
+            local_1c = 0.0;
+            local_24 = (char *)0x7aad13;
+            FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,
+                         "You\'ve been caught attempting a car theft.",0);
+            local_24 = (char *)0x7aad24;
+            FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Caught attempting a car theft.");
+            if (*(char *)(local_8 + 100) == '\0') {
+              local_24 = (char *)0x7aad49;
+              FUN_007e2c10(local_8,3);
+              *(undefined1 *)(local_8 + 100) = 1;
+              local_24 = (char *)0x7aad63;
+              FUN_00796830(local_8,local_8 + 0x7a4,0);
+              fVar12 = fVar13;
+              fVar13 = fVar14;
+              fVar14 = fVar15;
+              fVar15 = fVar8;
+              fVar8 = fVar9;
+              fVar9 = fVar10;
+            }
+            else {
+              local_24 = (char *)0x7aad3a;
+              FUN_007e2c10(local_8,5);
+              fVar12 = fVar13;
+              fVar13 = fVar14;
+              fVar14 = fVar15;
+              fVar15 = fVar8;
+              fVar8 = fVar9;
+              fVar9 = fVar10;
+            }
+          }
+          else {
+            local_20 = (char *)0x7aabbf;
+            fVar11 = fVar10;
+            FUN_00403384();
+            *(float *)(local_8 + 0x64c) =
+                 *(float *)(local_8 + 0x64c) +
+                 (float)(fVar13 * (float10)_DAT_007acda8 *
+                        (float10)(float)CONCAT22(local_2c._2_2_,(undefined2)local_2c));
+            local_20 = (char *)0x0;
+            local_24 = "Your car theft has netted ";
+            local_28._0_2_ = 0xabf3;
+            local_28._2_2_ = 0x7a;
+            local_d0 = FUN_00403368(5000);
+            fVar13 = (float10)local_d0 *
+                     (float10)(float)CONCAT22(local_2c._2_2_,(undefined2)local_2c);
+            local_30 = SUB104(fVar13,0);
+            local_2c._0_2_ = (undefined2)((unkuint10)fVar13 >> 0x20);
+            local_2c._2_2_ = (undefined2)((unkuint10)fVar13 >> 0x30);
+            local_28._0_2_ = (undefined2)((unkuint10)fVar13 >> 0x40);
+            local_34 = (char *)0x7aac19;
+            FUN_0040c0a0("###,###,###,##0",local_cc);
+            local_28._0_2_ = local_cc._0_2_;
+            local_28._2_2_ = local_cc._2_2_;
+            local_2c._0_2_ = 51000;
+            local_2c._2_2_ = 0x7a;
+            local_30 = (char *)0x7aac3b;
+            piVar5 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                                         "CurrencyPlural");
+            local_30 = (char *)0x7aac46;
+            (**(code **)(*piVar5 + 0x60))(piVar5,&local_d4);
+            local_30 = local_d4;
+            local_34 = ".";
+            local_38 = (char *)0x7aac61;
+            FUN_00404f10(&local_c8,5);
+            local_38 = (char *)0x7aac75;
+            FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_c8,0);
+            local_38 = "Got ";
+            fVar13 = (float10)(float)local_24;
+            local_44 = SUB102(fVar13,0);
+            uStack_42 = (undefined2)((unkuint10)fVar13 >> 0x10);
+            local_40 = (char *)((unkuint10)fVar13 >> 0x20);
+            local_3c = (undefined2)((unkuint10)fVar13 >> 0x40);
+            local_48 = 0xac94;
+            uStack_46 = 0x7a;
+            FUN_0040c0a0("###,###,###,##0",local_dc);
+            local_3c = local_dc._0_2_;
+            uStack_3a = local_dc._2_2_;
+            local_40 = " ";
+            local_44 = 0xacb6;
+            uStack_42 = 0x7a;
+            piVar5 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                                         "CurrencyPlural");
+            local_44 = 0xacc1;
+            uStack_42 = 0x7a;
+            (**(code **)(*piVar5 + 0x60))(piVar5,local_e0);
+            local_44 = local_e0._0_2_;
+            uStack_42 = local_e0._2_2_;
+            local_48 = 0xcdd8;
+            uStack_46 = 0x7a;
+            local_4c = (undefined *)0x7aacdc;
+            FUN_00404f10(&local_d8,5);
+            local_20 = (char *)0x7aacee;
+            FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_d8);
+            local_20 = (char *)0x7aacfc;
+            FUN_006de790(*(undefined4 *)PTR_DAT_008dea04,0);
+            fVar12 = fVar14;
+            fVar13 = fVar15;
+            fVar14 = fVar8;
+            fVar15 = fVar9;
+            fVar8 = fVar10;
+            fVar9 = fVar11;
+          }
+        }
+      }
+      else if (uStack_18._2_2_ == 7) {
+        local_20 = (char *)0x7aad78;
+        FUN_00796830(local_8,local_8 + 0x794,1);
+      }
+    }
+  }
+  local_20 = (char *)0x7aadff;
+  fVar10 = fVar9;
+  fVar11 = fVar9;
+  FUN_00403384();
+  if (fVar12 < (float10)(float)local_20) {
+    local_20 = (char *)0x7aae20;
+    cVar3 = (**(code **)(**(int **)(*(int *)PTR_DAT_008de3fc + 0x35c) + 200))();
+    if (((cVar3 != '\0') && (8 < *(int *)(local_8 + 8))) && (*(int *)(local_8 + 8) < 0x1e)) {
+      local_20 = "ruljis.leidenuniv.nl/group/jfcr/www/icvs/Index.htm";
+      local_24 = "Worldwide incidence of bicycle victimization is about ";
+      fVar12 = (float10)_DAT_008de1f0 * (float10)_DAT_007ac23c;
+      local_30 = SUB104(fVar12,0);
+      local_2c._0_2_ = (undefined2)((unkuint10)fVar12 >> 0x20);
+      local_2c._2_2_ = (undefined2)((unkuint10)fVar12 >> 0x30);
+      local_28._0_2_ = (undefined2)((unkuint10)fVar12 >> 0x40);
+      local_34 = (char *)0x7aae6f;
+      FUN_0040c0a0("###.#",local_e8);
+      local_28._0_2_ = local_e8._0_2_;
+      local_28._2_2_ = local_e8._2_2_;
+      local_2c._0_2_ = 0xc2f8;
+      local_2c._2_2_ = 0x7a;
+      local_30 = 
+      "Property crimes are more frequent in cities and in countries where income is more unequally distributed. "
+      ;
+      local_34 = 
+      "The distribution of income is measured by the GINI index with a high index indicating a more "
+      ;
+      local_38 = 
+      "unequal distribution. The highest GINI index in the world (indicating the most inequality) ";
+      local_3c = 0xc460;
+      uStack_3a = 0x7a;
+      local_40 = (char *)0x7aaea5;
+      piVar5 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"Country");
+      local_40 = (char *)0x7aaeb0;
+      (**(code **)(*piVar5 + 0x60))(piVar5,&local_ec);
+      local_40 = local_ec;
+      local_44 = 0xc4ac;
+      uStack_42 = 0x7a;
+      fVar12 = (float10)local_c;
+      local_50 = SUB104(fVar12,0);
+      local_4c = (undefined *)((unkuint10)fVar12 >> 0x20);
+      local_48 = (undefined2)((unkuint10)fVar12 >> 0x40);
+      local_54 = (char *)0x7aaed5;
+      FUN_0040c0a0(&DAT_007ac4c8,local_f0);
+      local_48 = local_f0._0_2_;
+      uStack_46 = local_f0._2_2_;
+      local_4c = &DAT_007ac4d8;
+      local_50 = &DAT_007ac4e4;
+      local_54 = "\r";
+      local_58 = "Sources: UNICEF, State of the World\'s Children 2007 ";
+      local_5c = "and the International Crime Victim Survey, UNICRI, Rome";
+      local_60 = 0x7aaf04;
+      FUN_00404f10(&local_e4,0xf);
+      local_20 = (char *)0x7aaf1b;
+      uVar6 = FUN_006dc398(*(undefined4 *)PTR_DAT_008de48c,
+                           "Some bicycles in your neighborhood would be easy to steal. People have left them poorly protected. Will you attempt steal a bicycle to ease your financial plight?"
+                           ,local_e4);
+      if (0xffff < uVar6) {
+        local_20 = (char *)0x7aaf27;
+        uVar6 = thunk_FUN_00402974();
+      }
+      uStack_18._2_2_ = (short)uVar6;
+      if (uStack_18._2_2_ == 6) {
+        local_20 = (char *)0x7aaf54;
+        FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Decided to steal a bicycle.");
+        local_20 = (char *)0x7aaf67;
+        FUN_00796830(local_8,local_8 + 0x794,0);
+        if (9 < *(int *)(local_8 + 8)) {
+          local_20 = (char *)0x7aaf79;
+          FUN_00403384();
+          if (_DAT_007ac250 <= fVar13) {
+            local_1c = 0.0;
+            local_24 = (char *)0x7ab0e6;
+            FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,
+                         "You\'ve been caught attempting a bicycle theft.",0);
+            local_24 = (char *)0x7ab0f7;
+            FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Caught attempting a bicycle theft.");
+            if ((*(char *)(local_8 + 100) == '\0') || (*(int *)(local_8 + 8) < 0x12)) {
+              local_1c = 0.0;
+              local_28._0_2_ = 0xb12d;
+              local_28._2_2_ = 0x7a;
+              FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,
+                           "Because this was your first offense or because of your age you will not be sent to prison. You have been sentenced to one year of probation and will need to make restitution to the victim."
+                           ,0);
+              local_28._0_2_ = 0xb13e;
+              local_28._2_2_ = 0x7a;
+              FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Sentenced to one year of probation.");
+              *(undefined1 *)(local_8 + 100) = 1;
+              local_28._0_2_ = 0xb158;
+              local_28._2_2_ = 0x7a;
+              FUN_00796830(local_8,local_8 + 0x7a4,0);
+              fVar13 = fVar14;
+              fVar14 = fVar15;
+              fVar15 = fVar8;
+              fVar8 = fVar9;
+              fVar9 = fVar10;
+              fVar10 = fVar11;
+            }
+            else {
+              local_24 = (char *)0x7ab116;
+              FUN_007e2c10(local_8,2);
+              fVar13 = fVar14;
+              fVar14 = fVar15;
+              fVar15 = fVar8;
+              fVar8 = fVar9;
+              fVar9 = fVar10;
+              fVar10 = fVar11;
+            }
+          }
+          else {
+            local_20 = (char *)0x7aaf8f;
+            fVar12 = fVar11;
+            FUN_00403384();
+            *(float *)(local_8 + 0x64c) =
+                 *(float *)(local_8 + 0x64c) +
+                 (float)(fVar14 * (float10)_DAT_007acf58 *
+                        (float10)(float)CONCAT22(local_2c._2_2_,(undefined2)local_2c));
+            local_20 = (char *)0x0;
+            local_24 = "Your bicycle theft has netted ";
+            local_28._0_2_ = 0xafc3;
+            local_28._2_2_ = 0x7a;
+            local_d0 = FUN_00403368(200);
+            fVar13 = (float10)local_d0 *
+                     (float10)(float)CONCAT22(local_2c._2_2_,(undefined2)local_2c);
+            local_30 = SUB104(fVar13,0);
+            local_2c._0_2_ = (undefined2)((unkuint10)fVar13 >> 0x20);
+            local_2c._2_2_ = (undefined2)((unkuint10)fVar13 >> 0x30);
+            local_28._0_2_ = (undefined2)((unkuint10)fVar13 >> 0x40);
+            local_34 = (char *)0x7aafe9;
+            FUN_0040c0a0("###,###,###,##0",local_f8);
+            local_28._0_2_ = local_f8._0_2_;
+            local_28._2_2_ = local_f8._2_2_;
+            local_2c._0_2_ = 51000;
+            local_2c._2_2_ = 0x7a;
+            local_30 = (char *)0x7ab00b;
+            piVar5 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                                         "CurrencyPlural");
+            local_30 = (char *)0x7ab016;
+            (**(code **)(*piVar5 + 0x60))(piVar5,&local_fc);
+            local_30 = local_fc;
+            local_34 = ".";
+            local_38 = (char *)0x7ab031;
+            FUN_00404f10(&local_f4,5);
+            local_38 = (char *)0x7ab045;
+            FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_f4,0);
+            local_38 = "Got ";
+            fVar13 = (float10)(float)local_24;
+            local_44 = SUB102(fVar13,0);
+            uStack_42 = (undefined2)((unkuint10)fVar13 >> 0x10);
+            local_40 = (char *)((unkuint10)fVar13 >> 0x20);
+            local_3c = (undefined2)((unkuint10)fVar13 >> 0x40);
+            local_48 = 0xb064;
+            uStack_46 = 0x7a;
+            FUN_0040c0a0("###,###,###,##0",local_104);
+            local_3c = local_104._0_2_;
+            uStack_3a = local_104._2_2_;
+            local_40 = " ";
+            local_44 = 0xb086;
+            uStack_42 = 0x7a;
+            piVar5 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                                         "CurrencyPlural");
+            local_44 = 0xb091;
+            uStack_42 = 0x7a;
+            (**(code **)(*piVar5 + 0x60))(piVar5,local_108);
+            local_44 = local_108._0_2_;
+            uStack_42 = local_108._2_2_;
+            local_48 = 0xcf8c;
+            uStack_46 = 0x7a;
+            local_4c = (undefined *)0x7ab0ac;
+            FUN_00404f10(&local_100,5);
+            local_20 = (char *)0x7ab0be;
+            FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_100);
+            local_20 = (char *)0x7ab0cc;
+            FUN_006de790(*(undefined4 *)PTR_DAT_008dea04,0);
+            fVar13 = fVar15;
+            fVar14 = fVar8;
+            fVar15 = fVar9;
+            fVar8 = fVar10;
+            fVar9 = fVar11;
+            fVar10 = fVar12;
+          }
+        }
+      }
+      else if (uStack_18._2_2_ == 7) {
+        local_20 = (char *)0x7ab16d;
+        FUN_00796830(local_8,local_8 + 0x794,1);
+      }
+    }
+  }
+  local_20 = (char *)0x7ab1e1;
+  fVar12 = fVar10;
+  fVar11 = fVar10;
+  FUN_00403384();
+  if (fVar13 < (float10)(float)local_20) {
+    local_20 = (char *)0x7ab202;
+    cVar3 = (**(code **)(**(int **)(*(int *)PTR_DAT_008de3fc + 0x364) + 200))();
+    if ((cVar3 != '\0') && (0x10 < *(int *)(local_8 + 8))) {
+      local_20 = "ruljis.leidenuniv.nl/group/jfcr/www/icvs/Index.htm";
+      local_24 = "Worldwide incidence of fraud victimization is about ";
+      fVar13 = (float10)_DAT_008de1f4 * (float10)_DAT_007ac23c;
+      local_30 = SUB104(fVar13,0);
+      local_2c._0_2_ = (undefined2)((unkuint10)fVar13 >> 0x20);
+      local_2c._2_2_ = (undefined2)((unkuint10)fVar13 >> 0x30);
+      local_28._0_2_ = (undefined2)((unkuint10)fVar13 >> 0x40);
+      local_34 = (char *)0x7ab244;
+      FUN_0040c0a0("###.#",local_110);
+      local_28._0_2_ = local_110._0_2_;
+      local_28._2_2_ = local_110._2_2_;
+      local_2c._0_2_ = 0xc2f8;
+      local_2c._2_2_ = 0x7a;
+      local_30 = 
+      "Property crimes are more frequent in cities and in countries where income is more unequally distributed. "
+      ;
+      local_34 = 
+      "The distribution of income is measured by the GINI index with a high index indicating a more "
+      ;
+      local_38 = 
+      "unequal distribution. The highest GINI index in the world (indicating the most inequality) ";
+      local_3c = 0xc460;
+      uStack_3a = 0x7a;
+      local_40 = (char *)0x7ab27a;
+      piVar5 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"Country");
+      local_40 = (char *)0x7ab285;
+      (**(code **)(*piVar5 + 0x60))(piVar5,&local_114);
+      local_40 = local_114;
+      local_44 = 0xc4ac;
+      uStack_42 = 0x7a;
+      fVar13 = (float10)local_c;
+      local_50 = SUB104(fVar13,0);
+      local_4c = (undefined *)((unkuint10)fVar13 >> 0x20);
+      local_48 = (undefined2)((unkuint10)fVar13 >> 0x40);
+      local_54 = (char *)0x7ab2aa;
+      FUN_0040c0a0(&DAT_007ac4c8,local_118);
+      local_48 = local_118._0_2_;
+      uStack_46 = local_118._2_2_;
+      local_4c = &DAT_007ac4d8;
+      local_50 = &DAT_007ac4e4;
+      local_54 = "\r";
+      local_58 = "Sources: UNICEF, State of the World\'s Children 2007 ";
+      local_5c = "and the International Crime Victim Survey, UNICRI, Rome";
+      local_60 = 0x7ab2d9;
+      FUN_00404f10(&local_10c,0xf);
+      local_20 = (char *)0x7ab2f0;
+      uVar6 = FUN_006dc398(*(undefined4 *)PTR_DAT_008de48c,
+                           "There\'s a sucker born every day. You can cash in on other\'s gullibility and greed by setting up a fraudulent scheme. Doing so could make you a lot of money. Will you?"
+                           ,local_10c);
+      if (0xffff < uVar6) {
+        local_20 = (char *)0x7ab2fc;
+        uVar6 = thunk_FUN_00402974();
+      }
+      uStack_18._2_2_ = (short)uVar6;
+      if (uStack_18._2_2_ == 6) {
+        local_20 = (char *)0x7ab329;
+        FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Decided to commit fraud.");
+        local_20 = (char *)0x7ab33c;
+        FUN_00796830(local_8,local_8 + 0x794,0);
+        if (0xf < *(int *)(local_8 + 8)) {
+          local_20 = (char *)0x7ab34e;
+          FUN_00403384();
+          if (_DAT_007acd9c <= fVar14) {
+            local_1c = 0.0;
+            local_24 = (char *)0x7ab4c9;
+            FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,
+                         "You\'ve been caught perpetrating a fraudulent scheme.",0);
+            local_24 = (char *)0x7ab4da;
+            FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Caught attempting fraud.");
+            if (*(char *)(local_8 + 100) == '\0') {
+              local_1c = 0.0;
+              local_28._0_2_ = 0xb507;
+              local_28._2_2_ = 0x7a;
+              FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,
+                           "Because this was your first offense you will not be sent to prison. You have been sentenced to two years of probation and will need to make restitution to the victims."
+                           ,0);
+              local_28._0_2_ = 0xb518;
+              local_28._2_2_ = 0x7a;
+              FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Sentenced to two years of probation.");
+              *(undefined1 *)(local_8 + 100) = 1;
+              local_28._0_2_ = 0xb532;
+              local_28._2_2_ = 0x7a;
+              FUN_00796830(local_8,local_8 + 0x7a4,0);
+              fVar14 = fVar15;
+              fVar15 = fVar8;
+              fVar8 = fVar9;
+              fVar9 = fVar10;
+              fVar10 = fVar12;
+              fVar12 = fVar11;
+            }
+            else {
+              local_24 = (char *)0x7ab4f0;
+              FUN_007e2c10(local_8,5);
+              fVar14 = fVar15;
+              fVar15 = fVar8;
+              fVar8 = fVar9;
+              fVar9 = fVar10;
+              fVar10 = fVar12;
+              fVar12 = fVar11;
+            }
+          }
+          else {
+            local_20 = (char *)0x7ab364;
+            fVar13 = fVar11;
+            FUN_00403384();
+            *(float *)(local_8 + 0x64c) =
+                 *(float *)(local_8 + 0x64c) +
+                 (float)(((float10)(float)CONCAT22(local_28._2_2_,(undefined2)local_28) *
+                          (float10)(float)CONCAT22(local_2c._2_2_,(undefined2)local_2c) +
+                         (float10)*(float *)(local_8 + 0x628)) * fVar15 * (float10)_DAT_007ac9f4);
+            local_20 = (char *)0x0;
+            local_24 = "Your scheme has netted ";
+            local_28._0_2_ = 0xb3a6;
+            local_28._2_2_ = 0x7a;
+            local_d0 = FUN_00403368(200);
+            fVar14 = (float10)local_d0 *
+                     (float10)(float)CONCAT22(local_2c._2_2_,(undefined2)local_2c);
+            local_30 = SUB104(fVar14,0);
+            local_2c._0_2_ = (undefined2)((unkuint10)fVar14 >> 0x20);
+            local_2c._2_2_ = (undefined2)((unkuint10)fVar14 >> 0x30);
+            local_28._0_2_ = (undefined2)((unkuint10)fVar14 >> 0x40);
+            local_34 = (char *)0x7ab3cc;
+            FUN_0040c0a0("###,###,###,##0",local_120);
+            local_28._0_2_ = local_120._0_2_;
+            local_28._2_2_ = local_120._2_2_;
+            local_2c._0_2_ = 51000;
+            local_2c._2_2_ = 0x7a;
+            local_30 = (char *)0x7ab3ee;
+            piVar5 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                                         "CurrencyPlural");
+            local_30 = (char *)0x7ab3f9;
+            (**(code **)(*piVar5 + 0x60))(piVar5,&local_124);
+            local_30 = local_124;
+            local_34 = ".";
+            local_38 = (char *)0x7ab414;
+            FUN_00404f10(&local_11c,5);
+            local_38 = (char *)0x7ab428;
+            FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_11c,0);
+            local_38 = "Got ";
+            fVar14 = (float10)(float)local_24;
+            local_44 = SUB102(fVar14,0);
+            uStack_42 = (undefined2)((unkuint10)fVar14 >> 0x10);
+            local_40 = (char *)((unkuint10)fVar14 >> 0x20);
+            local_3c = (undefined2)((unkuint10)fVar14 >> 0x40);
+            local_48 = 0xb447;
+            uStack_46 = 0x7a;
+            FUN_0040c0a0("###,###,###,##0",local_12c);
+            local_3c = local_12c._0_2_;
+            uStack_3a = local_12c._2_2_;
+            local_40 = " ";
+            local_44 = 0xb469;
+            uStack_42 = 0x7a;
+            piVar5 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                                         "CurrencyPlural");
+            local_44 = 0xb474;
+            uStack_42 = 0x7a;
+            (**(code **)(*piVar5 + 0x60))(piVar5,local_130);
+            local_44 = local_130._0_2_;
+            uStack_42 = local_130._2_2_;
+            local_48 = 0xd238;
+            uStack_46 = 0x7a;
+            local_4c = (undefined *)0x7ab48f;
+            FUN_00404f10(&local_128,5);
+            local_20 = (char *)0x7ab4a1;
+            FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_128);
+            local_20 = (char *)0x7ab4af;
+            FUN_006de790(*(undefined4 *)PTR_DAT_008dea04,0);
+            fVar14 = fVar8;
+            fVar15 = fVar9;
+            fVar8 = fVar10;
+            fVar9 = fVar12;
+            fVar10 = fVar11;
+            fVar12 = fVar13;
+          }
+        }
+      }
+      else if (uStack_18._2_2_ == 7) {
+        local_20 = (char *)0x7ab547;
+        FUN_00796830(local_8,local_8 + 0x794,1);
+      }
+    }
+  }
+  fVar13 = fVar12;
+  if ((*(char *)(local_8 + 0x68b) != '\0') || (bVar7 = *(int *)(local_8 + 0x690) == 0, bVar7)) {
+LAB_007ab5d9:
+    fVar11 = fVar13;
+  }
+  else {
+    local_20 = (char *)0x7ab5c2;
+    fVar11 = fVar12;
+    FUN_00404f9c(*(undefined4 *)(local_8 + 0x690),"unemployed");
+    if (bVar7) goto LAB_007ab5d9;
+    local_20 = (char *)0x7ab5d7;
+    FUN_00404f9c(*(undefined4 *)(local_8 + 0x690),"domestic chores");
+    if (bVar7) goto LAB_007ab5d9;
+  }
+  local_20 = (char *)0x7ab5eb;
+  FUN_00403384();
+  if (fVar14 < (float10)(float)local_20) {
+    local_20 = (char *)0x7ab60c;
+    cVar3 = (**(code **)(**(int **)(*(int *)PTR_DAT_008de3fc + 0x364) + 200))();
+    if (((cVar3 != '\0') && (0x12 < *(int *)(local_8 + 8))) &&
+       (bVar7 = *(int *)(local_8 + 0x690) == 0, !bVar7)) {
+      local_20 = (char *)0x7ab644;
+      FUN_00404f9c(*(undefined4 *)(local_8 + 0x690),"unemployed");
+      if (!bVar7) {
+        local_20 = (char *)0x7ab65d;
+        FUN_00404f9c(*(undefined4 *)(local_8 + 0x690),"retired");
+        if (!bVar7) {
+          local_20 = (char *)0x7ab676;
+          FUN_00404f9c(*(undefined4 *)(local_8 + 0x690),"domestic chores");
+          if ((!bVar7) && (*(char *)(local_8 + 0x739) == '\0')) {
+            local_20 = "www.unicri.it/wwd/analysis/icvs/index.php";
+            local_24 = 
+            "Worldwide incidence of misappropriation or corruption victimization is about ";
+            fVar14 = (float10)_DAT_008de1f8 * (float10)_DAT_007ac23c;
+            local_30 = SUB104(fVar14,0);
+            local_2c._0_2_ = (undefined2)((unkuint10)fVar14 >> 0x20);
+            local_2c._2_2_ = (undefined2)((unkuint10)fVar14 >> 0x30);
+            local_28._0_2_ = (undefined2)((unkuint10)fVar14 >> 0x40);
+            local_34 = (char *)0x7ab6b9;
+            FUN_0040c0a0("###.#",local_138);
+            local_28._0_2_ = local_138._0_2_;
+            local_28._2_2_ = local_138._2_2_;
+            local_2c._0_2_ = 0xc2f8;
+            local_2c._2_2_ = 0x7a;
+            local_30 = 
+            "Property crimes are more frequent in cities and in countries where income is more unequally distributed. "
+            ;
+            local_34 = 
+            "The distribution of income is measured by the GINI index with a high index indicating a more "
+            ;
+            local_38 = 
+            "unequal distribution. The highest GINI index in the world (indicating the most inequality) "
+            ;
+            local_3c = 0xc460;
+            uStack_3a = 0x7a;
+            local_40 = (char *)0x7ab6ef;
+            piVar5 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"Country"
+                                        );
+            local_40 = (char *)0x7ab6fa;
+            (**(code **)(*piVar5 + 0x60))(piVar5,&local_13c);
+            local_40 = local_13c;
+            local_44 = 0xc4ac;
+            uStack_42 = 0x7a;
+            fVar14 = (float10)local_c;
+            local_50 = SUB104(fVar14,0);
+            local_4c = (undefined *)((unkuint10)fVar14 >> 0x20);
+            local_48 = (undefined2)((unkuint10)fVar14 >> 0x40);
+            local_54 = (char *)0x7ab71f;
+            FUN_0040c0a0(&DAT_007ac4c8,local_140);
+            local_48 = local_140._0_2_;
+            uStack_46 = local_140._2_2_;
+            local_4c = &DAT_007ac4d8;
+            local_50 = &DAT_007ac4e4;
+            local_54 = "\r";
+            local_58 = "Sources: UNICEF, State of the World\'s Children 2007 ";
+            local_5c = "and the International Crime Victim Survey, UNICRI, Rome";
+            local_60 = 0x7ab74e;
+            FUN_00404f10(&local_134,0xf);
+            local_20 = (char *)0x7ab765;
+            uVar6 = FUN_006dc398(*(undefined4 *)PTR_DAT_008de48c,
+                                 "You have discovered that it would be possible to use your job to illegally make extra money with very little chance of it being punished. Will you?"
+                                 ,local_134);
+            if (0xffff < uVar6) {
+              local_20 = (char *)0x7ab771;
+              uVar6 = thunk_FUN_00402974();
+            }
+            uStack_18._2_2_ = (short)uVar6;
+            if (uStack_18._2_2_ == 6) {
+              local_20 = (char *)0x7ab79e;
+              FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,
+                           "Decided to use my job illegally to make money.");
+              local_20 = (char *)0x7ab7b1;
+              FUN_00796830(local_8,local_8 + 0x794,0);
+              if (0xc < *(int *)(local_8 + 8)) {
+                local_20 = (char *)0x7ab7c3;
+                FUN_00403384();
+                if (_DAT_007ac250 <= fVar15) {
+                  local_1c = 0.0;
+                  local_24 = (char *)0x7ab928;
+                  FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,
+                               "You\'ve been caught misappropriating money through your job.",0);
+                  local_24 = (char *)0x7ab939;
+                  FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,
+                               "Caught illegally getting extra money from work.");
+                  if (*(char *)(local_8 + 100) == '\0') {
+                    local_1c = 0.0;
+                    local_28._0_2_ = 0xb966;
+                    local_28._2_2_ = 0x7a;
+                    FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,
+                                 "Because this was your first offense you will not be sent to prison. You have been sentenced to two years of probation and will need to make restitution to the victim."
+                                 ,0);
+                    local_28._0_2_ = 0xb977;
+                    local_28._2_2_ = 0x7a;
+                    FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,
+                                 "Sentenced to two years of probation.");
+                    *(undefined1 *)(local_8 + 100) = 1;
+                    local_28._0_2_ = 0xb991;
+                    local_28._2_2_ = 0x7a;
+                    FUN_00796830(local_8,local_8 + 0x7a4,0);
+                    fVar15 = fVar8;
+                    fVar8 = fVar9;
+                    fVar9 = fVar10;
+                    fVar10 = fVar12;
+                    fVar12 = fVar13;
+                    fVar13 = fVar11;
+                  }
+                  else {
+                    local_24 = (char *)0x7ab94f;
+                    FUN_007e2c10(local_8,6);
+                    fVar15 = fVar8;
+                    fVar8 = fVar9;
+                    fVar9 = fVar10;
+                    fVar10 = fVar12;
+                    fVar12 = fVar13;
+                    fVar13 = fVar11;
+                  }
+                }
+                else {
+                  local_20 = (char *)0x7ab7d9;
+                  fVar14 = fVar11;
+                  FUN_00403384();
+                  *(float *)(local_8 + 0x64c) =
+                       *(float *)(local_8 + 0x64c) +
+                       (float)(((float10)(float)CONCAT22(local_28._2_2_,(undefined2)local_28) *
+                                (float10)(float)CONCAT22(local_2c._2_2_,(undefined2)local_2c) +
+                               (float10)*(float *)(local_8 + 0x628)) * fVar8 *
+                              (float10)_DAT_007ac260);
+                  local_20 = (char *)0x0;
+                  local_24 = "Your decision has made you an extra ";
+                  fVar15 = (float10)1.1280357e-38;
+                  local_30 = SUB104(fVar15,0);
+                  local_2c._0_2_ = (undefined2)((unkuint10)fVar15 >> 0x20);
+                  local_2c._2_2_ = (undefined2)((unkuint10)fVar15 >> 0x30);
+                  local_28._0_2_ = (undefined2)((unkuint10)fVar15 >> 0x40);
+                  local_34 = (char *)0x7ab82b;
+                  FUN_0040c0a0("###,###,###,##0",local_148);
+                  local_28._0_2_ = local_148._0_2_;
+                  local_28._2_2_ = local_148._2_2_;
+                  local_2c._0_2_ = 51000;
+                  local_2c._2_2_ = 0x7a;
+                  local_30 = (char *)0x7ab84d;
+                  piVar5 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                                               "CurrencyPlural");
+                  local_30 = (char *)0x7ab858;
+                  (**(code **)(*piVar5 + 0x60))(piVar5,&local_14c);
+                  local_30 = local_14c;
+                  local_34 = ".";
+                  local_38 = (char *)0x7ab873;
+                  FUN_00404f10(&local_144,5);
+                  local_38 = (char *)0x7ab887;
+                  FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_144,0);
+                  local_38 = "Made an extra ";
+                  fVar15 = (float10)(float)local_24;
+                  local_44 = SUB102(fVar15,0);
+                  uStack_42 = (undefined2)((unkuint10)fVar15 >> 0x10);
+                  local_40 = (char *)((unkuint10)fVar15 >> 0x20);
+                  local_3c = (undefined2)((unkuint10)fVar15 >> 0x40);
+                  local_48 = 0xb8a6;
+                  uStack_46 = 0x7a;
+                  FUN_0040c0a0("###,###,###,##0",local_154);
+                  local_3c = local_154._0_2_;
+                  uStack_3a = local_154._2_2_;
+                  local_40 = " ";
+                  local_44 = 0xb8c8;
+                  uStack_42 = 0x7a;
+                  piVar5 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                                               "CurrencyPlural");
+                  local_44 = 0xb8d3;
+                  uStack_42 = 0x7a;
+                  (**(code **)(*piVar5 + 0x60))(piVar5,local_158);
+                  local_44 = local_158._0_2_;
+                  uStack_42 = local_158._2_2_;
+                  local_48 = 0xd554;
+                  uStack_46 = 0x7a;
+                  local_4c = (undefined *)0x7ab8ee;
+                  FUN_00404f10(&local_150,5);
+                  local_20 = (char *)0x7ab900;
+                  FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_150);
+                  local_20 = (char *)0x7ab90e;
+                  FUN_006de790(*(undefined4 *)PTR_DAT_008dea04,0);
+                  fVar15 = fVar9;
+                  fVar8 = fVar10;
+                  fVar9 = fVar12;
+                  fVar10 = fVar13;
+                  fVar12 = fVar11;
+                  fVar13 = fVar14;
+                }
+              }
+            }
+            else if (uStack_18._2_2_ == 7) {
+              local_20 = (char *)0x7ab9a6;
+              FUN_00796830(local_8,local_8 + 0x794,1);
+            }
+          }
+        }
+      }
+    }
+  }
+  local_20 = (char *)0x7aba17;
+  FUN_00403384();
+  fVar14 = fVar9;
+  fVar11 = fVar10;
+  fVar16 = fVar12;
+  if (fVar15 < (float10)(float)local_20) {
+    local_20 = (char *)0x7aba38;
+    cVar3 = (**(code **)(**(int **)(*(int *)PTR_DAT_008de3fc + 0x354) + 200))();
+    fVar14 = fVar9;
+    fVar11 = fVar10;
+    fVar16 = fVar12;
+    if (((cVar3 != '\0') && (9 < *(int *)(local_8 + 8))) && (*(int *)(local_8 + 8) < 0x19)) {
+      local_20 = "www.unicri.it/wwd/analysis/icvs/index.php";
+      local_24 = "Worldwide incidence of vandalism victimization is about ";
+      fVar14 = (float10)_DAT_008de1fc * (float10)_DAT_007ac23c;
+      local_30 = SUB104(fVar14,0);
+      local_2c._0_2_ = (undefined2)((unkuint10)fVar14 >> 0x20);
+      local_2c._2_2_ = (undefined2)((unkuint10)fVar14 >> 0x30);
+      local_28._0_2_ = (undefined2)((unkuint10)fVar14 >> 0x40);
+      local_34 = (char *)0x7aba87;
+      FUN_0040c0a0("###.#",local_160);
+      local_28._0_2_ = local_160._0_2_;
+      local_28._2_2_ = local_160._2_2_;
+      local_2c._0_2_ = 0xc2f8;
+      local_2c._2_2_ = 0x7a;
+      local_30 = 
+      "Property crimes are more frequent in cities and in countries where income is more unequally distributed. "
+      ;
+      local_34 = 
+      "The distribution of income is measured by the GINI index with a high index indicating a more "
+      ;
+      local_38 = 
+      "unequal distribution. The highest GINI index in the world (indicating the most inequality) ";
+      local_3c = 0xc460;
+      uStack_3a = 0x7a;
+      local_40 = (char *)0x7ababd;
+      piVar5 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"Country");
+      local_40 = (char *)0x7abac8;
+      (**(code **)(*piVar5 + 0x60))(piVar5,&local_164);
+      local_40 = local_164;
+      local_44 = 0xc4ac;
+      uStack_42 = 0x7a;
+      fVar14 = (float10)local_c;
+      local_50 = SUB104(fVar14,0);
+      local_4c = (undefined *)((unkuint10)fVar14 >> 0x20);
+      local_48 = (undefined2)((unkuint10)fVar14 >> 0x40);
+      local_54 = (char *)0x7abaed;
+      FUN_0040c0a0(&DAT_007ac4c8,local_168);
+      local_48 = local_168._0_2_;
+      uStack_46 = local_168._2_2_;
+      local_4c = &DAT_007ac4d8;
+      local_50 = &DAT_007ac4e4;
+      local_54 = "\r";
+      local_58 = "Sources: UNICEF, State of the World\'s Children 2007 ";
+      local_5c = "and the International Crime Victim Survey, UNICRI, Rome";
+      local_60 = 0x7abb1c;
+      FUN_00404f10(&local_15c,0xf);
+      local_20 = (char *)0x7abb33;
+      uVar6 = FUN_006dc398(*(undefined4 *)PTR_DAT_008de48c,
+                           "Some members of your peer group have committed vandalism. Will you? Doing so might give you some measure of satisfaction in getting even with society."
+                           ,local_15c);
+      if (0xffff < uVar6) {
+        local_20 = (char *)0x7abb3f;
+        uVar6 = thunk_FUN_00402974();
+      }
+      uStack_18._2_2_ = (short)uVar6;
+      if (uStack_18._2_2_ == 6) {
+        local_20 = (char *)0x7abb6c;
+        FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Decided to vandalize some property.");
+        local_20 = (char *)0x7abb7f;
+        FUN_00796830(local_8,local_8 + 0x794,0);
+        fVar14 = fVar9;
+        fVar11 = fVar10;
+        fVar16 = fVar12;
+        if (0xc < *(int *)(local_8 + 8)) {
+          local_20 = (char *)0x7abb91;
+          FUN_00403384();
+          bVar7 = _DAT_007ad6ec <= fVar8;
+          fVar8 = fVar9;
+          fVar14 = fVar10;
+          fVar11 = fVar12;
+          fVar16 = fVar13;
+          if (bVar7) {
+            local_1c = 0.0;
+            local_24 = (char *)0x7abbb7;
+            FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,"You\'ve been caught vandalizing property."
+                         ,0);
+            local_24 = (char *)0x7abbc8;
+            FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Caught vandalizing.");
+            if ((*(char *)(local_8 + 100) == '\0') || (*(int *)(local_8 + 8) < 0x12)) {
+              if (*(int *)(local_8 + 8) < 0x12) {
+                local_24 = (char *)0x0;
+                local_28._0_2_ = 0xbc0a;
+                local_28._2_2_ = 0x7a;
+                FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,
+                             "Because of your age you will not be sent to prison. You have been sentenced to one years of probation and will need to make restitution to the victim."
+                             ,0);
+                local_28._0_2_ = 0xbc1b;
+                local_28._2_2_ = 0x7a;
+                FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Sentenced to one year of probation.");
+                fVar8 = fVar9;
+              }
+              else {
+                local_24 = (char *)0x0;
+                local_28._0_2_ = 0xbc32;
+                local_28._2_2_ = 0x7a;
+                FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,
+                             "Because this is your first offense you will not be sent to prison. You have been sentenced to one year of probation and will need to make restitution to the victim."
+                             ,0);
+                local_28._0_2_ = 0xbc43;
+                local_28._2_2_ = 0x7a;
+                FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Sentenced to one year of probation.");
+                fVar8 = fVar9;
+              }
+              *(undefined1 *)(local_8 + 100) = 1;
+              local_28._0_2_ = 0xbc5d;
+              local_28._2_2_ = 0x7a;
+              FUN_00796830(local_8,local_8 + 0x7a4,0);
+              fVar14 = fVar10;
+              fVar11 = fVar12;
+              fVar16 = fVar13;
+            }
+            else {
+              local_24 = (char *)0x7abbe7;
+              FUN_007e2c10(local_8,1);
+              fVar8 = fVar9;
+              fVar14 = fVar10;
+              fVar11 = fVar12;
+              fVar16 = fVar13;
+            }
+          }
+        }
+      }
+      else {
+        fVar14 = fVar9;
+        fVar11 = fVar10;
+        fVar16 = fVar12;
+        if (uStack_18._2_2_ == 7) {
+          local_20 = (char *)0x7abc72;
+          FUN_00796830(local_8,local_8 + 0x794,1);
+          fVar14 = fVar9;
+          fVar11 = fVar10;
+          fVar16 = fVar12;
+        }
+      }
+    }
+  }
+  local_20 = (char *)0x7abd05;
+  FUN_00403384();
+  puVar1 = local_14;
+  fVar2 = local_10;
+  if (fVar8 < (float10)(float)local_20) {
+    local_20 = (char *)0x7abd26;
+    cVar3 = (**(code **)(**(int **)(*(int *)PTR_DAT_008de3fc + 0x360) + 200))();
+    puVar1 = local_14;
+    fVar2 = local_10;
+    if ((cVar3 != '\0') && (0x11 < *(int *)(local_8 + 8))) {
+      local_1c = 0.0;
+      local_24 = (char *)0x7abd50;
+      uVar6 = FUN_006dc398(*(undefined4 *)PTR_DAT_008de48c,
+                           "You have been insulted and brought to almost uncontrollable anger by the actions of another individual, who is before you, smiling mockingly. You can attempt to control your anger and somehow respond positively or you can respond with some verbal abuse of your own.Will you respond with verbal abuse?"
+                           ,0);
+      if (0xffff < uVar6) {
+        local_24 = (char *)0x7abd5c;
+        uVar6 = thunk_FUN_00402974();
+      }
+      sVar4 = (short)uVar6;
+      uStack_18 = CONCAT22(sVar4,(undefined2)uStack_18);
+      if (sVar4 == 6) {
+        local_24 = (char *)0x7abd89;
+        FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Responded with verbal abuse in an argument.");
+        local_24 = (char *)0x7abd9c;
+        FUN_00796830(local_8,local_8 + 0x794,0);
+        local_24 = (char *)0x7abdaf;
+        FUN_00796830(local_8,local_8 + 0x7a4,0);
+        local_24 = "www.unicri.it/wwd/analysis/icvs/index.php";
+        local_28._0_2_ = 0xda0c;
+        local_28._2_2_ = 0x7a;
+        fVar13 = (float10)_DAT_008de200 * (float10)_DAT_007ac23c;
+        local_34 = SUB104(fVar13,0);
+        local_30 = (char *)((unkuint10)fVar13 >> 0x20);
+        local_2c._0_2_ = (undefined2)((unkuint10)fVar13 >> 0x40);
+        local_38 = (char *)0x7abddc;
+        FUN_0040c0a0("###.#",local_170);
+        local_2c._0_2_ = local_170._0_2_;
+        local_2c._2_2_ = local_170._2_2_;
+        local_30 = " per hundred people per year. ";
+        local_34 = "\r";
+        local_38 = "\r";
+        local_3c = 0xda4c;
+        uStack_3a = 0x7a;
+        local_40 = (char *)0x7abe06;
+        FUN_00404f10(&local_16c,6);
+        local_20 = (char *)0x7abe1d;
+        uVar6 = FUN_006dc398(*(undefined4 *)PTR_DAT_008de48c,
+                             "The argument has turned uglier and your adversary is now insulting your family. You feel the overwhelming desire to attack him and teach him a lesson. It\'s now or never. Attack?"
+                             ,local_16c);
+        if (0xffff < uVar6) {
+          local_20 = (char *)0x7abe29;
+          uVar6 = thunk_FUN_00402974();
+        }
+        sVar4 = (short)uVar6;
+        uStack_18 = CONCAT22(sVar4,(undefined2)uStack_18);
+        if (sVar4 == 6) {
+          local_20 = (char *)0x7abe56;
+          FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Assaulted someone during an argument.");
+          local_20 = (char *)0x7abe5b;
+          FUN_00403384();
+          if (_DAT_007acd9c <= fVar14) {
+            local_20 = (char *)0x7abee0;
+            FUN_00403384();
+            if (_DAT_007adbcc <= fVar11) {
+              local_20 = "www.unicri.it/wwd/analysis/icvs/index.php";
+              local_24 = "Worldwide incidence of assault victimization is about ";
+              fVar13 = (float10)_DAT_008de200 * (float10)_DAT_007ac23c;
+              local_30 = SUB104(fVar13,0);
+              local_2c._0_2_ = (undefined2)((unkuint10)fVar13 >> 0x20);
+              local_2c._2_2_ = (undefined2)((unkuint10)fVar13 >> 0x30);
+              local_28._0_2_ = (undefined2)((unkuint10)fVar13 >> 0x40);
+              local_34 = (char *)0x7ac0ee;
+              FUN_0040c0a0("###.#",local_198);
+              local_28._0_2_ = local_198._0_2_;
+              local_28._2_2_ = local_198._2_2_;
+              local_2c._0_2_ = 0xc2f8;
+              local_2c._2_2_ = 0x7a;
+              local_30 = "\r";
+              local_34 = "\r";
+              local_38 = "Estimate based on source: International Crime Victim Survey, UNICRI, Rome"
+              ;
+              local_3c = 0xc118;
+              uStack_3a = 0x7a;
+              FUN_00404f10(&local_194,6);
+              local_20 = (char *)0x7ac12f;
+              FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,"You\'ve been charged with assault.",
+                           local_194);
+              local_20 = (char *)0x7ac140;
+              FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Charged with assault.");
+              if (*(char *)(local_8 + 100) == '\0') {
+                local_1c = 0.0;
+                local_24 = (char *)0x7ac16d;
+                FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,
+                             "Because this is your first offense you will not be sent to prison. You have been sentenced to one year of probation and will need to make restitution to the victim."
+                             ,0);
+                local_24 = (char *)0x7ac17e;
+                FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Sentenced to one year of probation.");
+                *(undefined1 *)(local_8 + 100) = 1;
+                local_24 = (char *)0x7ac198;
+                FUN_00796830(local_8,local_8 + 0x7a4,0);
+                puVar1 = local_14;
+                fVar2 = local_10;
+              }
+              else {
+                local_20 = (char *)0x7ac156;
+                FUN_007e2c10(local_8,3);
+                puVar1 = local_14;
+                fVar2 = local_10;
+              }
+            }
+            else {
+              local_20 = "www.unicri.it/wwd/analysis/icvs/index.php";
+              local_24 = "Worldwide incidence of murder victimization is about ";
+              fVar13 = (float10)_DAT_008de204 * (float10)_DAT_007ac23c;
+              local_30 = SUB104(fVar13,0);
+              local_2c._0_2_ = (undefined2)((unkuint10)fVar13 >> 0x20);
+              local_2c._2_2_ = (undefined2)((unkuint10)fVar13 >> 0x30);
+              local_28._0_2_ = (undefined2)((unkuint10)fVar13 >> 0x40);
+              local_34 = (char *)0x7abf1e;
+              FUN_0040c0a0("###.#",local_180);
+              local_28._0_2_ = local_180._0_2_;
+              local_28._2_2_ = local_180._2_2_;
+              local_2c._0_2_ = 0xc2f8;
+              local_2c._2_2_ = 0x7a;
+              local_30 = "\r";
+              local_34 = "\r";
+              local_38 = "Estimate based on source: International Crime Victim Survey, UNICRI, Rome"
+              ;
+              local_3c = 0xbf48;
+              uStack_3a = 0x7a;
+              FUN_00404f10(&local_17c,6);
+              local_3c = 0xbf5f;
+              uStack_3a = 0x7a;
+              FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,
+                           "You\'ve accidentally killed the person and are being charged with murder."
+                           ,local_17c);
+              local_3c = 0xbf70;
+              uStack_3a = 0x7a;
+              FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Charged with murder.");
+              local_3c = 0xbf83;
+              uStack_3a = 0x7a;
+              FUN_00796830(local_8,local_8 + 0x7a4,0);
+              local_3c = 0xbf88;
+              uStack_3a = 0x7a;
+              FUN_00403384();
+              if (_DAT_007adc8c <= fVar16) {
+                local_3c = 0xd3ac;
+                uStack_3a = 0x7a;
+                local_40 = "Worldwide incidence of murder victimization is about ";
+                fVar13 = (float10)_DAT_008de204 * (float10)_DAT_007ac23c;
+                local_4c = SUB104(fVar13,0);
+                local_48 = (undefined2)((unkuint10)fVar13 >> 0x20);
+                uStack_46 = (undefined2)((unkuint10)fVar13 >> 0x30);
+                local_44 = (undefined2)((unkuint10)fVar13 >> 0x40);
+                local_50 = (undefined *)0x7ac057;
+                FUN_0040c0a0("###.#",local_190);
+                local_44 = local_190._0_2_;
+                uStack_42 = local_190._2_2_;
+                local_48 = 0xc2f8;
+                uStack_46 = 0x7a;
+                local_4c = &DAT_007ac4e4;
+                local_50 = &DAT_007ac4e4;
+                local_54 = 
+                "Estimate based on source: International Crime Victim Survey, UNICRI, Rome";
+                local_58 = (char *)0x7ac081;
+                FUN_00404f10(&local_18c,6);
+                local_20 = (char *)0x7ac098;
+                FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,"You\'ve been acquitted of murder.",
+                             local_18c);
+                local_20 = (char *)0x7ac0a9;
+                FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Acquitted.");
+                local_20 = (char *)0x7ac0bc;
+                FUN_00796830(local_8,local_8 + 0x7a4,1);
+                puVar1 = local_14;
+                fVar2 = local_10;
+              }
+              else {
+                local_3c = 0xd3ac;
+                uStack_3a = 0x7a;
+                local_40 = "Worldwide incidence of murder victimization is about ";
+                fVar13 = (float10)_DAT_008de204 * (float10)_DAT_007ac23c;
+                local_4c = SUB104(fVar13,0);
+                local_48 = (undefined2)((unkuint10)fVar13 >> 0x20);
+                uStack_46 = (undefined2)((unkuint10)fVar13 >> 0x30);
+                local_44 = (undefined2)((unkuint10)fVar13 >> 0x40);
+                local_50 = (undefined *)0x7abfc6;
+                FUN_0040c0a0("###.#",local_188);
+                local_44 = local_188._0_2_;
+                uStack_42 = local_188._2_2_;
+                local_48 = 0xc2f8;
+                uStack_46 = 0x7a;
+                local_4c = &DAT_007ac4e4;
+                local_50 = &DAT_007ac4e4;
+                local_54 = 
+                "Estimate based on source: International Crime Victim Survey, UNICRI, Rome";
+                local_58 = (char *)0x7abff0;
+                FUN_00404f10(&local_184,6);
+                local_20 = (char *)0x7ac007;
+                FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,"You\'ve been convicted of murder.",
+                             local_184);
+                local_20 = (char *)0x7ac018;
+                FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Convicted of murder.");
+                local_20 = (char *)0x7ac025;
+                FUN_007e2c10(local_8,0x14);
+                puVar1 = local_14;
+                fVar2 = local_10;
+              }
+            }
+          }
+          else {
+            local_20 = "www.unicri.it/wwd/analysis/icvs/index.php";
+            local_24 = "Worldwide incidence of assault victimization is about ";
+            fVar13 = (float10)_DAT_008de200 * (float10)_DAT_007ac23c;
+            local_30 = SUB104(fVar13,0);
+            local_2c._0_2_ = (undefined2)((unkuint10)fVar13 >> 0x20);
+            local_2c._2_2_ = (undefined2)((unkuint10)fVar13 >> 0x30);
+            local_28._0_2_ = (undefined2)((unkuint10)fVar13 >> 0x40);
+            local_34 = (char *)0x7abe95;
+            FUN_0040c0a0("###.#",local_178);
+            local_28._0_2_ = local_178._0_2_;
+            local_28._2_2_ = local_178._2_2_;
+            local_2c._0_2_ = 0xc2f8;
+            local_2c._2_2_ = 0x7a;
+            local_30 = "\r";
+            local_34 = "\r";
+            local_38 = "Estimate based on source: International Crime Victim Survey, UNICRI, Rome";
+            local_3c = 0xbebf;
+            uStack_3a = 0x7a;
+            FUN_00404f10(&local_174,6);
+            local_20 = (char *)0x7abed6;
+            FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,
+                         "Fortunately, the fight has ended with no one seriously hurt.",local_174);
+            puVar1 = local_14;
+            fVar2 = local_10;
+          }
+        }
+        else {
+          puVar1 = local_14;
+          fVar2 = local_10;
+          if (sVar4 == 7) {
+            local_20 = (char *)0x7ac1ad;
+            FUN_00796830(local_8,local_8 + 0x794,1);
+            puVar1 = local_14;
+            fVar2 = local_10;
+          }
+        }
+      }
+      else {
+        puVar1 = local_14;
+        fVar2 = local_10;
+        if (sVar4 == 7) {
+          local_24 = (char *)0x7ac1c2;
+          FUN_00796830(local_8,local_8 + 0x794,1);
+          puVar1 = local_14;
+          fVar2 = local_10;
+        }
+      }
+    }
+  }
+LAB_007ac1c2:
+  local_10 = fVar2;
+  local_14 = puVar1;
+  puVar1 = local_14;
+  *in_FS_OFFSET = local_1c;
+  local_14 = &LAB_007ac1f7;
+  uStack_18 = 0x7ac1df;
+  FUN_00404b98(local_198,0x32,puVar1);
+  uStack_18 = 0x7ac1ef;
+  FUN_00404b98(local_cc,0x28);
+  return;
+}
+

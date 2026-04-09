@@ -1,0 +1,36 @@
+
+void FUN_0065b8d4(int param_1)
+
+{
+  undefined4 uVar1;
+  
+  if (*(char *)(*(int *)PTR_DAT_008de32c + 0x6c5) == '\0') {
+    if ((*(int *)(*(int *)PTR_DAT_008de32c + 0x65c) == 0) ||
+       (*(char *)(*(int *)(*(int *)PTR_DAT_008de32c + 0x65c) + 0x6c5) == '\0')) {
+      FUN_00404bc8(*(int *)(*(int *)PTR_DAT_008de32c + 0x65c) + 0x704,&DAT_0065bac0);
+      FUN_00404e9c(*(int *)(*(int *)PTR_DAT_008de32c + 0x65c) + 0x660,"partner ",
+                   *(undefined4 *)(*(int *)(*(int *)PTR_DAT_008de32c + 0x65c) + 0xe0));
+    }
+    else {
+      FUN_00404bc8(*(int *)(*(int *)PTR_DAT_008de32c + 0x65c) + 0x704,&DAT_0065baa0);
+      FUN_00404e9c(*(int *)(*(int *)PTR_DAT_008de32c + 0x65c) + 0x660,"husband ",
+                   *(undefined4 *)(*(int *)(*(int *)PTR_DAT_008de32c + 0x65c) + 0xe0));
+    }
+  }
+  else if ((*(int *)(*(int *)PTR_DAT_008de32c + 0x7f0) == 0) ||
+          (*(char *)(*(int *)(*(int *)PTR_DAT_008de32c + 0x7f0) + 0x6c5) == '\0')) {
+    FUN_00404bc8(*(int *)(*(int *)PTR_DAT_008de32c + 0x7f0) + 0x704,&DAT_0065bac0);
+    FUN_00404e9c(*(int *)(*(int *)PTR_DAT_008de32c + 0x7f0) + 0x660,"wife ",
+                 *(undefined4 *)(*(int *)(*(int *)PTR_DAT_008de32c + 0x7f0) + 0xe0));
+  }
+  else {
+    FUN_00404bc8(*(int *)(*(int *)PTR_DAT_008de32c + 0x7f0) + 0x704,&DAT_0065baa0);
+    FUN_00404e9c(*(int *)(*(int *)PTR_DAT_008de32c + 0x7f0) + 0x660,"partner ",
+                 *(undefined4 *)(*(int *)(*(int *)PTR_DAT_008de32c + 0x7f0) + 0xe0));
+  }
+  uVar1 = FUN_0065e794(param_1);
+  FUN_004dccdc(*(undefined4 *)(param_1 + 0x2f8),uVar1);
+  FUN_0065bffc(param_1);
+  return;
+}
+

@@ -1,0 +1,62 @@
+
+void FUN_004dfc98(int param_1,char *param_2)
+
+{
+  char cVar1;
+  undefined1 *puVar2;
+  int iVar3;
+  LPARAM lParam;
+  HWND hWnd;
+  undefined4 *in_FS_OFFSET;
+  UINT Msg;
+  WPARAM wParam;
+  undefined4 uStack_20;
+  undefined1 *puStack_1c;
+  undefined1 *puStack_18;
+  undefined4 local_14;
+  DWORD local_10;
+  char *local_c;
+  int local_8;
+  
+  puStack_18 = &stack0xfffffffc;
+  local_14 = 0;
+  puStack_1c = &LAB_004dfd93;
+  uStack_20 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_20;
+  cVar1 = *param_2;
+  local_c = param_2;
+  local_8 = param_1;
+  if ((cVar1 == '\b') || (cVar1 == '\x1b')) {
+    FUN_00404b74(param_1 + 0x280);
+  }
+  else {
+    puStack_18 = &stack0xfffffffc;
+    if ((byte)(cVar1 - 0x20U) < 0xe0) {
+      puStack_18 = &stack0xfffffffc;
+      local_10 = GetTickCount();
+      if (2000 < (int)(local_10 - *(int *)(local_8 + 0x284))) {
+        FUN_00404b74(local_8 + 0x280);
+      }
+      *(DWORD *)(local_8 + 0x284) = local_10;
+      iVar3 = FUN_00404e50(*(undefined4 *)(local_8 + 0x280));
+      if (iVar3 < 0x20) {
+        FUN_00404d5c(&local_14,*local_c);
+        FUN_00404e58(local_8 + 0x280,local_14);
+      }
+      lParam = FUN_00405050(*(undefined4 *)(local_8 + 0x280));
+      wParam = 0xffff;
+      Msg = 0x18c;
+      hWnd = (HWND)FUN_00496bd0(local_8);
+      SendMessageA(hWnd,Msg,wParam,lParam);
+      *local_c = '\0';
+    }
+  }
+  FUN_0046b130(local_8,local_c);
+  puVar2 = puStack_18;
+  *in_FS_OFFSET = uStack_20;
+  puStack_18 = &LAB_004dfd9a;
+  puStack_1c = (undefined1 *)0x4dfd92;
+  FUN_00404b74(&local_14,uStack_20,puVar2);
+  return;
+}
+

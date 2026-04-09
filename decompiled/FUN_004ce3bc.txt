@@ -1,0 +1,17 @@
+
+void FUN_004ce3bc(void)
+
+{
+  short sVar1;
+  uint uVar2;
+  
+  uVar2 = thunk_FUN_004c29c4();
+  if ((short)uVar2 != 0) {
+    sVar1 = FUN_004c1834(uVar2);
+    if (sVar1 != 0x22) {
+      FUN_004c7f7c(uVar2 & 0xffff);
+    }
+  }
+  return;
+}
+

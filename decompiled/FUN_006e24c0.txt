@@ -1,0 +1,28 @@
+
+void FUN_006e24c0(int param_1)
+
+{
+  (**(code **)(**(int **)(param_1 + 0x300) + 100))(*(int **)(param_1 + 0x300),1);
+  (**(code **)(**(int **)(param_1 + 0x304) + 100))(*(int **)(param_1 + 0x304),1);
+  (**(code **)(**(int **)(param_1 + 0x308) + 100))(*(int **)(param_1 + 0x308),1);
+  (**(code **)(**(int **)(param_1 + 0x30c) + 100))(*(int **)(param_1 + 0x30c),1);
+  (**(code **)(**(int **)(param_1 + 0x310) + 100))(*(int **)(param_1 + 0x310),1);
+  if ((*(int *)PTR_DAT_008de32c != 0) && (0 < *(int *)(*(int *)PTR_DAT_008de32c + 0x778))) {
+    (**(code **)(**(int **)(param_1 + 0x314) + 100))(*(int **)(param_1 + 0x314),1);
+  }
+  (**(code **)(**(int **)(param_1 + 0x318) + 100))(*(int **)(param_1 + 0x318),1);
+  (**(code **)(**(int **)(param_1 + 0x31c) + 100))(*(int **)(param_1 + 0x31c),1);
+  (**(code **)(**(int **)(param_1 + 800) + 100))(*(int **)(param_1 + 800),1);
+  (**(code **)(**(int **)(param_1 + 0x324) + 100))(*(int **)(param_1 + 0x324),1);
+  (**(code **)(**(int **)(param_1 + 0x328) + 100))(*(int **)(param_1 + 0x328),1);
+  if ((*(int *)PTR_DAT_008de32c != 0) && (0xc < *(int *)(*(int *)PTR_DAT_008de32c + 8))) {
+    (**(code **)(**(int **)(param_1 + 0x32c) + 100))(*(int **)(param_1 + 0x32c),1);
+  }
+  if ((*(int *)PTR_DAT_008de32c != 0) && (*(int *)(*(int *)PTR_DAT_008de32c + 0x618) < 10)) {
+    (**(code **)(**(int **)(param_1 + 0x318) + 100))(*(int **)(param_1 + 0x318),0);
+    (**(code **)(**(int **)(param_1 + 0x31c) + 100))(*(int **)(param_1 + 0x31c),0);
+    (**(code **)(**(int **)(param_1 + 800) + 100))(*(int **)(param_1 + 800),0);
+  }
+  return;
+}
+

@@ -1,0 +1,36 @@
+
+undefined1 FUN_0048b594(HWND param_1)
+
+{
+  ATOM AVar1;
+  DWORD DVar2;
+  LPCSTR lpString;
+  HANDLE pvVar3;
+  int iVar4;
+  DWORD local_10;
+  undefined1 local_9;
+  HWND local_8;
+  
+  local_9 = 0;
+  if (param_1 != (HWND)0x0) {
+    local_8 = param_1;
+    DVar2 = GetWindowThreadProcessId(param_1,&local_10);
+    if (DVar2 != 0) {
+      DVar2 = GetCurrentProcessId();
+      if (DVar2 == local_10) {
+        lpString = (LPCSTR)FUN_00405050(DAT_008dfbc0);
+        AVar1 = GlobalFindAtomA(lpString);
+        if (AVar1 == DAT_008dfbbc) {
+          pvVar3 = GetPropA(local_8,(LPCSTR)(uint)DAT_008dfbbc);
+          local_9 = pvVar3 != (HANDLE)0x0;
+        }
+        else {
+          iVar4 = FUN_0048a244(local_8);
+          local_9 = iVar4 != 0;
+        }
+      }
+    }
+  }
+  return local_9;
+}
+

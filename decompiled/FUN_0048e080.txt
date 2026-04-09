@@ -1,0 +1,20 @@
+
+void FUN_0048e080(int param_1,int param_2)
+
+{
+  if (*(int *)(param_1 + 0x30) != param_2) {
+    if (param_2 == param_1) {
+      FUN_0040eb98(PTR_DAT_0041dd3c,1,PTR_PTR_008deac4);
+      FUN_0040452c();
+    }
+    if (*(int *)(param_1 + 0x30) != 0) {
+      FUN_0049271c(*(undefined4 *)(param_1 + 0x30),param_1);
+    }
+    if (param_2 != 0) {
+      FUN_0049262c(param_2,param_1);
+      FUN_0048d4e4(param_1);
+    }
+  }
+  return;
+}
+

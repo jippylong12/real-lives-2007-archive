@@ -1,0 +1,16 @@
+
+void FUN_00402cf4(void)
+
+{
+  BOOL BVar1;
+  LARGE_INTEGER local_8;
+  
+  BVar1 = QueryPerformanceCounter(&local_8);
+  if (BVar1 != 0) {
+    DAT_008c5008 = local_8.s.LowPart;
+    return;
+  }
+  DAT_008c5008 = GetTickCount();
+  return;
+}
+

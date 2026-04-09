@@ -1,0 +1,11 @@
+
+void FUN_0047f5c8(int param_1,int param_2)
+
+{
+  *(int *)(param_2 + 4) = param_1;
+  if (*(int *)(param_1 + 0x4c) != 0) {
+    FUN_00420964(*(undefined4 *)(param_1 + 0x4c),param_2);
+  }
+  return;
+}
+

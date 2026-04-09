@@ -1,0 +1,38 @@
+
+byte FUN_0049d4a8(int param_1,int param_2)
+
+{
+  char cVar1;
+  int local_1c;
+  int local_14;
+  byte local_d;
+  
+  local_d = DAT_0049d550;
+  local_1c = FUN_00404e50(param_1);
+  if (0 < local_1c) {
+    local_14 = 1;
+    do {
+      cVar1 = *(char *)(param_1 + -1 + local_14);
+      if (cVar1 == '!') {
+        local_d = local_d | 1;
+      }
+      else if ((cVar1 == '>') && (local_14 < param_2)) {
+        local_d = local_d & 0xfb;
+        if ((local_14 < 2) || (*(char *)(param_1 + -2 + local_14) != '<')) {
+          local_d = local_d | 2;
+        }
+      }
+      else if ((cVar1 == '<') && (local_14 < param_2)) {
+        local_d = local_d & 0xfd | 4;
+      }
+      local_14 = local_14 + 1;
+      local_1c = local_1c + -1;
+    } while (local_1c != 0);
+  }
+  cVar1 = FUN_0049d308(param_1,param_2);
+  if (cVar1 == '\x01') {
+    local_d = local_d | 8;
+  }
+  return local_d;
+}
+

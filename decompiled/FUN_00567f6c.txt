@@ -1,0 +1,52 @@
+
+void FUN_00567f6c(undefined4 param_1,char param_2,char param_3)
+
+{
+  undefined1 *puVar1;
+  LPCSTR lpFileName;
+  uint uVar2;
+  undefined4 *in_FS_OFFSET;
+  DWORD dwDesiredAccess;
+  DWORD dwShareMode;
+  LPSECURITY_ATTRIBUTES lpSecurityAttributes;
+  DWORD dwCreationDisposition;
+  HANDLE hTemplateFile;
+  undefined4 uStack_124;
+  undefined1 *puStack_120;
+  undefined1 *puStack_11c;
+  undefined4 local_110;
+  undefined1 local_109 [261];
+  
+  puStack_11c = &stack0xfffffffc;
+  local_110 = 0;
+  puStack_120 = &LAB_00567ffe;
+  uStack_124 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_124;
+  uVar2 = 0;
+  if (param_2 != '\0') {
+    uVar2 = 0x100;
+  }
+  if (param_3 != '\0') {
+    uVar2 = uVar2 | 2;
+  }
+  if (uVar2 == 0) {
+    uVar2 = 0x80;
+  }
+  uVar2 = uVar2 | 0x8000000;
+  hTemplateFile = (HANDLE)0x0;
+  dwCreationDisposition = 2;
+  lpSecurityAttributes = (LPSECURITY_ATTRIBUTES)0x0;
+  dwShareMode = 0;
+  dwDesiredAccess = 0xc0000000;
+  FUN_00404dd8(&local_110,param_1);
+  lpFileName = (LPCSTR)FUN_0040ae00(local_109,local_110);
+  CreateFileA(lpFileName,dwDesiredAccess,dwShareMode,lpSecurityAttributes,dwCreationDisposition,
+              uVar2,hTemplateFile);
+  puVar1 = puStack_11c;
+  *in_FS_OFFSET = uStack_124;
+  puStack_11c = &LAB_00568005;
+  puStack_120 = (undefined1 *)0x567ffd;
+  FUN_00404b74(&local_110,uStack_124,puVar1);
+  return;
+}
+

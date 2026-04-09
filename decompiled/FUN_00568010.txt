@@ -1,0 +1,10 @@
+
+bool FUN_00568010(HANDLE param_1)
+
+{
+  BOOL BVar1;
+  
+  BVar1 = CloseHandle(param_1);
+  return BVar1 != 0;
+}
+

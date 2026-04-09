@@ -1,0 +1,14 @@
+
+void FUN_004c529a(void)
+
+{
+  FARPROC pFVar1;
+  HMODULE in_stack_00000008;
+  
+  pFVar1 = GetProcAddress(in_stack_00000008,s_DLLINITFUNCTION_008c721b);
+  if (pFVar1 != (FARPROC)0x0) {
+    (*pFVar1)();
+  }
+  return;
+}
+

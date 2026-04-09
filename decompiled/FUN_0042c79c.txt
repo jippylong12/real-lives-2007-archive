@@ -1,0 +1,31 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+HWND FUN_0042c79c(void)
+
+{
+  BOOL BVar1;
+  LONG dwNewLong;
+  undefined4 in_stack_00000004;
+  tagWNDCLASSA local_31;
+  char local_9;
+  HWND local_8;
+  
+  _DAT_008c568c = DAT_008df668;
+  BVar1 = GetClassInfoA(DAT_008df668,PTR_s_TPUtilWindow_008c56a0,&local_31);
+  local_9 = '\x01' - (BVar1 == 0);
+  if ((local_9 == '\0') || (local_31.lpfnWndProc != DefWindowProcA)) {
+    if (local_9 != '\0') {
+      UnregisterClassA(PTR_s_TPUtilWindow_008c56a0,DAT_008df668);
+    }
+    RegisterClassA((WNDCLASSA *)&DAT_008c567c);
+  }
+  local_8 = (HWND)FUN_004083c0(0x80,PTR_s_TPUtilWindow_008c56a0,&DAT_0042c854,0,DAT_008df668,0,0,0,0
+                               ,0,0,0x80000000);
+  if (in_stack_00000004._2_2_ != 0) {
+    dwNewLong = FUN_0042c688();
+    SetWindowLongA(local_8,-4,dwNewLong);
+  }
+  return local_8;
+}
+

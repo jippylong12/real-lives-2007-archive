@@ -1,0 +1,11 @@
+
+undefined4 FUN_00404158(undefined4 param_1)
+
+{
+  if (DAT_008c502c != '\0') {
+    (*DAT_008df014)();
+    param_1 = 2;
+  }
+  return param_1;
+}
+

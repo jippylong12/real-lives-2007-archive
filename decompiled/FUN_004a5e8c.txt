@@ -1,0 +1,23 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_004a5e8c(void)
+
+{
+  bool bVar1;
+  
+  bVar1 = _DAT_008dfc48 == 0;
+  _DAT_008dfc48 = _DAT_008dfc48 + -1;
+  if (bVar1) {
+    FUN_004a52bc();
+    *(code **)PTR_DAT_008dea68 = FUN_004a59ec;
+    *(code **)PTR_DAT_008de3c8 = FUN_004a5cb4;
+    *(undefined1 **)PTR_DAT_008deb38 = &LAB_004a53d8;
+    if (*PTR_DAT_008de2b0 == '\0') {
+      DAT_008dfc54 = *(undefined4 *)PTR_DAT_008de80c;
+      *(undefined1 **)PTR_DAT_008de80c = &LAB_004a5d90;
+    }
+  }
+  return;
+}
+

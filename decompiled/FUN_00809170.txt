@@ -1,0 +1,259 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_00809170(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  longlong lVar1;
+  int iVar2;
+  int iVar3;
+  uint uVar4;
+  uint extraout_EDX;
+  int extraout_EDX_00;
+  uint extraout_EDX_01;
+  int extraout_EDX_02;
+  uint extraout_EDX_03;
+  int extraout_EDX_04;
+  uint extraout_EDX_05;
+  int extraout_EDX_06;
+  undefined1 uVar5;
+  
+  FUN_00404bc8(&DAT_008e0e80,"Edmonton",param_3,param_1);
+  FUN_00404bc8(&DAT_008e0e84,"Alberta");
+  DAT_008e0e88 = 0xcccccccd;
+  DAT_008e0e8c = 0x404acccc;
+  DAT_008e0e90 = 0;
+  DAT_008e0e94 = 0xc05c6000;
+  DAT_008e0e98 = 0;
+  DAT_008e0e99 = 0;
+  FUN_00404bc8(&DAT_008e0ea8,"Victoria");
+  FUN_00404bc8(&DAT_008e0eac,"British Colombia");
+  _DAT_008e0eb0 = 0x66666666;
+  _DAT_008e0eb4 = 0x40482666;
+  _DAT_008e0eb8 = 0x33333333;
+  _DAT_008e0ebc = 0xc05ed333;
+  DAT_008e0ec0 = 1;
+  DAT_008e0ec1 = 1;
+  FUN_00404bc8(&DAT_008e0ed0,"Winnipeg");
+  FUN_00404bc8(&DAT_008e0ed4,"Manitoba");
+  _DAT_008e0ed8 = 0x33333333;
+  _DAT_008e0edc = 0x4048f333;
+  _DAT_008e0ee0 = 0xcccccccd;
+  _DAT_008e0ee4 = 0xc0584ccc;
+  DAT_008e0ee8 = 0;
+  DAT_008e0ee9 = 0;
+  FUN_00404bc8(&DAT_008e0ef8,"Fredericton");
+  FUN_00404bc8(&DAT_008e0efc,"New Brunswick");
+  _DAT_008e0f00 = 0;
+  _DAT_008e0f04 = 0x40470000;
+  _DAT_008e0f08 = 0xcccccccd;
+  _DAT_008e0f0c = 0xc050accc;
+  DAT_008e0f10 = 1;
+  DAT_008e0f11 = 1;
+  FUN_00404bc8(&DAT_008e0f20,"St. John\'s");
+  FUN_00404bc8(&DAT_008e0f24,"Newfoundland");
+  _DAT_008e0f28 = 0xcccccccd;
+  _DAT_008e0f2c = 0x4047cccc;
+  _DAT_008e0f30 = 0x9999999a;
+  _DAT_008e0f34 = 0xc04a5999;
+  DAT_008e0f38 = 1;
+  DAT_008e0f39 = 1;
+  FUN_00404bc8(&DAT_008e0f48,"Halifax");
+  FUN_00404bc8(&DAT_008e0f4c,"Nova Scotia");
+  _DAT_008e0f50 = 0x9999999a;
+  _DAT_008e0f54 = 0x40465999;
+  _DAT_008e0f58 = 0xcccccccd;
+  _DAT_008e0f5c = 0xc04fcccc;
+  DAT_008e0f60 = 1;
+  DAT_008e0f61 = 1;
+  FUN_00404bc8(&DAT_008e0f70,"Toronto");
+  FUN_00404bc8(&DAT_008e0f74,"Ontario");
+  _DAT_008e0f78 = 0x9999999a;
+  _DAT_008e0f7c = 0x4045d999;
+  _DAT_008e0f80 = 0x9999999a;
+  _DAT_008e0f84 = 0xc053d999;
+  DAT_008e0f88 = 1;
+  DAT_008e0f89 = 1;
+  FUN_00404bc8(&DAT_008e0f98,"Charlottetown");
+  FUN_00404bc8(&DAT_008e0f9c,"Prince Edward Island");
+  _DAT_008e0fa0 = 0x9999999a;
+  _DAT_008e0fa4 = 0x40471999;
+  _DAT_008e0fa8 = 0xcccccccd;
+  _DAT_008e0fac = 0xc04f8ccc;
+  DAT_008e0fb0 = 1;
+  DAT_008e0fb1 = 1;
+  FUN_00404bc8(&DAT_008e0fc0,"Quebec");
+  FUN_00404bc8(&DAT_008e0fc4,"Quebec");
+  _DAT_008e0fc8 = 0x66666666;
+  _DAT_008e0fcc = 0x40476666;
+  _DAT_008e0fd0 = 0xcccccccd;
+  _DAT_008e0fd4 = 0xc051cccc;
+  DAT_008e0fd8 = 1;
+  DAT_008e0fd9 = 1;
+  FUN_00404bc8(&DAT_008e0fe8,"Regina");
+  FUN_00404bc8(&DAT_008e0fec,"Saskatchewan");
+  _DAT_008e0ff0 = 0x33333333;
+  _DAT_008e0ff4 = 0x40493333;
+  _DAT_008e0ff8 = 0xcccccccd;
+  _DAT_008e0ffc = 0xc05a2ccc;
+  DAT_008e1000 = 0;
+  DAT_008e1001 = 0;
+  FUN_00404bc8(&DAT_008e1010,"Yellowknife");
+  FUN_00404bc8(&DAT_008e1014,"Northwest Territories");
+  _DAT_008e1018 = 0;
+  _DAT_008e101c = 0x404f4000;
+  _DAT_008e1020 = 0x33333333;
+  _DAT_008e1024 = 0xc05c9333;
+  DAT_008e1028 = 0;
+  DAT_008e1029 = 1;
+  FUN_00404bc8(&DAT_008e1038,"Whitehorse");
+  FUN_00404bc8(&DAT_008e103c,"Yukon Territory");
+  _DAT_008e1040 = 0x9999999a;
+  _DAT_008e1044 = 0x404e5999;
+  _DAT_008e1048 = 0;
+  _DAT_008e104c = 0xc060e000;
+  DAT_008e1050 = 0;
+  DAT_008e1051 = 1;
+  FUN_00404bc8(&DAT_008e1060,"Montreal");
+  FUN_00404bc8(&DAT_008e1064,"Quebec");
+  _DAT_008e1068 = 0;
+  _DAT_008e106c = 0x4046c000;
+  _DAT_008e1070 = 0x66666666;
+  _DAT_008e1074 = 0xc0526666;
+  DAT_008e1078 = 1;
+  DAT_008e1079 = 1;
+  FUN_00404bc8(&DAT_008e1088,"Vancouver");
+  FUN_00404bc8(&DAT_008e108c,"British Columbia");
+  _DAT_008e1090 = 0x66666666;
+  _DAT_008e1094 = 0x4048a666;
+  _DAT_008e1098 = 0x66666666;
+  _DAT_008e109c = 0xc05ec666;
+  DAT_008e10a0 = 1;
+  DAT_008e10a1 = 1;
+  FUN_00404bc8(&DAT_008e10b0,"Ottawa");
+  FUN_00404bc8(&DAT_008e10b4,"Ontario");
+  _DAT_008e10b8 = 0x33333333;
+  _DAT_008e10bc = 0x4046b333;
+  _DAT_008e10c0 = 0xcccccccd;
+  _DAT_008e10c4 = 0xc052eccc;
+  DAT_008e10c8 = 0;
+  DAT_008e10c9 = 1;
+  FUN_00404bc8(&DAT_008e10d8,"Calgary");
+  FUN_00404bc8(&DAT_008e10dc,"Alberta");
+  _DAT_008e10e0 = 0;
+  _DAT_008e10e4 = 0x40498000;
+  _DAT_008e10e8 = 0x66666666;
+  _DAT_008e10ec = 0xc05c8666;
+  DAT_008e10f0 = 0;
+  DAT_008e10f1 = 0;
+  FUN_00404bc8(&DAT_008e1100,"Hamilton");
+  FUN_00404bc8(&DAT_008e1104,"Ontario");
+  _DAT_008e1108 = 0x66666666;
+  _DAT_008e110c = 0x4045a666;
+  _DAT_008e1110 = 0x9999999a;
+  _DAT_008e1114 = 0xc053f999;
+  DAT_008e1118 = 1;
+  DAT_008e1119 = 1;
+  FUN_00404bc8(&DAT_008e1128,"London");
+  FUN_00404bc8(&DAT_008e112c,"Ontario");
+  _DAT_008e1130 = 0;
+  _DAT_008e1134 = 0x40458000;
+  _DAT_008e1138 = 0xcccccccd;
+  _DAT_008e113c = 0xc0544ccc;
+  DAT_008e1140 = 0;
+  DAT_008e1141 = 0;
+  FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x708,"Province");
+  DAT_008e3d60 = 0xd;
+  iVar2 = FUN_00403368(0x12);
+  iVar3 = iVar2 + 1;
+  if (SCARRY4(iVar2,1)) {
+    iVar3 = thunk_FUN_00402974();
+  }
+  iVar2 = *(int *)PTR_DAT_008de32c + 0x54;
+  uVar4 = iVar3 - 1;
+  DAT_008e3d64 = iVar3;
+  if (299 < uVar4) {
+    iVar2 = thunk_FUN_00402974(iVar2);
+    uVar4 = extraout_EDX;
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar3 = (int)lVar1;
+  if (iVar3 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+    iVar3 = extraout_EDX_00;
+  }
+  FUN_00404bc8(iVar2,*(undefined4 *)(&DAT_008e0e58 + iVar3 * 8));
+  iVar2 = *(int *)PTR_DAT_008de32c + 0x718;
+  uVar4 = DAT_008e3d64 - 1;
+  if (299 < uVar4) {
+    iVar2 = thunk_FUN_00402974(iVar2);
+    uVar4 = extraout_EDX_01;
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar3 = (int)lVar1;
+  if (iVar3 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+    iVar3 = extraout_EDX_02;
+  }
+  FUN_00404bc8(iVar2,(&DAT_008e0e5c)[iVar3 * 2]);
+  iVar2 = *(int *)PTR_DAT_008de32c;
+  uVar4 = DAT_008e3d64 - 1;
+  if (299 < uVar4) {
+    iVar2 = thunk_FUN_00402974();
+    uVar4 = extraout_EDX_03;
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar3 = (int)lVar1;
+  if (iVar3 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+    iVar3 = extraout_EDX_04;
+  }
+  *(undefined4 *)(iVar2 + 0x6a0) = *(undefined4 *)(&DAT_008e0e60 + iVar3 * 8);
+  *(undefined4 *)(iVar2 + 0x6a4) = (&DAT_008e0e64)[iVar3 * 2];
+  iVar2 = *(int *)PTR_DAT_008de32c;
+  uVar4 = DAT_008e3d64 - 1;
+  if (299 < uVar4) {
+    iVar2 = thunk_FUN_00402974();
+    uVar4 = extraout_EDX_05;
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar3 = (int)lVar1;
+  if (iVar3 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+    iVar3 = extraout_EDX_06;
+  }
+  *(undefined4 *)(iVar2 + 0x6b8) = *(undefined4 *)(&DAT_008e0e68 + iVar3 * 8);
+  *(undefined4 *)(iVar2 + 0x6bc) = (&DAT_008e0e6c)[iVar3 * 2];
+  uVar4 = DAT_008e3d64 - 1;
+  if (299 < uVar4) {
+    uVar4 = thunk_FUN_00402974();
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar2 = (int)lVar1;
+  if (iVar2 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+  }
+  *(undefined *)(*(int *)PTR_DAT_008de32c + 0x738) = (&DAT_008e0e70)[iVar2 * 8];
+  uVar4 = DAT_008e3d64 - 1;
+  if (299 < uVar4) {
+    uVar4 = thunk_FUN_00402974();
+  }
+  uVar5 = uVar4 + 1 == 0;
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar2 = (int)lVar1;
+  if (iVar2 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+  }
+  *(undefined *)(*(int *)PTR_DAT_008de32c + 0xe4) = (&DAT_008e0e71)[iVar2 * 8];
+  FUN_0079bcdc(*(undefined4 *)PTR_DAT_008de32c);
+  FUN_007a0d64(*(undefined4 *)PTR_DAT_008de32c);
+  FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x718),"Quebec");
+  if ((bool)uVar5) {
+    FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x698,"French");
+    FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x71c,"Roman Catholic");
+    return;
+  }
+  FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x698,"English");
+  return;
+}
+

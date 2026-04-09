@@ -1,0 +1,63 @@
+
+undefined1 FUN_0056d8a8(uint param_1,char param_2,char param_3,char param_4,char param_5)
+
+{
+  undefined1 local_5;
+  
+  local_5 = 0;
+  switch(param_1 & 0x7f) {
+  case 3:
+  case 4:
+  case 5:
+  case 6:
+  case 7:
+  case 8:
+  case 10:
+  case 0xb:
+    local_5 = 0;
+    break;
+  case 0x11:
+    if (param_2 == '\x01') {
+      if (param_5 == '\x03') {
+        local_5 = 0x16;
+      }
+    }
+    else if (param_2 == '\x03') {
+      local_5 = 0x16;
+    }
+    else if (param_3 == '\0') {
+      if (param_4 == '\x15') {
+        local_5 = 0x15;
+      }
+    }
+    else if ((param_3 == '\x15') &&
+            ((((byte)(param_5 - 5U) < 4 || (param_5 == '\f')) || (param_5 == '\x12')))) {
+      local_5 = 0x15;
+    }
+    break;
+  case 0x12:
+  case 0x14:
+    if (param_3 == '\0') {
+      if (param_4 == '\x15') {
+        local_5 = 0;
+      }
+    }
+    else if ((param_3 == '\x15') &&
+            ((((byte)(param_5 - 5U) < 4 || (param_5 == '\f')) || (param_5 == '\x12')))) {
+      local_5 = 0x15;
+    }
+    break;
+  case 0x13:
+    if (param_3 == '\0') {
+      if (param_4 == '\x15') {
+        local_5 = 0x15;
+      }
+    }
+    else if ((param_3 == '\x15') &&
+            ((((byte)(param_5 - 5U) < 4 || (param_5 == '\f')) || (param_5 == '\x12')))) {
+      local_5 = 0x15;
+    }
+  }
+  return local_5;
+}
+

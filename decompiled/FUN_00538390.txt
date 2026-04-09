@@ -1,0 +1,44 @@
+
+void FUN_00538390(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  undefined4 local_14;
+  
+  iVar3 = *(int *)(*(int *)(param_1 + 0x66c) + 8);
+  if (-1 < iVar3 + -1) {
+    local_14 = 0;
+    do {
+      iVar1 = FUN_00420bf8(*(undefined4 *)(param_1 + 0x66c),local_14);
+      iVar2 = *(int *)(*(int *)(iVar1 + 0x31c) + 8);
+      if (-1 < iVar2 + -1) {
+        iVar4 = 0;
+        do {
+          FUN_00420bf8(*(undefined4 *)(iVar1 + 0x31c),iVar4);
+          FUN_005210f4();
+          iVar4 = iVar4 + 1;
+          iVar2 = iVar2 + -1;
+        } while (iVar2 != 0);
+      }
+      local_14 = local_14 + 1;
+      iVar3 = iVar3 + -1;
+    } while (iVar3 != 0);
+  }
+  iVar3 = *(int *)(*(int *)(param_1 + 0x66c) + 8);
+  if (-1 < iVar3 + -1) {
+    local_14 = 0;
+    do {
+      iVar2 = FUN_00420bf8(*(undefined4 *)(param_1 + 0x66c),local_14);
+      FUN_005c9cf8(*(undefined4 *)(iVar2 + 0xc),0);
+      *(undefined4 *)(param_1 + 0x6a4) = 0;
+      *(undefined1 *)(iVar2 + 0x321) = 0;
+      local_14 = local_14 + 1;
+      iVar3 = iVar3 + -1;
+    } while (iVar3 != 0);
+  }
+  return;
+}
+

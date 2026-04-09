@@ -1,0 +1,45 @@
+
+void FUN_0048e7fc(int param_1,undefined4 param_2)
+
+{
+  undefined1 *puVar1;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_28;
+  undefined1 *puStack_24;
+  undefined1 *puStack_20;
+  undefined4 local_1c;
+  undefined4 local_18;
+  undefined1 local_14;
+  HDC local_10;
+  undefined4 local_c;
+  int local_8;
+  
+  puStack_20 = &stack0xfffffffc;
+  local_1c = 0;
+  puStack_24 = &LAB_0048e8b3;
+  uStack_28 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_28;
+  puVar1 = &stack0xfffffffc;
+  local_c = param_2;
+  local_8 = param_1;
+  if (*(int *)(param_1 + 0x30) == 0) {
+    local_18 = *(undefined4 *)(param_1 + 8);
+    local_14 = 0xb;
+    FUN_00406ee0(PTR_PTR_008deac0,&local_1c,0,0,&local_18);
+    FUN_0040eb08(PTR_DAT_0041dd3c,1,local_1c);
+    FUN_0040452c();
+    puVar1 = puStack_20;
+  }
+  puStack_20 = puVar1;
+  local_10 = (HDC)(**(code **)(**(int **)(local_8 + 0x30) + 0x48))
+                            (*(int **)(local_8 + 0x30),local_c);
+  SetViewportOrgEx(local_10,*(int *)(local_8 + 0x40),*(int *)(local_8 + 0x44),(LPPOINT)0x0);
+  IntersectClipRect(local_10,0,0,*(int *)(local_8 + 0x48),*(int *)(local_8 + 0x4c));
+  puVar1 = puStack_20;
+  *in_FS_OFFSET = uStack_28;
+  puStack_20 = &LAB_0048e8ba;
+  puStack_24 = (undefined1 *)0x48e8b2;
+  FUN_00404b74(&local_1c,uStack_28,puVar1);
+  return;
+}
+

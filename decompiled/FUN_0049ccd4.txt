@@ -1,0 +1,35 @@
+
+void FUN_0049ccd4(undefined4 param_1,char param_2)
+
+{
+  int iVar1;
+  
+  if ((PTR_DAT_008dedd8[0xc] != '\0') && (param_2 != '\x03')) {
+    if (param_2 == '\0') {
+      FUN_0049cc9c(param_1,0);
+    }
+    else {
+      FUN_0049cc9c(param_1,1);
+      if (DAT_008c6300 != 0) {
+        iVar1 = (*DAT_008dfc08)();
+        if (iVar1 != 0) {
+          (*DAT_008dfc10)();
+          if (param_2 == '\x01') {
+            (*DAT_008dfc18)();
+          }
+          else if (param_2 == '\x02') {
+            (*DAT_008dfc18)();
+          }
+          else {
+            (*DAT_008dfc18)();
+            (*DAT_008dfc10)();
+          }
+          (*DAT_008dfc14)();
+          (*DAT_008dfc0c)();
+        }
+      }
+    }
+  }
+  return;
+}
+

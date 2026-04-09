@@ -1,0 +1,54 @@
+
+void FUN_004ecea8(void)
+
+{
+  int *piVar1;
+  int *piVar2;
+  int iVar3;
+  int in_stack_00000004;
+  
+  piVar1 = *(int **)(*(int *)(*(int *)(in_stack_00000004 + 8) + -4) + 0x90);
+  piVar2 = (int *)piVar1[0xa2];
+  if (*(char *)(*(int *)(*(int *)(in_stack_00000004 + 8) + -4) + 0xe0) == '\0') {
+    if (*(char *)(*(int *)(*(int *)(in_stack_00000004 + 8) + -4) + 0x8e) == '\0') {
+      if (*(char *)(*(int *)(*(int *)(in_stack_00000004 + 8) + -4) + 0x8f) == '\0') {
+        iVar3 = (**(code **)(*piVar1 + 0xf8))(piVar1,piVar1[0xbd]);
+        (**(code **)(*piVar2 + 0xd4))
+                  (piVar2,*(int *)(*(int *)(*(int *)(in_stack_00000004 + 8) + -4) + 0x2c) -
+                          *(int *)(in_stack_00000004 + -4),
+                   *(undefined4 *)(*(int *)(*(int *)(in_stack_00000004 + 8) + -4) + 0xd4),0,
+                   iVar3 + *(int *)(*(int *)(*(int *)(in_stack_00000004 + 8) + -4) + 0xd8));
+      }
+      else {
+        (**(code **)(*piVar2 + 0xd4))
+                  (piVar2,*(undefined4 *)(*(int *)(*(int *)(in_stack_00000004 + 8) + -4) + 0x2c),
+                   *(undefined4 *)(*(int *)(*(int *)(in_stack_00000004 + 8) + -4) + 0xd4),
+                   piVar1[0xa0],
+                   *(undefined4 *)(*(int *)(*(int *)(in_stack_00000004 + 8) + -4) + 0xd8));
+      }
+    }
+    else if (*(char *)(*(int *)(*(int *)(in_stack_00000004 + 8) + -4) + 0x8f) == '\0') {
+      iVar3 = (**(code **)(*piVar1 + 0xf8))
+                        (piVar1,piVar1[0xbe],*piVar1,0,
+                         *(int *)(*(int *)(*(int *)(in_stack_00000004 + 8) + -4) + 0x2c) +
+                         *(int *)(in_stack_00000004 + -4));
+      (**(code **)(*piVar2 + 0xd0))
+                (piVar2,*(int *)(*(int *)(*(int *)(in_stack_00000004 + 8) + -4) + 0xd4) - iVar3,
+                 *(undefined4 *)(*(int *)(*(int *)(in_stack_00000004 + 8) + -4) + 0xd8));
+    }
+    else {
+      (**(code **)(*piVar2 + 0xd0))
+                (piVar2,*(undefined4 *)(*(int *)(*(int *)(in_stack_00000004 + 8) + -4) + 0xd4),
+                 *(undefined4 *)(*(int *)(*(int *)(in_stack_00000004 + 8) + -4) + 0xd8),piVar1[0xa0]
+                 ,*(undefined4 *)(*(int *)(*(int *)(in_stack_00000004 + 8) + -4) + 0x2c));
+    }
+  }
+  else {
+    iVar3 = (**(code **)(*piVar1 + 0xf8))(piVar1,piVar1[0xbd]);
+    iVar3 = iVar3 + *(int *)((int)piVar1 + 0x29a);
+    (**(code **)(*piVar2 + 0xec))(piVar2,*(undefined4 *)((int)piVar1 + 0x296),iVar3,0);
+    (**(code **)(*piVar2 + 0xf0))(piVar2,*(undefined4 *)((int)piVar1 + 0x296),iVar3,piVar1[0xa0]);
+  }
+  return;
+}
+

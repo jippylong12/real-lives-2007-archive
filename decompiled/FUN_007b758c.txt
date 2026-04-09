@@ -1,0 +1,452 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_007b758c(int param_1)
+
+{
+  char *pcVar1;
+  int *piVar2;
+  int iVar3;
+  int iVar4;
+  uint uVar5;
+  int *in_FS_OFFSET;
+  bool bVar6;
+  float10 in_ST0;
+  float10 fVar7;
+  float10 in_ST1;
+  float10 in_ST2;
+  float10 in_ST3;
+  float10 in_ST4;
+  float10 in_ST5;
+  float10 in_ST6;
+  char *pcStack_4c;
+  undefined4 local_48;
+  char *local_44;
+  char *local_40;
+  char *local_3c;
+  char *local_38;
+  char *local_34;
+  undefined2 local_30;
+  undefined2 uStack_2e;
+  char *local_2c;
+  undefined4 uStack_28;
+  float local_24;
+  char *local_20;
+  int local_1c;
+  undefined1 *local_18;
+  int *local_14;
+  undefined4 uStack_10;
+  int local_c;
+  int local_8;
+  
+  local_14 = (int *)&stack0xfffffffc;
+  uStack_10 = 8;
+  do {
+    uStack_10 = uStack_10 + -1;
+  } while (uStack_10 != 0);
+  local_18 = &LAB_007b80ed;
+  local_1c = *in_FS_OFFSET;
+  *in_FS_OFFSET = (int)&local_1c;
+  local_20 = (char *)0x7b75b7;
+  local_8 = param_1;
+  local_18 = (undefined1 *)FUN_00403368(100);
+  local_20 = (char *)0x7b75d1;
+  piVar2 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"Corruption");
+  local_20 = (char *)0x7b75d6;
+  (**(code **)(*piVar2 + 0x54))();
+  local_24 = (float)in_ST0;
+  local_20 = (char *)0x7b75e7;
+  FUN_00404c0c(&local_2c,"www.ti-israel.org/eng/cpi2000a.html");
+  if ((float10)local_24 <= _DAT_007b8138) {
+    if ((float10)local_24 <= _DAT_007b8318) {
+      if ((float10)local_24 <= _DAT_007b8360) {
+        if ((float10)local_24 <= _DAT_007b83ac) {
+          if ((float10)local_24 <= _DAT_007b83b8) {
+            if ((float10)local_24 <= _DAT_007b840c) {
+              local_20 = "According to Transparency International, ";
+              local_24 = *(float *)(*(int *)PTR_DAT_008de520 + 0x888);
+              uStack_28 = " suffered rampant, systemic corruption in 1998, with an index ";
+              local_2c = "of ";
+              fVar7 = (float10)local_24;
+              local_38 = SUB104(fVar7,0);
+              local_34 = (char *)((unkuint10)fVar7 >> 0x20);
+              local_30 = (undefined2)((unkuint10)fVar7 >> 0x40);
+              local_3c = (char *)0x7b78db;
+              FUN_0040c0a0(&DAT_007b81d0,&local_48);
+              local_30 = (undefined2)local_48;
+              uStack_2e = (undefined2)((uint)local_48 >> 0x10);
+              local_34 = " on a scale of 0 to 1.0, with 0 indicating thoroughly pervasive ";
+              local_38 = 
+              "corruption and 1.0 indicating virtual lack of corruption.  Lowest corruption was Denmark, at 1.0, and "
+              ;
+              local_3c = "highest was Cameroon, at 0.18.";
+              local_40 = "\r";
+              local_44 = "\r";
+              local_48 = 0;
+              FUN_00404f10(&local_20,0xc);
+            }
+            else {
+              local_20 = "According to Transparency International, ";
+              local_24 = *(float *)(*(int *)PTR_DAT_008de520 + 0x888);
+              uStack_28 = " suffered extensive corruption in 1998, with an index ";
+              local_2c = "of ";
+              fVar7 = (float10)local_24;
+              local_38 = SUB104(fVar7,0);
+              local_34 = (char *)((unkuint10)fVar7 >> 0x20);
+              local_30 = (undefined2)((unkuint10)fVar7 >> 0x40);
+              local_3c = (char *)0x7b7876;
+              FUN_0040c0a0(&DAT_007b81d0,&local_44);
+              local_30 = SUB42(local_44,0);
+              uStack_2e = (undefined2)((uint)local_44 >> 0x10);
+              local_34 = " on a scale of 0 to 1.0, with 0 indicating thoroughly pervasive ";
+              local_38 = 
+              "corruption and 1.0 indicating virtual lack of corruption.  Lowest corruption was Denmark, at 1.0, and "
+              ;
+              local_3c = "highest was Cameroon, at 0.18.";
+              local_40 = "\r";
+              local_44 = "\r";
+              local_48 = 0;
+              FUN_00404f10(&local_20,0xc);
+            }
+          }
+          else {
+            local_20 = "According to Transparency International, ";
+            local_24 = *(float *)(*(int *)PTR_DAT_008de520 + 0x888);
+            uStack_28 = " suffered fairly pervasive corruption in 1998, with an index ";
+            local_2c = "of ";
+            fVar7 = (float10)local_24;
+            local_38 = SUB104(fVar7,0);
+            local_34 = (char *)((unkuint10)fVar7 >> 0x20);
+            local_30 = (undefined2)((unkuint10)fVar7 >> 0x40);
+            local_3c = (char *)0x7b7800;
+            FUN_0040c0a0(&DAT_007b81d0,&local_40);
+            local_30 = SUB42(local_40,0);
+            uStack_2e = (undefined2)((uint)local_40 >> 0x10);
+            local_34 = " on a scale of 0 to 1.0, with 0 indicating thoroughly pervasive ";
+            local_38 = 
+            "corruption and 1.0 indicating virtual lack of corruption.  Lowest corruption was Denmark, at 1.0, and "
+            ;
+            local_3c = "highest was Cameroon, at 0.18.";
+            local_40 = "\r";
+            local_44 = "\r";
+            local_48 = 0;
+            FUN_00404f10(&local_20,0xc);
+          }
+        }
+        else {
+          local_20 = "According to Transparency International, ";
+          local_24 = *(float *)(*(int *)PTR_DAT_008de520 + 0x888);
+          uStack_28 = " suffered moderate corruption in 1998, with an index ";
+          local_2c = "of ";
+          fVar7 = (float10)local_24;
+          local_38 = SUB104(fVar7,0);
+          local_34 = (char *)((unkuint10)fVar7 >> 0x20);
+          local_30 = (undefined2)((unkuint10)fVar7 >> 0x40);
+          local_3c = (char *)0x7b778a;
+          FUN_0040c0a0(&DAT_007b81d0,&local_3c);
+          local_30 = SUB42(local_3c,0);
+          uStack_2e = (undefined2)((uint)local_3c >> 0x10);
+          local_34 = " on a scale of 0 to 1.0, with 0 indicating thoroughly pervasive ";
+          local_38 = 
+          "corruption and 1.0 indicating virtual lack of corruption.  Lowest corruption was Denmark, at 1.0, and "
+          ;
+          local_3c = "highest was Cameroon, at 0.18.";
+          local_40 = "\r";
+          local_44 = "\r";
+          local_48 = 0;
+          FUN_00404f10(&local_20,0xc);
+        }
+      }
+      else {
+        local_20 = "According to Transparency International, ";
+        local_24 = *(float *)(*(int *)PTR_DAT_008de520 + 0x888);
+        uStack_28 = " suffered moderate corruption in 1998, with an index ";
+        local_2c = "of ";
+        fVar7 = (float10)local_24;
+        local_38 = SUB104(fVar7,0);
+        local_34 = (char *)((unkuint10)fVar7 >> 0x20);
+        local_30 = (undefined2)((unkuint10)fVar7 >> 0x40);
+        local_3c = (char *)0x7b7714;
+        FUN_0040c0a0(&DAT_007b81d0,&local_38);
+        local_30 = SUB42(local_38,0);
+        uStack_2e = (undefined2)((uint)local_38 >> 0x10);
+        local_34 = " on a scale of 0 to 1.0, with 0 indicating thoroughly pervasive ";
+        local_38 = 
+        "corruption and 1.0 indicating virtual lack of corruption.  Lowest corruption was Denmark, at 1.0, and "
+        ;
+        local_3c = "highest was Cameroon, at 0.18.";
+        local_40 = "\r";
+        local_44 = "\r";
+        local_48 = 0;
+        FUN_00404f10(&local_20,0xc);
+      }
+    }
+    else {
+      local_20 = "According to Transparency International, ";
+      local_24 = *(float *)(*(int *)PTR_DAT_008de520 + 0x888);
+      uStack_28 = " suffered some corruption in 1998, with an index ";
+      local_2c = "of ";
+      fVar7 = (float10)local_24;
+      local_38 = SUB104(fVar7,0);
+      local_34 = (char *)((unkuint10)fVar7 >> 0x20);
+      local_30 = (undefined2)((unkuint10)fVar7 >> 0x40);
+      local_3c = (char *)0x7b769e;
+      FUN_0040c0a0(&DAT_007b81d0,&local_34);
+      local_30 = SUB42(local_34,0);
+      uStack_2e = (undefined2)((uint)local_34 >> 0x10);
+      local_34 = " on a scale of 0 to 1.0, with 0 indicating thoroughly pervasive ";
+      local_38 = 
+      "corruption and 1.0 indicating virtual lack of corruption.  Lowest corruption was Denmark, at 1.0, and "
+      ;
+      local_3c = "highest was Cameroon, at 0.18.";
+      local_40 = "\r";
+      local_44 = "\r";
+      local_48 = 0;
+      FUN_00404f10(&local_20,0xc);
+    }
+  }
+  else {
+    local_20 = "According to Transparency International, ";
+    local_24 = *(float *)(*(int *)PTR_DAT_008de520 + 0x888);
+    uStack_28 = " suffered very little corruption in 1998, with an index ";
+    local_2c = "of ";
+    fVar7 = (float10)local_24;
+    local_38 = SUB104(fVar7,0);
+    local_34 = (char *)((unkuint10)fVar7 >> 0x20);
+    local_30 = (undefined2)((unkuint10)fVar7 >> 0x40);
+    local_3c = (char *)0x7b7628;
+    FUN_0040c0a0(&DAT_007b81d0,&local_30);
+    local_34 = " on a scale of 0 to 1.0, with 0 indicating thoroughly pervasive ";
+    local_38 = 
+    "corruption and 1.0 indicating virtual lack of corruption.  Lowest corruption was Denmark, at 1.0, and "
+    ;
+    local_3c = "highest was Cameroon, at 0.18.";
+    local_40 = "\r";
+    local_44 = "\r";
+    local_48 = 0;
+    FUN_00404f10(&local_20,0xc);
+  }
+  pcStack_4c = "Source: Corruption perception index 1998, Transparency International, ";
+  if ((int)local_18 < 0x50) {
+    uStack_28 = (char *)CONCAT13(1,(undefined3)uStack_28);
+  }
+  else {
+    uStack_28 = (char *)((uint)uStack_28 & 0xffffff);
+  }
+  if ((((((0xf < (int)local_18) || (*(char *)(local_8 + 0x67d) != '\0')) ||
+        (*(int *)(local_8 + 0x690) == 0)) ||
+       ((bVar6 = *(char *)(local_8 + 0x739) == '\0', !bVar6 ||
+        (FUN_00404f9c(*(undefined4 *)(local_8 + 0x690),"prisoner"), bVar6)))) ||
+      (FUN_00404f9c(*(undefined4 *)(local_8 + 0x690),"domestic chores"), bVar6)) ||
+     ((FUN_00404f9c(*(undefined4 *)(local_8 + 0x690),"subsistence farmer"), bVar6 ||
+      (FUN_00404f9c(*(undefined4 *)(local_8 + 0x690),"student"), bVar6)))) {
+    if ((((0x20 < (int)local_18) ||
+         (((*(char *)(local_8 + 0x67e) != '\0' || (*(int *)(local_8 + 0x690) == 0)) ||
+          (bVar6 = *(char *)(local_8 + 0x739) == '\0', !bVar6)))) ||
+        (((FUN_00404f9c(*(undefined4 *)(local_8 + 0x690),"prisoner"), bVar6 ||
+          (FUN_00404f9c(*(undefined4 *)(local_8 + 0x690),"domestic chores"), bVar6)) ||
+         (FUN_00404f9c(*(undefined4 *)(local_8 + 0x690),"subsistence farmer"), bVar6)))) ||
+       (FUN_00404f9c(*(undefined4 *)(local_8 + 0x690),"student"), bVar6)) {
+      if ((((0x31 < (int)local_18) || (*(char *)(local_8 + 0x67f) != '\0')) ||
+          ((*(int *)(local_8 + 0x690) == 0 ||
+           (((bVar6 = *(char *)(local_8 + 0x739) == '\0', !bVar6 ||
+             (FUN_00404f9c(*(undefined4 *)(local_8 + 0x690),"prisoner"), bVar6)) ||
+            (FUN_00404f9c(*(undefined4 *)(local_8 + 0x690),"domestic chores"), bVar6)))))) ||
+         ((FUN_00404f9c(*(undefined4 *)(local_8 + 0x690),"subsistence farmer"), bVar6 ||
+          (FUN_00404f9c(*(undefined4 *)(local_8 + 0x690),"student"), bVar6)))) {
+        if (((0x41 < (int)local_18) || (*(char *)(local_8 + 0x680) != '\0')) ||
+           ((*(int *)(local_8 + 0x690) == 0 ||
+            ((((bVar6 = *(char *)(local_8 + 0x739) == '\0', !bVar6 ||
+               (FUN_00404f9c(*(undefined4 *)(local_8 + 0x690),"prisoner"), bVar6)) ||
+              (FUN_00404f9c(*(undefined4 *)(local_8 + 0x690),"domestic chores"), bVar6)) ||
+             ((FUN_00404f9c(*(undefined4 *)(local_8 + 0x690),"subsistence farmer"), bVar6 ||
+              (FUN_00404f9c(*(undefined4 *)(local_8 + 0x690),"student"), bVar6)))))))) {
+          if (((0x52 < (int)local_18) || (*(char *)(local_8 + 0x681) != '\0')) ||
+             (((*(int *)(local_8 + 0x690) == 0 ||
+               (((bVar6 = *(char *)(local_8 + 0x739) == '\0', !bVar6 ||
+                 (FUN_00404f9c(*(undefined4 *)(local_8 + 0x690),"prisoner"), bVar6)) ||
+                (FUN_00404f9c(*(undefined4 *)(local_8 + 0x690),"domestic chores"), bVar6)))) ||
+              ((FUN_00404f9c(*(undefined4 *)(local_8 + 0x690),"subsistence farmer"), bVar6 ||
+               (FUN_00404f9c(*(undefined4 *)(local_8 + 0x690),"student"), bVar6)))))) {
+            if ((((99 < (int)local_18) || (*(char *)(local_8 + 0x682) != '\0')) ||
+                ((*(int *)(local_8 + 0x690) == 0 ||
+                 (((bVar6 = *(char *)(local_8 + 0x739) == '\0', !bVar6 ||
+                   (FUN_00404f9c(*(undefined4 *)(local_8 + 0x690),"prisoner"), bVar6)) ||
+                  (FUN_00404f9c(*(undefined4 *)(local_8 + 0x690),"domestic chores"), bVar6)))))) ||
+               ((FUN_00404f9c(*(undefined4 *)(local_8 + 0x690),"subsistence farmer"), bVar6 ||
+                (FUN_00404f9c(*(undefined4 *)(local_8 + 0x690),"student"), bVar6))))
+            goto LAB_007b80c5;
+            *(undefined1 *)(local_8 + 0x682) = 1;
+            FUN_00403384();
+            if (in_ST1 < _DAT_007b840c) {
+              FUN_00404c0c(&local_1c,
+                           "You have become aware of corruption in your local town government. What will you do?"
+                          );
+            }
+          }
+          else {
+            *(undefined1 *)(local_8 + 0x681) = 1;
+            FUN_00403384();
+            if (in_ST1 < _DAT_007b840c) {
+              FUN_00404c0c(&local_1c,
+                           "You have been asked for a bribe from an official to get some necessary paperwork done. What will you do?"
+                          );
+            }
+          }
+        }
+        else {
+          *(undefined1 *)(local_8 + 0x680) = 1;
+          FUN_00403384();
+          if (in_ST1 < _DAT_007b840c) {
+            FUN_00404c0c(&local_1c,
+                         "You have been asked by your boss to lie about an important issue as a part of your job. What will you do?"
+                        );
+          }
+        }
+      }
+      else {
+        *(undefined1 *)(local_8 + 0x67f) = 1;
+        FUN_00403384();
+        if (in_ST1 < _DAT_007b840c) {
+          FUN_00404c0c(&local_1c,
+                       "Others in your job position have used their position to illegally make some extra money. What will you do?"
+                      );
+        }
+      }
+    }
+    else {
+      *(undefined1 *)(local_8 + 0x67e) = 1;
+      FUN_00403384();
+      if (in_ST1 < _DAT_007b840c) {
+        FUN_00404c0c(&local_1c,
+                     "You have discovered that the organization where you are employed is involved in corrupt dealings with the government.  What will you do?"
+                    );
+      }
+    }
+  }
+  else {
+    *(undefined1 *)(local_8 + 0x67d) = 1;
+    FUN_00403384();
+    if (in_ST1 < _DAT_007b840c) {
+      FUN_00404c0c(&local_1c,
+                   "You have found out that your boss has been taking bribes and kickbacks. What will you do about it?"
+                  );
+    }
+  }
+  if (local_1c != 0) {
+    iVar3 = FUN_00403368(100);
+    iVar4 = (int)((longlong)iVar3 * 3);
+    if ((longlong)iVar4 != (longlong)iVar3 * 3) {
+      iVar4 = thunk_FUN_00402974();
+    }
+    if (((iVar4 < *(int *)(DAT_008e0e74 + 0x794)) &&
+        (FUN_00403384(), in_ST2 < (float10)_DAT_007b87b4)) &&
+       (FUN_00403384(), (float10)local_24 < in_ST3)) {
+      local_14 = (int *)FUN_00403d30(PTR_PTR_0041e400,1);
+      (**(code **)(*local_14 + 0x38))
+                (local_14,"Expose this corruption, understanding there are risks.");
+      (**(code **)(*local_14 + 0x38))
+                (local_14,"Refuse to take part in or support the corruption, but keep quiet.");
+      (**(code **)(*local_14 + 0x38))
+                (local_14,"Take advantage of the corruption if it will benefit me.");
+      local_40 = local_20;
+      local_44 = local_2c;
+      pcStack_4c = (char *)0x7b7e4b;
+      uVar5 = FUN_006e2f3c(*(undefined4 *)PTR_DAT_008de8d0,local_1c,local_14);
+      if (0xffff < uVar5) {
+        pcStack_4c = (char *)0x7b7e57;
+        uVar5 = thunk_FUN_00402974();
+      }
+      uStack_10 = CONCAT22((short)uVar5,(undefined2)uStack_10);
+      if (local_c == 0) {
+        FUN_00796830(local_8,local_8 + 0x794,1);
+        pcStack_4c = (char *)0x7b7e95;
+        FUN_00796830(local_8,local_8 + 0x794,1);
+        if ((uStack_28._3_1_ != '\0') && (bVar6 = *(int *)(local_8 + 0x690) == 0, !bVar6)) {
+          pcStack_4c = (char *)0x7b7ec2;
+          FUN_00404f9c(*(undefined4 *)(local_8 + 0x690),"unemployed");
+          if (!bVar6) {
+            pcStack_4c = (char *)0x7b7edb;
+            FUN_00404f9c(*(undefined4 *)(local_8 + 0x690),"retired");
+            if (!bVar6) {
+              pcStack_4c = (char *)0x7b7ef4;
+              FUN_00404f9c(*(undefined4 *)(local_8 + 0x690),"prisoner");
+              if (!bVar6) {
+                pcStack_4c = (char *)0x7b7f0d;
+                FUN_00404f9c(*(undefined4 *)(local_8 + 0x690),"soldier");
+                if ((!bVar6) && (*(char *)(local_8 + 0x739) == '\0')) {
+                  FUN_00403384();
+                  if ((in_ST4 < _DAT_007b840c & uStack_28._3_1_) == 0) {
+                    FUN_00403384();
+                    if ((in_ST5 < _DAT_007b8910 & uStack_28._3_1_) == 0) {
+                      FUN_00403384();
+                      if ((float10)_DAT_007b87b4 <= in_ST6) {
+                        pcStack_4c = local_2c;
+                        FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,
+                                     "A corrupt official has been sent to jail as a result of your action."
+                                     ,local_20);
+                        FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,
+                                     "Got a corrupt official punished.");
+                      }
+                      else {
+                        pcStack_4c = local_2c;
+                        FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,
+                                     "Nothing has resulted from your report of corruption.",local_20
+                                    );
+                        FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,
+                                     "Reported corrupt activities but nothing happened.");
+                      }
+                    }
+                    else {
+                      pcStack_4c = local_2c;
+                      FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,"Your boss has lost his job.",
+                                   local_20);
+                      FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,
+                                   "Got my boss fired by reporting corrupt activities.");
+                    }
+                  }
+                  else {
+                    pcStack_4c = local_2c;
+                    FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,"You\'ve lost your job.",local_20);
+                    FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,
+                                 "Lost my job by reporting corrupt activities.");
+                    FUN_00796830(local_8,local_8 + 0x7a4,0);
+                    FUN_00404b74(local_8 + 0x690);
+                    *(undefined4 *)(local_8 + 0x684) = 0;
+                    FUN_0065bffc(*(undefined4 *)PTR_DAT_008de688);
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+      else if (local_c == 2) {
+        FUN_00796830(local_8,local_8 + 0x794,0);
+        FUN_00796830(local_8,local_8 + 0x794,0);
+        pcStack_4c = (char *)0x7b807a;
+        FUN_00403384();
+        if (in_ST4 < _DAT_007b8a74) {
+          pcStack_4c = local_2c;
+          FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,
+                       "You\'ve been caught in part of corruption sting and sent to prison",local_20
+                      );
+          FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Caught in act of corruption by authorities."
+                      );
+          FUN_007e2c10(local_8,2);
+        }
+      }
+      FUN_00403d60(local_14);
+    }
+  }
+LAB_007b80c5:
+  pcVar1 = local_44;
+  *in_FS_OFFSET = (int)pcStack_4c;
+  local_44 = &LAB_007b80f4;
+  local_48 = 0x7b80df;
+  FUN_00404b98(&local_48,8,pcVar1);
+  local_48 = 0x7b80ec;
+  FUN_00404b98(&local_20,2);
+  return;
+}
+

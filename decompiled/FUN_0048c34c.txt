@@ -1,0 +1,17 @@
+
+void FUN_0048c34c(HDC param_1,int param_2,int param_3)
+
+{
+  tagPOINT local_18;
+  int local_10;
+  int local_c;
+  HDC local_8;
+  
+  local_10 = param_3;
+  local_c = param_2;
+  local_8 = param_1;
+  GetWindowOrgEx(param_1,&local_18);
+  SetWindowOrgEx(local_8,local_18.x - local_c,local_18.y - local_10,(LPPOINT)0x0);
+  return;
+}
+

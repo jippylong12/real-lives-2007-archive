@@ -1,0 +1,17 @@
+
+undefined1 FUN_0040d7d0(int param_1,int *param_2,char param_3)
+
+{
+  int iVar1;
+  undefined1 local_e;
+  
+  local_e = 0;
+  FUN_0040d644(param_1,param_2);
+  iVar1 = FUN_00404e50(param_1);
+  if ((*param_2 <= iVar1) && (*(char *)(param_1 + -1 + *param_2) == param_3)) {
+    *param_2 = *param_2 + 1;
+    local_e = 1;
+  }
+  return local_e;
+}
+

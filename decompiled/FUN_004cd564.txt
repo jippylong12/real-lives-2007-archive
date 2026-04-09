@@ -1,0 +1,23 @@
+
+void FUN_004cd564(int *param_1,int param_2)
+
+{
+  short sVar1;
+  int iVar2;
+  
+  FUN_004bc324(param_1);
+  if ((char)param_1[0x7b] == '\x01') {
+    iVar2 = (**(code **)(*param_1 + 0x150))();
+    if (iVar2 != param_2) {
+      (**(code **)(*param_1 + 0xfc))();
+      iVar2 = param_1[0x5e];
+      sVar1 = thunk_FUN_004c2730();
+      if (sVar1 == 0) {
+        (**(code **)(*param_1 + 0x250))(param_1,DAT_004cd5d8,*param_1,iVar2,param_2);
+        (**(code **)(*param_1 + 0xd8))();
+      }
+    }
+  }
+  return;
+}
+

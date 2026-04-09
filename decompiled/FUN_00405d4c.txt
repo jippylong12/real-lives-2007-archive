@@ -1,0 +1,50 @@
+
+void FUN_00405d4c(int param_1,int param_2,undefined4 param_3,int param_4,uint param_5)
+
+{
+  char cVar1;
+  int iVar2;
+  undefined4 extraout_ECX;
+  undefined4 extraout_ECX_00;
+  int extraout_EDX;
+  uint extraout_EDX_00;
+  int iVar3;
+  char acStack_26 [33];
+  char local_5;
+  
+  local_5 = 0x7fffffff < param_5;
+  iVar3 = 0;
+  do {
+    iVar2 = iVar3;
+    cVar1 = FUN_00405c90(param_4,param_5,param_3,10,0);
+    if (extraout_EDX < 0) {
+      cVar1 = -cVar1;
+    }
+    acStack_26[iVar2 + 1] = cVar1 + '0';
+    iVar3 = iVar2 + 1;
+    param_4 = FUN_00405bdc(param_4,param_5,extraout_ECX,10,0);
+    param_5 = extraout_EDX_00;
+    param_3 = extraout_ECX_00;
+  } while ((extraout_EDX_00 != 0) || (param_4 != 0));
+  if (local_5 != '\0') {
+    acStack_26[iVar2 + 2] = '-';
+    iVar3 = iVar2 + 2;
+  }
+  if (0xff < param_1) {
+    param_1 = 0xff;
+  }
+  iVar2 = 1;
+  if (0 < param_1 - iVar3) {
+    do {
+      *(undefined1 *)(param_2 + iVar2) = 0x20;
+      iVar2 = iVar2 + 1;
+    } while (iVar2 <= param_1 - iVar3);
+  }
+  for (; 0 < iVar3; iVar3 = iVar3 + -1) {
+    *(char *)(param_2 + iVar2) = acStack_26[iVar3];
+    iVar2 = iVar2 + 1;
+  }
+  FUN_00402cf0(param_2,iVar2 + -1);
+  return;
+}
+

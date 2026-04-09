@@ -1,0 +1,216 @@
+
+void FUN_007548f8(undefined4 param_1)
+
+{
+  undefined1 *puVar1;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_218;
+  undefined1 *puStack_214;
+  undefined1 *puStack_210;
+  undefined1 local_20c [4];
+  undefined1 local_208 [8];
+  undefined1 local_200 [4];
+  undefined1 local_1fc [8];
+  undefined1 local_1f4 [4];
+  undefined1 local_1f0 [8];
+  undefined1 local_1e8 [4];
+  undefined1 local_1e4 [8];
+  undefined1 local_1dc [4];
+  undefined1 local_1d8 [8];
+  undefined1 local_1d0 [4];
+  undefined1 local_1cc [8];
+  undefined1 local_1c4 [12];
+  undefined1 local_1b8 [4];
+  undefined1 local_1b4 [8];
+  undefined1 local_1ac [4];
+  undefined1 local_1a8 [8];
+  undefined1 local_1a0 [4];
+  undefined1 local_19c [8];
+  undefined1 local_194 [4];
+  undefined1 local_190 [8];
+  undefined1 local_188 [4];
+  undefined1 local_184 [8];
+  undefined1 local_17c [4];
+  undefined1 local_178 [8];
+  undefined1 local_170 [4];
+  undefined1 local_16c [8];
+  undefined1 local_164 [4];
+  undefined1 local_160 [8];
+  undefined1 local_158 [4];
+  undefined1 local_154 [8];
+  undefined1 local_14c [4];
+  undefined1 local_148 [4];
+  undefined1 local_144 [4];
+  undefined1 local_140 [4];
+  undefined1 local_13c [8];
+  undefined1 local_134 [4];
+  undefined1 local_130 [8];
+  undefined1 local_128 [4];
+  undefined1 local_124 [8];
+  undefined1 local_11c [4];
+  undefined1 local_118 [8];
+  undefined1 local_110 [12];
+  undefined1 local_104 [4];
+  undefined1 local_100 [8];
+  undefined1 local_f8 [4];
+  undefined1 local_f4 [8];
+  undefined1 local_ec [4];
+  undefined1 local_e8 [8];
+  undefined1 local_e0 [4];
+  undefined1 local_dc [8];
+  undefined1 local_d4 [4];
+  undefined1 local_d0 [8];
+  undefined1 local_c8 [4];
+  undefined1 local_c4 [8];
+  undefined1 local_bc [4];
+  undefined1 local_b8 [8];
+  undefined1 local_b0 [4];
+  undefined1 local_ac [8];
+  undefined1 local_a4 [4];
+  undefined1 local_a0 [8];
+  undefined1 local_98 [4];
+  undefined1 local_94 [8];
+  undefined1 local_8c [4];
+  undefined1 local_88 [8];
+  undefined1 local_80 [4];
+  undefined1 local_7c [8];
+  undefined1 local_74 [4];
+  undefined1 local_70 [8];
+  undefined1 local_68 [4];
+  undefined1 local_64 [4];
+  undefined1 local_60 [4];
+  undefined1 local_5c [4];
+  undefined1 local_58 [8];
+  undefined1 local_50 [4];
+  undefined1 local_4c [8];
+  undefined1 local_44 [4];
+  undefined1 local_40 [8];
+  undefined1 local_38 [4];
+  undefined1 local_34 [8];
+  undefined1 local_2c [4];
+  undefined1 local_28 [8];
+  undefined1 local_20 [4];
+  undefined1 local_1c [8];
+  undefined1 local_14 [4];
+  undefined1 local_10 [8];
+  undefined4 local_8;
+  
+  puStack_210 = (undefined1 *)0x754915;
+  local_8 = param_1;
+  FUN_004055d0(local_20c,PTR_DAT_006eadd8);
+  puStack_214 = &LAB_00754d09;
+  uStack_218 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_218;
+  puStack_210 = &stack0xfffffffc;
+  FUN_00404b74(local_20c);
+  FUN_00404b74(local_208);
+  FUN_00404b74(local_200);
+  FUN_00404b74(local_1fc);
+  FUN_00404b74(local_1f4);
+  FUN_00404b74(local_1f0);
+  FUN_00404b74(local_1e8);
+  FUN_00404b74(local_1e4);
+  FUN_00404b74(local_1dc);
+  FUN_00404b74(local_1d8);
+  FUN_00404b74(local_1d0);
+  FUN_00404b74(local_1cc);
+  FUN_00404b74(local_1c4);
+  FUN_00404b74(local_1b8);
+  FUN_00404b74(local_1b4);
+  FUN_00404b74(local_1ac);
+  FUN_00404b74(local_1a8);
+  FUN_00404b74(local_1a0);
+  FUN_00404b74(local_19c);
+  FUN_00404b74(local_194);
+  FUN_00404b74(local_190);
+  FUN_00404b74(local_188);
+  FUN_00404b74(local_184);
+  FUN_00404b74(local_17c);
+  FUN_00404b74(local_178);
+  FUN_00404b74(local_170);
+  FUN_00404b74(local_16c);
+  FUN_00404b74(local_164);
+  FUN_00404b74(local_160);
+  FUN_00404c0c(local_158,"Most Rwandans live in the hills in round grass huts in loose villages.");
+  FUN_00404c0c(local_154,
+               "Village houses are typically widely separated as families farm their own adjacent plots of land.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_14c,
+               "Killing of unarmed civilians by security forces remains a problem in Rwanda.");
+  FUN_00404c0c(local_148,
+               "While the level of killing has dropped off markedly since Rwanda\'s genocide, forced relocations, government intimidation of civilians and mistreatment of prisoners are still reported. Many human rights abuses are committed in the context of the war in the neighboring Democratic Republic of the Congo. Accusation of complicity in genocide is used to intimidate civilians critical of the government.\r\rSource: Amnesty International, "
+              );
+  FUN_00404c0c(local_144,"web.amnesty.org/report2006");
+  FUN_00404b74(local_140);
+  FUN_00404b74(local_13c);
+  FUN_00404b74(local_134);
+  FUN_00404b74(local_130);
+  FUN_00404b74(local_128);
+  FUN_00404b74(local_124);
+  FUN_00404b74(local_11c);
+  FUN_00404b74(local_118);
+  FUN_00404b74(local_110);
+  FUN_00404b74(local_104);
+  FUN_00404b74(local_100);
+  FUN_00404b74(local_f8);
+  FUN_00404b74(local_f4);
+  FUN_00404b74(local_ec);
+  FUN_00404b74(local_e8);
+  FUN_00404b74(local_e0);
+  FUN_00404b74(local_dc);
+  FUN_00404b74(local_d4);
+  FUN_00404b74(local_d0);
+  FUN_00404b74(local_c8);
+  FUN_00404b74(local_c4);
+  FUN_00404b74(local_bc);
+  FUN_00404b74(local_b8);
+  FUN_00404b74(local_b0);
+  FUN_00404b74(local_ac);
+  FUN_00404c0c(local_a4,"Rwanda has a pleasant, mild climate due to its elevation.");
+  FUN_00404c0c(local_a0,
+               "Average rainfall is about 35 inches per year. The main rainy season is from February to May. Frosts occurs at night in the western mountains.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_98);
+  FUN_00404b74(local_94);
+  FUN_00404c0c(local_8c,"Sweet potatoes and beans are staples of the Rwandan diet.");
+  FUN_00404c0c(local_88,
+               "Bananas, corn, millet, peas, and various fruits are added when available. Protein deficiency is a problem in Rwanda as cattle are usually conserved as symbols of wealth and status. Fish is consumed by Rwandans who live near lakes. Milk and beer are popular beverages.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_80);
+  FUN_00404b74(local_7c);
+  FUN_00404b74(local_74);
+  FUN_00404b74(local_70);
+  FUN_00404c0c(local_68,
+               "In 1959, three years before independence, the majority ethnic group, the Hutus overthrew the ruling Tutsi king. Over the next several years thousands of Tutsis were killed, and some 150,000 driven into exile in neighboring countries."
+              );
+  FUN_00404c0c(local_64,
+               "The children of these exiles later formed a rebel group, the Rwandan Patriotic Front (RPF) and began a civil war in 1990. The war, along with several political and economic upheavals, exacerbated ethnic tensions culminating in April 1994 in a genocide in which roughly 800,000 Tutsis and moderate Hutus were killed. The Tutsi rebels defeated the Hutu regime and ended the genocide in July 1994, but approximately 2 million Hutu refugees - many fearing Tutsi retribution - fled to neighboring Burundi, Tanzania, Uganda, and Zaire, now called the Democratic Republic of the Congo (DROC). Since then most of the refugees have returned. Despite substantial international assistance and political reforms - including Rwanda\'s first ever local elections held in March 1999 - the country continues to struggle to boost investment and agricultural output and to foster reconciliation. A series of massive population displacements, a nagging Hutu extremist insurgency, and Rwandan involvement in two wars over the past four years in the neighboring DROC continue to hinder Rwanda\'s efforts.\r\rQuote from: World Factbook 2007, "
+              );
+  FUN_00404c0c(local_60,"education.yahoo.com/reference/factbook/rw/");
+  FUN_00404c0c(local_5c,
+               "Rwanda has high mountains in the west, with an undulating central plateau sloping off to a lower, marshy area along the eastern border."
+              );
+  FUN_00404c0c(local_58,
+               "Most Rwandans live villages on the central plateau, which averages over a mile in elevation, and in the mountains. The capital of Kigali is centrally located on the plateau.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_50);
+  FUN_00404b74(local_4c);
+  FUN_00404b74(local_44);
+  FUN_00404b74(local_40);
+  FUN_00404b74(local_38);
+  FUN_00404b74(local_34);
+  FUN_00404b74(local_2c);
+  FUN_00404b74(local_28);
+  FUN_00404b74(local_20);
+  FUN_00404b74(local_1c);
+  FUN_00404b74(local_14);
+  FUN_00404b74(local_10);
+  FUN_006eb200(local_8,local_20c);
+  puVar1 = puStack_210;
+  *in_FS_OFFSET = uStack_218;
+  puStack_210 = &LAB_00754d10;
+  puStack_214 = (undefined1 *)0x754d08;
+  FUN_004056a0(local_20c,PTR_DAT_006eadd8,puVar1);
+  return;
+}
+

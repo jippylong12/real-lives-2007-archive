@@ -1,0 +1,12 @@
+
+BOOL __stdcall IsChild(HWND hWndParent,HWND hWnd)
+
+{
+  BOOL BVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x00407f34. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  BVar1 = IsChild(hWndParent,hWnd);
+  return BVar1;
+}
+

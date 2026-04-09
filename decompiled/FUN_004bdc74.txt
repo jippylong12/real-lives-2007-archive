@@ -1,0 +1,18 @@
+
+undefined4 FUN_004bdc74(undefined4 param_1)
+
+{
+  undefined1 uVar1;
+  undefined3 uVar2;
+  
+  uVar2 = (undefined3)((uint)param_1 >> 8);
+  if (((byte)((char)param_1 - 9U) < 3) || ((char)param_1 == '$')) {
+    uVar1 = 1;
+  }
+  else {
+    uVar1 = 0;
+    uVar2 = 0;
+  }
+  return CONCAT31(uVar2,uVar1);
+}
+

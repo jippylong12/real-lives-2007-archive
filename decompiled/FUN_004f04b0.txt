@@ -1,0 +1,11 @@
+
+void FUN_004f04b0(void)
+
+{
+  int in_stack_00000004;
+  
+  FUN_004f0458(*(undefined4 *)(in_stack_00000004 + -4));
+  (**(code **)(**(int **)(*(int *)(in_stack_00000004 + -4) + 0x48) + 8))();
+  return;
+}
+

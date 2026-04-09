@@ -1,0 +1,632 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_006ad4ec(undefined4 param_1,int param_2)
+
+{
+  int *piVar1;
+  int iVar2;
+  float fVar3;
+  float fVar4;
+  int iVar5;
+  uint uVar6;
+  int extraout_EDX;
+  int extraout_EDX_00;
+  uint uVar7;
+  int extraout_EDX_01;
+  int extraout_EDX_02;
+  int extraout_EDX_03;
+  int extraout_EDX_04;
+  float *in_FS_OFFSET;
+  float10 in_ST0;
+  float10 in_ST1;
+  float10 fVar8;
+  float10 fVar9;
+  float10 in_ST2;
+  float10 in_ST3;
+  undefined4 uVar10;
+  char *pcVar11;
+  undefined4 uVar12;
+  char *pcVar13;
+  char *pcVar14;
+  undefined *puVar15;
+  undefined *puVar16;
+  char *pcVar17;
+  undefined4 uVar18;
+  char *pcVar19;
+  undefined4 uVar20;
+  char *pcVar21;
+  undefined2 uVar22;
+  char *pcVar23;
+  char *pcVar24;
+  undefined4 uVar25;
+  undefined4 uVar26;
+  undefined4 uVar27;
+  undefined4 uVar28;
+  undefined4 uVar29;
+  undefined4 uVar30;
+  undefined4 uVar31;
+  undefined4 uVar32;
+  undefined4 uVar33;
+  undefined4 uVar34;
+  undefined4 uVar35;
+  undefined4 uVar36;
+  undefined4 uVar37;
+  undefined4 uVar38;
+  undefined4 uVar39;
+  undefined4 uVar40;
+  undefined4 uVar41;
+  undefined4 uVar42;
+  undefined4 uVar43;
+  undefined4 uVar44;
+  undefined4 uVar45;
+  undefined4 uVar46;
+  undefined4 uVar47;
+  undefined4 uVar48;
+  undefined4 uVar49;
+  undefined4 uVar50;
+  undefined4 uVar51;
+  undefined4 uVar52;
+  undefined4 uVar53;
+  undefined4 uVar54;
+  undefined4 uVar55;
+  undefined4 uVar56;
+  undefined4 uVar57;
+  undefined4 uVar58;
+  undefined4 uVar59;
+  undefined4 uVar60;
+  undefined4 uVar61;
+  undefined4 uVar62;
+  undefined4 uVar63;
+  undefined4 uVar64;
+  undefined4 uVar65;
+  undefined4 uVar66;
+  undefined4 uVar67;
+  undefined4 uVar68;
+  undefined4 uVar69;
+  undefined4 uVar70;
+  undefined4 uVar71;
+  undefined4 uVar72;
+  undefined4 uVar73;
+  undefined4 uVar74;
+  undefined4 uVar75;
+  undefined4 uVar76;
+  undefined4 uVar77;
+  undefined4 uVar78;
+  undefined4 uVar79;
+  undefined4 uVar80;
+  undefined4 uVar81;
+  undefined4 uVar82;
+  undefined4 uVar83;
+  undefined4 uVar84;
+  undefined4 uVar85;
+  undefined4 uVar86;
+  undefined4 uVar87;
+  undefined4 uVar88;
+  undefined4 uVar89;
+  undefined4 uVar90;
+  undefined4 uVar91;
+  undefined4 uVar92;
+  undefined4 uVar93;
+  undefined4 uVar94;
+  undefined4 uVar95;
+  undefined4 uVar96;
+  undefined4 uVar97;
+  undefined4 uVar98;
+  undefined4 uVar99;
+  undefined4 uVar100;
+  undefined4 uVar101;
+  undefined4 uVar102;
+  undefined4 uVar103;
+  undefined4 uVar104;
+  undefined4 uVar105;
+  undefined4 uVar106;
+  undefined4 uVar107;
+  undefined4 uVar108;
+  undefined4 uVar109;
+  undefined4 uVar110;
+  undefined4 local_88;
+  undefined4 local_84;
+  undefined4 local_80;
+  undefined4 local_7c;
+  undefined4 local_78;
+  undefined4 local_74;
+  undefined4 local_70;
+  undefined4 local_6c;
+  undefined4 local_68;
+  undefined4 local_64;
+  undefined4 local_60;
+  undefined4 local_5c;
+  undefined4 local_58;
+  undefined4 local_54;
+  undefined4 local_50;
+  undefined4 local_4c;
+  undefined4 local_48;
+  undefined4 local_44;
+  undefined4 local_40;
+  undefined4 local_3c;
+  undefined4 local_38;
+  undefined4 local_34;
+  undefined4 local_30;
+  undefined4 local_2c;
+  undefined4 uStack_28;
+  float local_24;
+  float local_20;
+  float local_1c;
+  undefined1 *local_18;
+  undefined1 *local_14;
+  int local_10;
+  int local_c;
+  undefined4 local_8;
+  
+  local_14 = &stack0xfffffffc;
+  local_10 = 0x10;
+  do {
+    local_10 = local_10 + -1;
+  } while (local_10 != 0);
+  local_18 = &LAB_006ae2f5;
+  local_1c = *in_FS_OFFSET;
+  *in_FS_OFFSET = (float)&local_1c;
+  local_20 = (float)DAT_008d7784;
+  local_24 = (float)DAT_008d7788;
+  uStack_28 = DAT_008d778c;
+  local_2c = DAT_008d7790;
+  local_30 = DAT_008d7794;
+  local_34 = DAT_008d7798;
+  local_38 = DAT_008d779c;
+  local_3c = DAT_008d77a0;
+  local_40 = DAT_008d77a4;
+  local_44 = DAT_008d77a8;
+  local_48 = DAT_008d77d8;
+  local_4c = DAT_008d77dc;
+  local_50 = DAT_008d77e0;
+  local_54 = DAT_008d77e4;
+  local_58 = DAT_008d77e8;
+  local_5c = DAT_008d77ec;
+  local_60 = DAT_008d77f0;
+  local_64 = DAT_008d77f4;
+  local_68 = DAT_008d77f8;
+  local_6c = DAT_008d77fc;
+  local_70 = DAT_008d782c;
+  local_74 = DAT_008d7830;
+  local_78 = DAT_008d7834;
+  local_7c = DAT_008d7838;
+  local_80 = DAT_008d783c;
+  local_84 = DAT_008d7840;
+  local_88 = DAT_008d7844;
+  local_c = param_2;
+  local_8 = param_1;
+  FUN_0065ee84(param_1,param_2,0,DAT_008d79f4,DAT_008d79f0,DAT_008d79ec,DAT_008d79e8,DAT_008d79e4,
+               DAT_008d79e0,DAT_008d79dc,DAT_008d79d8,DAT_008d79d4,DAT_008d79d0,DAT_008d79a0,
+               DAT_008d799c,DAT_008d7998,DAT_008d7994,DAT_008d7990,DAT_008d798c,DAT_008d7988,
+               DAT_008d7984,DAT_008d7980,DAT_008d797c,DAT_008d794c,DAT_008d7948,DAT_008d7944,
+               DAT_008d7940,DAT_008d793c,DAT_008d7938,DAT_008d7934,DAT_008d7930,DAT_008d792c,
+               DAT_008d7928,DAT_008d78f8,DAT_008d78f4,DAT_008d78f0,DAT_008d78ec,DAT_008d78e8,
+               DAT_008d78e4,DAT_008d78e0,DAT_008d78dc,DAT_008d78d8,DAT_008d78d4,DAT_008d78a4,
+               DAT_008d78a0,DAT_008d789c,DAT_008d7898,DAT_008d7894,DAT_008d7890,DAT_008d788c,
+               DAT_008d7888,DAT_008d7884,DAT_008d7880,DAT_008d7850,DAT_008d784c,DAT_008d7848);
+  local_20 = (float)in_ST0;
+  uVar31 = DAT_008d7a1c;
+  uVar32 = DAT_008d7a18;
+  uVar33 = DAT_008d7a14;
+  uVar34 = DAT_008d7a10;
+  uVar35 = DAT_008d7a0c;
+  uVar36 = DAT_008d7a08;
+  uVar37 = DAT_008d7a04;
+  uVar38 = DAT_008d7a00;
+  uVar39 = DAT_008d79fc;
+  uVar40 = DAT_008d79f8;
+  uVar41 = DAT_008d79c8;
+  uVar42 = DAT_008d79c4;
+  uVar43 = DAT_008d79c0;
+  uVar44 = DAT_008d79bc;
+  uVar45 = DAT_008d79b8;
+  uVar46 = DAT_008d79b4;
+  uVar47 = DAT_008d79b0;
+  uVar48 = DAT_008d79ac;
+  uVar49 = DAT_008d79a8;
+  uVar50 = DAT_008d79a4;
+  uVar51 = DAT_008d7974;
+  uVar52 = DAT_008d7970;
+  uVar53 = DAT_008d796c;
+  uVar54 = DAT_008d7968;
+  uVar55 = DAT_008d7964;
+  uVar56 = DAT_008d7960;
+  uVar57 = DAT_008d795c;
+  uVar58 = DAT_008d7958;
+  uVar59 = DAT_008d7954;
+  uVar60 = DAT_008d7950;
+  uVar61 = DAT_008d7920;
+  uVar62 = DAT_008d791c;
+  uVar63 = DAT_008d7918;
+  uVar64 = DAT_008d7914;
+  uVar65 = DAT_008d7910;
+  uVar66 = DAT_008d790c;
+  uVar67 = DAT_008d7908;
+  uVar68 = DAT_008d7904;
+  uVar69 = DAT_008d7900;
+  uVar70 = DAT_008d78fc;
+  uVar71 = DAT_008d78cc;
+  uVar72 = DAT_008d78c8;
+  uVar73 = DAT_008d78c4;
+  uVar74 = DAT_008d78c0;
+  uVar75 = DAT_008d78bc;
+  uVar76 = DAT_008d78b8;
+  uVar77 = DAT_008d78b4;
+  uVar78 = DAT_008d78b0;
+  uVar79 = DAT_008d78ac;
+  uVar80 = DAT_008d78a8;
+  uVar81 = DAT_008d7878;
+  uVar82 = DAT_008d7874;
+  uVar83 = DAT_008d7870;
+  uVar84 = DAT_008d786c;
+  uVar85 = DAT_008d7868;
+  uVar86 = DAT_008d7864;
+  uVar87 = DAT_008d7860;
+  uVar88 = DAT_008d785c;
+  uVar89 = DAT_008d7858;
+  uVar90 = DAT_008d7854;
+  uVar91 = DAT_008d7824;
+  uVar92 = DAT_008d7820;
+  uVar93 = DAT_008d781c;
+  uVar94 = DAT_008d7818;
+  uVar95 = DAT_008d7814;
+  uVar96 = DAT_008d7810;
+  uVar97 = DAT_008d780c;
+  uVar98 = DAT_008d7808;
+  uVar99 = DAT_008d7804;
+  uVar100 = DAT_008d7800;
+  uVar101 = DAT_008d77d0;
+  uVar102 = DAT_008d77cc;
+  uVar103 = DAT_008d77c8;
+  uVar104 = DAT_008d77c4;
+  uVar105 = DAT_008d77c0;
+  uVar106 = DAT_008d77bc;
+  uVar107 = DAT_008d77b8;
+  uVar108 = DAT_008d77b4;
+  uVar109 = DAT_008d77b0;
+  uVar110 = DAT_008d77ac;
+  FUN_0065f990(local_8,local_c);
+  fVar4 = DAT_008d7a20;
+  local_24 = (float)in_ST1;
+  uVar25 = DAT_008d7978;
+  uVar26 = DAT_008d7924;
+  uVar27 = DAT_008d78d0;
+  uVar28 = DAT_008d787c;
+  uVar29 = DAT_008d7828;
+  uVar30 = DAT_008d77d4;
+  FUN_00660284(local_8,local_c);
+  local_18 = (undefined1 *)(float)in_ST2;
+  local_1c = (float)((float10)_DAT_006ae30c /
+                    SQRT(_DAT_006ae300 + (float10)*(int *)(local_c + 0x72c)));
+  local_20 = (local_20 * local_1c) / _DAT_008d7780;
+  local_24 = local_24 * local_1c;
+  if ((local_20 != _DAT_006ae310) || (*(char *)(local_c + 0x5f2) != '\0')) {
+    if ((*(char *)(local_c + 0xba) != '\0') ||
+       (fVar3 = _DAT_006ae318, *(char *)(local_c + 0xd) != '\0')) {
+      fVar3 = _DAT_006ae314;
+    }
+    local_20 = local_20 * fVar3;
+    if (*(int *)PTR_DAT_008de32c == local_c) {
+      FUN_00404c0c(&local_10,"You have ");
+      FUN_00404c0c(&local_14,"I have ");
+    }
+    else {
+      FUN_00404f10(&local_10,3);
+      FUN_00404f10(&local_14,3);
+    }
+    if (*(char *)(local_c + 0x620) == '\0') {
+      local_18 = (undefined1 *)((float)local_18 * _DAT_006ae36c);
+    }
+    else {
+      local_18 = (undefined1 *)((float)local_18 / _DAT_006ae36c);
+    }
+    if (*(char *)(local_c + 0x5f2) == '\0') {
+      FUN_00403384();
+      if (in_ST3 < (float10)local_20 / (float10)_DAT_006ae60c) {
+        DAT_008e0e04 = *(int *)(local_c + 0x618);
+        DAT_008e0e08 = *(int *)(local_c + 0x72c);
+        iVar5 = FUN_00402dbc();
+        if (iVar5 >> 0x1f != extraout_EDX_03) {
+          iVar5 = thunk_FUN_00402974();
+        }
+        *(int *)(local_c + 0x618) = iVar5;
+        fVar8 = (float10)*(int *)(local_c + 0x72c) / _DAT_006ae37c;
+        iVar5 = FUN_00402dbc();
+        if (iVar5 >> 0x1f != extraout_EDX_04) {
+          iVar5 = thunk_FUN_00402974();
+        }
+        *(int *)(local_c + 0x72c) = iVar5;
+        uVar6 = DAT_008e0e04 - *(int *)(*(int *)PTR_DAT_008de32c + 0x618);
+        if (SBORROW4(DAT_008e0e04,*(int *)(*(int *)PTR_DAT_008de32c + 0x618))) {
+          uVar6 = thunk_FUN_00402974();
+        }
+        uVar7 = (int)uVar6 >> 0x1f;
+        iVar5 = (uVar6 ^ uVar7) - uVar7;
+        if (SBORROW4(uVar6 ^ uVar7,uVar7)) {
+          iVar5 = thunk_FUN_00402974();
+        }
+        piVar1 = (int *)(local_c + 0xac);
+        iVar2 = *piVar1;
+        *piVar1 = *piVar1 + iVar5;
+        if (SCARRY4(iVar2,iVar5)) {
+          thunk_FUN_00402974();
+        }
+        uVar6 = DAT_008e0e08 - *(int *)(*(int *)PTR_DAT_008de32c + 0x72c);
+        if (SBORROW4(DAT_008e0e08,*(int *)(*(int *)PTR_DAT_008de32c + 0x72c))) {
+          uVar6 = thunk_FUN_00402974();
+        }
+        uVar7 = (int)uVar6 >> 0x1f;
+        iVar5 = (uVar6 ^ uVar7) - uVar7;
+        if (SBORROW4(uVar6 ^ uVar7,uVar7)) {
+          iVar5 = thunk_FUN_00402974();
+        }
+        piVar1 = (int *)(local_c + 0xb0);
+        iVar2 = *piVar1;
+        *piVar1 = *piVar1 + iVar5;
+        if (SCARRY4(iVar2,iVar5)) {
+          thunk_FUN_00402974();
+        }
+        FUN_00403384();
+        if ((float10)local_24 / (_DAT_006ae300 + (float10)local_20 * (float10)_DAT_008d7780) <=
+            fVar8) {
+          if (*(char *)(local_c + 0xc) == '\0') {
+            FUN_0040c0a0("###,###,##0",&local_80);
+            FUN_00404f10(&local_7c,0xb);
+            uVar20 = local_7c;
+            FUN_00404e9c(&local_84,local_10,"become come down with kidney disease.");
+            FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_84,uVar20);
+            if (*(int *)PTR_DAT_008de32c == local_c) {
+              FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"I have kidney disease.");
+            }
+            else {
+              FUN_00404e9c(&local_88,local_14,"kidney disease.");
+              FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_88);
+            }
+          }
+          *(undefined1 *)(local_c + 0x5f2) = 1;
+        }
+        else {
+          *(undefined4 *)(local_c + 0x618) = 0;
+          if (*(char *)(local_c + 0xc) == '\0') {
+            pcVar24 = "www.asn-online.org/facts/faqs.cfm";
+            pcVar23 = 
+            "The kidneys remove toxins from the body and help to regulate blood pressure and certain minerals. Fortunately, if one kidney fails or if both are partially damaged, the remaining kidney can function adequately. In the case of a total kidney failure, untreated victims usually die within days due to toxic buildup and too much fluid in the blood. To treat total kidney failure, a kidney transplant or dialysis is required. In dialysis, the patient is hooked up to a machine that cleanses the blood and removes excess fluid. This must be done at least three times a week.\r\rAbout 1 in every "
+            ;
+            FUN_0040c0a0("###,###,##0",&local_60);
+            uVar22 = (undefined2)local_60;
+            pcVar21 = " people in your ";
+            uVar20 = *(undefined4 *)(local_c + 0x660);
+            pcVar19 = "\'s age group, sex, and socio-economic class in ";
+            pcVar17 = " dies from kidney disease each year.";
+            puVar16 = &DAT_006ae6b0;
+            puVar15 = &DAT_006ae6b0;
+            pcVar14 = 
+            "Calculated estimate based on sources: Global Health Statistics by Christopher J. L. Murray and Alan D. Lopez, (c) 1996 World Health Organization, "
+            ;
+            pcVar13 = "and the American Society of Nephrology, ";
+            uVar18 = DAT_008e0e0c;
+            FUN_00404f10(&local_5c,0xb);
+            pcVar11 = "died at age ";
+            iVar5 = local_10;
+            uVar12 = local_5c;
+            FUN_0040a09c(*(undefined4 *)(local_c + 8),&local_68);
+            uVar10 = local_68;
+            FUN_00404f10(&local_64,4);
+            FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_64," from kidney disease.",uVar10,
+                         pcVar11,iVar5,uVar12,pcVar13,pcVar14,puVar15,puVar16,pcVar17,uVar18,pcVar19
+                         ,uVar20,pcVar21,uVar22,pcVar23,pcVar24);
+            if (*(int *)PTR_DAT_008de32c == local_c) {
+              FUN_0040a09c(*(undefined4 *)(local_c + 8),&local_70);
+              FUN_00404f10(&local_6c,3);
+              FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_6c);
+            }
+            else {
+              FUN_0040a09c(*(undefined4 *)(local_c + 8),&local_78);
+              FUN_00404f10(&local_74,4);
+              FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_74);
+            }
+          }
+          FUN_00793c54(local_c);
+        }
+      }
+    }
+    else {
+      if (*(char *)(local_c + 0x620) == '\0') {
+        DAT_008e0e04 = *(int *)(local_c + 0x618);
+        DAT_008e0e08 = *(int *)(local_c + 0x72c);
+        fVar8 = (float10)*(int *)(local_c + 0x618) / _DAT_006ae37c;
+        iVar5 = FUN_00402dbc();
+        if (iVar5 >> 0x1f != extraout_EDX_01) {
+          iVar5 = thunk_FUN_00402974();
+        }
+        *(int *)(local_c + 0x618) = iVar5;
+        fVar9 = (float10)*(int *)(local_c + 0x72c) / _DAT_006ae37c;
+        iVar5 = FUN_00402dbc();
+        if (iVar5 >> 0x1f != extraout_EDX_02) {
+          iVar5 = thunk_FUN_00402974();
+        }
+        *(int *)(local_c + 0x72c) = iVar5;
+        uVar6 = DAT_008e0e04 - *(int *)(*(int *)PTR_DAT_008de32c + 0x618);
+        if (SBORROW4(DAT_008e0e04,*(int *)(*(int *)PTR_DAT_008de32c + 0x618))) {
+          uVar6 = thunk_FUN_00402974();
+        }
+        uVar7 = (int)uVar6 >> 0x1f;
+        iVar5 = (uVar6 ^ uVar7) - uVar7;
+        if (SBORROW4(uVar6 ^ uVar7,uVar7)) {
+          iVar5 = thunk_FUN_00402974();
+        }
+        piVar1 = (int *)(local_c + 0xac);
+        iVar2 = *piVar1;
+        *piVar1 = *piVar1 + iVar5;
+        if (SCARRY4(iVar2,iVar5)) {
+          thunk_FUN_00402974();
+        }
+        uVar6 = DAT_008e0e08 - *(int *)(*(int *)PTR_DAT_008de32c + 0x72c);
+        if (SBORROW4(DAT_008e0e08,*(int *)(*(int *)PTR_DAT_008de32c + 0x72c))) {
+          uVar6 = thunk_FUN_00402974();
+        }
+        uVar7 = (int)uVar6 >> 0x1f;
+        iVar5 = (uVar6 ^ uVar7) - uVar7;
+        if (SBORROW4(uVar6 ^ uVar7,uVar7)) {
+          iVar5 = thunk_FUN_00402974();
+        }
+        piVar1 = (int *)(local_c + 0xb0);
+        iVar2 = *piVar1;
+        *piVar1 = *piVar1 + iVar5;
+        if (SCARRY4(iVar2,iVar5)) {
+          thunk_FUN_00402974();
+        }
+      }
+      else {
+        DAT_008e0e04 = *(int *)(local_c + 0x618);
+        DAT_008e0e08 = *(int *)(local_c + 0x72c);
+        fVar8 = (float10)*(int *)(local_c + 0x618) / _DAT_006ae370;
+        iVar5 = FUN_00402dbc();
+        if (iVar5 >> 0x1f != extraout_EDX) {
+          iVar5 = thunk_FUN_00402974();
+        }
+        *(int *)(local_c + 0x618) = iVar5;
+        fVar9 = (float10)*(int *)(local_c + 0x72c) / _DAT_006ae37c;
+        iVar5 = FUN_00402dbc();
+        if (iVar5 >> 0x1f != extraout_EDX_00) {
+          iVar5 = thunk_FUN_00402974();
+        }
+        *(int *)(local_c + 0x72c) = iVar5;
+        uVar6 = DAT_008e0e04 - *(int *)(*(int *)PTR_DAT_008de32c + 0x618);
+        if (SBORROW4(DAT_008e0e04,*(int *)(*(int *)PTR_DAT_008de32c + 0x618))) {
+          uVar6 = thunk_FUN_00402974();
+        }
+        uVar7 = (int)uVar6 >> 0x1f;
+        iVar5 = (uVar6 ^ uVar7) - uVar7;
+        if (SBORROW4(uVar6 ^ uVar7,uVar7)) {
+          iVar5 = thunk_FUN_00402974();
+        }
+        piVar1 = (int *)(local_c + 0xac);
+        iVar2 = *piVar1;
+        *piVar1 = *piVar1 + iVar5;
+        if (SCARRY4(iVar2,iVar5)) {
+          thunk_FUN_00402974();
+        }
+        uVar6 = DAT_008e0e08 - *(int *)(*(int *)PTR_DAT_008de32c + 0x72c);
+        if (SBORROW4(DAT_008e0e08,*(int *)(*(int *)PTR_DAT_008de32c + 0x72c))) {
+          uVar6 = thunk_FUN_00402974();
+        }
+        uVar7 = (int)uVar6 >> 0x1f;
+        iVar5 = (uVar6 ^ uVar7) - uVar7;
+        if (SBORROW4(uVar6 ^ uVar7,uVar7)) {
+          iVar5 = thunk_FUN_00402974();
+        }
+        piVar1 = (int *)(local_c + 0xb0);
+        iVar2 = *piVar1;
+        *piVar1 = *piVar1 + iVar5;
+        if (SCARRY4(iVar2,iVar5)) {
+          thunk_FUN_00402974();
+        }
+      }
+      FUN_00403384();
+      if ((float10)local_24 / (_DAT_006ae300 + (float10)local_20 * (float10)_DAT_008d7780) <= fVar9)
+      {
+        FUN_00403384();
+        if ((((float10)(float)local_18 < fVar8) && ((float)local_18 < _DAT_006ae7d4)) ||
+           ((FUN_00403384(), in_ST3 < (float10)_DAT_006ae7d4 / (float10)(float)local_18 &&
+            (_DAT_006ae7d4 < (float)local_18)))) {
+          *(undefined1 *)(local_c + 0x5f2) = 0;
+          piVar1 = (int *)(local_c + 0x618);
+          iVar5 = *piVar1;
+          *piVar1 = *piVar1 + *(int *)(local_c + 0xac);
+          if (SCARRY4(iVar5,*(int *)(local_c + 0xac))) {
+            thunk_FUN_00402974();
+          }
+          *(undefined4 *)(local_c + 0xac) = 0;
+          piVar1 = (int *)(local_c + 0x72c);
+          iVar5 = *piVar1;
+          *piVar1 = *piVar1 + *(int *)(local_c + 0xb0);
+          if (SCARRY4(iVar5,*(int *)(local_c + 0xb0))) {
+            thunk_FUN_00402974();
+          }
+          *(undefined4 *)(local_c + 0xb0) = 0;
+          if (100 < *(int *)(local_c + 0x618)) {
+            *(undefined4 *)(local_c + 0x618) = 100;
+          }
+          if (*(char *)(local_c + 0xc) == '\0') {
+            FUN_0040c0a0("###,###,##0",&local_50);
+            FUN_00404f10(&local_4c,0xb);
+            uVar20 = local_4c;
+            FUN_00404e9c(&local_54,local_10,"been cured of kidney disease.");
+            FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_54,uVar20);
+            FUN_00404e9c(&local_58,local_14,"been cured of kidney disease.");
+            FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_58);
+          }
+        }
+      }
+      else {
+        *(undefined4 *)(local_c + 0x618) = 0;
+        if (*(char *)(local_c + 0xc) == '\0') {
+          pcVar24 = "www.asn-online.org/facts/faqs.cfm";
+          pcVar23 = 
+          "The kidneys remove toxins from the body and help to regulate blood pressure and certain minerals. Fortunately, if one kidney fails or if both are partially damaged, the remaining kidney can function adequately. In the case of a total kidney failure, untreated victims usually die within days due to toxic buildup and too much fluid in the blood. To treat total kidney failure, a kidney transplant or dialysis is required. In dialysis, the patient is hooked up to a machine that cleanses the blood and removes excess fluid. This must be done at least three times a week.\r\rAbout 1 in every "
+          ;
+          FUN_0040c0a0("###,###,##0",&local_30);
+          uVar22 = (undefined2)local_30;
+          pcVar21 = " people in your ";
+          uVar20 = *(undefined4 *)(local_c + 0x660);
+          pcVar19 = "\'s age group, sex, and socio-economic class in ";
+          pcVar17 = " dies from kidney disease each year.";
+          puVar16 = &DAT_006ae6b0;
+          puVar15 = &DAT_006ae6b0;
+          pcVar14 = 
+          "Calculated estimate based on sources: Global Health Statistics by Christopher J. L. Murray and Alan D. Lopez, (c) 1996 World Health Organization, "
+          ;
+          pcVar13 = "and the American Society of Nephrology, ";
+          uVar18 = DAT_008e0e0c;
+          FUN_00404f10(&local_2c,0xb);
+          pcVar11 = "died at age ";
+          iVar5 = local_10;
+          uVar12 = local_2c;
+          FUN_0040a09c(*(undefined4 *)(local_c + 8),&local_38);
+          uVar10 = local_38;
+          FUN_00404f10(&local_34,4);
+          FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_34," from kidney disease.",uVar10,
+                       pcVar11,iVar5,uVar12,pcVar13,pcVar14,puVar15,puVar16,pcVar17,uVar18,pcVar19,
+                       uVar20,pcVar21,uVar22,pcVar23,pcVar24);
+          if (*(int *)PTR_DAT_008de32c == local_c) {
+            FUN_0040a09c(*(undefined4 *)(local_c + 8),&local_40);
+            FUN_00404f10(&local_3c,3);
+            FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_3c);
+          }
+          else {
+            FUN_0040a09c(*(undefined4 *)(local_c + 8),&local_48);
+            FUN_00404f10(&local_44,4);
+            FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_44);
+          }
+        }
+        FUN_00793c54(local_c);
+      }
+    }
+    if (100 < *(int *)(local_c + 0x618)) {
+      *(undefined4 *)(local_c + 0x618) = 100;
+    }
+    if (*(int *)(local_c + 0x618) < 0) {
+      *(undefined4 *)(local_c + 0x618) = 0;
+    }
+    if (100 < *(int *)(local_c + 0x72c)) {
+      *(undefined4 *)(local_c + 0x72c) = 100;
+    }
+    if (*(int *)(local_c + 0x72c) < 0) {
+      *(undefined4 *)(local_c + 0x72c) = 0;
+    }
+  }
+  *in_FS_OFFSET = fVar4;
+  FUN_00404b98(&local_88,0x18,uVar25,&LAB_006ae2fc,uVar26,uVar27,uVar28,uVar29,uVar30,uVar31,uVar32,
+               uVar33,uVar34,uVar35,uVar36,uVar37,uVar38,uVar39,uVar40,uVar41,uVar42,uVar43,uVar44,
+               uVar45,uVar46,uVar47,uVar48,uVar49,uVar50,uVar51,uVar52,uVar53,uVar54,uVar55,uVar56,
+               uVar57,uVar58,uVar59,uVar60,uVar61,uVar62,uVar63,uVar64,uVar65,uVar66,uVar67,uVar68,
+               uVar69,uVar70,uVar71,uVar72,uVar73,uVar74,uVar75,uVar76,uVar77,uVar78,uVar79,uVar80,
+               uVar81,uVar82,uVar83,uVar84,uVar85,uVar86,uVar87,uVar88,uVar89,uVar90,uVar91,uVar92,
+               uVar93,uVar94,uVar95,uVar96,uVar97,uVar98,uVar99,uVar100,uVar101,uVar102,uVar103,
+               uVar104,uVar105,uVar106,uVar107,uVar108,uVar109,uVar110);
+  FUN_00404b98(&local_14,2);
+  return;
+}
+

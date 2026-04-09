@@ -1,0 +1,44 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_00500548(void)
+
+{
+  uint uVar1;
+  HDC hdc;
+  uint uVar2;
+  int iVar3;
+  int iVar4;
+  int extraout_EDX;
+  int *piVar5;
+  int in_stack_00000004;
+  
+  piVar5 = (int *)(in_stack_00000004 + -4);
+  GetSystemMetrics(0);
+  GetSystemMetrics(1);
+  hdc = (HDC)(**(code **)(**(int **)(*(int *)(*piVar5 + 0x68) + 0x288) + 8))();
+  GetDeviceCaps(hdc,4);
+  GetDeviceCaps(hdc,6);
+  FUN_005007b0(*piVar5);
+  iVar3 = *(int *)(*piVar5 + 0x11c);
+  uVar2 = FUN_00402dbc();
+  uVar1 = *(uint *)(*piVar5 + 0x118);
+  if ((int)uVar1 >> 0x1f == extraout_EDX) {
+    if (uVar1 <= uVar2) {
+LAB_00500647:
+      iVar4 = FUN_00402dbc(extraout_EDX,uVar2);
+      iVar3 = iVar3 - iVar4;
+      *(int *)(*piVar5 + 0x144) = *(int *)(*piVar5 + 0x144) + iVar3;
+      *(int *)(*piVar5 + 0x14c) = *(int *)(*piVar5 + 0x14c) - iVar3;
+      goto LAB_00500671;
+    }
+  }
+  else if ((int)uVar1 >> 0x1f <= extraout_EDX) goto LAB_00500647;
+  iVar3 = FUN_00402dbc(*piVar5,uVar2);
+  *(int *)(*piVar5 + 0x140) = *(int *)(*piVar5 + 0x140) + (uVar1 - iVar3);
+  *(int *)(*piVar5 + 0x148) = *(int *)(*piVar5 + 0x148) - (uVar1 - iVar3);
+LAB_00500671:
+  FUN_005004cc(*piVar5);
+  return;
+}
+

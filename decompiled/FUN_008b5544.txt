@@ -1,0 +1,45 @@
+
+void FUN_008b5544(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  uint uVar3;
+  uint uVar4;
+  
+  if (*(char *)(*(int *)(param_1 + 0x430) + 0x16a) == '\0') {
+    FUN_00479f4c(*(undefined4 *)PTR_DAT_008ded74,0xfff5,param_3,param_2);
+    uVar1 = FUN_004331f4(*(undefined4 *)(*(int *)(*(int *)PTR_DAT_008de43c + 0x2fc) + 0x168));
+    FUN_0048d730(*(undefined4 *)(*(int *)PTR_DAT_008de43c + 0x2fc),uVar1);
+    uVar1 = FUN_004331c8(*(undefined4 *)(*(int *)(*(int *)PTR_DAT_008de43c + 0x2fc) + 0x168));
+    FUN_0048d6f0(*(undefined4 *)(*(int *)PTR_DAT_008de43c + 0x2fc),uVar1);
+    uVar1 = CONCAT31((int3)((uint)*(int *)(param_1 + 0x430) >> 8),
+                     *(undefined1 *)(*(int *)(param_1 + 0x430) + 0x16a));
+    uVar2 = CONCAT31((int3)((uint)*(int *)(param_1 + 0x510) >> 8),
+                     *(undefined1 *)(*(int *)(param_1 + 0x510) + 0x16a));
+    uVar3 = (**(code **)(**(int **)(param_1 + 0x378) + 0x50))();
+    uVar4 = (**(code **)(**(int **)(param_1 + 0x37c) + 0x50))();
+    FUN_0064c098(*(undefined4 *)PTR_DAT_008de43c,uVar4 ^ 1,uVar3 ^ 1,uVar2,uVar1);
+    FUN_0064c7e0(*(undefined4 *)PTR_DAT_008de43c);
+    FUN_00404b74(*(int *)PTR_DAT_008de43c + 0x80);
+    FUN_00479f4c(*(undefined4 *)PTR_DAT_008ded74,0);
+  }
+  else {
+    FUN_00479f4c(*(undefined4 *)PTR_DAT_008ded74,0xfff5,param_3,param_2);
+    uVar1 = FUN_004331f4(*(undefined4 *)(*(int *)(*(int *)PTR_DAT_008de43c + 0x2fc) + 0x168));
+    FUN_0048d730(*(undefined4 *)(*(int *)PTR_DAT_008de43c + 0x2fc),uVar1);
+    uVar1 = FUN_004331c8(*(undefined4 *)(*(int *)(*(int *)PTR_DAT_008de43c + 0x2fc) + 0x168));
+    FUN_0048d6f0(*(undefined4 *)(*(int *)PTR_DAT_008de43c + 0x2fc),uVar1);
+    uVar1 = CONCAT31((int3)((uint)*(int *)(param_1 + 0x430) >> 8),
+                     *(undefined1 *)(*(int *)(param_1 + 0x430) + 0x16a));
+    uVar2 = CONCAT31((int3)((uint)*(int *)(param_1 + 0x510) >> 8),
+                     *(undefined1 *)(*(int *)(param_1 + 0x510) + 0x16a));
+    uVar3 = (**(code **)(**(int **)(param_1 + 0x378) + 0x50))();
+    uVar4 = (**(code **)(**(int **)(param_1 + 0x37c) + 0x50))();
+    FUN_0064c098(*(undefined4 *)PTR_DAT_008de43c,uVar4 ^ 1,uVar3 ^ 1,uVar2,uVar1);
+    FUN_0064c7e0(*(undefined4 *)PTR_DAT_008de43c);
+    FUN_00479f4c(*(undefined4 *)PTR_DAT_008ded74,0);
+  }
+  return;
+}
+

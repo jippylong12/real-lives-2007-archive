@@ -1,0 +1,23 @@
+
+LRESULT FUN_004696b4(int param_1,undefined4 param_2)
+
+{
+  LPARAM lParam;
+  HWND hWnd;
+  UINT Msg;
+  WPARAM wParam;
+  undefined4 local_10;
+  
+  if ((byte)(*(char *)(*(int *)(param_1 + 0x10) + 0x238) - 3U) < 2) {
+    local_10 = FUN_0046b480(*(undefined4 *)(param_1 + 0x10),param_2);
+  }
+  else {
+    lParam = FUN_00405050(param_2);
+    wParam = 0xffffffff;
+    Msg = 0x1a2;
+    hWnd = (HWND)FUN_00496bd0(*(undefined4 *)(param_1 + 0x10));
+    local_10 = SendMessageA(hWnd,Msg,wParam,lParam);
+  }
+  return local_10;
+}
+

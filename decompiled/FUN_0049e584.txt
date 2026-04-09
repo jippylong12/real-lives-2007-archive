@@ -1,0 +1,22 @@
+
+void FUN_0049e584(int param_1,byte param_2)
+
+{
+  int local_10;
+  
+  local_10 = FUN_0049e79c(param_1);
+  while ((*(short *)(param_1 + 8) == 0 || (local_10 < (int)(uint)*(ushort *)(param_1 + 8)))) {
+    *(short *)(param_1 + 6) =
+         *(short *)(param_1 + 6) + *(short *)(&DAT_008c6328 + (uint)param_2 * 4);
+    if (param_2 == 0) {
+      *(short *)(param_1 + 8) = *(short *)(param_1 + 8) + (short)local_10;
+    }
+    else {
+      *(short *)(param_1 + 8) = *(short *)(param_1 + 8) - (short)local_10;
+    }
+    FUN_0049e534(param_1,param_2);
+    local_10 = FUN_0049e79c(param_1);
+  }
+  return;
+}
+

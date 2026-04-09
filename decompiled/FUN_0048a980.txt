@@ -1,0 +1,11 @@
+
+HWND FUN_0048a980(void)
+
+{
+  HWND hWnd;
+  
+  hWnd = (HWND)FUN_0042c79c();
+  SetCapture(hWnd);
+  return hWnd;
+}
+

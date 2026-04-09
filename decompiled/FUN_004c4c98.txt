@@ -1,0 +1,11 @@
+
+LPSTR FUN_004c4c98(void)
+
+{
+  DWORD in_stack_00000004;
+  LPSTR in_stack_00000008;
+  
+  GetCurrentDirectoryA(in_stack_00000004,in_stack_00000008);
+  return in_stack_00000008;
+}
+

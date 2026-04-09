@@ -1,0 +1,329 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_006b6c98(undefined4 param_1,int param_2)
+
+{
+  int *piVar1;
+  int iVar2;
+  float fVar3;
+  int iVar4;
+  uint uVar5;
+  int extraout_EDX;
+  int extraout_EDX_00;
+  uint uVar6;
+  float *in_FS_OFFSET;
+  float10 in_ST0;
+  float10 in_ST1;
+  float10 fVar7;
+  float10 in_ST2;
+  float10 in_ST3;
+  float10 in_ST4;
+  float10 in_ST5;
+  undefined4 uVar8;
+  char *pcVar9;
+  undefined4 uVar10;
+  char *pcVar11;
+  char *pcVar12;
+  undefined *puVar13;
+  undefined *puVar14;
+  char *pcVar15;
+  undefined4 uVar16;
+  char *pcVar17;
+  undefined4 uVar18;
+  char *pcVar19;
+  undefined2 uVar20;
+  char *pcVar21;
+  char *pcVar22;
+  undefined4 uVar23;
+  undefined4 local_78;
+  undefined4 local_74;
+  undefined4 local_70;
+  undefined4 local_6c;
+  undefined4 local_68;
+  undefined4 local_64;
+  undefined4 local_60;
+  undefined4 local_5c;
+  undefined4 local_58;
+  undefined4 local_54;
+  undefined4 local_50;
+  undefined4 local_4c;
+  undefined4 local_48;
+  undefined4 local_44;
+  undefined4 local_40;
+  undefined4 local_3c;
+  undefined4 local_38;
+  undefined4 local_34;
+  undefined4 local_30;
+  undefined4 local_2c;
+  undefined4 uStack_28;
+  undefined4 uStack_24;
+  float local_20;
+  float local_1c;
+  undefined1 *local_18;
+  undefined1 *local_14;
+  int local_10;
+  int local_c;
+  undefined4 local_8;
+  
+  local_14 = &stack0xfffffffc;
+  local_10 = 0xe;
+  do {
+    local_10 = local_10 + -1;
+  } while (local_10 != 0);
+  local_18 = &LAB_006b776e;
+  local_1c = *in_FS_OFFSET;
+  *in_FS_OFFSET = (float)&local_1c;
+  local_20 = (float)DAT_008d8b40;
+  uStack_24 = DAT_008d8b44;
+  uStack_28 = DAT_008d8b48;
+  local_2c = DAT_008d8b4c;
+  local_30 = DAT_008d8b50;
+  local_34 = DAT_008d8b54;
+  local_38 = DAT_008d8b58;
+  local_3c = DAT_008d8b5c;
+  local_40 = DAT_008d8b60;
+  local_44 = DAT_008d8b64;
+  local_48 = DAT_008d8b94;
+  local_4c = DAT_008d8b98;
+  local_50 = DAT_008d8b9c;
+  local_54 = DAT_008d8ba0;
+  local_58 = DAT_008d8ba4;
+  local_5c = DAT_008d8ba8;
+  local_60 = DAT_008d8bac;
+  local_64 = DAT_008d8bb0;
+  local_68 = DAT_008d8bb4;
+  local_6c = DAT_008d8bb8;
+  local_70 = DAT_008d8be8;
+  local_74 = DAT_008d8bec;
+  local_78 = DAT_008d8bf0;
+  local_c = param_2;
+  local_8 = param_1;
+  FUN_0065ee84(param_1,param_2,0,DAT_008d8db0,DAT_008d8dac,DAT_008d8da8,DAT_008d8da4,DAT_008d8da0,
+               DAT_008d8d9c,DAT_008d8d98,DAT_008d8d94,DAT_008d8d90,DAT_008d8d8c,DAT_008d8d5c,
+               DAT_008d8d58,DAT_008d8d54,DAT_008d8d50,DAT_008d8d4c,DAT_008d8d48,DAT_008d8d44,
+               DAT_008d8d40,DAT_008d8d3c,DAT_008d8d38,DAT_008d8d08,DAT_008d8d04,DAT_008d8d00,
+               DAT_008d8cfc,DAT_008d8cf8,DAT_008d8cf4,DAT_008d8cf0,DAT_008d8cec,DAT_008d8ce8,
+               DAT_008d8ce4,DAT_008d8cb4,DAT_008d8cb0,DAT_008d8cac,DAT_008d8ca8,DAT_008d8ca4,
+               DAT_008d8ca0,DAT_008d8c9c,DAT_008d8c98,DAT_008d8c94,DAT_008d8c90,DAT_008d8c60,
+               DAT_008d8c5c,DAT_008d8c58,DAT_008d8c54,DAT_008d8c50,DAT_008d8c4c,DAT_008d8c48,
+               DAT_008d8c44,DAT_008d8c40,DAT_008d8c3c,DAT_008d8c0c,DAT_008d8c08,DAT_008d8c04,
+               DAT_008d8c00,DAT_008d8bfc,DAT_008d8bf8,DAT_008d8bf4);
+  local_1c = (float)in_ST0;
+  FUN_0065f990(local_8,local_c);
+  fVar3 = DAT_008d8ddc;
+  local_20 = (float)in_ST1;
+  uVar23 = DAT_008d8d34;
+  FUN_00660284(local_8,local_c);
+  local_18 = (undefined1 *)(float)in_ST2;
+  if (*(int *)PTR_DAT_008de32c == local_c) {
+    FUN_00404c0c(&local_10,"You have ");
+    FUN_00404c0c(&local_14,"I have ");
+  }
+  else {
+    FUN_00404f10(&local_10,3);
+    FUN_00404f10(&local_14,3);
+  }
+  if (*(char *)(local_c + 0x5f8) == '\0') {
+    FUN_00403384();
+    if ((in_ST3 < (float10)local_1c / (float10)_DAT_006b79ac) &&
+       (*(char *)(local_c + 0x5ad) == '\0')) {
+      DAT_008e0e04 = *(int *)(local_c + 0x618);
+      DAT_008e0e08 = *(int *)(local_c + 0x72c);
+      iVar4 = FUN_00402dbc();
+      if (iVar4 >> 0x1f != extraout_EDX) {
+        iVar4 = thunk_FUN_00402974();
+      }
+      *(int *)(local_c + 0x618) = iVar4;
+      fVar7 = (float10)*(int *)(local_c + 0x72c) / _DAT_006b7b74;
+      iVar4 = FUN_00402dbc();
+      if (iVar4 >> 0x1f != extraout_EDX_00) {
+        iVar4 = thunk_FUN_00402974();
+      }
+      *(int *)(local_c + 0x72c) = iVar4;
+      uVar5 = DAT_008e0e04 - *(int *)(*(int *)PTR_DAT_008de32c + 0x618);
+      if (SBORROW4(DAT_008e0e04,*(int *)(*(int *)PTR_DAT_008de32c + 0x618))) {
+        uVar5 = thunk_FUN_00402974();
+      }
+      uVar6 = (int)uVar5 >> 0x1f;
+      iVar4 = (uVar5 ^ uVar6) - uVar6;
+      if (SBORROW4(uVar5 ^ uVar6,uVar6)) {
+        iVar4 = thunk_FUN_00402974();
+      }
+      piVar1 = (int *)(local_c + 0xac);
+      iVar2 = *piVar1;
+      *piVar1 = *piVar1 + iVar4;
+      if (SCARRY4(iVar2,iVar4)) {
+        thunk_FUN_00402974();
+      }
+      uVar5 = DAT_008e0e08 - *(int *)(*(int *)PTR_DAT_008de32c + 0x72c);
+      if (SBORROW4(DAT_008e0e08,*(int *)(*(int *)PTR_DAT_008de32c + 0x72c))) {
+        uVar5 = thunk_FUN_00402974();
+      }
+      uVar6 = (int)uVar5 >> 0x1f;
+      iVar4 = (uVar5 ^ uVar6) - uVar6;
+      if (SBORROW4(uVar5 ^ uVar6,uVar6)) {
+        iVar4 = thunk_FUN_00402974();
+      }
+      piVar1 = (int *)(local_c + 0xb0);
+      iVar2 = *piVar1;
+      *piVar1 = *piVar1 + iVar4;
+      if (SCARRY4(iVar2,iVar4)) {
+        thunk_FUN_00402974();
+      }
+      *(undefined1 *)(local_c + 0x5ad) = 1;
+      FUN_00403384();
+      if ((float10)local_20 / (_DAT_006b77cc + (float10)local_1c * (float10)_DAT_008d8b3c) <= fVar7)
+      {
+        if (*(char *)(local_c + 0xc) == '\0') {
+          FUN_0040c0a0("###,###,##0",&local_70);
+          FUN_00404f10(&local_6c,0xb);
+          uVar18 = local_6c;
+          FUN_00404e9c(&local_74,local_10,"measles.");
+          FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_74,uVar18);
+          if (*(int *)PTR_DAT_008de32c == local_c) {
+            FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"I\'ve had measles.");
+          }
+          else {
+            FUN_00404e9c(&local_78,local_14,"had measles.");
+            FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_78);
+          }
+        }
+        *(undefined1 *)(local_c + 0x5f8) = 1;
+      }
+      else {
+        *(undefined4 *)(local_c + 0x618) = 0;
+        if (*(char *)(local_c + 0xc) == '\0') {
+          pcVar22 = "www.nfid.org/factsheets/measlesadult.pdf";
+          pcVar21 = 
+          "Measles is a contagious disease that is found throughout the world. It is caused by a virus and is spread by breathing in the virus after someone sneezes, coughs, or talks. Symptoms include high fever, rash, runny nose, watery eyes, and coughing. Approximately one million people die from measles each year due to complications of brain inflammation, pneumonia, diarrhea, or convulsions.\r\rAbout 1 in every "
+          ;
+          FUN_0040c0a0("###,###,##0",&local_50);
+          uVar20 = (undefined2)local_50;
+          pcVar19 = " people in your ";
+          uVar18 = *(undefined4 *)(local_c + 0x660);
+          pcVar17 = "\'s age group, sex, and socio-economic class in ";
+          pcVar15 = " dies each year from measles.";
+          puVar14 = &DAT_006b7a48;
+          puVar13 = &DAT_006b7a48;
+          pcVar12 = 
+          "Calculated estimate based on sources: Global Health Statistics by Christopher J. L. Murray and Alan D. Lopez, (c) 1996 World Health Organization, "
+          ;
+          pcVar11 = "and the National Foundation for Infectious Diseases, ";
+          uVar16 = DAT_008e0e0c;
+          FUN_00404f10(&local_4c,0xb);
+          pcVar9 = "died at age ";
+          iVar4 = local_10;
+          uVar10 = local_4c;
+          FUN_0040a09c(*(undefined4 *)(local_c + 8),&local_58);
+          uVar8 = local_58;
+          FUN_00404f10(&local_54,4);
+          FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_54," from measles.",uVar8,pcVar9,iVar4,
+                       uVar10,pcVar11,pcVar12,puVar13,puVar14,pcVar15,uVar16,pcVar17,uVar18,pcVar19,
+                       uVar20,pcVar21,pcVar22);
+          if (*(int *)PTR_DAT_008de32c == local_c) {
+            FUN_0040a09c(*(undefined4 *)(local_c + 8),&local_60);
+            FUN_00404f10(&local_5c,3);
+            FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_5c);
+          }
+          else {
+            FUN_0040a09c(*(undefined4 *)(local_c + 8),&local_68);
+            FUN_00404f10(&local_64,4);
+            FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_64);
+          }
+        }
+        FUN_00793c54(local_c);
+      }
+    }
+    goto LAB_006b76e6;
+  }
+  FUN_00403384();
+  if (in_ST3 < (float10)local_20 / (_DAT_006b77cc + (float10)local_1c * (float10)_DAT_008d8b3c)) {
+    *(undefined4 *)(local_c + 0x618) = 0;
+    if (*(char *)(local_c + 0xc) == '\0') {
+      pcVar22 = "www.nfid.org/factsheets/measlesadult.pdf";
+      pcVar21 = 
+      "Measles is a contagious disease that is found throughout the world. It is caused by a virus and is spread by breathing in the virus after someone sneezes, coughs, or talks. Symptoms include high fever, rash, runny nose, watery eyes, and coughing. Approximately one million people die from measles each year due to complications of brain inflammation, pneumonia, diarrhea, or convulsions.\r\rAbout 1 in every "
+      ;
+      FUN_0040c0a0("###,###,##0",&local_30);
+      uVar20 = (undefined2)local_30;
+      pcVar19 = " people in your ";
+      uVar18 = *(undefined4 *)(local_c + 0x660);
+      pcVar17 = "\'s age group, sex, and socio-economic class in ";
+      pcVar15 = " die each year from measles.";
+      puVar14 = &DAT_006b7a48;
+      puVar13 = &DAT_006b7a48;
+      pcVar12 = 
+      "Calculated estimate based on sources: Global Health Statistics by Christopher J. L. Murray and Alan D. Lopez, (c) 1996 World Health Organization, "
+      ;
+      pcVar11 = "and the National Foundation for Infectious Diseases, ";
+      uVar16 = DAT_008e0e0c;
+      FUN_00404f10(&local_2c,0xb);
+      pcVar9 = "died at age ";
+      iVar4 = local_10;
+      uVar10 = local_2c;
+      FUN_0040a09c(*(undefined4 *)(local_c + 8),&local_38);
+      uVar8 = local_38;
+      FUN_00404f10(&local_34,4);
+      FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_34," from measles.",uVar8,pcVar9,iVar4,
+                   uVar10,pcVar11,pcVar12,puVar13,puVar14,pcVar15,uVar16,pcVar17,uVar18,pcVar19,
+                   uVar20,pcVar21,pcVar22);
+      if (*(int *)PTR_DAT_008de32c == local_c) {
+        FUN_0040a09c(*(undefined4 *)(local_c + 8),&local_40);
+        FUN_00404f10(&local_3c,3);
+        FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_3c);
+      }
+      else {
+        FUN_0040a09c(*(undefined4 *)(local_c + 8),&local_48);
+        FUN_00404f10(&local_44,4);
+        FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_44);
+      }
+    }
+    FUN_00793c54(local_c);
+    goto LAB_006b76e6;
+  }
+  FUN_00403384();
+  if (in_ST4 <= (float10)(float)local_18) {
+LAB_006b72dc:
+    FUN_00403384();
+    if (((float10)_DAT_006b7b70 / (float10)(float)local_18 <= in_ST5) ||
+       ((float)local_18 <= _DAT_006b7b70)) goto LAB_006b76e6;
+  }
+  else if (_DAT_006b7b70 <= (float)local_18) goto LAB_006b72dc;
+  *(undefined1 *)(local_c + 0x5f8) = 0;
+  piVar1 = (int *)(local_c + 0x618);
+  iVar4 = *piVar1;
+  *piVar1 = *piVar1 + *(int *)(local_c + 0xac);
+  if (SCARRY4(iVar4,*(int *)(local_c + 0xac))) {
+    thunk_FUN_00402974();
+  }
+  *(undefined4 *)(local_c + 0xac) = 0;
+  piVar1 = (int *)(local_c + 0x72c);
+  iVar4 = *piVar1;
+  *piVar1 = *piVar1 + *(int *)(local_c + 0xb0);
+  if (SCARRY4(iVar4,*(int *)(local_c + 0xb0))) {
+    thunk_FUN_00402974();
+  }
+  *(undefined4 *)(local_c + 0xb0) = 0;
+  if (100 < *(int *)(local_c + 0x618)) {
+    *(undefined4 *)(local_c + 0x618) = 100;
+  }
+LAB_006b76e6:
+  if (100 < *(int *)(local_c + 0x618)) {
+    *(undefined4 *)(local_c + 0x618) = 100;
+  }
+  if (*(int *)(local_c + 0x618) < 0) {
+    *(undefined4 *)(local_c + 0x618) = 0;
+  }
+  if (100 < *(int *)(local_c + 0x72c)) {
+    *(undefined4 *)(local_c + 0x72c) = 100;
+  }
+  if (*(int *)(local_c + 0x72c) < 0) {
+    *(undefined4 *)(local_c + 0x72c) = 0;
+  }
+  *in_FS_OFFSET = fVar3;
+  FUN_00404b98(&local_78,0x14,uVar23,&LAB_006b7775);
+  FUN_00404b98(&local_14,2);
+  return;
+}
+

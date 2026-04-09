@@ -1,0 +1,208 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_00575c00(int param_1,double *param_2,int param_3,double *param_4)
+
+{
+  short sVar1;
+  int iVar2;
+  undefined3 uVar3;
+  int extraout_EDX;
+  int extraout_EDX_00;
+  int *piVar4;
+  byte bVar5;
+  float10 in_ST0;
+  int local_34 [9];
+  uint local_10;
+  undefined4 local_c;
+  int local_8;
+  
+  bVar5 = 0;
+  switch(*(undefined1 *)(param_3 + 0x236)) {
+  case 2:
+    if (*(char *)(param_1 + 0x236) == '\v') {
+      FUN_0040c35c(&local_c,*(undefined1 *)(param_3 + 0x236),param_3,(longlong)ROUND(*param_2));
+      *(int *)param_4 = local_8;
+    }
+    break;
+  case 5:
+    switch(*(undefined1 *)(param_1 + 0x236)) {
+    case 6:
+      *(short *)param_4 = *(short *)param_2;
+      break;
+    case 7:
+      sVar1 = FUN_00402dc8();
+      *(short *)param_4 = sVar1;
+      break;
+    case 8:
+      FUN_00567004(param_2);
+      sVar1 = FUN_00402dc8();
+      *(short *)param_4 = sVar1;
+      break;
+    case 0xc:
+      *(short *)param_4 = *(short *)param_2;
+      break;
+    case 0x12:
+      *(short *)param_4 = *(short *)param_2;
+    }
+    break;
+  case 6:
+    switch(*(undefined1 *)(param_1 + 0x236)) {
+    case 5:
+      *(int *)param_4 = (int)*(short *)param_2;
+      break;
+    case 7:
+      iVar2 = FUN_00402dc8();
+      *(int *)param_4 = iVar2;
+      break;
+    case 8:
+      FUN_00567004(param_2);
+      iVar2 = FUN_00402dc8();
+      *(int *)param_4 = iVar2;
+      break;
+    case 0xc:
+      *(uint *)param_4 = (uint)*(ushort *)param_2;
+      break;
+    case 0x12:
+      *(int *)param_4 = *(int *)param_2;
+    }
+    break;
+  case 7:
+    switch(*(undefined1 *)(param_1 + 0x236)) {
+    case 5:
+      *param_4 = (double)*(short *)param_2;
+      break;
+    case 6:
+      *param_4 = (double)*(int *)param_2;
+      break;
+    case 8:
+      FUN_00567004(param_2);
+      *param_4 = (double)(in_ST0 / (float10)_DAT_00576114);
+      break;
+    case 0xc:
+      *param_4 = (double)*(ushort *)param_2;
+      break;
+    case 0x12:
+      *param_4 = (double)(longlong)*param_2;
+    }
+    break;
+  case 8:
+    uVar3 = (undefined3)(*(byte *)(param_1 + 0x236) - 5 >> 8);
+    switch(*(byte *)(param_1 + 0x236)) {
+    case 5:
+      FUN_00566fe4(CONCAT31(uVar3,*(undefined1 *)(param_3 + 0x23c)),local_34,param_3,
+                   (longlong)ROUND((float)*(short *)param_2 * _DAT_00576114));
+      piVar4 = local_34;
+      for (iVar2 = 8; iVar2 != 0; iVar2 = iVar2 + -1) {
+        *(int *)param_4 = *piVar4;
+        piVar4 = piVar4 + (uint)bVar5 * -2 + 1;
+        param_4 = (double *)((int)param_4 + (uint)bVar5 * -8 + 4);
+      }
+      *(short *)param_4 = (short)*piVar4;
+      break;
+    case 6:
+      FUN_00566fe4(CONCAT31(uVar3,*(undefined1 *)(param_3 + 0x23c)),local_34,param_3,
+                   (longlong)ROUND((float)*(int *)param_2 * _DAT_00576114));
+      piVar4 = local_34;
+      for (iVar2 = 8; iVar2 != 0; iVar2 = iVar2 + -1) {
+        *(int *)param_4 = *piVar4;
+        piVar4 = piVar4 + (uint)bVar5 * -2 + 1;
+        param_4 = (double *)((int)param_4 + (uint)bVar5 * -8 + 4);
+      }
+      *(short *)param_4 = (short)*piVar4;
+      break;
+    case 7:
+      FUN_00566fe4(CONCAT31(uVar3,*(undefined1 *)(param_3 + 0x23c)),local_34,param_3,
+                   (longlong)ROUND(*param_2 * (double)_DAT_00576114));
+      piVar4 = local_34;
+      for (iVar2 = 8; iVar2 != 0; iVar2 = iVar2 + -1) {
+        *(int *)param_4 = *piVar4;
+        piVar4 = piVar4 + (uint)bVar5 * -2 + 1;
+        param_4 = (double *)((int)param_4 + (uint)bVar5 * -8 + 4);
+      }
+      *(short *)param_4 = (short)*piVar4;
+      break;
+    case 0xc:
+      local_10 = (uint)*(ushort *)param_2;
+      FUN_00566fe4(CONCAT11((char)(*(ushort *)param_2 >> 8),*(undefined1 *)(param_3 + 0x23c)),
+                   local_34,param_3,(longlong)ROUND((float)local_10 * _DAT_00576114));
+      piVar4 = local_34;
+      for (iVar2 = 8; iVar2 != 0; iVar2 = iVar2 + -1) {
+        *(int *)param_4 = *piVar4;
+        piVar4 = piVar4 + (uint)bVar5 * -2 + 1;
+        param_4 = (double *)((int)param_4 + (uint)bVar5 * -8 + 4);
+      }
+      *(short *)param_4 = (short)*piVar4;
+      break;
+    case 0x12:
+      FUN_00566fe4(CONCAT31(uVar3,*(undefined1 *)(param_3 + 0x23c)),local_34,param_3,
+                   (longlong)ROUND((float)(longlong)*param_2 * _DAT_00576114));
+      piVar4 = local_34;
+      for (iVar2 = 8; iVar2 != 0; iVar2 = iVar2 + -1) {
+        *(int *)param_4 = *piVar4;
+        piVar4 = piVar4 + (uint)bVar5 * -2 + 1;
+        param_4 = (double *)((int)param_4 + (uint)bVar5 * -8 + 4);
+      }
+      *(short *)param_4 = (short)*piVar4;
+    }
+    break;
+  case 0xb:
+    if (*(char *)(param_1 + 0x236) == '\x02') {
+      local_8 = *(int *)param_2;
+      local_c = 0;
+      FUN_0040c37c(&local_c);
+      *param_4 = (double)in_ST0;
+    }
+    break;
+  case 0xc:
+    switch(*(undefined1 *)(param_1 + 0x236)) {
+    case 5:
+      *(short *)param_4 = *(short *)param_2;
+      break;
+    case 6:
+      *(short *)param_4 = *(short *)param_2;
+      break;
+    case 7:
+      sVar1 = FUN_00402dc8();
+      *(short *)param_4 = sVar1;
+      break;
+    case 8:
+      FUN_00567004(param_2);
+      sVar1 = FUN_00402dc8();
+      *(short *)param_4 = sVar1;
+      break;
+    case 0x12:
+      *(short *)param_4 = *(short *)param_2;
+    }
+    break;
+  case 0x12:
+    switch(*(undefined1 *)(param_1 + 0x236)) {
+    case 5:
+      sVar1 = *(short *)param_2;
+      *(int *)param_4 = (int)sVar1;
+      *(int *)((int)param_4 + 4) = (int)sVar1 >> 0x1f;
+      break;
+    case 6:
+      iVar2 = *(int *)param_2;
+      *(int *)param_4 = iVar2;
+      *(int *)((int)param_4 + 4) = iVar2 >> 0x1f;
+      break;
+    case 7:
+      iVar2 = FUN_00402dc8();
+      *(int *)param_4 = iVar2;
+      *(int *)((int)param_4 + 4) = extraout_EDX;
+      break;
+    case 8:
+      FUN_00567004(param_2);
+      iVar2 = FUN_00402dc8();
+      *(int *)param_4 = iVar2;
+      *(int *)((int)param_4 + 4) = extraout_EDX_00;
+      break;
+    case 0xc:
+      *(uint *)param_4 = (uint)*(ushort *)param_2;
+      *(int *)((int)param_4 + 4) = 0;
+    }
+  }
+  return;
+}
+

@@ -1,0 +1,229 @@
+
+void FUN_006f85d8(undefined4 param_1)
+
+{
+  undefined1 *puVar1;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_218;
+  undefined1 *puStack_214;
+  undefined1 *puStack_210;
+  undefined1 local_20c [4];
+  undefined1 local_208 [8];
+  undefined1 local_200 [4];
+  undefined1 local_1fc [8];
+  undefined1 local_1f4 [4];
+  undefined1 local_1f0 [8];
+  undefined1 local_1e8 [4];
+  undefined1 local_1e4 [8];
+  undefined1 local_1dc [4];
+  undefined1 local_1d8 [8];
+  undefined1 local_1d0 [4];
+  undefined1 local_1cc [8];
+  undefined1 local_1c4 [4];
+  undefined1 local_1c0 [8];
+  undefined1 local_1b8 [4];
+  undefined1 local_1b4 [8];
+  undefined1 local_1ac [4];
+  undefined1 local_1a8 [8];
+  undefined1 local_1a0 [4];
+  undefined1 local_19c [8];
+  undefined1 local_194 [4];
+  undefined1 local_190 [8];
+  undefined1 local_188 [4];
+  undefined1 local_184 [8];
+  undefined1 local_17c [4];
+  undefined1 local_178 [8];
+  undefined1 local_170 [4];
+  undefined1 local_16c [8];
+  undefined1 local_164 [4];
+  undefined1 local_160 [8];
+  undefined1 local_158 [4];
+  undefined1 local_154 [4];
+  undefined1 local_150 [4];
+  undefined1 local_14c [4];
+  undefined1 local_148 [8];
+  undefined1 local_140 [4];
+  undefined1 local_13c [8];
+  undefined1 local_134 [4];
+  undefined1 local_130 [8];
+  undefined1 local_128 [4];
+  undefined1 local_124 [8];
+  undefined1 local_11c [4];
+  undefined1 local_118 [8];
+  undefined1 local_110 [12];
+  undefined1 local_104 [4];
+  undefined1 local_100 [8];
+  undefined1 local_f8 [4];
+  undefined1 local_f4 [8];
+  undefined1 local_ec [4];
+  undefined1 local_e8 [8];
+  undefined1 local_e0 [4];
+  undefined1 local_dc [8];
+  undefined1 local_d4 [4];
+  undefined1 local_d0 [8];
+  undefined1 local_c8 [4];
+  undefined1 local_c4 [8];
+  undefined1 local_bc [4];
+  undefined1 local_b8 [8];
+  undefined1 local_b0 [4];
+  undefined1 local_ac [8];
+  undefined1 local_a4 [4];
+  undefined1 local_a0 [8];
+  undefined1 local_98 [4];
+  undefined1 local_94 [8];
+  undefined1 local_8c [4];
+  undefined1 local_88 [8];
+  undefined1 local_80 [4];
+  undefined1 local_7c [8];
+  undefined1 local_74 [4];
+  undefined1 local_70 [8];
+  undefined1 local_68 [4];
+  undefined1 local_64 [4];
+  undefined1 local_60 [4];
+  undefined1 local_5c [4];
+  undefined1 local_58 [8];
+  undefined1 local_50 [4];
+  undefined1 local_4c [8];
+  undefined1 local_44 [4];
+  undefined1 local_40 [8];
+  undefined1 local_38 [4];
+  undefined1 local_34 [8];
+  undefined1 local_2c [4];
+  undefined1 local_28 [8];
+  undefined1 local_20 [4];
+  undefined1 local_1c [8];
+  undefined1 local_14 [4];
+  undefined1 local_10 [8];
+  undefined4 local_8;
+  
+  puStack_210 = (undefined1 *)0x6f85f5;
+  local_8 = param_1;
+  FUN_004055d0(local_20c,PTR_DAT_006eadd8);
+  puStack_214 = &LAB_006f8a1c;
+  uStack_218 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_218;
+  puStack_210 = &stack0xfffffffc;
+  FUN_00404b74(local_20c);
+  FUN_00404b74(local_208);
+  FUN_00404b74(local_200);
+  FUN_00404b74(local_1fc);
+  FUN_00404b74(local_1f4);
+  FUN_00404b74(local_1f0);
+  FUN_00404b74(local_1e8);
+  FUN_00404b74(local_1e4);
+  FUN_00404b74(local_1dc);
+  FUN_00404b74(local_1d8);
+  FUN_00404b74(local_1d0);
+  FUN_00404b74(local_1cc);
+  FUN_00404b74(local_1c4);
+  FUN_00404b74(local_1c0);
+  FUN_00404b74(local_1b8);
+  FUN_00404b74(local_1b4);
+  FUN_00404b74(local_1ac);
+  FUN_00404b74(local_1a8);
+  FUN_00404b74(local_1a0);
+  FUN_00404b74(local_19c);
+  FUN_00404b74(local_194);
+  FUN_00404b74(local_190);
+  FUN_00404b74(local_188);
+  FUN_00404b74(local_184);
+  FUN_00404b74(local_17c);
+  FUN_00404b74(local_178);
+  FUN_00404b74(local_170);
+  FUN_00404b74(local_16c);
+  FUN_00404b74(local_164);
+  FUN_00404b74(local_160);
+  FUN_00404c0c(local_158,
+               "Human rights abuses are widespread in Bangladesh. These include brutal police treatment of prisoners and abuses of women\'s rights."
+              );
+  FUN_00404c0c(local_154,
+               "Political violence is widespread in Bangladesh, with supporters of opposing camps sometimes killing one another. Human rights violations often go unpunished because of corruption in the police and lower judiciary and a \"burdensome bureaucracy.\"\r\rSource, Amnesty International, "
+              );
+  FUN_00404c0c(local_150,"web.amnesty.org/report2006");
+  FUN_00404c0c(local_14c,
+               "Bangladeshi clothing is typically loose fitting because of the hot climate.");
+  FUN_00404c0c(local_148,
+               "Women in Bangladesh usually wear a sari, a large piece of cloth wrapped like a skirt and then passed over the shoulder. A blouse is worn underneath. Muslim men usually wear a lungi, which is a skirt-like garment. Hindu men usually wear a dhoti, a cloth wrapped round the waste and drawn up between the legs. A shirt is often worn as well. Most rural Bangladeshis go barefoot, while in the cities people wear shoes or sandals.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_140,"Approximately 85% of Bangladeshis are Muslim.");
+  FUN_00404c0c(local_13c,
+               "Fewer than 15% are Hindu. There are also small minorities of Buddhists and Christians. The hill country in the southeast of Bangladesh is populated primarily by Buddhists.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_134,"Infectious diseases are common in Bangladesh.");
+  FUN_00404c0c(local_130,
+               "Disease spreads due to unsanitary conditions and also because of the hot climate and swampy conditions in many areas. Thousands of people die each year from malaria. Cholera, leprosy, and tuberculosis are also widespread. In the face of these problems, Bangladesh also has a serious shortage of trained medical personnel, supplies, and hospitals.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_128);
+  FUN_00404b74(local_124);
+  FUN_00404b74(local_11c);
+  FUN_00404b74(local_118);
+  FUN_00404b74(local_110);
+  FUN_00404b74(local_104);
+  FUN_00404b74(local_100);
+  FUN_00404b74(local_f8);
+  FUN_00404b74(local_f4);
+  FUN_00404b74(local_ec);
+  FUN_00404b74(local_e8);
+  FUN_00404b74(local_e0);
+  FUN_00404b74(local_dc);
+  FUN_00404b74(local_d4);
+  FUN_00404b74(local_d0);
+  FUN_00404b74(local_c8);
+  FUN_00404b74(local_c4);
+  FUN_00404b74(local_bc);
+  FUN_00404b74(local_b8);
+  FUN_00404b74(local_b0);
+  FUN_00404b74(local_ac);
+  FUN_00404c0c(local_a4,"Bangladesh has a hot, tropical monsoon climate with substantial rainfall.")
+  ;
+  FUN_00404c0c(local_a0,
+               "Bangladesh\'s rainy season lasts from late May until October. In the far northeast of the county rainfall can exceed 200 inches per year. Deadly cyclones hit Bangladesh frequently and flooding is common during the monsoon season. A cyclone in 1970 killed half a million people.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_98,"Most rural Bangladeshis build their homes from bamboo and thatch.");
+  FUN_00404c0c(local_94,
+               "In the cities wood is a more common construction material. In urban slums homes are sometimes built from cardboard and scraps of wood. Wealthy Bangladeshis sometimes live in large brick or concrete homes.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_8c,"Many Bangladeshis do not have enough to eat.");
+  FUN_00404c0c(local_88,
+               "Rice and fish are the two most important foods in Bangladesh. They are usually made into curry dishes. Heavily sweetened tea is the most popular beverage, though many people drink only water.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_80);
+  FUN_00404b74(local_7c);
+  FUN_00404c0c(local_74,
+               "The most popular recreational activity in Bangladesh is visiting and conversing with friends."
+              );
+  FUN_00404c0c(local_70,
+               "Women usually gather to talk in homes. Men often gather in cafes.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_68,
+               "Bangladesh came into existence in 1971 when Bengali East Pakistan seceded from its union with West Pakistan."
+              );
+  FUN_00404c0c(local_64,
+               "A third of this desperately poor country annually floods during the monsoon rainy season, hampering normal economic development.\r\rQuote from: World Factbook 2007, "
+              );
+  FUN_00404c0c(local_60,"education.yahoo.com/reference/factbook/bg/");
+  FUN_00404c0c(local_5c,"Bangladesh is mostly a low-lying, flat floodplain.");
+  FUN_00404c0c(local_58,
+               "The Ganges and Brahmaputra Rivers converge to form a large delta that comprises most of Bangladesh. The land is very fertile, but is subject to frequent disastrous flooding. A hilly region along the southeastern border with Burma is the only large landform outside of the Delta. The largest cities in Bangladesh are Dhaka, the capital, Chittagong, the largest port, and Khulna, a manufacturing city.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_50);
+  FUN_00404b74(local_4c);
+  FUN_00404b74(local_44);
+  FUN_00404b74(local_40);
+  FUN_00404b74(local_38);
+  FUN_00404b74(local_34);
+  FUN_00404b74(local_2c);
+  FUN_00404b74(local_28);
+  FUN_00404b74(local_20);
+  FUN_00404b74(local_1c);
+  FUN_00404b74(local_14);
+  FUN_00404b74(local_10);
+  FUN_006eb200(local_8,local_20c);
+  puVar1 = puStack_210;
+  *in_FS_OFFSET = uStack_218;
+  puStack_210 = &LAB_006f8a23;
+  puStack_214 = (undefined1 *)0x6f8a1b;
+  FUN_004056a0(local_20c,PTR_DAT_006eadd8,puVar1);
+  return;
+}
+

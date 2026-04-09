@@ -1,0 +1,12 @@
+
+BOOL __stdcall GetScrollRange(HWND hWnd,int nBar,LPINT lpMinPos,LPINT lpMaxPos)
+
+{
+  BOOL BVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x00407e7c. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  BVar1 = GetScrollRange(hWnd,nBar,lpMinPos,lpMaxPos);
+  return BVar1;
+}
+

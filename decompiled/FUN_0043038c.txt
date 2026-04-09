@@ -1,0 +1,14 @@
+
+void FUN_0043038c(int param_1)
+
+{
+  if ((*(int *)(param_1 + 4) != 0) &&
+     (*(byte *)(param_1 + 8) != (~DAT_00430400 & *(byte *)(param_1 + 8)))) {
+    SelectObject(*(HDC *)(param_1 + 4),DAT_008df8a0);
+    SelectObject(*(HDC *)(param_1 + 4),DAT_008df8a4);
+    SelectObject(*(HDC *)(param_1 + 4),DAT_008df8a8);
+    *(byte *)(param_1 + 8) = ~DAT_00430400 & *(byte *)(param_1 + 8);
+  }
+  return;
+}
+

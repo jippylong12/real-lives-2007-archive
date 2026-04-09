@@ -1,0 +1,26 @@
+
+void FUN_004068e0(int param_1)
+
+{
+  int *piVar1;
+  int *piVar2;
+  
+  piVar2 = DAT_008c5040;
+  if ((DAT_008c5040 != (int *)0x0) && (DAT_008c5040[1] == param_1)) {
+    DAT_008c5040 = (int *)*DAT_008c5040;
+    FUN_00402838(piVar2,8);
+    return;
+  }
+  while( true ) {
+    if (piVar2 == (int *)0x0) {
+      return;
+    }
+    piVar1 = (int *)*piVar2;
+    if ((piVar1 != (int *)0x0) && (piVar1[1] == param_1)) break;
+    piVar2 = (int *)*piVar2;
+  }
+  *piVar2 = *piVar1;
+  FUN_00402838(piVar1,8);
+  return;
+}
+

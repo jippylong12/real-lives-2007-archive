@@ -1,0 +1,11 @@
+
+void FUN_0040c8ac(void)
+
+{
+  _SYSTEMTIME local_1c;
+  
+  GetLocalTime(&local_1c);
+  FUN_0040c600(local_1c.wYear,local_1c.wMonth,local_1c.wDay);
+  return;
+}
+

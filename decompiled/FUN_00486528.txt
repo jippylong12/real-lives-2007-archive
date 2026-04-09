@@ -1,0 +1,102 @@
+
+void FUN_00486528(undefined4 param_1,int param_2)
+
+{
+  char cVar1;
+  int iVar2;
+  UINT UVar3;
+  undefined2 extraout_var;
+  undefined2 extraout_var_00;
+  int local_28;
+  uint local_20;
+  UINT local_1c;
+  uint local_18;
+  UINT local_14;
+  
+  *(undefined4 *)(param_2 + 0xc) = 0;
+  local_18 = 0xffffffff;
+  local_1c = 0xffffffff;
+  local_20 = 0xffffffff;
+  iVar2 = GetMenuItemCount(*(HMENU *)(param_2 + 8));
+  if (-1 < iVar2 + -1) {
+    local_14 = 0;
+    local_28 = iVar2;
+    do {
+      UVar3 = GetMenuState(*(HMENU *)(param_2 + 8),local_14,0x400);
+      cVar1 = FUN_00486380(*(undefined4 *)(param_2 + 8),CONCAT22(extraout_var,(short)UVar3),local_14
+                           ,*(undefined1 *)(param_2 + 4));
+      if (cVar1 != '\0') {
+        if ((UVar3 & 2) == 0) {
+          if ((int)local_18 < 0) {
+            local_18 = local_14;
+            *(undefined4 *)(param_2 + 0xc) = 2;
+          }
+          else {
+            *(undefined4 *)(param_2 + 0xc) = 3;
+          }
+          if ((UVar3 & 0x80) == 0) {
+            if (-1 < (int)local_1c) {
+              local_20 = local_14;
+            }
+          }
+          else {
+            local_1c = local_14;
+          }
+        }
+        else if ((int)local_18 < 0) {
+          local_18 = 0xfffffffe;
+        }
+      }
+      local_14 = local_14 + 1;
+      local_28 = local_28 + -1;
+    } while (local_28 != 0);
+  }
+  if ((int)local_18 < -1) {
+    *(undefined4 *)(param_2 + 0xc) = 0x10000;
+  }
+  else {
+    if (((int)local_18 < 0) && (-1 < iVar2 + -1)) {
+      local_14 = 0;
+      local_28 = iVar2;
+      do {
+        UVar3 = GetMenuState(*(HMENU *)(param_2 + 8),local_14,0x400);
+        cVar1 = FUN_00486414(*(undefined4 *)(param_2 + 8),CONCAT22(extraout_var_00,(short)UVar3),
+                             local_14,*(undefined1 *)(param_2 + 4),&stack0xfffffffc);
+        if (cVar1 != '\0') {
+          if ((UVar3 & 2) != 0) {
+            *(undefined4 *)(param_2 + 0xc) = 0x10000;
+            return;
+          }
+          if ((int)local_18 < 0) {
+            local_18 = local_14;
+            *(undefined4 *)(param_2 + 0xc) = 2;
+          }
+          else {
+            *(undefined4 *)(param_2 + 0xc) = 3;
+          }
+          if ((UVar3 & 0x80) == 0) {
+            if (-1 < (int)local_1c) {
+              local_20 = local_14;
+            }
+          }
+          else {
+            local_1c = local_14;
+          }
+        }
+        local_14 = local_14 + 1;
+        local_28 = local_28 + -1;
+      } while (local_28 != 0);
+    }
+    if (*(int *)(param_2 + 0xc) == 2) {
+      *(uint *)(param_2 + 0xc) = *(int *)(param_2 + 0xc) << 0x10 | local_18;
+    }
+    else if (*(int *)(param_2 + 0xc) == 3) {
+      if ((int)local_20 < 0) {
+        local_20 = local_18;
+      }
+      *(uint *)(param_2 + 0xc) = *(int *)(param_2 + 0xc) << 0x10 | local_20;
+    }
+  }
+  return;
+}
+

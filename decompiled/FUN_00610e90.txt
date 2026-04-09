@@ -1,0 +1,223 @@
+
+void FUN_00610e90(undefined4 param_1,char param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  uint uVar3;
+  
+  DAT_008e0d90 = 0x2c;
+  DAT_008e0d94 = 0x35;
+  DAT_008e0d8c = 0x4e;
+  FUN_00404bc8(&DAT_008e042c,"Aalto");
+  FUN_00404bc8(&DAT_008e0430,"Aarto");
+  FUN_00404bc8(&DAT_008e0434,&DAT_006119c8);
+  FUN_00404bc8(&DAT_008e0438,&DAT_006119d8);
+  FUN_00404bc8(&DAT_008e043c,"Eikki");
+  FUN_00404bc8(&DAT_008e0440,"Heimo");
+  FUN_00404bc8(&DAT_008e0444,"Hiski");
+  FUN_00404bc8(&DAT_008e0448,"Ilkka");
+  FUN_00404bc8(&DAT_008e044c,"Jalmari");
+  FUN_00404bc8(&DAT_008e0450,&DAT_00611a34);
+  FUN_00404bc8(&DAT_008e0454,"Jarmo");
+  FUN_00404bc8(&DAT_008e0458,"Kaleva");
+  FUN_00404bc8(&DAT_008e045c,"Kauno");
+  FUN_00404bc8(&DAT_008e0460,"Kerkko");
+  FUN_00404bc8(&DAT_008e0464,"Lalli");
+  FUN_00404bc8(&DAT_008e0468,"Manne");
+  FUN_00404bc8(&DAT_008e046c,&DAT_00611aa4);
+  FUN_00404bc8(&DAT_008e0470,&DAT_00611ab4);
+  FUN_00404bc8(&DAT_008e0474,&DAT_00611ac4);
+  FUN_00404bc8(&DAT_008e0478,"Pellervo");
+  FUN_00404bc8(&DAT_008e047c,"Raimo");
+  FUN_00404bc8(&DAT_008e0480,&DAT_00611af8);
+  FUN_00404bc8(&DAT_008e0484,&DAT_00611b08);
+  FUN_00404bc8(&DAT_008e0488,&DAT_00611b18);
+  FUN_00404bc8(&DAT_008e048c,"Sampo");
+  FUN_00404bc8(&DAT_008e0490,"Santtu");
+  FUN_00404bc8(&DAT_008e0494,&DAT_00611b48);
+  FUN_00404bc8(&DAT_008e0498,"Sulevi");
+  FUN_00404bc8(&DAT_008e049c,&DAT_00611b68);
+  FUN_00404bc8(&DAT_008e04a0,"Taito");
+  FUN_00404bc8(&DAT_008e04a4,"Tarmo");
+  FUN_00404bc8(&DAT_008e04a8,"Teppo");
+  FUN_00404bc8(&DAT_008e04ac,"Teuvo");
+  FUN_00404bc8(&DAT_008e04b0,"Touko");
+  FUN_00404bc8(&DAT_008e04b4,&DAT_00611bc8);
+  FUN_00404bc8(&DAT_008e04b8,&DAT_00611bd8);
+  FUN_00404bc8(&DAT_008e04bc,&DAT_00611be8);
+  FUN_00404bc8(&DAT_008e04c0,"Urmas");
+  FUN_00404bc8(&DAT_008e04c4,&DAT_00611c08);
+  FUN_00404bc8(&DAT_008e04c8,&DAT_00611c18);
+  FUN_00404bc8(&DAT_008e04cc,&DAT_00611c28);
+  FUN_00404bc8(&DAT_008e04d0,&DAT_00611c38);
+  FUN_00404bc8(&DAT_008e04d4,&DAT_00611c48);
+  FUN_00404bc8(&DAT_008e04d8,"Ylermi");
+  FUN_00404bc8(&DAT_008dff7c,&DAT_00611c68);
+  FUN_00404bc8(&DAT_008dff80,&DAT_00611c78);
+  FUN_00404bc8(&DAT_008dff84,&DAT_00611c88);
+  FUN_00404bc8(&DAT_008dff88,&DAT_00611c98);
+  FUN_00404bc8(&DAT_008dff8c,&DAT_00611ca8);
+  FUN_00404bc8(&DAT_008dff90,&DAT_00611cb8);
+  FUN_00404bc8(&DAT_008dff94,"Erkka");
+  FUN_00404bc8(&DAT_008dff98,"Heini");
+  FUN_00404bc8(&DAT_008dff9c,&DAT_00611ce8);
+  FUN_00404bc8(&DAT_008dffa0,"Hilma");
+  FUN_00404bc8(&DAT_008dffa4,&DAT_00611d08);
+  FUN_00404bc8(&DAT_008dffa8,"Inari");
+  FUN_00404bc8(&DAT_008dffac,&DAT_00611d28);
+  FUN_00404bc8(&DAT_008dffb0,"Kaino");
+  FUN_00404bc8(&DAT_008dffb4,"Kanerva");
+  FUN_00404bc8(&DAT_008dffb8,"Kielo");
+  FUN_00404bc8(&DAT_008dffbc,"Kukka");
+  FUN_00404bc8(&DAT_008dffc0,"Lahja");
+  FUN_00404bc8(&DAT_008dffc4,"Laina");
+  FUN_00404bc8(&DAT_008dffc8,"Lempi");
+  FUN_00404bc8(&DAT_008dffcc,"Lyyli");
+  FUN_00404bc8(&DAT_008dffd0,"Maikki");
+  FUN_00404bc8(&DAT_008dffd4,"Maila");
+  FUN_00404bc8(&DAT_008dffd8,"Manta");
+  FUN_00404bc8(&DAT_008dffdc,"Marjo");
+  FUN_00404bc8(&DAT_008dffe0,&DAT_00611df8);
+  FUN_00404bc8(&DAT_008dffe4,"Mimmi");
+  FUN_00404bc8(&DAT_008dffe8,&DAT_00611e14);
+  FUN_00404bc8(&DAT_008dffec,"Mirkka");
+  FUN_00404bc8(&DAT_008dfff0,&DAT_00611e34);
+  FUN_00404bc8(&DAT_008dfff4,&DAT_00611e44);
+  FUN_00404bc8(&DAT_008dfff8,"Pilvi");
+  FUN_00404bc8(&DAT_008dfffc,"Piritta");
+  FUN_00404bc8(&DAT_008e0000,"Raija");
+  FUN_00404bc8(&DAT_008e0004,"Raita");
+  FUN_00404bc8(&DAT_008e0008,"Saana");
+  FUN_00404bc8(&DAT_008e000c,"Saila");
+  FUN_00404bc8(&DAT_008e0010,"Senja");
+  FUN_00404bc8(&DAT_008e0014,"Sinikka");
+  FUN_00404bc8(&DAT_008e0018,"Solja");
+  FUN_00404bc8(&DAT_008e001c,&DAT_00611ee4);
+  FUN_00404bc8(&DAT_008e0020,"Taimi");
+  FUN_00404bc8(&DAT_008e0024,"Taina");
+  FUN_00404bc8(&DAT_008e0028,&DAT_00611f14);
+  FUN_00404bc8(&DAT_008e002c,"Terttu");
+  FUN_00404bc8(&DAT_008e0030,"Tuuli");
+  FUN_00404bc8(&DAT_008e0034,"Uolevi");
+  FUN_00404bc8(&DAT_008e0038,"Valma");
+  FUN_00404bc8(&DAT_008e003c,"Vappu");
+  FUN_00404bc8(&DAT_008e0040,"Varma");
+  FUN_00404bc8(&DAT_008e0044,"Vuokko");
+  FUN_00404bc8(&DAT_008e0048,"Tuovi");
+  FUN_00404bc8(&DAT_008e004c,"Tyyni");
+  FUN_00404bc8(&DAT_008e08dc,"Aaltonen");
+  FUN_00404bc8(&DAT_008e08e0,"Ahtisaari");
+  FUN_00404bc8(&DAT_008e08e4,"Alapassi");
+  FUN_00404bc8(&DAT_008e08e8,"Ankelo");
+  FUN_00404bc8(&DAT_008e08ec,"Anttila");
+  FUN_00404bc8(&DAT_008e08f0,"Carpelan");
+  FUN_00404bc8(&DAT_008e08f4,"Erkko");
+  FUN_00404bc8(&DAT_008e08f8,"Haapasalo");
+  FUN_00404bc8(&DAT_008e08fc,"Hakkarainen");
+  FUN_00404bc8(&DAT_008e0900,"Hakkinen");
+  FUN_00404bc8(&DAT_008e0904,"Hakkila");
+  FUN_00404bc8(&DAT_008e0908,"Halvari");
+  FUN_00404bc8(&DAT_008e090c,"Hanninen");
+  FUN_00404bc8(&DAT_008e0910,"Harju");
+  FUN_00404bc8(&DAT_008e0914,&DAT_006120b4);
+  FUN_00404bc8(&DAT_008e0918,"Hattunen");
+  FUN_00404bc8(&DAT_008e091c,&DAT_006120dc);
+  FUN_00404bc8(&DAT_008e0920,"Heiramo");
+  FUN_00404bc8(&DAT_008e0924,"Hesso");
+  FUN_00404bc8(&DAT_008e0928,"Hinkkanene");
+  FUN_00404bc8(&DAT_008e092c,"Hollo");
+  FUN_00404bc8(&DAT_008e0930,"Huhtamo");
+  FUN_00404bc8(&DAT_008e0934,"Huotari");
+  FUN_00404bc8(&DAT_008e0938,"Huttunen");
+  FUN_00404bc8(&DAT_008e093c,"Ikonen");
+  FUN_00404bc8(&DAT_008e0940,"Immonen");
+  FUN_00404bc8(&DAT_008e0944,&DAT_00612188);
+  FUN_00404bc8(&DAT_008e0948,"Isotalo");
+  FUN_00404bc8(&DAT_008e094c,"Jalkanen");
+  FUN_00404bc8(&DAT_008e0950,"Jarvela");
+  FUN_00404bc8(&DAT_008e0954,&DAT_006121cc);
+  FUN_00404bc8(&DAT_008e0958,"Juteini");
+  FUN_00404bc8(&DAT_008e095c,"Juusten");
+  FUN_00404bc8(&DAT_008e0960,"Kallela");
+  FUN_00404bc8(&DAT_008e0964,"Kaltiainen");
+  FUN_00404bc8(&DAT_008e0968,"Kankkunnen");
+  FUN_00404bc8(&DAT_008e096c,"Kapanan");
+  FUN_00404bc8(&DAT_008e0970,"Karila");
+  FUN_00404bc8(&DAT_008e0974,"Karttunen");
+  FUN_00404bc8(&DAT_008e0978,"Kauranen");
+  FUN_00404bc8(&DAT_008e097c,"Ketola");
+  FUN_00404bc8(&DAT_008e0980,&DAT_00612290);
+  FUN_00404bc8(&DAT_008e0984,"Kivivuori");
+  FUN_00404bc8(&DAT_008e0988,"Koivula");
+  FUN_00404bc8(&DAT_008e098c,"Kononen");
+  FUN_00404bc8(&DAT_008e0990,"Koskela");
+  FUN_00404bc8(&DAT_008e0994,"Kuikkonen");
+  FUN_00404bc8(&DAT_008e0998,&DAT_006122f8);
+  FUN_00404bc8(&DAT_008e099c,"Laitinen");
+  FUN_00404bc8(&DAT_008e09a0,"Lappi");
+  FUN_00404bc8(&DAT_008e09a4,"Laukkonen");
+  FUN_00404bc8(&DAT_008e09a8,"Lehto");
+  FUN_00404bc8(&DAT_008e09ac,"Leskinen");
+  FUN_00404bc8(&DAT_008e09b0,"Loivamaa");
+  FUN_00404bc8(&DAT_008e09b4,&DAT_0061237c);
+  FUN_00404bc8(&DAT_008e09b8,&DAT_00612390);
+  FUN_00404bc8(&DAT_008e09bc,"Mannisenmaki");
+  FUN_00404bc8(&DAT_008e09c0,"Mattila");
+  FUN_00404bc8(&DAT_008e09c4,"Mikkola");
+  FUN_00404bc8(&DAT_008e09c8,"Myllylae");
+  FUN_00404bc8(&DAT_008e09cc,"Niemi");
+  FUN_00404bc8(&DAT_008e09d0,"Niskakangasi");
+  FUN_00404bc8(&DAT_008e09d4,"Outinen");
+  FUN_00404bc8(&DAT_008e09d8,"Panula");
+  FUN_00404bc8(&DAT_008e09dc,&DAT_00612434);
+  FUN_00404bc8(&DAT_008e09e0,"Poutanen");
+  FUN_00404bc8(&DAT_008e09e4,"Raikkonen");
+  FUN_00404bc8(&DAT_008e09e8,"Rautiainen");
+  FUN_00404bc8(&DAT_008e09ec,"Roine");
+  FUN_00404bc8(&DAT_008e09f0,"Sallinen");
+  FUN_00404bc8(&DAT_008e09f4,"Selin");
+  FUN_00404bc8(&DAT_008e09f8,"Sirola");
+  FUN_00404bc8(&DAT_008e09fc,"Taina");
+  FUN_00404bc8(&DAT_008e0a00,"Tiihonen");
+  FUN_00404bc8(&DAT_008e0a04,"Tuominen");
+  FUN_00404bc8(&DAT_008e0a08,"Vaaraniemi");
+  FUN_00404bc8(&DAT_008e0a0c,&DAT_00612500);
+  FUN_00404bc8(&DAT_008e0a10,"Virjonen");
+  if (param_2 == '\0') {
+    iVar1 = FUN_00403368(DAT_008e0d94);
+    iVar2 = iVar1 + 1;
+    if (SCARRY4(iVar1,1)) {
+      iVar2 = thunk_FUN_00402974();
+    }
+    uVar3 = iVar2 - 1;
+    if (299 < uVar3) {
+      uVar3 = thunk_FUN_00402974();
+    }
+    FUN_00404bc8(&DAT_008e0d98,(&DAT_008dff78)[uVar3 + 1]);
+  }
+  else {
+    iVar1 = FUN_00403368(DAT_008e0d90);
+    iVar2 = iVar1 + 1;
+    if (SCARRY4(iVar1,1)) {
+      iVar2 = thunk_FUN_00402974();
+    }
+    uVar3 = iVar2 - 1;
+    if (299 < uVar3) {
+      uVar3 = thunk_FUN_00402974();
+    }
+    FUN_00404bc8(&DAT_008e0d98,*(undefined4 *)(&DAT_008e0428 + (uVar3 + 1) * 4));
+  }
+  iVar1 = FUN_00403368(DAT_008e0d8c);
+  iVar2 = iVar1 + 1;
+  if (SCARRY4(iVar1,1)) {
+    iVar2 = thunk_FUN_00402974();
+  }
+  uVar3 = iVar2 - 1;
+  if (299 < uVar3) {
+    uVar3 = thunk_FUN_00402974();
+  }
+  FUN_00404bc8(&DAT_008e0d9c,*(undefined4 *)(&DAT_008e08d8 + (uVar3 + 1) * 4));
+  return;
+}
+

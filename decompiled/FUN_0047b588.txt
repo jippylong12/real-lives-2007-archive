@@ -1,0 +1,16 @@
+
+void FUN_0047b588(void)
+
+{
+  HICON hIcon;
+  int in_stack_00000004;
+  tagPAINTSTRUCT local_48;
+  HDC local_8;
+  
+  local_8 = BeginPaint(*(HWND *)(*(int *)(in_stack_00000004 + -4) + 0x30),&local_48);
+  hIcon = (HICON)FUN_0047bd18(*(undefined4 *)(in_stack_00000004 + -4));
+  DrawIcon(local_8,0,0,hIcon);
+  EndPaint(*(HWND *)(*(int *)(in_stack_00000004 + -4) + 0x30),&local_48);
+  return;
+}
+

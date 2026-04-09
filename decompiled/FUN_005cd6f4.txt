@@ -1,0 +1,21 @@
+
+undefined1 FUN_005cd6f4(int param_1,undefined1 param_2)
+
+{
+  undefined1 uVar1;
+  char cVar2;
+  int iVar3;
+  byte bVar4;
+  
+  cVar2 = FUN_005cd750(param_1,param_2);
+  bVar4 = cVar2 + 1;
+  uVar1 = *(undefined1 *)(param_1 + 0x3940 + (uint)bVar4);
+  while( true ) {
+    iVar3 = FUN_00567a50(*(undefined4 *)(param_1 + 0x393c),param_2,uVar1);
+    if ((iVar3 != 0) || (bVar4 == 0xff)) break;
+    bVar4 = bVar4 + 1;
+    uVar1 = *(undefined1 *)(param_1 + 0x3940 + (uint)bVar4);
+  }
+  return uVar1;
+}
+

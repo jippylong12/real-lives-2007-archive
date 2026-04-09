@@ -1,0 +1,44 @@
+
+undefined1 FUN_0047c360(int param_1,LPMSG param_2)
+
+{
+  char cVar1;
+  BOOL BVar2;
+  char local_e;
+  undefined1 local_d;
+  LPMSG local_c;
+  int local_8;
+  
+  local_d = 0;
+  local_c = param_2;
+  local_8 = param_1;
+  BVar2 = PeekMessageA(param_2,(HWND)0x0,0,0,1);
+  if (BVar2 != 0) {
+    local_d = 1;
+    if (local_c->message == 0x12) {
+      *(undefined1 *)(local_8 + 0x9c) = 1;
+    }
+    else {
+      local_e = '\0';
+      if (*(short *)(local_8 + 0xda) != 0) {
+        (**(code **)(local_8 + 0xd8))(*(undefined4 *)(local_8 + 0xdc),local_c,&local_e);
+      }
+      cVar1 = FUN_0047c29c(local_8,local_c);
+      if ((cVar1 == '\0') && (local_e == '\0')) {
+        cVar1 = FUN_0047c11c(local_8,local_c);
+        if (cVar1 == '\0') {
+          cVar1 = FUN_0047c188(local_8,local_c);
+          if (cVar1 == '\0') {
+            cVar1 = FUN_0047c0dc(local_8,local_c);
+            if (cVar1 == '\0') {
+              TranslateMessage(local_c);
+              DispatchMessageA(local_c);
+            }
+          }
+        }
+      }
+    }
+  }
+  return local_d;
+}
+

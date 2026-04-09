@@ -1,0 +1,20 @@
+
+void FUN_004d7920(int param_1,byte param_2)
+
+{
+  uint wParam;
+  HWND hWnd;
+  UINT Msg;
+  LPARAM lParam;
+  
+  FUN_004d7904(param_1);
+  if (*(int *)(param_1 + 0x27c) != 0) {
+    lParam = 0;
+    wParam = (uint)param_2;
+    Msg = 0x102;
+    hWnd = (HWND)FUN_00496bd0(*(undefined4 *)(param_1 + 0x27c));
+    PostMessageA(hWnd,Msg,wParam,lParam);
+  }
+  return;
+}
+

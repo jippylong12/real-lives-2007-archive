@@ -1,0 +1,20 @@
+
+undefined4 FUN_00439cd0(undefined4 *param_1)
+
+{
+  int iVar1;
+  
+  if (param_1 != (undefined4 *)0x0) {
+    *param_1 = 0;
+  }
+  if (DAT_008df944 == 0) {
+    DAT_008df944 = FUN_00439d7c(PTR_DAT_00439bb4,1);
+  }
+  iVar1 = DAT_008df944;
+  if (DAT_008df944 != 0) {
+    iVar1 = DAT_008df944 + 8;
+  }
+  FUN_00406a60(param_1,iVar1,&DAT_00439d24);
+  return 0;
+}
+

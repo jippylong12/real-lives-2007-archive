@@ -1,0 +1,22 @@
+
+void FUN_0047a9f0(void)
+
+{
+  DWORD DVar1;
+  
+  if (DAT_008dfb8c != (HHOOK)0x0) {
+    UnhookWindowsHookEx(DAT_008dfb8c);
+  }
+  DAT_008dfb8c = (HHOOK)0x0;
+  if (DAT_008dfb90 != (HANDLE)0x0) {
+    SetEvent(DAT_008dfb88);
+    DVar1 = GetCurrentThreadId();
+    if (DVar1 != DAT_008dfb84) {
+      WaitForSingleObject(DAT_008dfb90,0xffffffff);
+    }
+    CloseHandle(DAT_008dfb90);
+    DAT_008dfb90 = (HANDLE)0x0;
+  }
+  return;
+}
+

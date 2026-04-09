@@ -1,0 +1,31 @@
+
+void FUN_00567cb0(undefined4 param_1)
+
+{
+  undefined1 *puVar1;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_2c;
+  undefined1 *puStack_28;
+  undefined1 *puStack_24;
+  undefined4 local_1c;
+  CHAR local_18 [16];
+  DWORD local_8;
+  
+  puStack_24 = &stack0xfffffffc;
+  local_1c = 0;
+  puStack_28 = &LAB_00567d1f;
+  uStack_2c = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_2c;
+  FUN_00403348(local_18,0x10,0);
+  local_8 = 0x10;
+  GetComputerNameA(local_18,&local_8);
+  FUN_0040afc4(local_18,&local_1c);
+  FUN_00404e2c(param_1,local_1c,0xff);
+  puVar1 = puStack_24;
+  *in_FS_OFFSET = uStack_2c;
+  puStack_24 = &LAB_00567d26;
+  puStack_28 = (undefined1 *)0x567d1e;
+  FUN_00404b74(&local_1c,uStack_2c,puVar1);
+  return;
+}
+

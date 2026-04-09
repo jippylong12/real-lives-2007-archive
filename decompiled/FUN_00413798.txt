@@ -1,0 +1,12 @@
+
+void FUN_00413798(undefined4 param_1,int param_2)
+
+{
+  if ((*(byte *)(param_2 + 1) & 0x40) == 0) {
+    FUN_00413518();
+    return;
+  }
+  FUN_004135c0();
+  return;
+}
+

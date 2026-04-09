@@ -1,0 +1,269 @@
+
+void FUN_0077bc8c(undefined4 param_1)
+
+{
+  undefined1 *puVar1;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_21c;
+  undefined4 uStack_218;
+  undefined1 *puStack_214;
+  undefined1 *puStack_210;
+  undefined1 local_20c [4];
+  undefined1 local_208 [8];
+  undefined1 local_200 [4];
+  undefined1 local_1fc [8];
+  undefined1 local_1f4 [4];
+  undefined1 local_1f0 [8];
+  undefined1 local_1e8 [4];
+  undefined1 local_1e4 [8];
+  undefined1 local_1dc [4];
+  undefined1 local_1d8 [8];
+  undefined1 local_1d0 [4];
+  undefined1 local_1cc [8];
+  undefined1 local_1c4 [12];
+  undefined1 local_1b8 [4];
+  undefined1 local_1b4 [8];
+  undefined1 local_1ac [4];
+  undefined1 local_1a8 [8];
+  undefined1 local_1a0 [4];
+  undefined1 local_19c [8];
+  undefined1 local_194 [4];
+  undefined1 local_190 [8];
+  undefined1 local_188 [4];
+  undefined1 local_184 [8];
+  undefined1 local_17c [4];
+  undefined1 local_178 [8];
+  undefined1 local_170 [4];
+  undefined1 local_16c [8];
+  undefined1 local_164 [4];
+  undefined1 local_160 [8];
+  undefined1 local_158 [4];
+  undefined1 local_154 [8];
+  undefined1 local_14c [4];
+  undefined1 local_148 [8];
+  undefined1 local_140 [4];
+  undefined1 local_13c [8];
+  undefined1 local_134 [4];
+  undefined1 local_130 [8];
+  undefined1 local_128 [4];
+  undefined1 local_124 [8];
+  undefined1 local_11c [4];
+  undefined1 local_118 [4];
+  undefined1 local_114 [4];
+  undefined1 local_110 [12];
+  undefined1 local_104 [4];
+  undefined1 local_100 [8];
+  undefined1 local_f8 [4];
+  undefined1 local_f4 [8];
+  undefined1 local_ec [4];
+  undefined1 local_e8 [8];
+  undefined1 local_e0 [4];
+  undefined1 local_dc [8];
+  undefined1 local_d4 [4];
+  undefined1 local_d0 [8];
+  undefined1 local_c8 [4];
+  undefined1 local_c4 [8];
+  undefined1 local_bc [4];
+  undefined1 local_b8 [8];
+  undefined1 local_b0 [4];
+  undefined1 local_ac [8];
+  undefined1 local_a4 [4];
+  undefined1 local_a0 [8];
+  undefined1 local_98 [4];
+  undefined1 local_94 [8];
+  undefined1 local_8c [4];
+  undefined1 local_88 [8];
+  undefined1 local_80 [4];
+  undefined1 local_7c [8];
+  undefined1 local_74 [4];
+  undefined1 local_70 [8];
+  undefined1 local_68 [4];
+  undefined1 local_64 [4];
+  undefined1 local_60 [4];
+  undefined1 local_5c [4];
+  undefined1 local_58 [8];
+  undefined1 local_50 [4];
+  undefined1 local_4c [8];
+  undefined1 local_44 [4];
+  undefined1 local_40 [8];
+  undefined1 local_38 [4];
+  undefined1 local_34 [8];
+  undefined1 local_2c [4];
+  undefined1 local_28 [8];
+  undefined1 local_20 [4];
+  undefined1 local_1c [8];
+  undefined1 local_14 [4];
+  undefined1 local_10 [8];
+  undefined4 local_8;
+  
+  puStack_210 = (undefined1 *)0x77bca9;
+  local_8 = param_1;
+  FUN_004055d0(local_20c,PTR_DAT_006eadd8);
+  puStack_214 = &LAB_0077c20a;
+  uStack_218 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_218;
+  puStack_210 = &stack0xfffffffc;
+  FUN_00404b74(local_20c);
+  FUN_00404b74(local_208);
+  FUN_00404b74(local_200);
+  FUN_00404b74(local_1fc);
+  FUN_00404b74(local_1f4);
+  FUN_00404b74(local_1f0);
+  FUN_00404b74(local_1e8);
+  FUN_00404b74(local_1e4);
+  FUN_00404b74(local_1dc);
+  FUN_00404b74(local_1d8);
+  FUN_00404b74(local_1d0);
+  FUN_00404b74(local_1cc);
+  FUN_00404b74(local_1c4);
+  FUN_00404b74(local_1b8);
+  FUN_00404b74(local_1b4);
+  FUN_00404b74(local_1ac);
+  FUN_00404b74(local_1a8);
+  FUN_00404b74(local_1a0);
+  FUN_00404b74(local_19c);
+  FUN_00404b74(local_194);
+  FUN_00404b74(local_190);
+  FUN_00404b74(local_188);
+  FUN_00404b74(local_184);
+  FUN_00404b74(local_17c);
+  FUN_00404b74(local_178);
+  FUN_00404b74(local_170);
+  FUN_00404b74(local_16c);
+  FUN_00404b74(local_164);
+  FUN_00404b74(local_160);
+  if (*(char *)(*(int *)PTR_DAT_008de32c + 0x7d5) != '\0') {
+    FUN_00404c0c(local_158,
+                 "Most American cities are inhabited by people of a variety of ethnic backgrounds.")
+    ;
+    FUN_00404c0c(local_154,
+                 "Typically cities have concentrations of people of a given ethnic group in one or more sections of the city.\r\rSources: Encarta 2007 and Worldbook Online."
+                );
+    FUN_00404c0c(local_14c,"There is often great disparity of income in American cities.");
+    FUN_00404c0c(local_148,
+                 "Wealthy people live in the city in luxurious high-rise apartments or condominiums or in large single family homes in the suburbs. Poor people often live in substandard housing, and usually rent their houses or apartments.\r\rSources: Encarta 2007 and Worldbook Online."
+                );
+  }
+  if (*(char *)(*(int *)PTR_DAT_008de32c + 0x7d5) == '\0') {
+    FUN_00404b74(local_140);
+    FUN_00404b74(local_13c);
+  }
+  FUN_00404c0c(local_134,"Approximately 60% of Americans belong to a religion.");
+  FUN_00404c0c(local_130,
+               "Of those people who belong to a religious group, about 52% are Protestant, 38% Roman Catholic, 4% Jewish, 3% Mormon, and 3% Eastern Orthodox.\r\rSource: World Book Online., www.worldbookonline.com"
+              );
+  FUN_00404c0c(local_128,"Most Americans spend a significant part of each day watching television.")
+  ;
+  FUN_00404c0c(local_124,
+               "On average, the television is turned on seven hours a day.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_11c,
+               "While the US government claims that human rights abuses are \"aberrational\" in the USA, abuses occur fairly regularly."
+              );
+  FUN_00404c0c(local_118,
+               "\"Police brutality, deaths in custody, and ill-treatment in prisons and jails\" are reported in the United States. Poor treatment of refugees and the incarceration of children in violation of international accords are also problems. The US continues to carry out the death penalty.\r\rSource: Amnesty International, "
+              );
+  FUN_00404c0c(local_114,"web.amnesty.org/report2006");
+  FUN_00404b74(local_110);
+  FUN_00404b74(local_104);
+  FUN_00404b74(local_100);
+  FUN_00404b74(local_f8);
+  FUN_00404b74(local_f4);
+  FUN_00404b74(local_ec);
+  FUN_00404b74(local_e8);
+  FUN_00404b74(local_e0);
+  FUN_00404b74(local_dc);
+  FUN_00404b74(local_d4);
+  FUN_00404b74(local_d0);
+  FUN_00404b74(local_c8);
+  FUN_00404b74(local_c4);
+  FUN_00404b74(local_bc);
+  FUN_00404b74(local_b8);
+  FUN_00404b74(local_b0);
+  FUN_00404b74(local_ac);
+  FUN_00404c0c(local_a4,"Climate in the United States varies by region.");
+  FUN_00404c0c(local_a0,
+               "The Pacific Northwest is rainy to the west of the Cascade Mountains, and much drier to the east. The coastal area seldom experiences temperature extremes. Most of California has a Mediterranean climate, with a hot, dry summer and a mild winter. The Rocky Mountain and Plains states, because of their mid-continental location, endure extremes of heat and cold. To the east of the Mississippi River the climate is generally fairly moist year round, with higher temperatures it the south. During winter the Midwest and New England can have crippling snow storms. The Mid-Atlantic and the South are generally hot,humid and unpleasant during the summer months. Hawaii\'s climate is tropical, generally warm and humid year round. Alaska endures months of cold and dark during the winter and enjoys generally beautiful summer months.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_98,
+               "Most Americans live in suburban areas, though millions live in urban centers and in small towns as well."
+              );
+  FUN_00404c0c(local_94,
+               "In the suburbs, \"housing tracts\" are areas with many similar houses generally developed and initially sold at about the same time by a \"developer.\" The popularity of housing tracts has contributed to what is known as \"urban sprawl, wherein vast areas are eventually covered with housing tracts served by strip malls, gas stations, a network of paved roads and legions of automobiles. Inner cities in the USA are often run down and crime ridden, and the poorer people who live there often have fewer services and poorer schools. The rural USA is facing huge change as the family farm is no longer a viable way of life. Few small farmers can support themselves because of competition from huge agribusiness farms and cheaper overseas food products.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_8c,
+               "Americans eat a wide variety of foods, including traditional American dishes and American versions of foreign dishes."
+              );
+  FUN_00404c0c(local_88,
+               "Typical American breakfasts consist of eggs and bacon, pancakes, waffles, or cereal with milk. Sandwiches or leftovers from the previous nights dinner are typical lunches. Dinners can be various foreign dishes, such as spaghetti, tacos, pizza, or Chinese food; or American favorites like hamburgers, chili con carne, or fried chicken. Many Americans eat out at restaurants frequently, and fast food of various types comprise a large part of the average American\'s diet.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_80);
+  FUN_00404b74(local_7c);
+  FUN_00404c0c(local_74,"Americans play and watch many different sports.");
+  FUN_00404c0c(local_70,
+               "American men are often obsessed with following professional (American) football, basketball, and baseball teams. Soccer is played by many children, but has yet to attract as many fans. Hockey has traditionally been popular with sports fans in the Midwest and Northeast of the country. Golf and tennis are played by millions of Americans.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_68,
+               "The United States became the world\'s first modern democracy after its break with Great Britain (1776) and the adoption of a constitution (1789)."
+              );
+  FUN_00404c0c(local_64,
+               "During the 19th century, many new states were added to the original 13 as the nation expanded across the North American continent and acquired a number of overseas possessions. The two major traumatic experiences in the nation\'s history were the Civil War (1861-65) and the Great Depression of the 1930s. Buoyed by victories in World Wars I and II and the end of the Cold War in 1991, the US remains the world\'s most powerful nation-state. The economy is marked by steady growth, low unemployment and inflation, and rapid advances in technology.\r\rQuote from: World Factbook 2007, "
+              );
+  FUN_00404c0c(local_60,"education.yahoo.com/reference/factbook/us/");
+  FUN_00404c0c(local_5c,
+               "The United States is the world\'s fourth largest country. Its fifty states vary widely in geography and climate."
+              );
+  FUN_00404c0c(local_58,
+               "The continental United States is bordered in the north by Canada and in the south by Mexico. The Pacific Northwest contains the Cascade Mountains, which divide the region into rainy and more arid segments. The Southwest has mountains, deserts, and fertile valleys. Its population centers are the San Francisco Bay Area and the Los Angeles and San Diego metropolitan areas. The Sierra Nevada mountains run from north to south and include Mount Whitney, at over 14,000 feet the highest peak in the continental USA. The Rocky Mountain states lie next toward the east. High mountains separate arid valleys, until the Continental Divide is reached. To the east the Plains States become gradually greener until they reach the Mississippi River, which bisects the country from north to south. The Midwestern states are actually mostly in the eastern half of the country, to the east of the Mississippi, and include large cities like Chicago, Detroit, and Cleveland. The New England and mid-Atlantic states make up the Northeastern corner of the USA, and are the most densely populated area in the country. The cities of Boston, Philadelphia, and New York are in this region. The south-eastern portion of the country, known as The South, is a land of hills, rolling mountains, and coastal plains. Outside the continental USA, the state of Hawaii comprises a group of volcanic islands in the mid-Pacific, and Alaska covers the northwestern corner of the North American continent.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_50);
+  FUN_00404b74(local_4c);
+  FUN_00404b74(local_44);
+  FUN_00404b74(local_40);
+  FUN_00404b74(local_38);
+  FUN_00404b74(local_34);
+  FUN_00404b74(local_2c);
+  FUN_00404b74(local_28);
+  FUN_00404b74(local_20);
+  FUN_00404b74(local_1c);
+  FUN_00404b74(local_14);
+  FUN_00404b74(local_10);
+  uStack_21c = 0x77c0d0;
+  FUN_006eb200(local_8,local_20c);
+  if ((*(int *)(*(int *)PTR_DAT_008de32c + 8) == 0x10) &&
+     (*(char *)(*(int *)PTR_DAT_008de32c + 0x97) == '\0')) {
+    uStack_21c = 0;
+    FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,
+                 "Most Americans learn to drive when they are about 16 years old.",
+                 "Many 16 year old are allowed to use a family car once they have proved themselves responsible drivers. Some rich children get a new car not long after receiving a license. More often, a teenager will inherit an older vehicle. Cars quickly become an indespensable part of the typical American\'s life.\r\rSources: Encarta 2007 and Worldbook Online."
+                );
+    *(undefined1 *)(*(int *)PTR_DAT_008de32c + 0x97) = 1;
+  }
+  if ((((*(int *)(*(int *)PTR_DAT_008de32c + 0xd4) != 0) &&
+       (*(int *)(*(int *)(*(int *)PTR_DAT_008de32c + 0xd4) + 0x618) == 0)) ||
+      ((*(int *)(*(int *)PTR_DAT_008de32c + 0x6c8) != 0 &&
+       (*(int *)(*(int *)(*(int *)PTR_DAT_008de32c + 0x6c8) + 0x618) == 0)))) &&
+     (*(char *)(*(int *)PTR_DAT_008de32c + 0x9b) == '\0')) {
+    FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,
+                 "When Americans die, they are usually buried after a church funeral.",
+                 "Some Americans choose to be cremated. Following the funeral there is usually a get-together of family and friends, during which food and drink are served and the loved ones of the deceased are consoled.\r\rSources: Encarta 2007 and Worldbook Online."
+                 ,0);
+    *(undefined1 *)(*(int *)PTR_DAT_008de32c + 0x9b) = 1;
+  }
+  if (((*(char *)(*(int *)PTR_DAT_008de32c + 0xbc) != '\0') &&
+      (*(char *)(*(int *)PTR_DAT_008de32c + 0x6c6) == '\0')) &&
+     (*(char *)(*(int *)PTR_DAT_008de32c + 0x9d) == '\0')) {
+    FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,
+                 "Wedding traditions are similar in most of Western Europe and North America.",
+                 "Typically the groom proposes to the bride-to-be. A varying period of engagement follows during which preparations are made for the wedding. The wedding ceremony is usually presided over by a priest or minister. The groom enters first and is then joined by the bride, who is escorted by her father, usually with much pomp and ceremony. The groom is accompanied during the ceremony by a \"best man\" and the bride has her \"maid of honor.\" Rings are exchanged, the couple are pronounced married, and a kiss finalizes the ceremony, after which the new married couple are congratulated at a party known as a \"wedding reception.\" Afterwards, the couple typically goes on a trip alone together, called a \"honeymoon.\"\r\rSources: Encarta 2007 and Worldbook Online."
+                 ,0);
+    *(undefined1 *)(*(int *)PTR_DAT_008de32c + 0x9d) = 1;
+  }
+  puVar1 = puStack_214;
+  *in_FS_OFFSET = uStack_21c;
+  puStack_214 = &LAB_0077c211;
+  uStack_218 = 0x77c209;
+  FUN_004056a0(local_20c,PTR_DAT_006eadd8,puVar1);
+  return;
+}
+

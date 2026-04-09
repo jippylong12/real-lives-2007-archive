@@ -1,0 +1,38 @@
+
+undefined4 FUN_00581dec(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined1 uVar1;
+  undefined4 uVar2;
+  undefined4 local_c;
+  
+  local_c = param_3;
+  FUN_00581d80(param_1,param_3);
+  uVar2 = FUN_00581d88(param_1,param_2);
+  FUN_004051dc(param_1 + 8,uVar2);
+  uVar2 = FUN_00405050(*(undefined4 *)(param_1 + 8));
+  FUN_00581da4(param_1,param_2,uVar2);
+  FUN_00581da4(param_1,param_2,param_1 + 0xc);
+  FUN_00581da4(param_1,param_2,param_1 + 0xd);
+  FUN_00581da4(param_1,param_2,param_1 + 0xe);
+  uVar1 = FUN_00581da4(param_1,param_2,param_1 + 0x1d);
+  *(undefined1 *)(param_1 + 0x1c) = uVar1;
+  FUN_00581da4(param_1,param_2,param_1 + 0x11c);
+  FUN_00581da4(param_1,param_2,param_1 + 0x238);
+  FUN_00581748(param_1,*(undefined4 *)(param_1 + 0x238));
+  FUN_00581da4(param_1,param_2,*(undefined4 *)(param_1 + 0x228));
+  FUN_00581da4(param_1,param_2,param_1 + 0x22c);
+  FUN_00581da4(param_1,param_2,param_1 + 0x230);
+  FUN_00581da4(param_1,param_2,param_1 + 0x234);
+  FUN_00581da4(param_1,param_2,param_1 + 0x235);
+  FUN_00581da4(param_1,param_2,param_1 + 0x236);
+  FUN_00581da4(param_1,param_2,param_1 + 0x237);
+  FUN_00581da4(param_1,param_2,param_1 + 0x23c);
+  FUN_00581da4(param_1,param_2,param_1 + 0x254);
+  FUN_00581da4(param_1,param_2,param_1 + 600);
+  FUN_00581da4(param_1,param_2,&local_c);
+  FUN_00420f5c(*(undefined4 *)(param_1 + 0x250),local_c);
+  FUN_00581da4(param_1,param_2,param_1 + 0x260);
+  return *(undefined4 *)(param_1 + 0x268);
+}
+

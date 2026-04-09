@@ -1,0 +1,33 @@
+
+char FUN_0053ca0c(undefined4 param_1,int param_2,int param_3)
+
+{
+  char cVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  
+  cVar1 = '\0';
+  iVar4 = *(int *)(*(int *)(param_2 + 0x31c) + 8);
+  if (-1 < iVar4 + -1) {
+    iVar3 = 0;
+    do {
+      iVar2 = FUN_00420bf8(*(undefined4 *)(param_2 + 0x31c),iVar3);
+      if (*(char *)(iVar2 + 8) != '\0') {
+        if (*(int *)(iVar2 + 0xc) == param_3) {
+          cVar1 = '\x01';
+        }
+        else {
+          cVar1 = FUN_0053ca0c(param_1,*(int *)(iVar2 + 0xc),param_3);
+        }
+        if (cVar1 != '\0') {
+          return cVar1;
+        }
+      }
+      iVar3 = iVar3 + 1;
+      iVar4 = iVar4 + -1;
+    } while (iVar4 != 0);
+  }
+  return cVar1;
+}
+

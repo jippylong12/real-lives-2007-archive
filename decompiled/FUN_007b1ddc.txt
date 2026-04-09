@@ -1,0 +1,89 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_007b1ddc(int param_1)
+
+{
+  int *piVar1;
+  int iVar2;
+  undefined4 *in_FS_OFFSET;
+  float10 in_ST0;
+  float10 in_ST1;
+  undefined4 uVar3;
+  char *pcVar4;
+  undefined4 uVar5;
+  char *pcVar6;
+  undefined4 uVar7;
+  char *pcVar8;
+  undefined4 uVar9;
+  undefined *puVar10;
+  undefined2 uVar11;
+  undefined4 uStack_40;
+  undefined1 *puStack_3c;
+  undefined1 *puStack_38;
+  undefined4 local_34;
+  undefined4 local_30;
+  undefined4 local_2c;
+  undefined4 local_28;
+  undefined4 local_24;
+  int local_20;
+  undefined4 local_18;
+  float local_14;
+  float local_10;
+  float local_c;
+  int local_8;
+  
+  puStack_38 = &stack0xfffffffc;
+  local_24 = 0;
+  local_2c = 0;
+  local_30 = 0;
+  local_34 = 0;
+  local_28 = 0;
+  local_18 = 0;
+  puStack_3c = &LAB_007b1fa9;
+  uStack_40 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_40;
+  local_8 = param_1;
+  piVar1 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"CurrencyPlural");
+  (**(code **)(*piVar1 + 0x60))(piVar1,&local_18);
+  piVar1 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),&DAT_007b1fd4);
+  (**(code **)(*piVar1 + 0x54))();
+  local_10 = (float)in_ST0;
+  piVar1 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"ExchangeRate");
+  (**(code **)(*piVar1 + 0x54))();
+  local_14 = (float)(in_ST1 / (float10)_DAT_008de20c);
+  local_20 = FUN_00403368(10);
+  local_c = (float)local_20 * local_10 * local_14;
+  if (0 < *(int *)(local_8 + 0x6d8)) {
+    iVar2 = *(int *)(local_8 + 0x6d8) + 1;
+    if (SCARRY4(*(int *)(local_8 + 0x6d8),1)) {
+      iVar2 = thunk_FUN_00402974();
+    }
+    local_c = local_c / (float)iVar2;
+    local_20 = iVar2;
+  }
+  FUN_0040c0a0("###,###,###,##0",&local_28);
+  uVar11 = (undefined2)local_28;
+  puVar10 = &DAT_007b202c;
+  pcVar8 = " from your parents.";
+  uVar9 = local_18;
+  FUN_00404f10(&local_24,5);
+  pcVar6 = "Your father and mother died at ";
+  uVar7 = local_24;
+  FUN_0040a09c(*(undefined4 *)(*(int *)(DAT_008e0e74 + 0xd4) + 8),&local_30);
+  pcVar4 = " and ";
+  uVar5 = local_30;
+  FUN_0040a09c(*(undefined4 *)(*(int *)(DAT_008e0e74 + 0x6c8) + 8),&local_34);
+  uVar3 = local_34;
+  FUN_00404f10(&local_2c,5);
+  FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4," years old, respectively.",local_2c,uVar3,pcVar4,
+               uVar5,pcVar6,uVar7,pcVar8,uVar9,puVar10,uVar11);
+  FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Inherited money from my parents.");
+  *(float *)(DAT_008e0e74 + 0x64c) = *(float *)(DAT_008e0e74 + 0x64c) + local_c;
+  FUN_0065bffc(*(undefined4 *)PTR_DAT_008de688);
+  *in_FS_OFFSET = uVar3;
+  FUN_00404b98(&local_34,5,uVar5,&LAB_007b1fb0);
+  FUN_00404b74(&local_18);
+  return;
+}
+

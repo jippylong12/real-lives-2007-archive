@@ -1,0 +1,223 @@
+
+void FUN_007793fc(undefined4 param_1)
+
+{
+  undefined1 *puVar1;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_218;
+  undefined1 *puStack_214;
+  undefined1 *puStack_210;
+  undefined1 local_20c [4];
+  undefined1 local_208 [8];
+  undefined1 local_200 [4];
+  undefined1 local_1fc [8];
+  undefined1 local_1f4 [4];
+  undefined1 local_1f0 [8];
+  undefined1 local_1e8 [4];
+  undefined1 local_1e4 [8];
+  undefined1 local_1dc [4];
+  undefined1 local_1d8 [8];
+  undefined1 local_1d0 [4];
+  undefined1 local_1cc [8];
+  undefined1 local_1c4 [12];
+  undefined1 local_1b8 [4];
+  undefined1 local_1b4 [8];
+  undefined1 local_1ac [4];
+  undefined1 local_1a8 [8];
+  undefined1 local_1a0 [4];
+  undefined1 local_19c [8];
+  undefined1 local_194 [4];
+  undefined1 local_190 [8];
+  undefined1 local_188 [4];
+  undefined1 local_184 [8];
+  undefined1 local_17c [4];
+  undefined1 local_178 [8];
+  undefined1 local_170 [4];
+  undefined1 local_16c [8];
+  undefined1 local_164 [4];
+  undefined1 local_160 [8];
+  undefined1 local_158 [4];
+  undefined1 local_154 [8];
+  undefined1 local_14c [4];
+  undefined1 local_148 [8];
+  undefined1 local_140 [4];
+  undefined1 local_13c [8];
+  undefined1 local_134 [4];
+  undefined1 local_130 [4];
+  undefined1 local_12c [4];
+  undefined1 local_128 [4];
+  undefined1 local_124 [8];
+  undefined1 local_11c [4];
+  undefined1 local_118 [8];
+  undefined1 local_110 [12];
+  undefined1 local_104 [4];
+  undefined1 local_100 [8];
+  undefined1 local_f8 [4];
+  undefined1 local_f4 [8];
+  undefined1 local_ec [4];
+  undefined1 local_e8 [8];
+  undefined1 local_e0 [4];
+  undefined1 local_dc [8];
+  undefined1 local_d4 [4];
+  undefined1 local_d0 [8];
+  undefined1 local_c8 [4];
+  undefined1 local_c4 [8];
+  undefined1 local_bc [4];
+  undefined1 local_b8 [8];
+  undefined1 local_b0 [4];
+  undefined1 local_ac [8];
+  undefined1 local_a4 [4];
+  undefined1 local_a0 [8];
+  undefined1 local_98 [4];
+  undefined1 local_94 [8];
+  undefined1 local_8c [4];
+  undefined1 local_88 [8];
+  undefined1 local_80 [4];
+  undefined1 local_7c [8];
+  undefined1 local_74 [4];
+  undefined1 local_70 [8];
+  undefined1 local_68 [4];
+  undefined1 local_64 [4];
+  undefined1 local_60 [4];
+  undefined1 local_5c [4];
+  undefined1 local_58 [8];
+  undefined1 local_50 [4];
+  undefined1 local_4c [8];
+  undefined1 local_44 [4];
+  undefined1 local_40 [8];
+  undefined1 local_38 [4];
+  undefined1 local_34 [8];
+  undefined1 local_2c [4];
+  undefined1 local_28 [8];
+  undefined1 local_20 [4];
+  undefined1 local_1c [8];
+  undefined1 local_14 [4];
+  undefined1 local_10 [8];
+  undefined4 local_8;
+  
+  puStack_210 = (undefined1 *)0x779419;
+  local_8 = param_1;
+  FUN_004055d0(local_20c,PTR_DAT_006eadd8);
+  puStack_214 = &LAB_00779821;
+  uStack_218 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_218;
+  puStack_210 = &stack0xfffffffc;
+  FUN_00404b74(local_20c);
+  FUN_00404b74(local_208);
+  FUN_00404b74(local_200);
+  FUN_00404b74(local_1fc);
+  FUN_00404b74(local_1f4);
+  FUN_00404b74(local_1f0);
+  FUN_00404b74(local_1e8);
+  FUN_00404b74(local_1e4);
+  FUN_00404b74(local_1dc);
+  FUN_00404b74(local_1d8);
+  FUN_00404b74(local_1d0);
+  FUN_00404b74(local_1cc);
+  FUN_00404b74(local_1c4);
+  FUN_00404b74(local_1b8);
+  FUN_00404b74(local_1b4);
+  FUN_00404b74(local_1ac);
+  FUN_00404b74(local_1a8);
+  FUN_00404b74(local_1a0);
+  FUN_00404b74(local_19c);
+  FUN_00404b74(local_194);
+  FUN_00404b74(local_190);
+  FUN_00404b74(local_188);
+  FUN_00404b74(local_184);
+  FUN_00404b74(local_17c);
+  FUN_00404b74(local_178);
+  FUN_00404b74(local_170);
+  FUN_00404b74(local_16c);
+  FUN_00404b74(local_164);
+  FUN_00404b74(local_160);
+  FUN_00404c0c(local_158,"Organized crime is rampant in Ukraine.");
+  FUN_00404c0c(local_154,
+               "The influence of organized crime often reaches into the highest levels of government. Many former communist party officials and security personnel moved into dubious businesses after the end of the Soviet era.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_14c,
+               "Ukraine\'s standard of living has declined catastrophically since the end of the Soviet era."
+              );
+  FUN_00404c0c(local_148,
+               "Most Ukrainian\'s struggle to earn a decent living. An estimated 32 percent of the population now lives below the poverty level. Life expectancy has dropped to 60 years, while disease and unemployment have increased markedly.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_140,"Many urban Ukrainians live in large high-rise apartment complexes.");
+  FUN_00404c0c(local_13c,
+               "The apartment complexes, built during the Soviet era, have very small rooms and are often overcrowded and poorly built.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_134,
+               "Ill treatment and torture of prisoners are relatively widespread in the Ukraine.");
+  FUN_00404c0c(local_130,
+               "Some prisoners have died as a result of torture. Conditions in prisons do not meet international standards.\r\rSource: Amnesty International, "
+              );
+  FUN_00404c0c(local_12c,"web.amnesty.org/report2006");
+  FUN_00404b74(local_128);
+  FUN_00404b74(local_124);
+  FUN_00404b74(local_11c);
+  FUN_00404b74(local_118);
+  FUN_00404b74(local_110);
+  FUN_00404b74(local_104);
+  FUN_00404b74(local_100);
+  FUN_00404b74(local_f8);
+  FUN_00404b74(local_f4);
+  FUN_00404b74(local_ec);
+  FUN_00404b74(local_e8);
+  FUN_00404b74(local_e0);
+  FUN_00404b74(local_dc);
+  FUN_00404b74(local_d4);
+  FUN_00404b74(local_d0);
+  FUN_00404b74(local_c8);
+  FUN_00404b74(local_c4);
+  FUN_00404b74(local_bc);
+  FUN_00404b74(local_b8);
+  FUN_00404b74(local_b0);
+  FUN_00404b74(local_ac);
+  FUN_00404c0c(local_a4,
+               "The Ukraine has a temperate, continental climate with warm summers cold, snowy winters."
+              );
+  FUN_00404c0c(local_a0,
+               "Eastern Ukraine is somewhat more extreme in temperatures than western Ukraine. Rainfall is greatest (about 30 inches per year) in the north and least in the south (about 9 inches per year).\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_98);
+  FUN_00404b74(local_94);
+  FUN_00404c0c(local_8c,
+               "Rye bread, potatoes, and borsch (beet soup) are staples of the Ukrainian diet.");
+  FUN_00404c0c(local_88,
+               "Pork is the favorite meat. Many families have gardens to supplement their diets with fresh vegetables.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_80);
+  FUN_00404b74(local_7c);
+  FUN_00404b74(local_74);
+  FUN_00404b74(local_70);
+  FUN_00404c0c(local_68,
+               "Richly endowed in natural resources, Ukraine has been fought over and subjugated for centuries; its 20th-century struggle for liberty is not yet complete."
+              );
+  FUN_00404c0c(local_64,
+               "A short-lived independence from Russia (1917-1920) was followed by brutal Soviet rule that engineered two artificial famines (1921-22 and 1932-33) in which over 8 million died, and World War II, in which German and Soviet armies were responsible for some 7 million more deaths. Although independence was attained in 1991 with the dissolution of the USSR, true freedom remains elusive as many of the former Soviet elite remain entrenched, stalling efforts at economic reform, privatization, and civic liberties.\r\rQuote from: World Factbook 2007, "
+              );
+  FUN_00404c0c(local_60,"education.yahoo.com/reference/factbook/up/");
+  FUN_00404c0c(local_5c,"Much of the Ukraine is a rolling plain.");
+  FUN_00404c0c(local_58,
+               "Northern Ukraine includes the Dnepr-Pripyat lowland, which was once heavily forested and had extensive marshes. Many of the marshes have been drained and forests logged. The area is now mostly agricultural. Central Ukraine has rich chernozem soils and sufficient rains to make the region the richest agricultural region in the Ukraine. The Black Sea coastal plain is drier and irrigation is required in most areas for farming. Two upland areas, the Eastern Carpathian Mountains and the Crimean Mountains, have peaks of 5,000 to almost 7,0000 feet. Ukraine\'s capital and largest city is Kiev.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_50);
+  FUN_00404b74(local_4c);
+  FUN_00404b74(local_44);
+  FUN_00404b74(local_40);
+  FUN_00404b74(local_38);
+  FUN_00404b74(local_34);
+  FUN_00404b74(local_2c);
+  FUN_00404b74(local_28);
+  FUN_00404b74(local_20);
+  FUN_00404b74(local_1c);
+  FUN_00404b74(local_14);
+  FUN_00404b74(local_10);
+  FUN_006eb200(local_8,local_20c);
+  puVar1 = puStack_210;
+  *in_FS_OFFSET = uStack_218;
+  puStack_210 = &LAB_00779828;
+  puStack_214 = (undefined1 *)0x779820;
+  FUN_004056a0(local_20c,PTR_DAT_006eadd8,puVar1);
+  return;
+}
+

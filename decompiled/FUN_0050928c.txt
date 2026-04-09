@@ -1,0 +1,16 @@
+
+void FUN_0050928c(void)
+
+{
+  HDC hdc;
+  int iVar1;
+  int iVar2;
+  
+  hdc = GetDC((HWND)0x0);
+  iVar1 = GetDeviceCaps(hdc,0xc);
+  iVar2 = GetDeviceCaps(hdc,0xe);
+  DAT_008c7587 = iVar1 * iVar2 < 9;
+  ReleaseDC((HWND)0x0,hdc);
+  return;
+}
+

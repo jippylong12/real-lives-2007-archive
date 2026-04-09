@@ -1,0 +1,16 @@
+
+void FUN_0041095c(void)
+
+{
+  HMODULE hModule;
+  
+  hModule = GetModuleHandleA("kernel32.dll");
+  if (hModule != (HMODULE)0x0) {
+    DAT_008c5140 = GetProcAddress(hModule,"GetDiskFreeSpaceExA");
+  }
+  if (DAT_008c5140 == (FARPROC)0x0) {
+    DAT_008c5140 = (FARPROC)&LAB_0040ac38;
+  }
+  return;
+}
+

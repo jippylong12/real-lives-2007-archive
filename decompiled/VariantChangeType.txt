@@ -1,0 +1,13 @@
+
+HRESULT __stdcall
+VariantChangeType(VARIANTARG *pvargDest,VARIANTARG *pvarSrc,USHORT wFlags,VARTYPE vt)
+
+{
+  HRESULT HVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x00411920. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  HVar1 = VariantChangeType(pvargDest,pvarSrc,wFlags,vt);
+  return HVar1;
+}
+

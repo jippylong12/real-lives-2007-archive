@@ -1,0 +1,62 @@
+
+void FUN_0047d394(int param_1,undefined4 param_2,int param_3)
+
+{
+  POINT pt;
+  BOOL BVar1;
+  undefined1 local_34 [8];
+  LONG local_2c;
+  LONG local_28;
+  tagPOINT local_21;
+  char local_19;
+  int local_18;
+  int local_14;
+  int local_10;
+  undefined4 local_c;
+  int local_8;
+  
+  local_10 = param_3;
+  local_c = param_2;
+  local_8 = param_1;
+  FUN_0040831c(*(undefined4 *)(param_3 + 8),local_34);
+  FUN_0048dbc4(local_c,local_34,&local_2c);
+  FUN_0048c27c(&local_2c,1);
+  local_14 = FUN_0047a834();
+  if ((local_14 == 0) || (*(char *)(local_14 + 0x99) == '\0')) {
+    FUN_0047d568(local_8);
+  }
+  else {
+    if (local_14 == *(int *)(local_8 + 0x60)) {
+      FUN_0040831c(*(undefined4 *)(local_10 + 8),local_34);
+      FUN_0048dbc4(local_c,local_34,&local_2c);
+      pt.y = local_28;
+      pt.x = local_2c;
+      BVar1 = PtInRect((RECT *)(local_8 + 100),pt);
+      if (BVar1 != 0) {
+        return;
+      }
+    }
+    local_19 = *(char *)(local_8 + 0x58);
+    if (local_19 == '\0') {
+      local_18 = *(int *)(local_8 + 0x78);
+    }
+    else {
+      local_18 = *(int *)(local_8 + 0x80);
+    }
+    FUN_0048fb38(local_14,0xb041,local_19,&local_18);
+    if ((local_19 == '\0') || (local_18 != 0)) {
+      FUN_0047d568(local_8);
+      *(char *)(local_8 + 0x58) = local_19;
+      *(int *)(local_8 + 0x60) = local_14;
+      FUN_0047d304(local_8,local_18,0);
+    }
+    else {
+      *(char *)(local_8 + 0x58) = local_19;
+      *(int *)(local_8 + 0x60) = local_14;
+      GetCursorPos(&local_21);
+      FUN_0047d878(local_8,&local_21);
+    }
+  }
+  return;
+}
+

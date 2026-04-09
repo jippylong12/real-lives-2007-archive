@@ -1,0 +1,28 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+int FUN_004ec730(int param_1,char param_2,undefined4 param_3,double param_4)
+
+{
+  int iVar1;
+  
+  if (*(double *)(param_1 + 0xc0) == (double)_DAT_004ec7b8) {
+    iVar1 = *(int *)(param_1 + 0xcc);
+  }
+  else if (ABS((float10)(((double)*(int *)(param_1 + 0xdc) * (param_4 - *(double *)(param_1 + 0xb8))
+                         ) / *(double *)(param_1 + 0xc0))) < _DAT_004ec7bc) {
+    if (param_2 == '\0') {
+      iVar1 = FUN_00402dbc();
+      iVar1 = iVar1 + *(int *)(param_1 + 0xd4);
+    }
+    else {
+      iVar1 = FUN_00402dbc();
+      iVar1 = *(int *)(param_1 + 0xd8) - iVar1;
+    }
+  }
+  else {
+    iVar1 = *(int *)(param_1 + 0xcc);
+  }
+  return iVar1;
+}
+

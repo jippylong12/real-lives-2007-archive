@@ -1,0 +1,11 @@
+
+void FUN_004e2328(int param_1)
+
+{
+  HDC hdc;
+  
+  hdc = (HDC)FUN_00430358(*(undefined4 *)(param_1 + 4));
+  GetBkMode(hdc);
+  return;
+}
+

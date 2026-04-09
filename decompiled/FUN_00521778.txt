@@ -1,0 +1,118 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_00521778(int param_1,undefined4 param_2)
+
+{
+  undefined1 *puVar1;
+  char cVar2;
+  undefined2 *puVar3;
+  undefined4 *in_FS_OFFSET;
+  bool bVar4;
+  byte bVar5;
+  undefined4 uStack_334;
+  undefined1 *puStack_330;
+  undefined1 *puStack_32c;
+  undefined4 local_31c;
+  undefined4 local_318;
+  undefined4 local_314;
+  undefined4 local_310;
+  undefined4 local_30c;
+  undefined4 local_308;
+  undefined1 local_304 [256];
+  undefined1 local_204 [256];
+  byte local_104 [256];
+  
+  bVar5 = 0;
+  puStack_32c = &stack0xfffffffc;
+  local_318 = 0;
+  local_31c = 0;
+  local_310 = 0;
+  local_314 = 0;
+  local_308 = 0;
+  local_30c = 0;
+  puStack_330 = &LAB_00521a56;
+  uStack_334 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_334;
+  if ((*(int *)(param_1 + 0xc) == 0) ||
+     (puVar1 = &stack0xfffffffc, *(char *)(*(int *)(param_1 + 0xc) + 0x21c) == '\0')) {
+    FUN_00565b00(param_2,local_104);
+    bVar4 = local_104[0] == 0xffffffff;
+    FUN_004032d8(local_104,param_1 + 0x114);
+    puVar1 = puStack_32c;
+    if (!bVar4) {
+      cVar2 = FUN_005661a4(local_104);
+      if (cVar2 == '\0') {
+        FUN_005662c4(local_104,*(int *)PTR_DAT_008de2c4 + 0xad4,local_204);
+        FUN_0040322c(param_1 + 0x114,local_204);
+        FUN_005223dc(*(undefined4 *)(*(int *)(param_1 + 4) + 4));
+        cVar2 = FUN_005a0a84();
+        if (cVar2 == '\0') {
+          cVar2 = FUN_00566240(*(int *)(*(int *)(*(int *)(param_1 + 4) + 4) + 0x104) + 0x10c);
+          if (cVar2 == '\0') {
+            FUN_0040322c(param_1 + 0x14,
+                         *(int *)(*(int *)(*(int *)(param_1 + 4) + 4) + 0x104) + 0x20c);
+          }
+          else {
+            puVar3 = (undefined2 *)(param_1 + 0x18 + (uint)bVar5 * -8);
+            *(undefined4 *)(param_1 + 0x14) = _DAT_00521a64;
+            *puVar3 = *(undefined2 *)("Memory" + (uint)bVar5 * -8 + 3);
+            *(char *)(puVar3 + (uint)bVar5 * -2 + 1) =
+                 "Memory"[(uint)bVar5 * -4 + (uint)bVar5 * -8 + 5];
+          }
+        }
+        else {
+          FUN_0040322c(param_1 + 0x14,*(int *)(*(int *)(*(int *)(param_1 + 4) + 4) + 0x104) + 0x10c)
+          ;
+        }
+      }
+      else {
+        FUN_005662c4(local_104,*(int *)PTR_DAT_008de2c4 + 0xad4,local_204);
+        FUN_0040322c(param_1 + 0x114,local_204);
+        FUN_005223dc(*(undefined4 *)(*(int *)(param_1 + 4) + 4));
+        cVar2 = FUN_005a0a84();
+        if (cVar2 == '\0') {
+          FUN_00404dd8(&local_314,local_104);
+          FUN_0040ab10(local_314,&local_310);
+          FUN_00404e2c(local_204,local_310,0xff);
+          cVar2 = FUN_00566240(local_204);
+          if (cVar2 == '\0') {
+            FUN_00404dd8(&local_31c,local_104);
+            FUN_0040ab10(local_31c,&local_318);
+            FUN_00404e2c(local_304,local_318,0xff);
+            FUN_0056613c(local_304,local_204);
+            FUN_0040322c(param_1 + 0x14,local_204);
+          }
+          else {
+            puVar3 = (undefined2 *)(param_1 + 0x18 + (uint)bVar5 * -8);
+            *(undefined4 *)(param_1 + 0x14) = _DAT_00521a64;
+            *puVar3 = *(undefined2 *)("Memory" + (uint)bVar5 * -8 + 3);
+            *(char *)(puVar3 + (uint)bVar5 * -2 + 1) =
+                 "Memory"[(uint)bVar5 * -4 + (uint)bVar5 * -8 + 5];
+          }
+        }
+        else {
+          FUN_00404dd8(&local_30c,local_104);
+          FUN_0040ab10(local_30c,&local_308);
+          FUN_00404e2c(local_304,local_308,0xff);
+          FUN_005660a4(local_304,local_204);
+          FUN_0040322c(param_1 + 0x14,local_204);
+        }
+      }
+      puVar1 = puStack_32c;
+      if (*(char *)(param_1 + 0x214) == '\0') {
+        FUN_005662c4(param_1 + 0x114,*(int *)PTR_DAT_008de2c4 + 0xad4,local_204);
+        FUN_0040322c(param_1 + 0x214,local_204);
+        puVar1 = puStack_32c;
+      }
+    }
+  }
+  puStack_32c = puVar1;
+  puVar1 = puStack_32c;
+  *in_FS_OFFSET = uStack_334;
+  puStack_32c = &LAB_00521a5d;
+  puStack_330 = (undefined1 *)0x521a55;
+  FUN_00404b98(&local_31c,6,puVar1);
+  return;
+}
+

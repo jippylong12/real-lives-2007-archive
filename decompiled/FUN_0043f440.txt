@@ -1,0 +1,28 @@
+
+void FUN_0043f440(int param_1,undefined4 param_2)
+
+{
+  HWND hWnd;
+  UINT Msg;
+  WPARAM wParam;
+  undefined1 *lParam;
+  undefined1 local_111 [261];
+  undefined4 local_c;
+  int local_8;
+  
+  local_c = param_2;
+  local_8 = param_1;
+  if ((*PTR_DAT_008de778 == '\0') || (*(int *)(param_1 + 0x3c) == 0)) {
+    FUN_00404bc8(param_2,*(undefined4 *)(param_1 + 0x78));
+  }
+  else {
+    lParam = local_111;
+    wParam = 0x105;
+    Msg = 0x465;
+    hWnd = GetParent(*(HWND *)(param_1 + 0x3c));
+    SendMessageA(hWnd,Msg,wParam,(LPARAM)lParam);
+    FUN_0040afc4(local_111,local_c);
+  }
+  return;
+}
+

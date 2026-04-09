@@ -1,0 +1,17 @@
+
+void FUN_004f2fec(undefined4 param_1)
+
+{
+  int *piVar1;
+  int iVar2;
+  
+  while( true ) {
+    iVar2 = FUN_004f4344(param_1);
+    if (iVar2 < 1) break;
+    piVar1 = (int *)FUN_004f36f4(param_1,0);
+    (**(code **)(*piVar1 + 0x7c))(piVar1,0);
+    FUN_00403d60(piVar1);
+  }
+  return;
+}
+

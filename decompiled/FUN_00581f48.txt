@@ -1,0 +1,54 @@
+
+void FUN_00581f48(int param_1,int param_2)
+
+{
+  undefined1 *puVar1;
+  int iVar2;
+  undefined2 extraout_var;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uVar3;
+  undefined4 uStack_24;
+  undefined1 *puStack_20;
+  undefined1 *puStack_1c;
+  undefined4 local_c;
+  undefined4 local_8;
+  
+  puStack_1c = &stack0xfffffffc;
+  local_8 = 0;
+  local_c = 0;
+  puStack_20 = &LAB_00582083;
+  uStack_24 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_24;
+  puVar1 = &stack0xfffffffc;
+  if ((*(char *)(param_1 + 0xc) == *(char *)(param_2 + 0xc)) &&
+     (puVar1 = &stack0xfffffffc, *(char *)(param_1 + 0xd) == *(char *)(param_2 + 0xd))) {
+    FUN_00404dd8(&local_8,param_2 + 0x1c);
+    uVar3 = local_8;
+    FUN_00404dd8(&local_c,param_1 + 0x1c);
+    iVar2 = FUN_00409ab4(local_c,uVar3);
+    puVar1 = puStack_1c;
+    if (((iVar2 == 0) &&
+        ((((iVar2 = FUN_00568408(param_1 + 0x11e,param_2 + 0x11e), puVar1 = puStack_1c, iVar2 == 0
+           && (*(int *)(param_1 + 0x230) == *(int *)(param_2 + 0x230))) &&
+          (*(char *)(param_1 + 0x234) == *(char *)(param_2 + 0x234))) &&
+         ((*(char *)(param_1 + 0x235) == *(char *)(param_2 + 0x235) &&
+          (*(char *)(param_1 + 0x236) == *(char *)(param_2 + 0x236))))))) &&
+       ((*(char *)(param_1 + 0x237) == *(char *)(param_2 + 0x237) &&
+        (((*(int *)(param_1 + 0x238) == *(int *)(param_2 + 0x238) &&
+          (*(char *)(param_1 + 0x23c) == *(char *)(param_2 + 0x23c))) &&
+         ((*(char *)(param_1 + 0xc) == '\x05' &&
+          (*(char *)(param_1 + 0x22c) == *(char *)(param_2 + 0x22c))))))))) {
+      FUN_00567a58(*(undefined4 *)(param_1 + 0x228),*(undefined4 *)(param_2 + 0x228),
+                   CONCAT22(extraout_var,*(undefined2 *)(param_1 + 0x238)),0);
+      puVar1 = puStack_1c;
+    }
+  }
+  puStack_1c = puVar1;
+  puVar1 = puStack_1c;
+  *in_FS_OFFSET = uStack_24;
+  puStack_1c = &LAB_0058208a;
+  puStack_20 = (undefined1 *)0x582082;
+  FUN_00404b98(&local_c,2,puVar1);
+  return;
+}
+

@@ -1,0 +1,28 @@
+
+void FUN_00472124(char param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  FUN_00496bd0(*(undefined4 *)(*(int *)(param_4 + -4) + 4),param_2,param_3,
+               *(undefined4 *)
+                (&DAT_008c5fc4 + (uint)*(byte *)(*(int *)(param_4 + -4) + 0x18) * 0x14),
+               *(undefined4 *)(&DAT_008c5fec + (uint)*(byte *)(*(int *)(param_4 + -4) + 0x34) * 4),
+               -(uint)(param_1 != '\0'));
+  FUN_0043be0c();
+  if (0 < *(int *)(*(int *)(param_4 + -4) + 0x24)) {
+    FUN_00496bd0(*(undefined4 *)(*(int *)(param_4 + -4) + 4));
+    FUN_0043be0c();
+  }
+  if (0 < *(int *)(*(int *)(param_4 + -4) + 0x38)) {
+    FUN_00496bd0(*(undefined4 *)(*(int *)(param_4 + -4) + 4));
+    FUN_0043be0c();
+  }
+  if (0 < *(int *)(*(int *)(param_4 + -4) + 0x30)) {
+    FUN_00496bd0(*(undefined4 *)(*(int *)(param_4 + -4) + 4));
+    FUN_0043be0c();
+  }
+  FUN_0042e774(*(undefined4 *)(*(int *)(param_4 + -4) + 0x28));
+  FUN_00496bd0(*(undefined4 *)(*(int *)(param_4 + -4) + 4));
+  FUN_0043be0c();
+  return;
+}
+

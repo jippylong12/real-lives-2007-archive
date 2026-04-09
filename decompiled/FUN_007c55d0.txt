@@ -1,0 +1,489 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_007c55d0(int param_1)
+
+{
+  bool bVar1;
+  char *pcVar2;
+  undefined1 *puVar3;
+  int *piVar4;
+  int iVar5;
+  int iVar6;
+  int extraout_EDX;
+  int extraout_EDX_00;
+  float *in_FS_OFFSET;
+  float10 in_ST0;
+  float10 in_ST1;
+  float10 in_ST2;
+  float10 in_ST3;
+  undefined4 local_9c;
+  char *local_98;
+  char *local_94;
+  undefined4 local_90;
+  char *local_8c;
+  undefined4 local_88;
+  char *local_84;
+  undefined4 local_80;
+  undefined4 local_7c;
+  char *local_78;
+  char *local_74;
+  char *local_70;
+  undefined4 local_6c;
+  undefined4 local_68;
+  char *local_64;
+  undefined4 local_60;
+  char *local_5c;
+  char *local_58;
+  char *local_54;
+  char *local_50;
+  char *local_4c;
+  char *local_48;
+  char *local_44;
+  char *local_40;
+  char *local_3c;
+  char *local_38;
+  char *local_34;
+  char *local_30;
+  char *local_2c;
+  char *local_28;
+  char *local_24;
+  char *local_20;
+  char *local_1c;
+  float local_18;
+  undefined1 *local_14;
+  undefined1 *local_10;
+  float local_c;
+  int local_8;
+  
+  local_10 = &stack0xfffffffc;
+  iVar6 = 0x13;
+  do {
+    iVar6 = iVar6 + -1;
+  } while (iVar6 != 0);
+  local_14 = &LAB_007c606a;
+  local_18 = *in_FS_OFFSET;
+  *in_FS_OFFSET = (float)&local_18;
+  local_8 = param_1;
+  if (param_1 == DAT_008e0e74) {
+    local_1c = (char *)0x7c5608;
+    local_10 = &stack0xfffffffc;
+    FUN_00404c0c(&local_1c,"You have ");
+    local_1c = (char *)0x7c5615;
+    FUN_00404c0c(&local_20,"I\'ve ");
+  }
+  else {
+    local_1c = (char *)0x7c562d;
+    FUN_00404e9c(&local_1c,*(undefined4 *)(param_1 + 0x660)," has ");
+    local_1c = (char *)0x7c5643;
+    FUN_00404e9c(&local_20,*(undefined4 *)(local_8 + 0xe0)," has ");
+  }
+  local_1c = (char *)0x7c565a;
+  piVar4 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"Wasting");
+  local_1c = (char *)0x7c565f;
+  local_24 = (char *)(**(code **)(*piVar4 + 0x58))();
+  local_c = (float)(int)local_24 / _DAT_007c60bc;
+  local_1c = (char *)0x7c5686;
+  piVar4 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"Stunting");
+  local_1c = (char *)0x7c568b;
+  local_24 = (char *)(**(code **)(*piVar4 + 0x58))();
+  local_10 = (undefined1 *)((float)(int)local_24 / _DAT_007c60bc);
+  local_1c = (char *)0x7c56b2;
+  piVar4 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"Goitre");
+  local_1c = (char *)0x7c56b7;
+  local_24 = (char *)(**(code **)(*piVar4 + 0x58))();
+  local_14 = (undefined1 *)((float)(int)local_24 / _DAT_007c60bc);
+  local_1c = (char *)0x7c56cc;
+  FUN_00403384();
+  local_18 = (float)((((float10)_DAT_007c60e4 - (float10)*(float *)(local_8 + 0x714)) + in_ST0) /
+                    (float10)_DAT_007c60e8);
+  if (*(char *)(local_8 + 0x616) == '\0') {
+    if ((*(char *)(local_8 + 0x60e) != '\0') && (*(int *)(local_8 + 8) < 0xf)) {
+      if (0x5a < *(int *)(local_8 + 0x618)) {
+        piVar4 = (int *)(local_8 + 0x618);
+        iVar6 = *piVar4;
+        *piVar4 = *piVar4 + -10;
+        if (SBORROW4(iVar6,10)) {
+          local_1c = (char *)0x7c584c;
+          thunk_FUN_00402974();
+        }
+      }
+      local_1c = (char *)0x7c5851;
+      FUN_00403384();
+      bVar1 = in_ST1 < _DAT_007c6210;
+      in_ST1 = in_ST3;
+      if (bVar1) {
+        local_1c = (char *)0x7c5871;
+        FUN_00796830(local_8,local_8 + 0x618,0);
+        in_ST1 = in_ST3;
+      }
+      local_1c = (char *)0x7c5876;
+      FUN_00403384();
+      if (in_ST2 < _DAT_007c6210) {
+        local_1c = (char *)0x7c5896;
+        FUN_00796830(local_8,local_8 + 0x7a4,0);
+      }
+      local_1c = (char *)0x7c58a9;
+      FUN_00796830(local_8,local_8 + 0x72c,0);
+      local_1c = (char *)0x7c58bc;
+      FUN_00796830(local_8,local_8 + 0x7a4,0);
+      if ((local_8 == DAT_008e0e74) && (*(char *)(local_8 + 0x5ae) == '\0')) {
+        local_1c = "h a|";
+        FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Growth stunted from inadequate protein.");
+        local_1c = "www.unicef.org/sowc07/";
+        local_20 = "About ";
+        in_ST1 = (float10)(float)local_10 * (float10)_DAT_007c60bc;
+        local_24 = (char *)0x7c5904;
+        local_28 = (char *)FUN_00402dbc();
+        local_2c = (char *)0x7c590e;
+        FUN_0040a188(&local_34);
+        local_24 = local_34;
+        local_28 = "% of ";
+        local_2c = *(char **)(*(int *)PTR_DAT_008de520 + 0x888);
+        local_30 = 
+        "\'s people are shorter than they would normally be due to insufficient protein in their diets."
+        ;
+        local_34 = "\r";
+        local_38 = "\r";
+        local_3c = "Source: UNICEF, State of the World\'s Children 2007 ";
+        local_40 = (char *)0x7c5944;
+        FUN_00404f10(&local_30,8);
+        local_1c = (char *)0x7c5958;
+        FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,
+                     "Your growth is being stunted from inadequate protein.",local_30);
+        if ((1 < *(int *)(local_8 + 0x784)) && (*(int *)(local_8 + 8) < 0x12)) {
+          piVar4 = (int *)(local_8 + 0x784);
+          iVar6 = *piVar4;
+          *piVar4 = *piVar4 + -1;
+          if (SBORROW4(iVar6,1)) {
+            local_1c = (char *)0x7c597e;
+            thunk_FUN_00402974();
+          }
+        }
+      }
+    }
+  }
+  else {
+    local_1c = (char *)0x7c570a;
+    FUN_00796830(local_8,local_8 + 0x618,0);
+    local_1c = (char *)0x7c571d;
+    FUN_00796830(local_8,local_8 + 0x72c,0);
+    local_1c = (char *)0x7c5730;
+    FUN_00796830(local_8,local_8 + 0x7a4,0);
+    local_1c = (char *)0x7c5743;
+    FUN_00796830(local_8,local_8 + 0x7a4,0);
+    if ((local_8 == DAT_008e0e74) && (*(char *)(local_8 + 0x5af) == '\0')) {
+      local_1c = "h a|";
+      FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Suffering from severe malnutrition.");
+      local_1c = "www.unicef.org/sowc07/";
+      local_20 = "About ";
+      in_ST1 = (float10)local_c * (float10)_DAT_007c60bc;
+      local_24 = (char *)0x7c578b;
+      local_28 = (char *)FUN_00402dbc();
+      local_2c = (char *)0x7c5795;
+      FUN_0040a188(&local_2c);
+      local_24 = local_2c;
+      local_28 = "% of ";
+      local_2c = *(char **)(*(int *)PTR_DAT_008de520 + 0x888);
+      local_30 = "\'s people risk starvation due to insufficient food.";
+      local_34 = "\r";
+      local_38 = "\r";
+      local_3c = "Source: UNICEF, State of the World\'s Children 2007 ";
+      local_40 = (char *)0x7c57cb;
+      FUN_00404f10(&local_28,8);
+      local_1c = (char *)0x7c57df;
+      FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,"You are suffering from severe malnutrition.",
+                   local_28);
+      if ((5 < *(int *)(local_8 + 0x784)) && (*(int *)(local_8 + 8) < 0x12)) {
+        piVar4 = (int *)(local_8 + 0x784);
+        iVar6 = *piVar4;
+        *piVar4 = *piVar4 + -5;
+        if (SBORROW4(iVar6,5)) {
+          local_1c = (char *)0x7c580d;
+          thunk_FUN_00402974();
+        }
+      }
+    }
+  }
+  if ((((*(int *)(local_8 + 0x618) < 5) && (*(char *)(local_8 + 0x616) != '\0')) &&
+      (*(char *)(local_8 + 0xc) == '\0')) && (*(char *)(local_8 + 0xa2) == '\0')) {
+    *(undefined4 *)(local_8 + 0x618) = 0;
+    if (local_8 == DAT_008e0e74) {
+      local_1c = "www.unicef.org/sowc07/";
+      local_20 = "About ";
+      in_ST1 = (float10)local_c * (float10)_DAT_007c60bc;
+      local_24 = (char *)0x7c59ed;
+      local_28 = (char *)FUN_00402dbc();
+      local_2c = (char *)0x7c59f7;
+      FUN_0040a188(&local_3c);
+      local_24 = local_3c;
+      local_28 = "% of ";
+      local_2c = *(char **)(*(int *)PTR_DAT_008de520 + 0x888);
+      local_30 = "\'s people risk starvation due to insufficient food.";
+      local_34 = "\r";
+      local_38 = "\r";
+      local_3c = "Source: UNICEF, State of the World\'s Children 2007 ";
+      local_40 = (char *)0x7c5a2d;
+      FUN_00404f10(&local_38,8);
+      local_40 = local_38;
+      local_44 = "You have died at age ";
+      local_48 = (char *)0x7c5a44;
+      FUN_0040a09c(*(undefined4 *)(local_8 + 8),&local_44);
+      local_48 = local_44;
+      local_4c = " from starvation.";
+      local_50 = (char *)0x7c5a59;
+      FUN_00404f10(&local_40,3);
+      pcVar2 = local_4c;
+      local_4c = (char *)0x7c5a69;
+      FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_40,pcVar2);
+    }
+    else {
+      local_1c = "www.unicef.org/sowc07/";
+      local_20 = "About ";
+      in_ST1 = (float10)local_c * (float10)_DAT_007c60bc;
+      local_24 = (char *)0x7c5a86;
+      local_28 = (char *)FUN_00402dbc();
+      local_2c = (char *)0x7c5a90;
+      FUN_0040a188(&local_4c);
+      local_24 = local_4c;
+      local_28 = "% of ";
+      local_2c = *(char **)(*(int *)PTR_DAT_008de520 + 0x888);
+      local_30 = "\'s people risk starvation due to insufficient food.";
+      local_34 = "\r";
+      local_38 = "\r";
+      local_3c = "Source: UNICEF, State of the World\'s Children 2007 ";
+      local_40 = (char *)0x7c5ac6;
+      FUN_00404f10(&local_48,8);
+      local_40 = local_48;
+      local_44 = "Your ";
+      local_48 = *(char **)(local_8 + 0x660);
+      local_4c = " has died at age ";
+      local_50 = (char *)0x7c5aeb;
+      FUN_0040a09c(*(undefined4 *)(local_8 + 8),&local_54);
+      local_50 = local_54;
+      local_54 = " from starvation.";
+      local_58 = (char *)0x7c5b00;
+      FUN_00404f10(&local_50,5);
+      pcVar2 = local_4c;
+      local_4c = (char *)0x7c5b10;
+      FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_50,pcVar2);
+    }
+    if (DAT_008e0e74 == local_8) {
+      local_4c = "Died at age ";
+      local_50 = (char *)0x7c5b2d;
+      FUN_0040a09c(*(undefined4 *)(local_8 + 8),&local_5c);
+      local_50 = local_5c;
+      local_54 = " from starvation.";
+      local_58 = (char *)0x7c5b42;
+      FUN_00404f10(&local_58,3);
+      local_1c = (char *)0x7c5b51;
+      FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_58);
+    }
+    else {
+      local_4c = local_20;
+      local_50 = "died at age ";
+      local_54 = (char *)0x7c5b69;
+      FUN_0040a09c(*(undefined4 *)(local_8 + 8),&local_64);
+      local_54 = local_64;
+      local_58 = " from starvation.";
+      local_5c = (char *)0x7c5b7e;
+      FUN_00404f10(&local_60,4);
+      local_1c = (char *)0x7c5b8d;
+      FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_60);
+    }
+    local_1c = (char *)0x7c5b95;
+    FUN_00793c54(local_8);
+  }
+  if (((local_18 < (float)local_14) && (2 < *(int *)(local_8 + 8))) &&
+     ((*(int *)(local_8 + 8) < 0x19 && (0 < *(int *)(local_8 + 0x618))))) {
+    if (*(char *)(local_8 + 0x5e9) == '\0') {
+      *(undefined1 *)(local_8 + 0x5e9) = 1;
+      local_1c = (char *)0x7c5bf2;
+      iVar5 = FUN_00403368(6);
+      piVar4 = (int *)(local_8 + 0x618);
+      iVar6 = *piVar4;
+      *piVar4 = *piVar4 - iVar5;
+      if (SBORROW4(iVar6,iVar5)) {
+        local_1c = (char *)0x7c5c02;
+        thunk_FUN_00402974();
+      }
+      local_1c = (char *)0x7c5c18;
+      iVar6 = FUN_00402dbc();
+      if (iVar6 >> 0x1f != extraout_EDX) {
+        local_1c = (char *)0x7c5c26;
+        iVar6 = thunk_FUN_00402974();
+      }
+      *(int *)(local_8 + 0x72c) = iVar6;
+      local_1c = (char *)0x7c5c42;
+      FUN_00796830(local_8,local_8 + 0x7a4,0);
+      if (0x50 < *(int *)(local_8 + 0x618)) {
+        *(undefined4 *)(local_8 + 0x618) = 0x50;
+      }
+      if (local_8 == DAT_008e0e74) {
+        local_1c = (char *)0x7c5c7a;
+        FUN_00404e9c(&local_68,local_20,"developed goiter.");
+        local_1c = "h a|";
+        FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_68);
+        local_1c = "www.unicef.org/sowc07/";
+        local_20 = "About ";
+        local_24 = (char *)0x7c5ca1;
+        local_28 = (char *)FUN_00402dbc();
+        local_2c = (char *)0x7c5cab;
+        FUN_0040a188(&local_70);
+        local_24 = local_70;
+        local_28 = "% of ";
+        local_2c = *(char **)(*(int *)PTR_DAT_008de520 + 0x888);
+        local_30 = "\'s people suffer from goiter.";
+        local_34 = "\r";
+        local_38 = "\r";
+        local_3c = "Source: UNICEF, State of the World\'s Children 2007 ";
+        local_40 = (char *)0x7c5ce1;
+        FUN_00404f10(&local_6c,8);
+        local_1c = (char *)0x7c5cf5;
+        FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,
+                     "You have developed a goiter from insufficient iodine in your diet.",local_6c);
+      }
+      if ((*(int *)(local_8 + 0x618) < 1) && (*(char *)(local_8 + 0xc) == '\0')) {
+        *(undefined4 *)(local_8 + 0x618) = 0;
+        local_1c = "www.unicef.org/sowc07/";
+        local_20 = "About ";
+        local_24 = (char *)0x7c5d35;
+        local_28 = (char *)FUN_00402dbc();
+        local_2c = (char *)0x7c5d3f;
+        FUN_0040a188(&local_78);
+        local_24 = local_78;
+        local_28 = "% of ";
+        local_2c = *(char **)(*(int *)PTR_DAT_008de520 + 0x888);
+        local_30 = "\'s people risk starvation due to insufficient food.";
+        local_34 = "\r";
+        local_38 = "\r";
+        local_3c = "Source: UNICEF, State of the World\'s Children 2007 ";
+        local_40 = (char *)0x7c5d75;
+        FUN_00404f10(&local_74,8);
+        local_40 = local_74;
+        local_44 = "Your ";
+        local_48 = *(char **)(local_8 + 0x660);
+        local_4c = " has died from weakness brought on by malnutrition.";
+        local_50 = (char *)0x7c5d99;
+        FUN_00404f10(&local_7c,3);
+        pcVar2 = local_1c;
+        local_1c = (char *)0x7c5da9;
+        FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_7c,pcVar2);
+        local_1c = (char *)0x7c5db1;
+        FUN_00793c54(local_8);
+      }
+    }
+    else if (*(char *)(local_8 + 0xc) == '\0') {
+      local_1c = (char *)0x7c5dc8;
+      FUN_00403384();
+      if (_DAT_007c6210 <= in_ST1) {
+        local_1c = (char *)0x7c5e6d;
+        iVar5 = FUN_00403368(4);
+        piVar4 = (int *)(local_8 + 0x618);
+        iVar6 = *piVar4;
+        *piVar4 = *piVar4 - iVar5;
+        if (SBORROW4(iVar6,iVar5)) {
+          local_1c = (char *)0x7c5e7d;
+          thunk_FUN_00402974();
+        }
+        local_1c = (char *)0x7c5e93;
+        iVar6 = FUN_00402dbc();
+        if (iVar6 >> 0x1f != extraout_EDX_00) {
+          local_1c = (char *)0x7c5ea1;
+          iVar6 = thunk_FUN_00402974();
+        }
+        *(int *)(local_8 + 0x72c) = iVar6;
+        local_1c = (char *)0x7c5ebd;
+        FUN_00796830(local_8,local_8 + 0x7a4,0);
+        if (0x50 < *(int *)(local_8 + 0x618)) {
+          *(undefined4 *)(local_8 + 0x618) = 0x50;
+        }
+        if (local_8 == DAT_008e0e74) {
+          local_1c = "www.unicef.org/sowc07/";
+          local_20 = "About ";
+          local_24 = (char *)0x7c5ef9;
+          local_28 = (char *)FUN_00402dbc();
+          local_2c = (char *)0x7c5f06;
+          FUN_0040a188(&local_8c);
+          local_24 = local_8c;
+          local_28 = "% of ";
+          local_2c = *(char **)(*(int *)PTR_DAT_008de520 + 0x888);
+          local_30 = "\'s people suffer from goiter.";
+          local_34 = "\r";
+          local_38 = "\r";
+          local_3c = "Source: UNICEF, State of the World\'s Children 2007 ";
+          local_40 = (char *)0x7c5f42;
+          FUN_00404f10(&local_88,8);
+          local_1c = (char *)0x7c5f59;
+          FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,
+                       "You continue to suffer from a goiter from insufficient iodine in your diet."
+                       ,local_88);
+        }
+        if (*(int *)(local_8 + 0x618) < 1) {
+          *(undefined4 *)(local_8 + 0x618) = 0;
+          local_1c = (char *)0x7c5f87;
+          FUN_00404e9c(&local_90,local_20,"died from malnutrition.");
+          local_1c = "h a|";
+          FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_90);
+          local_1c = "www.unicef.org/sowc07/";
+          local_20 = "About ";
+          local_24 = (char *)0x7c5fb1;
+          local_28 = (char *)FUN_00402dbc();
+          local_2c = (char *)0x7c5fbe;
+          FUN_0040a188(&local_98);
+          local_24 = local_98;
+          local_28 = "% of ";
+          local_2c = *(char **)(*(int *)PTR_DAT_008de520 + 0x888);
+          local_30 = "\'s people risk starvation due to insufficient food.";
+          local_34 = "\r";
+          local_38 = "\r";
+          local_3c = "Source: UNICEF, State of the World\'s Children 2007 ";
+          local_40 = (char *)0x7c5ffa;
+          FUN_00404f10(&local_94,8);
+          local_40 = local_94;
+          local_44 = "Your ";
+          local_48 = *(char **)(local_8 + 0x660);
+          local_4c = " has died from weakness brought on by malnutrition.";
+          local_50 = (char *)0x7c6024;
+          FUN_00404f10(&local_9c,3);
+          pcVar2 = local_1c;
+          local_1c = (char *)0x7c6037;
+          FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_9c,pcVar2);
+          local_1c = (char *)0x7c603f;
+          FUN_00793c54(local_8);
+        }
+      }
+      else {
+        *(undefined1 *)(local_8 + 0x5e9) = 0;
+        if (local_8 == DAT_008e0e74) {
+          local_1c = "www.unicef.org/sowc07/";
+          local_20 = "About ";
+          local_24 = (char *)0x7c5e0a;
+          local_28 = (char *)FUN_00402dbc();
+          local_2c = (char *)0x7c5e14;
+          FUN_0040a188(&local_84);
+          local_24 = local_84;
+          local_28 = "% of ";
+          local_2c = *(char **)(*(int *)PTR_DAT_008de520 + 0x888);
+          local_30 = "\'s people suffer from goiter.";
+          local_34 = "\r";
+          local_38 = "\r";
+          local_3c = "Source: UNICEF, State of the World\'s Children 2007 ";
+          local_40 = (char *)0x7c5e4a;
+          FUN_00404f10(&local_80,8);
+          local_1c = (char *)0x7c5e5e;
+          FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,"Your goiter has subsided.",local_80);
+        }
+      }
+    }
+  }
+  puVar3 = local_10;
+  *in_FS_OFFSET = local_18;
+  local_10 = &LAB_007c6071;
+  local_14 = (undefined1 *)0x7c605c;
+  FUN_00404b98(&local_9c,0x1e,puVar3);
+  local_14 = (undefined1 *)0x7c6069;
+  FUN_00404b98(&local_20,2);
+  return;
+}
+

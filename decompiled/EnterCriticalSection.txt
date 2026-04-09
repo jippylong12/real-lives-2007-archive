@@ -1,0 +1,10 @@
+
+void __stdcall EnterCriticalSection(LPCRITICAL_SECTION lpCriticalSection)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0040757c. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  EnterCriticalSection(lpCriticalSection);
+  return;
+}
+

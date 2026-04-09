@@ -1,0 +1,19 @@
+
+void FUN_0043ee04(int param_1,undefined4 *param_2)
+
+{
+  undefined4 uVar1;
+  undefined1 *puVar2;
+  
+  FUN_00404b74(param_2);
+  if (param_1 != 0) {
+    FUN_00404e9c(param_2,param_1,&DAT_0043ee70);
+    uVar1 = FUN_00405050(*param_2);
+    for (puVar2 = (undefined1 *)FUN_0040fe4c(uVar1,0x7c); puVar2 != (undefined1 *)0x0;
+        puVar2 = (undefined1 *)FUN_0040fe4c(puVar2 + 1,0x7c)) {
+      *puVar2 = 0;
+    }
+  }
+  return;
+}
+

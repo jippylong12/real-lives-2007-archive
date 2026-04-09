@@ -1,0 +1,21 @@
+
+undefined4 FUN_0043856c(undefined4 param_1,undefined4 param_2)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  int iVar3;
+  undefined4 local_10;
+  
+  if (DAT_008df8f0 == 0) {
+    local_10 = 0;
+  }
+  else {
+    uVar1 = FUN_0042e774(param_2);
+    uVar2 = FUN_0042e774(param_1);
+    iVar3 = FUN_004382fc(DAT_008df8f0,uVar2,uVar1);
+    local_10 = *(undefined4 *)(iVar3 + 4);
+  }
+  return local_10;
+}
+

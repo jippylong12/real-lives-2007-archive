@@ -1,0 +1,8 @@
+
+void FUN_005a242c(int param_1)
+
+{
+  *(short *)(param_1 + 800) = *(short *)(param_1 + 800) + 1;
+  return;
+}
+

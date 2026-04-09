@@ -1,0 +1,9 @@
+
+void FUN_0040644c(LPCSTR param_1)
+
+{
+  for (; (*param_1 != '\0' && (*param_1 != '\\')); param_1 = CharNextA(param_1)) {
+  }
+  return;
+}
+

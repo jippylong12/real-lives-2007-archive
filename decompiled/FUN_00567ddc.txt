@@ -1,0 +1,47 @@
+
+void FUN_00567ddc(undefined4 param_1)
+
+{
+  undefined1 *puVar1;
+  LPCSTR lpFileName;
+  HANDLE hFindFile;
+  BOOL BVar2;
+  undefined4 *in_FS_OFFSET;
+  _WIN32_FIND_DATAA *lpFindFileData;
+  undefined4 uStack_26c;
+  undefined1 *puStack_268;
+  undefined1 *puStack_264;
+  undefined4 local_25c;
+  undefined1 local_255 [261];
+  _WIN32_FIND_DATAA local_150;
+  _FILETIME local_10;
+  WORD local_8 [2];
+  
+  puStack_264 = &stack0xfffffffc;
+  local_25c = 0;
+  puStack_268 = &LAB_00567e82;
+  uStack_26c = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_26c;
+  lpFindFileData = &local_150;
+  FUN_00404dd8(&local_25c,param_1);
+  lpFileName = (LPCSTR)FUN_0040ae00(local_255,local_25c);
+  hFindFile = FindFirstFileA(lpFileName,lpFindFileData);
+  if (hFindFile != (HANDLE)0xffffffff) {
+    FindClose(hFindFile);
+    if (((byte)local_150.dwFileAttributes & 0x10) == 0) {
+      FileTimeToLocalFileTime(&local_150.ftLastWriteTime,&local_10);
+      BVar2 = FileTimeToDosDateTime(&local_10,local_8 + 1,local_8);
+      if (BVar2 != 0) goto LAB_00567e69;
+    }
+  }
+  local_8[0] = 0xffff;
+  local_8[1] = 0xffff;
+LAB_00567e69:
+  puVar1 = puStack_264;
+  *in_FS_OFFSET = uStack_26c;
+  puStack_264 = &LAB_00567e89;
+  puStack_268 = (undefined1 *)0x567e81;
+  FUN_00404b74(&local_25c,uStack_26c,puVar1);
+  return;
+}
+

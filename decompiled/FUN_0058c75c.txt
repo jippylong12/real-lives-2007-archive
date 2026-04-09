@@ -1,0 +1,130 @@
+
+void FUN_0058c75c(int param_1)
+
+{
+  undefined1 *puVar1;
+  int iVar2;
+  undefined2 extraout_var;
+  undefined2 extraout_var_00;
+  byte bVar3;
+  undefined4 *puVar4;
+  byte *pbVar5;
+  byte *pbVar6;
+  undefined4 *in_FS_OFFSET;
+  byte bVar7;
+  undefined *puStack_154;
+  undefined1 *puStack_150;
+  undefined1 *puStack_14c;
+  byte local_13c [32];
+  undefined4 local_11c;
+  undefined4 local_118;
+  undefined4 local_114;
+  undefined4 local_110;
+  undefined4 local_10c;
+  undefined4 local_108;
+  undefined1 local_104 [256];
+  
+  bVar7 = 0;
+  puStack_14c = &stack0xfffffffc;
+  local_114 = 0;
+  local_118 = 0;
+  local_11c = 0;
+  local_108 = 0;
+  local_10c = 0;
+  local_110 = 0;
+  puStack_150 = &LAB_0058ca37;
+  puStack_154 = (undefined *)*in_FS_OFFSET;
+  *in_FS_OFFSET = &puStack_154;
+  *(undefined4 *)(param_1 + 800) = *(undefined4 *)(param_1 + 0x310);
+  FUN_0058c748(param_1);
+  pbVar5 = *(byte **)(param_1 + 0x310);
+  *(byte **)(param_1 + 0x314) = pbVar5;
+  bVar3 = *pbVar5;
+  if (bVar3 == 0x27) {
+    do {
+      while( true ) {
+        pbVar6 = pbVar5;
+        pbVar5 = pbVar6 + 1;
+        if (*pbVar5 != 0) break;
+        *(byte **)(param_1 + 0x310) = pbVar6;
+        *(byte **)(param_1 + 0x31c) = pbVar6;
+        *(undefined1 *)(param_1 + 0x318) = 3;
+        FUN_0058cad8(param_1,&local_10c);
+        FUN_00404dd8(&local_110,param_1 + 0x20c);
+        FUN_00404f10(&local_108,5);
+        puStack_14c = (undefined1 *)0x58c86b;
+        FUN_00404e2c(local_104,local_108,0xff);
+        puStack_14c = local_104;
+        puStack_150 = &DAT_0058ca48;
+        puStack_154 = &DAT_0058ca48;
+        FUN_00594f8c(*(undefined4 *)PTR_DAT_008de2c4,
+                     CONCAT22(extraout_var,*(undefined2 *)(param_1 + 10)),&DAT_0058ca48);
+      }
+    } while ((*pbVar5 != 0x27) || (pbVar5 = pbVar6 + 2, *pbVar5 == 0x27));
+    *(byte **)(param_1 + 0x31c) = pbVar5;
+    bVar3 = 3;
+  }
+  else if (bVar3 == 0x22) {
+    do {
+      while( true ) {
+        pbVar6 = pbVar5;
+        pbVar5 = pbVar6 + 1;
+        if (*pbVar5 != 0) break;
+        *(byte **)(param_1 + 0x310) = pbVar6;
+        *(byte **)(param_1 + 0x31c) = pbVar6;
+        *(undefined1 *)(param_1 + 0x318) = 4;
+        FUN_0058cad8(param_1,&local_118);
+        FUN_00404dd8(&local_11c,param_1 + 0x20c);
+        FUN_00404f10(&local_114,5);
+        puStack_14c = (undefined1 *)0x58c958;
+        FUN_00404e2c(local_104,local_114,0xff);
+        puStack_14c = local_104;
+        puStack_150 = &DAT_0058ca48;
+        puStack_154 = &DAT_0058ca48;
+        FUN_00594f8c(*(undefined4 *)PTR_DAT_008de2c4,
+                     CONCAT22(extraout_var_00,*(undefined2 *)(param_1 + 10)),&DAT_0058ca48);
+      }
+    } while ((*pbVar5 != 0x22) || (pbVar5 = pbVar6 + 2, *pbVar5 == 0x22));
+    *(byte **)(param_1 + 0x31c) = pbVar5;
+    bVar3 = 4;
+  }
+  else {
+    puVar4 = &DAT_0058cab8;
+    pbVar6 = local_13c;
+    for (iVar2 = 8; iVar2 != 0; iVar2 = iVar2 + -1) {
+      *(undefined4 *)pbVar6 = *puVar4;
+      puVar4 = puVar4 + (uint)bVar7 * -2 + 1;
+      pbVar6 = pbVar6 + ((uint)bVar7 * -2 + 1) * 4;
+    }
+    local_13c[(int)(uint)*(byte *)(param_1 + 8) >> 3] =
+         local_13c[(int)(uint)*(byte *)(param_1 + 8) >> 3] | '\x01' << (*(byte *)(param_1 + 8) & 7);
+    if ((local_13c[(int)(uint)bVar3 >> 3] >> (bVar3 & 7) & 1) == 0) {
+      do {
+        pbVar5 = pbVar5 + 1;
+        puVar4 = &DAT_0058cab8;
+        pbVar6 = local_13c;
+        for (iVar2 = 8; iVar2 != 0; iVar2 = iVar2 + -1) {
+          *(undefined4 *)pbVar6 = *puVar4;
+          puVar4 = puVar4 + (uint)bVar7 * -2 + 1;
+          pbVar6 = pbVar6 + ((uint)bVar7 * -2 + 1) * 4;
+        }
+        local_13c[(int)(uint)*(byte *)(param_1 + 8) >> 3] =
+             local_13c[(int)(uint)*(byte *)(param_1 + 8) >> 3] |
+             '\x01' << (*(byte *)(param_1 + 8) & 7);
+      } while ((local_13c[(int)(uint)*pbVar5 >> 3] >> (*pbVar5 & 7) & 1) == 0);
+      bVar3 = 1;
+    }
+    else if (bVar3 != 0) {
+      pbVar5 = pbVar5 + 1;
+    }
+  }
+  puVar1 = puStack_14c;
+  *(byte **)(param_1 + 0x310) = pbVar5;
+  *(byte *)(param_1 + 0x318) = bVar3;
+  *in_FS_OFFSET = puStack_154;
+  puStack_14c = &LAB_0058ca3e;
+  puStack_150 = (undefined1 *)0x58ca36;
+  FUN_00404b98(&local_11c,6,puVar1);
+  return;
+}
+

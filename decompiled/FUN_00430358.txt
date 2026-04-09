@@ -1,0 +1,9 @@
+
+int FUN_00430358(int *param_1)
+
+{
+  (**(code **)(*param_1 + 0x10))();
+  FUN_0043048c(param_1,DAT_00430388);
+  return param_1[1];
+}
+

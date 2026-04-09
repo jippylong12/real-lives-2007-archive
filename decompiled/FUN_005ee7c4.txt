@@ -1,0 +1,28 @@
+
+void FUN_005ee7c4(int param_1,char param_2)
+
+{
+  undefined4 uVar1;
+  
+  if (*(char *)(param_1 + 0x254) != param_2) {
+    if (param_2 == '\0') {
+      FUN_004b62d8(*(undefined4 *)(param_1 + 0x218),0);
+      *(undefined1 *)(param_1 + 0x254) = 0;
+      FUN_00404b74(param_1 + 0x220);
+      FUN_004b6d78(*(undefined4 *)(param_1 + 0x210),0);
+      *(undefined4 *)(param_1 + 0x230) = *(undefined4 *)(param_1 + 0x22c);
+    }
+    else {
+      uVar1 = FUN_004ab870(*(undefined4 *)(*(int *)(param_1 + 0x22c) + 0x34),param_1,
+                           *(undefined4 *)(*(int *)(param_1 + 0x22c) + 0x68));
+      *(undefined4 *)(param_1 + 0x230) = uVar1;
+      FUN_004b6d78(*(undefined4 *)(param_1 + 0x210),*(undefined4 *)(*(int *)(param_1 + 0x22c) + 100)
+                  );
+      FUN_00404bc8(param_1 + 0x220,*(undefined4 *)(*(int *)(param_1 + 0x22c) + 0x6c));
+      *(undefined1 *)(param_1 + 0x254) = 1;
+      FUN_004b62d8(*(undefined4 *)(param_1 + 0x218),*(undefined4 *)(param_1 + 0x210));
+    }
+  }
+  return;
+}
+

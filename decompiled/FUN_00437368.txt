@@ -1,0 +1,93 @@
+
+void FUN_00437368(int *param_1,byte param_2)
+
+{
+  byte bVar1;
+  undefined4 uVar2;
+  int iVar3;
+  undefined4 *puVar4;
+  undefined4 *puVar5;
+  undefined4 *in_FS_OFFSET;
+  byte bVar6;
+  undefined4 uStack_80;
+  undefined4 local_69;
+  undefined4 local_65;
+  undefined4 local_61;
+  undefined4 local_55;
+  undefined4 local_51;
+  undefined4 local_4d;
+  undefined4 local_49;
+  undefined2 local_45;
+  ushort local_43;
+  undefined4 local_41;
+  undefined4 local_29;
+  undefined4 local_25;
+  undefined4 local_21;
+  char local_15;
+  HDC local_14;
+  HPALETTE local_10;
+  byte local_9;
+  int *local_8;
+  
+  bVar6 = 0;
+  local_9 = param_2;
+  local_8 = param_1;
+  bVar1 = FUN_0043609c(param_1);
+  if (bVar1 != local_9) {
+    if (local_9 == 0) {
+      (**(code **)(*local_8 + 0x6c))(local_8,1);
+    }
+    else {
+      if (local_9 != 8) {
+        FUN_00403348(&local_69,0x54,0);
+        puVar4 = (undefined4 *)(local_8[10] + 0x18);
+        puVar5 = &local_69;
+        for (iVar3 = 6; iVar3 != 0; iVar3 = iVar3 + -1) {
+          *puVar5 = *puVar4;
+          puVar4 = puVar4 + (uint)bVar6 * -2 + 1;
+          puVar5 = puVar5 + (uint)bVar6 * -2 + 1;
+        }
+        local_15 = '\0';
+        local_55 = 0;
+        local_51 = 0x28;
+        local_4d = local_65;
+        local_49 = local_61;
+        local_45 = 1;
+        local_43 = (ushort)(byte)(&DAT_008c5963)[local_9];
+        local_10 = *(HPALETTE *)(local_8[10] + 0x10);
+        if (local_9 == 2) {
+          local_10 = DAT_008df894;
+        }
+        else if (local_9 == 3) {
+          GetDC((HWND)0x0);
+          local_14 = (HDC)FUN_0043088c();
+          local_10 = CreateHalftonePalette(local_14);
+          local_15 = '\x01';
+          uStack_80 = 0x437457;
+          ReleaseDC((HWND)0x0,local_14);
+        }
+        else if (local_9 == 5) {
+          local_41 = 3;
+          local_29 = 0xf800;
+          local_25 = 0x7e0;
+          local_21 = 0x1f;
+        }
+        uStack_80 = *in_FS_OFFSET;
+        *in_FS_OFFSET = &uStack_80;
+        puVar4 = &local_69;
+        uVar2 = (**(code **)(*local_8 + 100))();
+        FUN_004359b4(local_8,uVar2,local_10,puVar4);
+        *(bool *)((int)local_8 + 0x22) = local_10 != (HPALETTE)0x0;
+        *in_FS_OFFSET = uStack_80;
+        if (local_15 != '\0') {
+          uStack_80 = 0x4374c5;
+          DeleteObject(local_10);
+        }
+        return;
+      }
+      FUN_00430748(PTR_PTR_008de5b0);
+    }
+  }
+  return;
+}
+

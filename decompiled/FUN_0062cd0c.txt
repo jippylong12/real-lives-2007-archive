@@ -1,0 +1,239 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_0062cd0c(undefined4 param_1,char param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  uint uVar3;
+  float10 in_ST0;
+  float10 in_ST1;
+  float10 in_ST2;
+  
+  DAT_008e0d90 = 0x50;
+  DAT_008e0d94 = 0x3a;
+  DAT_008e0d8c = 0x1e;
+  FUN_00404bc8(&DAT_008e042c,"Bong-Chol");
+  FUN_00404bc8(&DAT_008e0430,"Bum-Kun");
+  FUN_00404bc8(&DAT_008e0434,"Chang-Hoi");
+  FUN_00404bc8(&DAT_008e0438,"Che-U");
+  FUN_00404bc8(&DAT_008e043c,"Chong-Il");
+  FUN_00404bc8(&DAT_008e0440,"Chong-Hoon");
+  FUN_00404bc8(&DAT_008e0444,"Chul-Soo");
+  FUN_00404bc8(&DAT_008e0448,"Dae-Du");
+  FUN_00404bc8(&DAT_008e044c,"Dae-Suk");
+  FUN_00404bc8(&DAT_008e0450,"Do-Keun");
+  FUN_00404bc8(&DAT_008e0454,"Chong-Hoon");
+  FUN_00404bc8(&DAT_008e0458,"Dong-Ju");
+  FUN_00404bc8(&DAT_008e045c,"Duk-Bae");
+  FUN_00404bc8(&DAT_008e0460,"Eun-Soo");
+  FUN_00404bc8(&DAT_008e0464,"Gil-Hyung");
+  FUN_00404bc8(&DAT_008e0468,"Gyong-Si");
+  FUN_00404bc8(&DAT_008e046c,"Ho-Bong");
+  FUN_00404bc8(&DAT_008e0470,"Hong-Chol");
+  FUN_00404bc8(&DAT_008e0474,"Hon-Yong");
+  FUN_00404bc8(&DAT_008e0478,"Ho-Pyong");
+  FUN_00404bc8(&DAT_008e047c,"Hyang-Soon");
+  FUN_00404bc8(&DAT_008e0480,"Hyun-Gi");
+  FUN_00404bc8(&DAT_008e0484,"Hyun-Shik");
+  FUN_00404bc8(&DAT_008e0488,"Il-Sung");
+  FUN_00404bc8(&DAT_008e048c,"In-Jung");
+  FUN_00404bc8(&DAT_008e0490,"Jae-Eun");
+  FUN_00404bc8(&DAT_008e0494,"Jae-Kwang");
+  FUN_00404bc8(&DAT_008e0498,"Jae-Yup");
+  FUN_00404bc8(&DAT_008e049c,"Jang-Won");
+  FUN_00404bc8(&DAT_008e04a0,"In-Tak");
+  FUN_00404bc8(&DAT_008e04a4,"Jae-Hwa");
+  FUN_00404bc8(&DAT_008e04a8,"Jang-Hyung");
+  FUN_00404bc8(&DAT_008e04ac,"Jin-Gui");
+  FUN_00404bc8(&DAT_008e04b0,"Jin-Siek");
+  FUN_00404bc8(&DAT_008e04b4,"Jin-Yong");
+  FUN_00404bc8(&DAT_008e04b8,"Jong-Kyu");
+  FUN_00404bc8(&DAT_008e04bc,"Jong-Pil");
+  FUN_00404bc8(&DAT_008e04c0,"Joon-Ho");
+  FUN_00404bc8(&DAT_008e04c4,"Jung-Chul");
+  FUN_00404bc8(&DAT_008e04c8,"Jung-Mo");
+  FUN_00404bc8(&DAT_008e04cc,"Jung-Moon");
+  FUN_00404bc8(&DAT_008e04d0,"Ki-Taek");
+  FUN_00404bc8(&DAT_008e04d4,"Kwang-Soo");
+  FUN_00404bc8(&DAT_008e04d8,"Kyo-Moon");
+  FUN_00404bc8(&DAT_008e04dc,"Kyu-Ha");
+  FUN_00404bc8(&DAT_008e04e0,"Lee-Sam");
+  FUN_00404bc8(&DAT_008e04e4,"Man-Shik");
+  FUN_00404bc8(&DAT_008e04e8,"Min-Sung");
+  FUN_00404bc8(&DAT_008e04ec,"Mu-Hak");
+  FUN_00404bc8(&DAT_008e04f0,"Myung-Bok");
+  FUN_00404bc8(&DAT_008e04f4,"Nun-Hel");
+  FUN_00404bc8(&DAT_008e04f8,"Ok-Kyun");
+  FUN_00404bc8(&DAT_008e04fc,"Po-Sun");
+  FUN_00404bc8(&DAT_008e0500,"Sang-Chul");
+  FUN_00404bc8(&DAT_008e0504,"Sang-Yong");
+  FUN_00404bc8(&DAT_008e0508,"Se-Hong");
+  FUN_00404bc8(&DAT_008e050c,"Se-Jin");
+  FUN_00404bc8(&DAT_008e0510,"Seok-Ju");
+  FUN_00404bc8(&DAT_008e0514,"Seong-Kim");
+  FUN_00404bc8(&DAT_008e0518,"Seung-Hae");
+  FUN_00404bc8(&DAT_008e051c,"Seung-Lip");
+  FUN_00404bc8(&DAT_008e0520,"Shin-Cho");
+  FUN_00404bc8(&DAT_008e0524,"Soo-Ann");
+  FUN_00404bc8(&DAT_008e0528,"Soon-Chun");
+  FUN_00404bc8(&DAT_008e052c,"Soon-Jung");
+  FUN_00404bc8(&DAT_008e0530,"Soon-Ok");
+  FUN_00404bc8(&DAT_008e0534,"Sung-Keun");
+  FUN_00404bc8(&DAT_008e0538,"Sung-U");
+  FUN_00404bc8(&DAT_008e053c,"Tae-Hyun");
+  FUN_00404bc8(&DAT_008e0540,"Tae-Wan");
+  FUN_00404bc8(&DAT_008e0544,"Tong-Lim");
+  FUN_00404bc8(&DAT_008e0548,"Wa-Dae");
+  FUN_00404bc8(&DAT_008e054c,"Wen-Mu");
+  FUN_00404bc8(&DAT_008e0550,"Yong-Chul");
+  FUN_00404bc8(&DAT_008e0554,"Yong-Jun");
+  FUN_00404bc8(&DAT_008e0558,"Young-A");
+  FUN_00404bc8(&DAT_008e055c,"Young-Bum");
+  FUN_00404bc8(&DAT_008e0560,"Young-Sam");
+  FUN_00404bc8(&DAT_008e0564,"Yun-Bok");
+  FUN_00404bc8(&DAT_008e0568,"Yun-Man");
+  FUN_00404bc8(&DAT_008dff7c,"Ae-Sook");
+  FUN_00404bc8(&DAT_008dff80,"Bok-Soon");
+  FUN_00404bc8(&DAT_008dff84,"Chan-Sook");
+  FUN_00404bc8(&DAT_008dff88,"Cho-Mi");
+  FUN_00404bc8(&DAT_008dff8c,"Chong-Kak");
+  FUN_00404bc8(&DAT_008dff90,"Chun-Yei");
+  FUN_00404bc8(&DAT_008dff94,"Chun-Ok");
+  FUN_00404bc8(&DAT_008dff98,"Eun-Seong");
+  FUN_00404bc8(&DAT_008dff9c,"Eun-Young");
+  FUN_00404bc8(&DAT_008dffa0,"Hee-Yun");
+  FUN_00404bc8(&DAT_008dffa4,"He-Suk");
+  FUN_00404bc8(&DAT_008dffa8,"Hwa-Soo");
+  FUN_00404bc8(&DAT_008dffac,"Hyang-Soon");
+  FUN_00404bc8(&DAT_008dffb0,"Hyoi-Soon");
+  FUN_00404bc8(&DAT_008dffb4,"Hyung-Sook");
+  FUN_00404bc8(&DAT_008dffb8,"Hyun-Jung");
+  FUN_00404bc8(&DAT_008dffbc,"Jae-Min");
+  FUN_00404bc8(&DAT_008dffc0,"Ji-Hwan");
+  FUN_00404bc8(&DAT_008dffc4,"Jin-Ho");
+  FUN_00404bc8(&DAT_008dffc8,"Jong-Hui");
+  FUN_00404bc8(&DAT_008dffcc,"Ju-Il");
+  FUN_00404bc8(&DAT_008dffd0,"Jung-A");
+  FUN_00404bc8(&DAT_008dffd4,"Jung-Jun");
+  FUN_00404bc8(&DAT_008dffd8,"Jung-Ming");
+  FUN_00404bc8(&DAT_008dffdc,"Jung-Park");
+  FUN_00404bc8(&DAT_008dffe0,"Kum-Ja");
+  FUN_00404bc8(&DAT_008dffe4,"Kwan-Sook");
+  FUN_00404bc8(&DAT_008dffe8,"Kyung-Hee");
+  FUN_00404bc8(&DAT_008dffec,"Kyung-Min");
+  FUN_00404bc8(&DAT_008dfff0,"Kyung-Wook");
+  FUN_00404bc8(&DAT_008dfff4,"Mi-Hyun");
+  FUN_00404bc8(&DAT_008dfff8,"Mi-Ja");
+  FUN_00404bc8(&DAT_008dfffc,"Mi-Soon");
+  FUN_00404bc8(&DAT_008e0000,"Myung-Sun");
+  FUN_00404bc8(&DAT_008e0004,"Nam-Sin");
+  FUN_00404bc8(&DAT_008e0008,"Ok-Hee");
+  FUN_00404bc8(&DAT_008e000c,"Ok-Jim");
+  FUN_00404bc8(&DAT_008e0010,"Ok-Rim");
+  FUN_00404bc8(&DAT_008e0014,"Sang-En");
+  FUN_00404bc8(&DAT_008e0018,"Sang-Me");
+  FUN_00404bc8(&DAT_008e001c,"Seon-Hwa");
+  FUN_00404bc8(&DAT_008e0020,"Se-Ri");
+  FUN_00404bc8(&DAT_008e0024,"Son-Yong");
+  FUN_00404bc8(&DAT_008e0028,"Soo-Jung");
+  FUN_00404bc8(&DAT_008e002c,"Soon-Bok");
+  FUN_00404bc8(&DAT_008e0030,"Soo-Yun");
+  FUN_00404bc8(&DAT_008e0034,"Su-Dae");
+  FUN_00404bc8(&DAT_008e0038,"Sung-Ah");
+  FUN_00404bc8(&DAT_008e003c,"Sung-Hee");
+  FUN_00404bc8(&DAT_008e0040,"Sun-Hy");
+  FUN_00404bc8(&DAT_008e0044,"Tae-Seon");
+  FUN_00404bc8(&DAT_008e0048,"Woo-Soon");
+  FUN_00404bc8(&DAT_008e004c,"Yang-Gae");
+  FUN_00404bc8(&DAT_008e0050,"Yong-Sook");
+  FUN_00404bc8(&DAT_008e0054,"Young-Ah");
+  FUN_00404bc8(&DAT_008e0058,"Yu-Min");
+  FUN_00404bc8(&DAT_008e005c,"Yung-Li");
+  FUN_00404bc8(&DAT_008e0060,"Zung-Bok");
+  FUN_00404bc8(&DAT_008e08dc,&DAT_0062e1bc);
+  FUN_00404bc8(&DAT_008e08e0,&DAT_0062e1c8);
+  FUN_00404bc8(&DAT_008e08e4,&DAT_0062e1d4);
+  FUN_00404bc8(&DAT_008e08e8,&DAT_0062e1e0);
+  FUN_00404bc8(&DAT_008e08ec,"Gwang");
+  FUN_00404bc8(&DAT_008e08f0,&DAT_0062e200);
+  FUN_00404bc8(&DAT_008e08f4,&DAT_0062e20c);
+  FUN_00404bc8(&DAT_008e08f8,&DAT_0062e218);
+  FUN_00404bc8(&DAT_008e08fc,&DAT_0062e224);
+  FUN_00404bc8(&DAT_008e0900,&DAT_0062e234);
+  FUN_00404bc8(&DAT_008e0904,&DAT_0062e244);
+  FUN_00404bc8(&DAT_008e0908,&DAT_0062e250);
+  FUN_00404bc8(&DAT_008e090c,&DAT_0062e260);
+  FUN_00404bc8(&DAT_008e0910,&DAT_0062e270);
+  FUN_00404bc8(&DAT_008e0914,&DAT_0062e27c);
+  FUN_00404bc8(&DAT_008e0918,&DAT_0062e288);
+  FUN_00404bc8(&DAT_008e091c,"Jae-Min");
+  FUN_00404bc8(&DAT_008e0920,&DAT_0062e298);
+  FUN_00404bc8(&DAT_008e0924,&DAT_0062e2a4);
+  FUN_00404bc8(&DAT_008e0928,&DAT_0062e2b0);
+  FUN_00404bc8(&DAT_008e092c,&DAT_0062e2bc);
+  FUN_00404bc8(&DAT_008e0930,&DAT_0062e2c8);
+  FUN_00404bc8(&DAT_008e0934,&DAT_0062e2d4);
+  FUN_00404bc8(&DAT_008e0938,&DAT_0062e2e0);
+  FUN_00404bc8(&DAT_008e093c,&DAT_0062e2ec);
+  FUN_00404bc8(&DAT_008e0940,&DAT_0062e2f8);
+  FUN_00404bc8(&DAT_008e0944,&DAT_0062e308);
+  FUN_00404bc8(&DAT_008e0948,&DAT_0062e314);
+  FUN_00404bc8(&DAT_008e094c,&DAT_0062e320);
+  FUN_00404bc8(&DAT_008e0950,&DAT_0062e330);
+  if (param_2 == '\0') {
+    iVar1 = FUN_00403368(DAT_008e0d94);
+    iVar2 = iVar1 + 1;
+    if (SCARRY4(iVar1,1)) {
+      iVar2 = thunk_FUN_00402974();
+    }
+    uVar3 = iVar2 - 1;
+    if (299 < uVar3) {
+      uVar3 = thunk_FUN_00402974();
+    }
+    FUN_00404bc8(&DAT_008e0d98,(&DAT_008dff78)[uVar3 + 1]);
+  }
+  else {
+    iVar1 = FUN_00403368(DAT_008e0d90);
+    iVar2 = iVar1 + 1;
+    if (SCARRY4(iVar1,1)) {
+      iVar2 = thunk_FUN_00402974();
+    }
+    uVar3 = iVar2 - 1;
+    if (299 < uVar3) {
+      uVar3 = thunk_FUN_00402974();
+    }
+    FUN_00404bc8(&DAT_008e0d98,*(undefined4 *)(&DAT_008e0428 + (uVar3 + 1) * 4));
+  }
+  FUN_00403384();
+  if (_DAT_0062e334 <= in_ST0) {
+    FUN_00403384();
+    if (_DAT_0062e34c <= in_ST1) {
+      FUN_00403384();
+      if ((float10)_DAT_0062e368 <= in_ST2) {
+        iVar1 = FUN_00403368(DAT_008e0d8c);
+        iVar2 = iVar1 + 1;
+        if (SCARRY4(iVar1,1)) {
+          iVar2 = thunk_FUN_00402974();
+        }
+        uVar3 = iVar2 - 1;
+        if (299 < uVar3) {
+          uVar3 = thunk_FUN_00402974();
+        }
+        FUN_00404bc8(&DAT_008e0d9c,*(undefined4 *)(&DAT_008e08d8 + (uVar3 + 1) * 4));
+      }
+      else {
+        FUN_00404bc8(&DAT_008e0d9c,&DAT_0062e374);
+      }
+    }
+    else {
+      FUN_00404bc8(&DAT_008e0d9c,&DAT_0062e360);
+    }
+  }
+  else {
+    FUN_00404bc8(&DAT_008e0d9c,&DAT_0062e348);
+  }
+  return;
+}
+

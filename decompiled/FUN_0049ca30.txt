@@ -1,0 +1,42 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_0049ca30(void)
+
+{
+  UINT uMode;
+  HMODULE hModule;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_18;
+  
+  if (PTR_DAT_008dedd8[0xc] != '\0') {
+    uMode = SetErrorMode(0x8000);
+    uStack_18 = *in_FS_OFFSET;
+    *in_FS_OFFSET = &uStack_18;
+    if (DAT_008dfc04 == (FARPROC)0x0) {
+      hModule = GetModuleHandleA("USER32");
+      DAT_008dfc04 = GetProcAddress(hModule,"WINNLSEnableIME");
+    }
+    if (DAT_008c6300 == (HMODULE)0x0) {
+      DAT_008c6300 = LoadLibraryA("imm32.dll");
+      if (DAT_008c6300 != (HMODULE)0x0) {
+        DAT_008dfc08 = GetProcAddress(DAT_008c6300,"ImmGetContext");
+        DAT_008dfc0c = GetProcAddress(DAT_008c6300,"ImmReleaseContext");
+        DAT_008dfc10 = GetProcAddress(DAT_008c6300,"ImmGetConversionStatus");
+        DAT_008dfc14 = GetProcAddress(DAT_008c6300,"ImmSetConversionStatus");
+        DAT_008dfc18 = GetProcAddress(DAT_008c6300,"ImmSetOpenStatus");
+        DAT_008dfc1c = GetProcAddress(DAT_008c6300,"ImmSetCompositionWindow");
+        DAT_008dfc20 = GetProcAddress(DAT_008c6300,"ImmSetCompositionFontA");
+        _DAT_008dfc24 = GetProcAddress(DAT_008c6300,"ImmGetCompositionStringA");
+        DAT_008dfc28 = GetProcAddress(DAT_008c6300,"ImmIsIME");
+        _DAT_008dfc2c = GetProcAddress(DAT_008c6300,"ImmNotifyIME");
+      }
+    }
+    *in_FS_OFFSET = uStack_18;
+    uStack_18 = 0x49cb9a;
+    SetErrorMode(uMode);
+    return;
+  }
+  return;
+}
+

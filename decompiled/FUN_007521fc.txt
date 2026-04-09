@@ -1,0 +1,228 @@
+
+void FUN_007521fc(undefined4 param_1)
+
+{
+  undefined1 *puVar1;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_218;
+  undefined1 *puStack_214;
+  undefined1 *puStack_210;
+  undefined1 local_20c [4];
+  undefined1 local_208 [8];
+  undefined1 local_200 [4];
+  undefined1 local_1fc [8];
+  undefined1 local_1f4 [4];
+  undefined1 local_1f0 [8];
+  undefined1 local_1e8 [4];
+  undefined1 local_1e4 [8];
+  undefined1 local_1dc [4];
+  undefined1 local_1d8 [8];
+  undefined1 local_1d0 [4];
+  undefined1 local_1cc [8];
+  undefined1 local_1c4 [12];
+  undefined1 local_1b8 [4];
+  undefined1 local_1b4 [8];
+  undefined1 local_1ac [4];
+  undefined1 local_1a8 [8];
+  undefined1 local_1a0 [4];
+  undefined1 local_19c [8];
+  undefined1 local_194 [4];
+  undefined1 local_190 [8];
+  undefined1 local_188 [4];
+  undefined1 local_184 [8];
+  undefined1 local_17c [4];
+  undefined1 local_178 [8];
+  undefined1 local_170 [4];
+  undefined1 local_16c [8];
+  undefined1 local_164 [4];
+  undefined1 local_160 [8];
+  undefined1 local_158 [4];
+  undefined1 local_154 [8];
+  undefined1 local_14c [4];
+  undefined1 local_148 [8];
+  undefined1 local_140 [4];
+  undefined1 local_13c [8];
+  undefined1 local_134 [4];
+  undefined1 local_130 [8];
+  undefined1 local_128 [4];
+  undefined1 local_124 [8];
+  undefined1 local_11c [4];
+  undefined1 local_118 [8];
+  undefined1 local_110 [12];
+  undefined1 local_104 [4];
+  undefined1 local_100 [8];
+  undefined1 local_f8 [4];
+  undefined1 local_f4 [8];
+  undefined1 local_ec [4];
+  undefined1 local_e8 [8];
+  undefined1 local_e0 [4];
+  undefined1 local_dc [8];
+  undefined1 local_d4 [4];
+  undefined1 local_d0 [8];
+  undefined1 local_c8 [4];
+  undefined1 local_c4 [8];
+  undefined1 local_bc [4];
+  undefined1 local_b8 [8];
+  undefined1 local_b0 [4];
+  undefined1 local_ac [8];
+  undefined1 local_a4 [4];
+  undefined1 local_a0 [8];
+  undefined1 local_98 [4];
+  undefined1 local_94 [8];
+  undefined1 local_8c [4];
+  undefined1 local_88 [8];
+  undefined1 local_80 [4];
+  undefined1 local_7c [8];
+  undefined1 local_74 [4];
+  undefined1 local_70 [8];
+  undefined1 local_68 [4];
+  undefined1 local_64 [4];
+  undefined1 local_60 [4];
+  undefined1 local_5c [4];
+  undefined1 local_58 [8];
+  undefined1 local_50 [4];
+  undefined1 local_4c [8];
+  undefined1 local_44 [4];
+  undefined1 local_40 [8];
+  undefined1 local_38 [4];
+  undefined1 local_34 [8];
+  undefined1 local_2c [4];
+  undefined1 local_28 [8];
+  undefined1 local_20 [4];
+  undefined1 local_1c [8];
+  undefined1 local_14 [4];
+  undefined1 local_10 [8];
+  undefined4 local_8;
+  
+  puStack_210 = (undefined1 *)0x752219;
+  local_8 = param_1;
+  FUN_004055d0(local_20c,PTR_DAT_006eadd8);
+  puStack_214 = &LAB_00752635;
+  uStack_218 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_218;
+  puStack_210 = &stack0xfffffffc;
+  FUN_00404b74(local_20c);
+  FUN_00404b74(local_208);
+  FUN_00404b74(local_200);
+  FUN_00404b74(local_1fc);
+  FUN_00404b74(local_1f4);
+  FUN_00404b74(local_1f0);
+  FUN_00404b74(local_1e8);
+  FUN_00404b74(local_1e4);
+  FUN_00404b74(local_1dc);
+  FUN_00404b74(local_1d8);
+  FUN_00404b74(local_1d0);
+  FUN_00404b74(local_1cc);
+  FUN_00404b74(local_1c4);
+  FUN_00404b74(local_1b8);
+  FUN_00404b74(local_1b4);
+  FUN_00404b74(local_1ac);
+  FUN_00404b74(local_1a8);
+  FUN_00404b74(local_1a0);
+  FUN_00404b74(local_19c);
+  FUN_00404b74(local_194);
+  FUN_00404b74(local_190);
+  FUN_00404b74(local_188);
+  FUN_00404b74(local_184);
+  FUN_00404b74(local_17c);
+  FUN_00404b74(local_178);
+  FUN_00404b74(local_170);
+  FUN_00404b74(local_16c);
+  FUN_00404b74(local_164);
+  FUN_00404b74(local_160);
+  FUN_00404c0c(local_158,"About 75% of Romanians belong to the Romanian Orthodox Church.");
+  FUN_00404c0c(local_154,
+               "7% are Roman Catholic, primarily near the Hungarian border. During the communist period, Romania\'s churches were allowed to continue operating as long as they did not criticize the government.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_14c,"Most Romanians earn enough to provide food and shelter and little else.");
+  FUN_00404c0c(local_148,
+               "Only about 15% of Romanians own television sets and very few have automobiles.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_140,"Unemployment is a serious problem in Romania.");
+  FUN_00404c0c(local_13c,
+               "The transition from a state-run economy to a market economy has resulted in unemployment and a decreased standard of living for most Romanians.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_134,
+               "Mistreatment of Roma (gypsy) people in Romania has caused many Roma to try to leave the country."
+              );
+  FUN_00404c0c(local_130,
+               "Germany has sent back many would-be Roma immigrants. Tension also exists in Transylvania between ethnic Hungarians and Romanians.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_128,
+               "Torture and mistreatment of prisoners by the police has been reported in Romania.");
+  FUN_00404c0c(local_124,
+               "Journalists who report corruption involving government official face imprisonment or heavy fines.\r\rSource: Amnesty International, "
+              );
+  FUN_00404c0c(local_124,"web.amnesty.org/report2006");
+  FUN_00404b74(local_11c);
+  FUN_00404b74(local_118);
+  FUN_00404b74(local_110);
+  FUN_00404b74(local_104);
+  FUN_00404b74(local_100);
+  FUN_00404b74(local_f8);
+  FUN_00404b74(local_f4);
+  FUN_00404b74(local_ec);
+  FUN_00404b74(local_e8);
+  FUN_00404b74(local_e0);
+  FUN_00404b74(local_dc);
+  FUN_00404b74(local_d4);
+  FUN_00404b74(local_d0);
+  FUN_00404b74(local_c8);
+  FUN_00404b74(local_c4);
+  FUN_00404b74(local_bc);
+  FUN_00404b74(local_b8);
+  FUN_00404b74(local_b0);
+  FUN_00404b74(local_ac);
+  FUN_00404c0c(local_a4,
+               "Romania is hot and sunny in the summertime and cold and cloudy during winter.");
+  FUN_00404c0c(local_a0,
+               "The climate is generally cooler and moister in the mountains and on the Transylvanian Plateau. Romania has four distinct seasons, with much of its precipitation falling in the spring and fall.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_98,
+               "Most Romanian villagers live in single-family houses. Urban Romanian generally live in apartment buildings."
+              );
+  FUN_00404c0c(local_94,
+               "Romanian apartment buildings were mostly built during the communist period and are generally cramped and lacking in facilities.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_8c,"A Romanian staple food is mamaliga, bread or mush made from corn meal.");
+  FUN_00404c0c(local_88,
+               "Romanians also enjoy grilled meats and sausages. Wine and plum brandy are popular drinks.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_80);
+  FUN_00404b74(local_7c);
+  FUN_00404b74(local_74);
+  FUN_00404b74(local_70);
+  FUN_00404c0c(local_68,
+               "Soviet occupation of Romania following World War II led to the formation of a communist Peoples Republic in 1947 and the abdication of the king."
+              );
+  FUN_00404c0c(local_64,
+               "The decades-long rule of President Nicolae Ceausescu became increasingly draconian through the 1980s. He was overthrown and executed in late 1989. Former communists dominated the government until 1996 when they were swept from power. Much economic restructuring remains to be carried out before Romania can achieve its hope of joining the EU.Quote from: World Factbook 2007, "
+              );
+  FUN_00404c0c(local_60,"education.yahoo.com/reference/factbook/ro/");
+  FUN_00404c0c(local_5c,
+               "The Carpathian Mountains separate the Transylvanian Plateau, in central and northwestern Romania, from the rest of the country."
+              );
+  FUN_00404c0c(local_58,
+               "The Transylvanian Plateau is generally between 1200 and 2000 feet in elevation. It is a region of farming, forestry, and mining. Bukovina, in the northern Carpathians, is a beautiful area of small villages. The regions to the south and east of the Carpathians, Moldavia, Walachia, and Banat, consist of hill country planted in vineyards and orchards, and flat lowlands growing cereals and vegetables. The capital city, Bucharest, is in Walachia. The Danube River forms much of Romania\'s southern border.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_50);
+  FUN_00404b74(local_4c);
+  FUN_00404b74(local_44);
+  FUN_00404b74(local_40);
+  FUN_00404b74(local_38);
+  FUN_00404b74(local_34);
+  FUN_00404b74(local_2c);
+  FUN_00404b74(local_28);
+  FUN_00404b74(local_20);
+  FUN_00404b74(local_1c);
+  FUN_00404b74(local_14);
+  FUN_00404b74(local_10);
+  FUN_006eb200(local_8,local_20c);
+  puVar1 = puStack_210;
+  *in_FS_OFFSET = uStack_218;
+  puStack_210 = &LAB_0075263c;
+  puStack_214 = (undefined1 *)0x752634;
+  FUN_004056a0(local_20c,PTR_DAT_006eadd8,puVar1);
+  return;
+}
+

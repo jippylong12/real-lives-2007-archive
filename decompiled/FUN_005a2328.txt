@@ -1,0 +1,31 @@
+
+void FUN_005a2328(int param_1)
+
+{
+  short sVar1;
+  short local_208;
+  undefined2 local_206;
+  undefined1 local_204;
+  undefined1 local_203 [255];
+  undefined1 local_104;
+  undefined1 local_103 [255];
+  
+  while( true ) {
+    while( true ) {
+      FUN_005a0840(*(undefined4 *)(param_1 + 0x104),&local_208);
+      sVar1 = FUN_005a0148(*(undefined4 *)(param_1 + 0x104));
+      if (sVar1 != 0x2c14) {
+        return;
+      }
+      if (local_208 != 4) break;
+      local_104 = FUN_005a23f8(param_1,local_103);
+      FUN_005a23f8(param_1,&local_206);
+      FUN_005a5c94(param_1,&local_104,local_206);
+    }
+    if (local_208 != 5) break;
+    local_204 = FUN_005a23f8(param_1,local_203);
+    FUN_005a5fc0(param_1,&local_204);
+  }
+  return;
+}
+

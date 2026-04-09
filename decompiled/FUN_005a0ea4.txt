@@ -1,0 +1,64 @@
+
+void FUN_005a0ea4(int param_1,char param_2)
+
+{
+  char cVar1;
+  uint uVar2;
+  int extraout_EDX;
+  undefined2 extraout_var;
+  undefined2 extraout_var_00;
+  bool bVar3;
+  undefined *puVar4;
+  undefined *local_128;
+  undefined *puStack_124;
+  undefined *puStack_120;
+  undefined *puStack_11c;
+  undefined *puStack_118;
+  int iStack_114;
+  undefined1 *local_110;
+  undefined *local_10c;
+  undefined1 local_108 [256];
+  
+  if ((*(byte *)(param_1 + 0x10c) & 2) != 0) {
+    local_10c = *(undefined **)(DAT_008cc4d4 + 0x99c);
+    local_110 = *(undefined1 **)(DAT_008cc4d4 + 0x998);
+    iStack_114 = *(undefined4 *)(DAT_008cc4d4 + 0x974);
+    puStack_118 = *(undefined **)(DAT_008cc4d4 + 0x970);
+    puStack_11c = (undefined *)0x5a0eea;
+    uVar2 = FUN_00405b94(*(int *)(param_1 + 8),*(int *)(param_1 + 8) >> 0x1f);
+    bVar3 = local_110 < uVar2;
+    local_110 = (undefined1 *)((int)local_110 - uVar2);
+    local_10c = (undefined *)(((int)local_10c - extraout_EDX) - (uint)bVar3);
+    iStack_114 = *(int *)(DAT_008cc4d4 + 0x974);
+    puStack_118 = *(undefined **)(DAT_008cc4d4 + 0x970);
+    puStack_11c = (undefined *)0x5a0f0e;
+    cVar1 = FUN_005a1b70(*(undefined4 *)(param_1 + 4));
+    if (cVar1 == '\0') {
+      local_10c = &DAT_005a0ff8;
+      local_110 = (undefined1 *)0x5a0f22;
+      FUN_005a0ae8(param_1,local_108);
+      local_110 = local_108;
+      iStack_114 = param_1 + 0xc;
+      puStack_118 = &DAT_005a0ff8;
+      puStack_11c = &DAT_005a0ff8;
+      puStack_120 = &DAT_005a0ff8;
+      puStack_124 = &DAT_005a0ff8;
+      local_128 = &DAT_005a0ff8;
+      FUN_00594f8c(DAT_008cc4d4,CONCAT22(extraout_var,0x27f4),&DAT_005a0ff8);
+    }
+    *(byte *)(param_1 + 0x10c) = *(byte *)(param_1 + 0x10c) & 0xfd;
+    if ((param_2 != '\0') && ((*(byte *)(param_1 + 0x10c) & 4) != 0)) {
+      cVar1 = FUN_005a1b70(*(undefined4 *)(param_1 + 4));
+      if (cVar1 == '\0') {
+        puVar4 = &DAT_005a0ff8;
+        FUN_005a0ae8(param_1,&local_128);
+        FUN_00594f8c(DAT_008cc4d4,CONCAT22(extraout_var_00,0x27f4),&DAT_005a0ff8,&DAT_005a0ff8,
+                     &DAT_005a0ff8,&DAT_005a0ff8,&DAT_005a0ff8,&DAT_005a0ff8,param_1 + 0xc,
+                     &local_128,puVar4);
+      }
+      *(byte *)(param_1 + 0x10c) = *(byte *)(param_1 + 0x10c) & 0xfb;
+    }
+  }
+  return;
+}
+

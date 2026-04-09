@@ -1,0 +1,10 @@
+
+void FUN_005d1e20(undefined4 param_1,uint param_2)
+
+{
+  FUN_0059b56c(param_1,0,param_1,1,0,*(uint *)(DAT_008cc4d4 + 0x9a8) - param_2,
+               (*(int *)(DAT_008cc4d4 + 0x9ac) - ((int)param_2 >> 0x1f)) -
+               (uint)(*(uint *)(DAT_008cc4d4 + 0x9a8) < param_2));
+  return;
+}
+

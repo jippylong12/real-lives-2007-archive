@@ -1,0 +1,72 @@
+
+void FUN_005bb9b0(int param_1,undefined4 param_2)
+
+{
+  undefined1 *puVar1;
+  char cVar2;
+  byte bVar3;
+  undefined4 uVar4;
+  undefined2 extraout_var;
+  undefined2 extraout_var_00;
+  int *in_FS_OFFSET;
+  undefined *puVar5;
+  int iStack_128;
+  undefined1 *puStack_124;
+  undefined1 *puStack_120;
+  undefined1 local_118 [256];
+  undefined4 local_18;
+  undefined1 local_11;
+  int local_10;
+  int local_c;
+  int local_8;
+  
+  puStack_120 = (undefined1 *)0x5bb9cd;
+  local_8 = param_1;
+  cVar2 = FUN_005acb34(param_1,&local_c,&local_11);
+  if (cVar2 != '\0') {
+    puStack_124 = &LAB_005bbafe;
+    iStack_128 = *in_FS_OFFSET;
+    *in_FS_OFFSET = (int)&iStack_128;
+    *(undefined1 *)(local_8 + 0x25c) = 1;
+    puStack_120 = &stack0xfffffffc;
+    FUN_005acca4(local_8);
+    FUN_005accd8(local_8);
+    local_18 = 1;
+    while( true ) {
+      FUN_005bb8c0(local_8,local_c,param_2,&local_18);
+      FUN_005acc94(local_8,local_18);
+      bVar3 = FUN_005d49e8(local_c);
+      if (1 < bVar3) break;
+      FUN_005d5c98(local_c,local_18);
+      uVar4 = FUN_005d5a90(local_c,local_18);
+      FUN_005acc28(local_8,uVar4,&local_10);
+      FUN_005accec(local_8);
+      if (0x40 < *(byte *)(local_8 + 0x25c)) {
+        puVar5 = &DAT_005bbb5c;
+        FUN_005aad48(local_8,local_118);
+        FUN_00594f8c(DAT_008cc4d4,CONCAT22(extraout_var,0x2305),&DAT_005bbb5c,&DAT_005bbb5c,
+                     &DAT_005bbb5c,&DAT_005bbb5c,&DAT_005bbb5c,&DAT_005bbb5c,local_8 + 0x110,
+                     local_118,puVar5);
+      }
+      FUN_005accc8(local_8,*(undefined4 *)(local_c + 0xc));
+      FUN_005acc58(local_8,local_c);
+      local_c = local_10;
+    }
+    FUN_005bbb60(local_8,local_c);
+    puVar1 = puStack_120;
+    *in_FS_OFFSET = iStack_128;
+    puStack_120 = (undefined1 *)0x5bbb54;
+    puStack_124 = (undefined1 *)0x5bbafd;
+    FUN_005acc58(local_8,local_c,puVar1);
+    return;
+  }
+  puStack_120 = &DAT_005bbb5c;
+  puStack_124 = (undefined1 *)0x5bbb18;
+  FUN_005aad48(local_8,local_118);
+  puStack_124 = local_118;
+  iStack_128 = local_8 + 0x110;
+  FUN_00594f8c(DAT_008cc4d4,CONCAT22(extraout_var_00,0x2305),&DAT_005bbb5c,&DAT_005bbb5c,
+               &DAT_005bbb5c,&DAT_005bbb5c,&DAT_005bbb5c,&DAT_005bbb5c);
+  return;
+}
+

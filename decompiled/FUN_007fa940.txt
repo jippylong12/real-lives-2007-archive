@@ -1,0 +1,309 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_007fa940(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  longlong lVar1;
+  int iVar2;
+  uint uVar3;
+  uint extraout_EDX;
+  int iVar4;
+  int extraout_EDX_00;
+  uint extraout_EDX_01;
+  int extraout_EDX_02;
+  uint extraout_EDX_03;
+  int extraout_EDX_04;
+  uint extraout_EDX_05;
+  int extraout_EDX_06;
+  
+  FUN_00404bc8(&DAT_008e0e80,"La Plata",param_3,param_1);
+  FUN_00404bc8(&DAT_008e0e84,"Buenos Aires");
+  DAT_008e0e88 = 0x33333333;
+  DAT_008e0e8c = 0xc0417333;
+  DAT_008e0e90 = 0x33333333;
+  DAT_008e0e94 = 0xc04cf333;
+  DAT_008e0e98 = 1;
+  DAT_008e0e99 = 0;
+  FUN_00404bc8(&DAT_008e0ea8,"Catamarca");
+  FUN_00404bc8(&DAT_008e0eac,"Catamarca");
+  _DAT_008e0eb0 = 0;
+  _DAT_008e0eb4 = 0xc03c8000;
+  _DAT_008e0eb8 = 0xcccccccd;
+  _DAT_008e0ebc = 0xc0506ccc;
+  DAT_008e0ec0 = 0;
+  DAT_008e0ec1 = 0;
+  FUN_00404bc8(&DAT_008e0ed0,"Resistencia");
+  FUN_00404bc8(&DAT_008e0ed4,"Chaco");
+  _DAT_008e0ed8 = 0;
+  _DAT_008e0edc = 0xc03b8000;
+  _DAT_008e0ee0 = 0;
+  _DAT_008e0ee4 = 0xc04d8000;
+  DAT_008e0ee8 = 0;
+  DAT_008e0ee9 = 0;
+  FUN_00404bc8(&DAT_008e0ef8,"Rawson");
+  FUN_00404bc8(&DAT_008e0efc,"Chubut");
+  _DAT_008e0f00 = 0x66666666;
+  _DAT_008e0f04 = 0xc045a666;
+  _DAT_008e0f08 = 0x66666666;
+  _DAT_008e0f0c = 0xc0504666;
+  DAT_008e0f10 = 1;
+  DAT_008e0f11 = 0;
+  FUN_00404bc8(&DAT_008e0f20,"Cordoba");
+  FUN_00404bc8(&DAT_008e0f24,"Cordoba");
+  _DAT_008e0f28 = 0x66666666;
+  _DAT_008e0f2c = 0xc03f6666;
+  _DAT_008e0f30 = 0xcccccccd;
+  _DAT_008e0f34 = 0xc0500ccc;
+  DAT_008e0f38 = 0;
+  DAT_008e0f39 = 0;
+  FUN_00404bc8(&DAT_008e0f48,"Corrientes");
+  FUN_00404bc8(&DAT_008e0f4c,"Corrientes");
+  _DAT_008e0f50 = 0;
+  _DAT_008e0f54 = 0xc03b8000;
+  _DAT_008e0f58 = 0x66666666;
+  _DAT_008e0f5c = 0xc04d6666;
+  DAT_008e0f60 = 0;
+  DAT_008e0f61 = 0;
+  FUN_00404bc8(&DAT_008e0f70,"Parana");
+  FUN_00404bc8(&DAT_008e0f74,"Entre Rios");
+  _DAT_008e0f78 = 0x33333333;
+  _DAT_008e0f7c = 0xc03fb333;
+  _DAT_008e0f80 = 0;
+  _DAT_008e0f84 = 0xc04e4000;
+  DAT_008e0f88 = 0;
+  DAT_008e0f89 = 0;
+  FUN_00404bc8(&DAT_008e0f98,"Formosa");
+  FUN_00404bc8(&DAT_008e0f9c,"Formosa");
+  _DAT_008e0fa0 = 0x33333333;
+  _DAT_008e0fa4 = 0xc03a3333;
+  _DAT_008e0fa8 = 0x9999999a;
+  _DAT_008e0fac = 0xc04d1999;
+  DAT_008e0fb0 = 0;
+  DAT_008e0fb1 = 0;
+  FUN_00404bc8(&DAT_008e0fc0,"San Salvador de Jujuy");
+  FUN_00404bc8(&DAT_008e0fc4,"Jujuy");
+  _DAT_008e0fc8 = 0x33333333;
+  _DAT_008e0fcc = 0xc0383333;
+  _DAT_008e0fd0 = 0x33333333;
+  _DAT_008e0fd4 = 0xc0505333;
+  DAT_008e0fd8 = 0;
+  DAT_008e0fd9 = 0;
+  FUN_00404bc8(&DAT_008e0fe8,"Santa Rosa");
+  FUN_00404bc8(&DAT_008e0fec,"La Pampa");
+  _DAT_008e0ff0 = 0x9999999a;
+  _DAT_008e0ff4 = 0xc0425999;
+  _DAT_008e0ff8 = 0xcccccccd;
+  _DAT_008e0ffc = 0xc0500ccc;
+  DAT_008e1000 = 0;
+  DAT_008e1001 = 0;
+  FUN_00404bc8(&DAT_008e1010,"La Rioja");
+  FUN_00404bc8(&DAT_008e1014,"La Rioja");
+  _DAT_008e1018 = 0x66666666;
+  _DAT_008e101c = 0xc03d6666;
+  _DAT_008e1020 = 0x33333333;
+  _DAT_008e1024 = 0xc050b333;
+  DAT_008e1028 = 0;
+  DAT_008e1029 = 0;
+  FUN_00404bc8(&DAT_008e1038,"Mendoza");
+  FUN_00404bc8(&DAT_008e103c,"Mendoza");
+  _DAT_008e1040 = 0x33333333;
+  _DAT_008e1044 = 0xc0407333;
+  _DAT_008e1048 = 0x33333333;
+  _DAT_008e104c = 0xc0513333;
+  DAT_008e1050 = 0;
+  DAT_008e1051 = 0;
+  FUN_00404bc8(&DAT_008e1060,"Posadas");
+  FUN_00404bc8(&DAT_008e1064,"Misiones");
+  _DAT_008e1068 = 0;
+  _DAT_008e106c = 0xc03b8000;
+  _DAT_008e1070 = 0x66666666;
+  _DAT_008e1074 = 0xc04be666;
+  DAT_008e1078 = 0;
+  DAT_008e1079 = 0;
+  FUN_00404bc8(&DAT_008e1088,"Neuquen");
+  FUN_00404bc8(&DAT_008e108c,"Neuquen");
+  _DAT_008e1090 = 0;
+  _DAT_008e1094 = 0xc0438000;
+  _DAT_008e1098 = 0x66666666;
+  _DAT_008e109c = 0xc0510666;
+  DAT_008e10a0 = 0;
+  DAT_008e10a1 = 0;
+  FUN_00404bc8(&DAT_008e10b0,"Viedma");
+  FUN_00404bc8(&DAT_008e10b4,"Rio Negro");
+  _DAT_008e10b8 = 0x66666666;
+  _DAT_008e10bc = 0xc0446666;
+  _DAT_008e10c0 = 0;
+  _DAT_008e10c4 = 0xc04f8000;
+  DAT_008e10c8 = 0;
+  DAT_008e10c9 = 0;
+  FUN_00404bc8(&DAT_008e10d8,"Salta");
+  FUN_00404bc8(&DAT_008e10dc,"Salta");
+  _DAT_008e10e0 = 0xcccccccd;
+  _DAT_008e10e4 = 0xc038cccc;
+  _DAT_008e10e8 = 0x9999999a;
+  _DAT_008e10ec = 0xc0505999;
+  DAT_008e10f0 = 0;
+  DAT_008e10f1 = 0;
+  FUN_00404bc8(&DAT_008e1100,"San Juan");
+  FUN_00404bc8(&DAT_008e1104,"San Juan");
+  _DAT_008e1108 = 0;
+  _DAT_008e110c = 0xc03f8000;
+  _DAT_008e1110 = 0;
+  _DAT_008e1114 = 0xc0512000;
+  DAT_008e1118 = 0;
+  DAT_008e1119 = 0;
+  FUN_00404bc8(&DAT_008e1128,"San Luis");
+  FUN_00404bc8(&DAT_008e112c,"San Luis");
+  _DAT_008e1130 = 0x66666666;
+  _DAT_008e1134 = 0xc040a666;
+  _DAT_008e1138 = 0x33333333;
+  _DAT_008e113c = 0xc0509333;
+  DAT_008e1140 = 0;
+  DAT_008e1141 = 0;
+  FUN_00404bc8(&DAT_008e1150,"Rio Gallegos");
+  FUN_00404bc8(&DAT_008e1154,"Santa Cruz");
+  _DAT_008e1158 = 0xcccccccd;
+  _DAT_008e115c = 0xc049cccc;
+  _DAT_008e1160 = 0xcccccccd;
+  _DAT_008e1164 = 0xc0514ccc;
+  DAT_008e1168 = 1;
+  DAT_008e1169 = 0;
+  FUN_00404bc8(&DAT_008e1178,"Santa Fe");
+  FUN_00404bc8(&DAT_008e117c,"Santa Fe");
+  _DAT_008e1180 = 0x33333333;
+  _DAT_008e1184 = 0xc03fb333;
+  _DAT_008e1188 = 0x9999999a;
+  _DAT_008e118c = 0xc04e5999;
+  DAT_008e1190 = 0;
+  DAT_008e1191 = 0;
+  FUN_00404bc8(&DAT_008e11a0,"Santiago del Estero");
+  FUN_00404bc8(&DAT_008e11a4,"Santiago del Estero");
+  _DAT_008e11a8 = 0xcccccccd;
+  _DAT_008e11ac = 0xc03bcccc;
+  _DAT_008e11b0 = 0x33333333;
+  _DAT_008e11b4 = 0xc0501333;
+  DAT_008e11b8 = 0;
+  DAT_008e11b9 = 0;
+  FUN_00404bc8(&DAT_008e11c8,"Ushuaia");
+  FUN_00404bc8(&DAT_008e11cc,"Tierra del Fuego");
+  _DAT_008e11d0 = 0x66666666;
+  _DAT_008e11d4 = 0xc04b6666;
+  _DAT_008e11d8 = 0x33333333;
+  _DAT_008e11dc = 0xc0511333;
+  DAT_008e11e0 = 0;
+  DAT_008e11e1 = 0;
+  FUN_00404bc8(&DAT_008e11f0,"San Miguel de Tucaman");
+  FUN_00404bc8(&DAT_008e11f4,"Tucaman");
+  _DAT_008e11f8 = 0xcccccccd;
+  _DAT_008e11fc = 0xc03acccc;
+  _DAT_008e1200 = 0xcccccccd;
+  _DAT_008e1204 = 0xc0504ccc;
+  DAT_008e1208 = 0;
+  DAT_008e1209 = 0;
+  FUN_00404bc8(&DAT_008e1218,"Buenos Aires");
+  FUN_00404bc8(&DAT_008e121c,"Distrito Federal");
+  _DAT_008e1220 = 0xcccccccd;
+  _DAT_008e1224 = 0xc0414ccc;
+  _DAT_008e1228 = 0x33333333;
+  _DAT_008e122c = 0xc04d3333;
+  DAT_008e1230 = 1;
+  DAT_008e1231 = 0;
+  FUN_00404bc8(&DAT_008e1240,"Rosario");
+  FUN_00404bc8(&DAT_008e1244,"Santa Fe");
+  _DAT_008e1248 = 0x33333333;
+  _DAT_008e124c = 0xc0407333;
+  _DAT_008e1250 = 0x9999999a;
+  _DAT_008e1254 = 0xc04e5999;
+  DAT_008e1258 = 0;
+  DAT_008e1259 = 0;
+  FUN_00404bc8(&DAT_008e1268,"Mar del Plata");
+  FUN_00404bc8(&DAT_008e126c,"Buenos Aires");
+  _DAT_008e1270 = 0x33333333;
+  _DAT_008e1274 = 0xc0407333;
+  _DAT_008e1278 = 0x9999999a;
+  _DAT_008e127c = 0xc04e5999;
+  DAT_008e1280 = 1;
+  DAT_008e1281 = 0;
+  FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x708,"Province");
+  DAT_008e3d60 = 0x1a;
+  DAT_008e3d64 = FUN_00403368(0x1b);
+  iVar2 = *(int *)PTR_DAT_008de32c + 0x54;
+  uVar3 = DAT_008e3d64 - 1;
+  if (299 < uVar3) {
+    iVar2 = thunk_FUN_00402974(iVar2);
+    uVar3 = extraout_EDX;
+  }
+  lVar1 = (longlong)(int)(uVar3 + 1) * 5;
+  iVar4 = (int)lVar1;
+  if (iVar4 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+    iVar4 = extraout_EDX_00;
+  }
+  FUN_00404bc8(iVar2,*(undefined4 *)(&DAT_008e0e58 + iVar4 * 8));
+  iVar2 = *(int *)PTR_DAT_008de32c + 0x718;
+  uVar3 = DAT_008e3d64 - 1;
+  if (299 < uVar3) {
+    iVar2 = thunk_FUN_00402974(iVar2);
+    uVar3 = extraout_EDX_01;
+  }
+  lVar1 = (longlong)(int)(uVar3 + 1) * 5;
+  iVar4 = (int)lVar1;
+  if (iVar4 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+    iVar4 = extraout_EDX_02;
+  }
+  FUN_00404bc8(iVar2,(&DAT_008e0e5c)[iVar4 * 2]);
+  iVar2 = *(int *)PTR_DAT_008de32c;
+  uVar3 = DAT_008e3d64 - 1;
+  if (299 < uVar3) {
+    iVar2 = thunk_FUN_00402974();
+    uVar3 = extraout_EDX_03;
+  }
+  lVar1 = (longlong)(int)(uVar3 + 1) * 5;
+  iVar4 = (int)lVar1;
+  if (iVar4 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+    iVar4 = extraout_EDX_04;
+  }
+  *(undefined4 *)(iVar2 + 0x6a0) = *(undefined4 *)(&DAT_008e0e60 + iVar4 * 8);
+  *(undefined4 *)(iVar2 + 0x6a4) = (&DAT_008e0e64)[iVar4 * 2];
+  iVar2 = *(int *)PTR_DAT_008de32c;
+  uVar3 = DAT_008e3d64 - 1;
+  if (299 < uVar3) {
+    iVar2 = thunk_FUN_00402974();
+    uVar3 = extraout_EDX_05;
+  }
+  lVar1 = (longlong)(int)(uVar3 + 1) * 5;
+  iVar4 = (int)lVar1;
+  if (iVar4 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+    iVar4 = extraout_EDX_06;
+  }
+  *(undefined4 *)(iVar2 + 0x6b8) = *(undefined4 *)(&DAT_008e0e68 + iVar4 * 8);
+  *(undefined4 *)(iVar2 + 0x6bc) = (&DAT_008e0e6c)[iVar4 * 2];
+  uVar3 = DAT_008e3d64 - 1;
+  if (299 < uVar3) {
+    uVar3 = thunk_FUN_00402974();
+  }
+  lVar1 = (longlong)(int)(uVar3 + 1) * 5;
+  iVar2 = (int)lVar1;
+  if (iVar2 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+  }
+  *(undefined *)(*(int *)PTR_DAT_008de32c + 0x738) = (&DAT_008e0e70)[iVar2 * 8];
+  uVar3 = DAT_008e3d64 - 1;
+  if (299 < uVar3) {
+    uVar3 = thunk_FUN_00402974();
+  }
+  lVar1 = (longlong)(int)(uVar3 + 1) * 5;
+  iVar2 = (int)lVar1;
+  if (iVar2 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+  }
+  *(undefined *)(*(int *)PTR_DAT_008de32c + 0xe4) = (&DAT_008e0e71)[iVar2 * 8];
+  FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x698,"Spanish");
+  FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x71c,"Roman Catholic");
+  return;
+}
+

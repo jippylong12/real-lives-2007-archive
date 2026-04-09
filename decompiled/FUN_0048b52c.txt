@@ -1,0 +1,30 @@
+
+LRESULT FUN_0048b52c(HWND param_1,byte param_2,undefined4 param_3,undefined4 *param_4,
+                    undefined4 param_5)
+
+{
+  undefined4 local_28;
+  undefined4 local_24;
+  undefined4 local_20;
+  undefined4 local_1c;
+  undefined1 local_18;
+  LRESULT local_14;
+  undefined4 local_10;
+  byte local_9;
+  HWND local_8;
+  
+  local_14 = 0;
+  if (param_1 != (HWND)0x0) {
+    local_28 = *param_4;
+    local_24 = param_4[1];
+    local_1c = param_5;
+    local_18 = DAT_008dfbec == '\x02';
+    local_20 = param_3;
+    local_10 = param_3;
+    local_9 = param_2;
+    local_8 = param_1;
+    local_14 = SendMessageA(param_1,0xb02f,(uint)param_2,(LPARAM)&local_28);
+  }
+  return local_14;
+}
+

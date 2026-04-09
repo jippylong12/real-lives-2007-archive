@@ -1,0 +1,14 @@
+
+void FUN_0047515c(int param_1,int param_2)
+
+{
+  if (*(int *)(param_1 + 600) != param_2) {
+    *(int *)(param_1 + 600) = param_2;
+    if (param_2 != 0) {
+      FUN_0042afd0(param_2,param_1);
+    }
+    FUN_0047506c(param_1);
+  }
+  return;
+}
+

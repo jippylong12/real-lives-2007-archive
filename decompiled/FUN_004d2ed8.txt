@@ -1,0 +1,23 @@
+
+void FUN_004d2ed8(undefined4 param_1)
+
+{
+  char cVar1;
+  int local_10;
+  int local_c;
+  undefined4 local_8;
+  
+  local_8 = param_1;
+  cVar1 = FUN_004970a0(param_1);
+  if (cVar1 != '\0') {
+    cVar1 = FUN_004d2998(local_8);
+    if (cVar1 != '\0') {
+      FUN_004d2be0(local_8,&local_c,&local_10);
+      if (local_c == local_10) {
+        FUN_004d2c40(local_8,local_c);
+      }
+    }
+  }
+  return;
+}
+

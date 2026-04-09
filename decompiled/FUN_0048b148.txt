@@ -1,0 +1,78 @@
+
+undefined1 FUN_0048b148(int param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  char cVar1;
+  HWND pHVar2;
+  DWORD dwThreadId;
+  BOOL BVar3;
+  WNDENUMPROC lpfn;
+  undefined4 *lParam;
+  RECT local_48;
+  tagRECT local_38;
+  undefined4 local_28;
+  HWND local_24;
+  HWND local_20;
+  undefined4 local_1c;
+  undefined4 local_18;
+  char local_14;
+  int local_10;
+  undefined1 local_9;
+  int local_8;
+  
+  local_9 = 1;
+  local_8 = param_1;
+  local_20 = (HWND)FUN_0048b60c(param_4 + -9);
+  pHVar2 = GetWindow(local_20,4);
+  if (pHVar2 != *(HWND *)(*(int *)PTR_DAT_008de9dc + 0x30)) {
+    local_10 = FUN_0048a28c(local_20);
+    if (local_10 == 0) {
+      return local_9;
+    }
+    for (; *(int *)(local_10 + 0x30) != 0; local_10 = *(int *)(local_10 + 0x30)) {
+    }
+    local_20 = (HWND)FUN_00496bd0(local_10);
+  }
+  if (local_20 != (HWND)0x0) {
+    for (local_10 = local_8; *(int *)(local_10 + 0x30) != 0; local_10 = *(int *)(local_10 + 0x30)) {
+    }
+    local_24 = (HWND)FUN_00496bd0(local_10);
+    if (local_20 != local_24) {
+      if (*(int *)(*(int *)(param_4 + -0x10) + 0x30) == 0) {
+        cVar1 = FUN_00403eec(*(undefined4 *)(param_4 + -0x10),PTR_PTR_00489168);
+        if (cVar1 == '\0') {
+          local_28 = 0;
+        }
+        else {
+          local_28 = FUN_00496bd0(*(undefined4 *)(param_4 + -0x10));
+        }
+      }
+      else {
+        for (local_10 = *(int *)(*(int *)(param_4 + -0x10) + 0x30); *(int *)(local_10 + 0x30) != 0;
+            local_10 = *(int *)(local_10 + 0x30)) {
+        }
+        local_28 = FUN_00496bd0(local_10);
+      }
+      local_14 = '\0';
+      local_1c = *(undefined4 *)(param_4 + -9);
+      local_18 = *(undefined4 *)(param_4 + -5);
+      lParam = &local_28;
+      lpfn = (WNDENUMPROC)&LAB_0048b0b4;
+      dwThreadId = GetCurrentThreadId();
+      EnumThreadWindows(dwThreadId,lpfn,(LPARAM)lParam);
+      if (local_14 != '\0') {
+        GetWindowRect(local_20,&local_38);
+        FUN_00403f5c(local_8,*(undefined4 *)(param_4 + -0x10),&local_48,param_4 + -1,param_4 + -9);
+        cVar1 = FUN_00403eec(DAT_008dfbd0,PTR_PTR_00487d54);
+        if ((((cVar1 == '\0') || (*(int *)(*(int *)(DAT_008dfbd0 + 0x38) + 0xa0) == 0)) ||
+            (pHVar2 = (HWND)FUN_00496bd0(*(undefined4 *)(*(int *)(DAT_008dfbd0 + 0x38) + 0xa0)),
+            pHVar2 != local_20)) &&
+           (BVar3 = IntersectRect(&local_38,&local_38,&local_48), BVar3 != 0)) {
+          local_9 = 0;
+        }
+      }
+    }
+  }
+  return local_9;
+}
+

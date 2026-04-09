@@ -1,0 +1,19 @@
+
+void FUN_0040a2e8(void)
+
+{
+  int iVar1;
+  
+  iVar1 = FUN_00406058(DAT_008df78c);
+  if (iVar1 == 0) {
+    FUN_00406214(&DAT_008df78c,PTR_DAT_004094f8,1,1);
+    FUN_00404bc8(DAT_008df78c,&DAT_0040a364);
+  }
+  iVar1 = FUN_00406058(DAT_008df790);
+  if (iVar1 == 0) {
+    FUN_00406214(&DAT_008df790,PTR_DAT_0040951c,1,1);
+    FUN_00404bc8(DAT_008df790,"False");
+  }
+  return;
+}
+

@@ -1,0 +1,14 @@
+
+void FUN_005be374(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined1 local_10c [256];
+  
+  if ((short)param_2 != 0) {
+    FUN_005aad48(param_1,local_10c,param_3,&DAT_005be3d4);
+    FUN_00594f8c(DAT_008cc4d4,param_2,&DAT_005be3d4,&DAT_005be3d4,&DAT_005be3d4,param_3,
+                 &DAT_005be3d4,&DAT_005be3d4,param_1 + 0x110,local_10c);
+  }
+  return;
+}
+

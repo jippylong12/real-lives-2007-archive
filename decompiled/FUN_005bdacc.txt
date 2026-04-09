@@ -1,0 +1,74 @@
+
+void FUN_005bdacc(int param_1)
+
+{
+  undefined1 *puVar1;
+  char cVar2;
+  undefined2 uVar3;
+  int iVar4;
+  undefined2 extraout_var;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uVar5;
+  undefined4 uStack_18;
+  undefined1 *puStack_14;
+  undefined1 *puStack_10;
+  
+  puStack_10 = (undefined1 *)0x5bdadc;
+  FUN_005aeeac(param_1);
+  puStack_10 = (undefined1 *)0x5bdae4;
+  FUN_005aef14(param_1);
+  puStack_10 = (undefined1 *)0x5bdaec;
+  cVar2 = FUN_005aad34(param_1);
+  if (cVar2 != '\0') {
+    puStack_10 = (undefined1 *)0x5bdafc;
+    FUN_005aaad8(param_1);
+    puStack_14 = &LAB_005bdbef;
+    uStack_18 = *in_FS_OFFSET;
+    *in_FS_OFFSET = &uStack_18;
+    puStack_10 = &stack0xfffffffc;
+    FUN_005aad60(param_1);
+    FUN_005aa688(param_1,CONCAT22(extraout_var,0x276));
+    FUN_005aab00(param_1);
+    FUN_005aab14(param_1,param_1 + 0x10c,4);
+    uVar3 = FUN_005be130(param_1);
+    FUN_005aab14(param_1,param_1 + 0x3a49,uVar3);
+    FUN_005aab14(param_1,param_1 + 0x8f2,1);
+    FUN_005aab14(param_1,param_1 + 0x8f1,1);
+    FUN_005aab28(param_1);
+    FUN_005aa77c(param_1);
+    FUN_005aad74(param_1);
+    FUN_005b9bb4(param_1);
+    uVar5 = 0x5bdbac;
+    iVar4 = FUN_005bdce4(param_1);
+    do {
+      uStack_18 = 1;
+      FUN_005bd9ac(param_1,iVar4,1,uVar5);
+      iVar4 = iVar4 + -1;
+    } while ((char)iVar4 != -1);
+    FUN_005bdcfc(param_1,0);
+    FUN_005ab36c(param_1);
+    puVar1 = puStack_10;
+    *in_FS_OFFSET = uStack_18;
+    puStack_10 = (undefined1 *)0x5bdc3b;
+    puStack_14 = (undefined1 *)0x5bdbee;
+    FUN_005aaaec(param_1,uStack_18,puVar1);
+    return;
+  }
+  puStack_10 = (undefined1 *)0x5bdbfe;
+  FUN_005b9bb4(param_1);
+  puStack_10 = (undefined1 *)0x5bdc06;
+  iVar4 = FUN_005bdce4(param_1);
+  do {
+    puStack_14 = (undefined1 *)0x5bdc1b;
+    FUN_005bd9ac(param_1,iVar4,1);
+    iVar4 = iVar4 + -1;
+  } while ((char)iVar4 != -1);
+  puStack_10 = (undefined1 *)0x5bdc2b;
+  FUN_005bdcfc(param_1,0);
+  puStack_10 = (undefined1 *)0x5bdc33;
+  FUN_005be2b0(param_1);
+  puStack_10 = (undefined1 *)0x5bdc3b;
+  FUN_005be3d8(param_1);
+  return;
+}
+

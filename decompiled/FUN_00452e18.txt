@@ -1,0 +1,10 @@
+
+int FUN_00452e18(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  if (DAT_008dfb24 == 0) {
+    DAT_008dfb24 = FUN_0040f4d8("comctl32.dll",param_2,param_3,param_3);
+  }
+  return DAT_008dfb24;
+}
+

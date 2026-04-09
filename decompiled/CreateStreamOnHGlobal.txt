@@ -1,0 +1,12 @@
+
+HRESULT __stdcall CreateStreamOnHGlobal(HGLOBAL hGlobal,BOOL fDeleteOnRelease,LPSTREAM *ppstm)
+
+{
+  HRESULT HVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x0041d5ec. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  HVar1 = CreateStreamOnHGlobal(hGlobal,fDeleteOnRelease,ppstm);
+  return HVar1;
+}
+

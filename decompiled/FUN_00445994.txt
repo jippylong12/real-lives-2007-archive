@@ -1,0 +1,90 @@
+
+void FUN_00445994(int param_1)
+
+{
+  longlong lVar1;
+  char cVar2;
+  HGDIOBJ h;
+  int iVar3;
+  HWND hWnd;
+  int y;
+  undefined4 *in_FS_OFFSET;
+  HWND hWndInsertAfter;
+  int cx;
+  int cy;
+  UINT uFlags;
+  undefined4 uStack_7c;
+  tagTEXTMETRICA local_6c;
+  int *local_34;
+  int local_30;
+  int local_2c;
+  HDWP local_28;
+  HGDIOBJ local_24;
+  HDC local_20;
+  int local_1c;
+  int local_18;
+  int local_14;
+  int local_10;
+  int local_c;
+  int local_8;
+  
+  if ((*(int *)(*(int *)(param_1 + 0x210) + 8) != 0) && (*(char *)(param_1 + 0x220) == '\0')) {
+    local_8 = param_1;
+    local_20 = GetDC((HWND)0x0);
+    h = (HGDIOBJ)FUN_0042ed94(*(undefined4 *)(local_8 + 0x68));
+    uStack_7c = 0x4459e0;
+    local_24 = SelectObject(local_20,h);
+    uStack_7c = 0x4459f0;
+    GetTextMetricsA(local_20,&local_6c);
+    uStack_7c = 0x4459fd;
+    SelectObject(local_20,local_24);
+    uStack_7c = 0x445a08;
+    ReleaseDC((HWND)0x0,local_20);
+    local_c = (*(int *)(*(int *)(local_8 + 0x210) + 8) + *(int *)(local_8 + 0x21c) + -1) /
+              *(int *)(local_8 + 0x21c);
+    local_10 = (*(int *)(local_8 + 0x48) + -10) / *(int *)(local_8 + 0x21c);
+    local_1c = (*(int *)(local_8 + 0x4c) - local_6c.tmHeight) + -5;
+    local_14 = local_1c / local_c;
+    local_18 = local_1c % local_c >> 1;
+    if (local_18 < 0) {
+      local_18 = local_18 + (uint)((local_1c % local_c & 1U) != 0);
+    }
+    local_18 = local_18 + local_6c.tmHeight + 1;
+    local_28 = BeginDeferWindowPos(*(int *)(*(int *)(local_8 + 0x210) + 8));
+    uStack_7c = *in_FS_OFFSET;
+    *in_FS_OFFSET = &uStack_7c;
+    iVar3 = *(int *)(*(int *)(local_8 + 0x210) + 8);
+    if (-1 < iVar3 + -1) {
+      local_1c = 0;
+      local_30 = iVar3;
+      do {
+        local_34 = (int *)FUN_00420bf8(*(undefined4 *)(local_8 + 0x210),local_1c);
+        (**(code **)(*local_34 + 0x70))(local_34,*(undefined1 *)(local_8 + 0x5f));
+        lVar1 = (longlong)(local_1c / local_c) * (longlong)local_10;
+        local_2c = (int)lVar1 + 8;
+        cVar2 = FUN_00403f5c(local_34,(int)((ulonglong)lVar1 >> 0x20));
+        if (cVar2 != '\0') {
+          iVar3 = FUN_0048da78(local_8);
+          local_2c = (iVar3 - local_2c) - local_10;
+        }
+        uFlags = 0x14;
+        y = (local_1c % local_c) * local_14 + local_18;
+        hWndInsertAfter = (HWND)0x0;
+        iVar3 = local_2c;
+        cx = local_10;
+        cy = local_14;
+        hWnd = (HWND)FUN_00496bd0(local_34);
+        local_28 = DeferWindowPos(local_28,hWnd,hWndInsertAfter,iVar3,y,cx,cy,uFlags);
+        FUN_0048e0ec(local_34,1);
+        local_1c = local_1c + 1;
+        local_30 = local_30 + -1;
+      } while (local_30 != 0);
+    }
+    *in_FS_OFFSET = uStack_7c;
+    uStack_7c = 0x445b6b;
+    EndDeferWindowPos(local_28);
+    return;
+  }
+  return;
+}
+

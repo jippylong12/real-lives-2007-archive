@@ -1,0 +1,96 @@
+
+void FUN_0042ed94(int param_1)
+
+{
+  undefined1 *puVar1;
+  char cVar2;
+  int iVar3;
+  HFONT pHVar4;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_70;
+  undefined1 *puStack_6c;
+  undefined1 *puStack_68;
+  undefined4 uStack_64;
+  undefined1 *puStack_60;
+  undefined1 *puStack_5c;
+  undefined4 local_58;
+  undefined4 local_54;
+  undefined4 local_50;
+  LOGFONTA local_4c;
+  int local_10;
+  undefined4 local_c;
+  int local_8;
+  
+  puStack_5c = &stack0xfffffffc;
+  local_58 = 0;
+  local_54 = 0;
+  local_50 = 0;
+  puStack_60 = &LAB_0042ef24;
+  uStack_64 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_64;
+  local_10 = *(int *)(param_1 + 0x10);
+  local_8 = param_1;
+  if (*(int *)(local_10 + 8) == 0) {
+    puStack_68 = (undefined1 *)0x42edd6;
+    FUN_0042dee8(DAT_008df8e0);
+    puStack_6c = &LAB_0042eef9;
+    uStack_70 = *in_FS_OFFSET;
+    *in_FS_OFFSET = &uStack_70;
+    puStack_68 = &stack0xfffffffc;
+    if (*(int *)(local_10 + 8) == 0) {
+      local_4c.lfHeight = *(LONG *)(local_10 + 0x14);
+      local_4c.lfWidth = 0;
+      local_4c.lfEscapement = 0;
+      local_4c.lfOrientation = 0;
+      if ((*(byte *)(local_10 + 0x19) & 1) == 0) {
+        local_4c.lfWeight = 400;
+      }
+      else {
+        local_4c.lfWeight = 700;
+      }
+      local_4c.lfItalic = (*(byte *)(local_10 + 0x19) & 2) != 0;
+      local_4c.lfUnderline = (*(byte *)(local_10 + 0x19) & 4) != 0;
+      local_4c.lfStrikeOut = (*(byte *)(local_10 + 0x19) & 8) != 0;
+      local_4c.lfCharSet = *(BYTE *)(local_10 + 0x1a);
+      puStack_68 = &stack0xfffffffc;
+      FUN_00404dd8(&local_50,local_10 + 0x1b);
+      iVar3 = FUN_00409ab4(local_50,"Default");
+      if (iVar3 == 0) {
+        FUN_00404dd8(&local_54,s_MS_Sans_Serif_008c56af);
+        FUN_0040ae00(local_4c.lfFaceName,local_54);
+      }
+      else {
+        FUN_00404dd8(&local_58,local_10 + 0x1b);
+        FUN_0040ae00(local_4c.lfFaceName,local_58);
+      }
+      local_4c.lfQuality = '\0';
+      local_4c.lfOutPrecision = '\0';
+      local_4c.lfClipPrecision = '\0';
+      cVar2 = FUN_0042f0e0(local_8);
+      if (cVar2 == '\x01') {
+        local_4c.lfPitchAndFamily = '\x02';
+      }
+      else if (cVar2 == '\x02') {
+        local_4c.lfPitchAndFamily = '\x01';
+      }
+      else {
+        local_4c.lfPitchAndFamily = '\0';
+      }
+      pHVar4 = CreateFontIndirectA(&local_4c);
+      *(HFONT *)(local_10 + 8) = pHVar4;
+    }
+    puVar1 = puStack_68;
+    *in_FS_OFFSET = uStack_70;
+    puStack_68 = (undefined1 *)0x42ef00;
+    puStack_6c = (undefined1 *)0x42eef8;
+    FUN_0042df00(DAT_008df8e0,uStack_70,puVar1);
+    return;
+  }
+  local_c = *(undefined4 *)(local_10 + 8);
+  *in_FS_OFFSET = uStack_64;
+  puStack_5c = &LAB_0042ef2b;
+  puStack_60 = (undefined1 *)0x42ef23;
+  FUN_00404b98(&local_58,3,&stack0xfffffffc);
+  return;
+}
+

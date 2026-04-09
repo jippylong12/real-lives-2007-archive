@@ -1,0 +1,20 @@
+
+void FUN_004f4028(int *param_1,int param_2)
+
+{
+  int iVar1;
+  undefined2 extraout_var;
+  
+  iVar1 = FUN_00420c98(param_1[0xba],param_2);
+  if (iVar1 != -1) {
+    FUN_004f0458(param_2);
+    *(undefined4 *)(param_2 + 0x68) = 0;
+    if ((short)param_1[0x1e] == *(short *)(param_2 + 0x44)) {
+      FUN_0048e63c(param_1,CONCAT22(extraout_var,(short)param_1[0x9a]));
+    }
+    FUN_004209dc(param_1[0xba],iVar1);
+    (**(code **)(*param_1 + 0x7c))();
+  }
+  return;
+}
+

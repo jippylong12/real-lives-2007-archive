@@ -1,0 +1,30 @@
+
+void FUN_005e99d0(undefined4 param_1,ushort param_2,int *param_3,int param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  char *pcVar3;
+  uint local_c;
+  
+  FUN_00421e48(param_1);
+  if ((param_2 != 0) && (local_c = (uint)param_2, -1 < (int)(local_c - 1))) {
+    do {
+      iVar1 = *param_3;
+      iVar2 = FUN_00421d48(param_1);
+      FUN_00404dd8(iVar2 + 0x24,iVar1 + 2);
+      FUN_005eb1b8(iVar2,*(undefined1 *)(iVar1 + 0xa4),*(undefined1 *)(iVar1 + 0xa5));
+      pcVar3 = (char *)((uint)*(ushort *)(iVar1 + 0xac) + param_4);
+      if (*pcVar3 == '\0') {
+        FUN_005ea820(iVar2);
+      }
+      else {
+        FUN_005eb3f8(iVar2,pcVar3 + 1);
+      }
+      param_3 = param_3 + 1;
+      local_c = local_c - 1;
+    } while (local_c != 0);
+  }
+  return;
+}
+

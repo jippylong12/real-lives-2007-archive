@@ -1,0 +1,12 @@
+
+bool FUN_004d703c(undefined4 param_1)
+
+{
+  HWND hWnd;
+  BOOL BVar1;
+  
+  hWnd = (HWND)FUN_00496bd0(param_1);
+  BVar1 = IsWindowVisible(hWnd);
+  return BVar1 != 0;
+}
+

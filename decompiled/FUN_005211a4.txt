@@ -1,0 +1,94 @@
+
+int FUN_005211a4(int param_1,int param_2,undefined4 param_3,undefined4 param_4,undefined4 param_5)
+
+{
+  char cVar1;
+  int iVar2;
+  undefined4 uVar3;
+  int iVar4;
+  
+  if (*(char *)(param_2 + 0xc) == '\x01') {
+    iVar4 = FUN_00591f70(*(undefined4 *)PTR_DAT_008de2c4);
+    FUN_0058191c(iVar4,param_2);
+    (**(code **)(**(int **)(iVar4 + 0x250) + 8))();
+    uVar3 = FUN_005211a4(param_1,*(undefined4 *)(param_2 + 0x244),param_3,param_4,param_5);
+    *(undefined4 *)(iVar4 + 0x244) = uVar3;
+  }
+  else if (*(char *)(param_2 + 0xc) == '\x02') {
+    if ((byte)(*(char *)(param_2 + 0xd) - 3U) < 6) {
+      cVar1 = FUN_0057d32c(*(undefined4 *)(param_2 + 0x244));
+      if ((cVar1 != '\0') && (cVar1 = FUN_0057d32c(*(undefined4 *)(param_2 + 0x248)), cVar1 != '\0')
+         ) {
+        iVar4 = FUN_00580b7c(*(undefined4 *)(param_2 + 0x244));
+        iVar2 = FUN_00580b7c(*(undefined4 *)(param_2 + 0x248));
+        if (*(int *)(iVar4 + 0x220) != *(int *)(iVar2 + 0x220)) {
+          iVar4 = FUN_00591f70(*(undefined4 *)PTR_DAT_008de2c4);
+          FUN_0058191c(iVar4,param_2);
+          (**(code **)(**(int **)(iVar4 + 0x250) + 8))();
+          cVar1 = FUN_0058cbe4(*(undefined4 *)(param_2 + 0x244));
+          if (((cVar1 != '\0') &&
+              (cVar1 = FUN_0058cbe4(*(undefined4 *)(param_2 + 0x248)), cVar1 != '\0')) &&
+             (*(char *)(*(int *)(param_2 + 0x244) + 0xd) ==
+              *(char *)(*(int *)(param_2 + 0x248) + 0xd))) {
+            *(undefined1 *)(iVar4 + 0x234) = 1;
+          }
+          uVar3 = FUN_005211a4(param_1,*(undefined4 *)(param_2 + 0x248),param_3,param_4,param_5);
+          *(undefined4 *)(iVar4 + 0x244) = uVar3;
+          uVar3 = FUN_00576930(*(undefined4 *)(param_2 + 0x248),*(undefined4 *)(param_2 + 0x244),
+                               param_3,param_4,param_5);
+          *(undefined4 *)(iVar4 + 0x248) = uVar3;
+          FUN_005769dc(iVar4);
+          return iVar4;
+        }
+        if (*(int *)(iVar4 + 0x220) != *(int *)(param_1 + 0xc)) {
+          iVar4 = FUN_00591f70(*(undefined4 *)PTR_DAT_008de2c4);
+          FUN_0058191c(iVar4,param_2);
+          (**(code **)(**(int **)(iVar4 + 0x250) + 8))();
+          uVar3 = FUN_00576930(*(undefined4 *)(param_2 + 0x244),*(undefined4 *)(param_2 + 0x244),
+                               param_3,param_4,param_5);
+          *(undefined4 *)(iVar4 + 0x244) = uVar3;
+          uVar3 = FUN_00576930(*(undefined4 *)(param_2 + 0x244),*(undefined4 *)(param_2 + 0x248),
+                               param_3,param_4,param_5);
+          *(undefined4 *)(iVar4 + 0x248) = uVar3;
+          return iVar4;
+        }
+        iVar4 = FUN_005761e0(param_2,param_3,param_5,1,0,param_4);
+        return iVar4;
+      }
+      cVar1 = FUN_0057d32c(*(undefined4 *)(param_2 + 0x244));
+      if ((cVar1 == '\0') && (cVar1 = FUN_0057d32c(*(undefined4 *)(param_2 + 0x248)), cVar1 != '\0')
+         ) {
+        FUN_00576a44(param_2);
+      }
+      iVar4 = FUN_00580b7c(*(undefined4 *)(param_2 + 0x244));
+      if (*(int *)(iVar4 + 0x220) == *(int *)(param_1 + 0xc)) {
+        iVar4 = FUN_005761e0(param_2,param_3,param_5,1,0,param_4);
+      }
+      else {
+        iVar4 = FUN_00591f70(*(undefined4 *)PTR_DAT_008de2c4);
+        FUN_0058191c(iVar4,param_2);
+        (**(code **)(**(int **)(iVar4 + 0x250) + 8))();
+        uVar3 = FUN_00576930(*(undefined4 *)(param_2 + 0x244),*(undefined4 *)(param_2 + 0x244),
+                             param_3,param_4,param_5);
+        *(undefined4 *)(iVar4 + 0x244) = uVar3;
+        uVar3 = FUN_00576930(*(undefined4 *)(param_2 + 0x244),*(undefined4 *)(param_2 + 0x248),
+                             param_3,param_4,param_5);
+        *(undefined4 *)(iVar4 + 0x248) = uVar3;
+      }
+    }
+    else {
+      iVar4 = FUN_00591f70(*(undefined4 *)PTR_DAT_008de2c4);
+      FUN_0058191c(iVar4,param_2);
+      (**(code **)(**(int **)(iVar4 + 0x250) + 8))();
+      uVar3 = FUN_005211a4(param_1,*(undefined4 *)(param_2 + 0x244),param_3,param_4,param_5);
+      *(undefined4 *)(iVar4 + 0x244) = uVar3;
+      uVar3 = FUN_005211a4(param_1,*(undefined4 *)(param_2 + 0x248),param_3,param_4,param_5);
+      *(undefined4 *)(iVar4 + 0x248) = uVar3;
+    }
+  }
+  else {
+    iVar4 = FUN_005761e0(param_2,param_3,param_5,1,0,param_4);
+  }
+  return iVar4;
+}
+

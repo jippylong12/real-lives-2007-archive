@@ -1,0 +1,219 @@
+
+void FUN_0052b528(int param_1)
+
+{
+  undefined4 uVar1;
+  undefined1 *puVar2;
+  char cVar3;
+  undefined2 uVar4;
+  int iVar5;
+  undefined2 extraout_var;
+  undefined2 extraout_var_00;
+  undefined2 extraout_var_01;
+  undefined2 extraout_var_02;
+  undefined2 extraout_var_03;
+  undefined4 *in_FS_OFFSET;
+  undefined4 local_134;
+  undefined4 local_130;
+  undefined4 local_12c;
+  undefined4 local_128;
+  undefined4 local_124;
+  undefined4 local_120;
+  undefined4 local_11c;
+  undefined4 local_118;
+  undefined4 local_114;
+  undefined4 local_110;
+  undefined4 local_10c;
+  undefined4 local_108;
+  undefined1 local_104 [192];
+  undefined4 uStack_44;
+  undefined *puStack_40;
+  undefined4 uStack_3c;
+  char *pcStack_38;
+  undefined *puStack_34;
+  undefined *puStack_30;
+  undefined *puStack_2c;
+  undefined *puStack_28;
+  undefined *puStack_24;
+  undefined *puStack_20;
+  undefined1 *puStack_1c;
+  undefined1 *puStack_18;
+  
+  puStack_18 = &stack0xfffffffc;
+  iVar5 = 0x26;
+  do {
+    iVar5 = iVar5 + -1;
+  } while (iVar5 != 0);
+  puStack_1c = &LAB_0052b909;
+  puStack_20 = (undefined *)*in_FS_OFFSET;
+  *in_FS_OFFSET = &puStack_20;
+  uVar1 = *(undefined4 *)(*(int *)(param_1 + 4) + 0x10c);
+  puStack_24 = (undefined *)0x52b55e;
+  cVar3 = FUN_00582c18(uVar1,&DAT_0052b920);
+  if (cVar3 != '\0') {
+    puStack_24 = (undefined *)0x52b56d;
+    FUN_0058261c(uVar1);
+    puStack_24 = (undefined *)0x52b579;
+    cVar3 = FUN_00582c18(uVar1,"MAJOR");
+    if (cVar3 == '\0') {
+      puStack_24 = (undefined *)0x52b6f7;
+      cVar3 = FUN_00582c18(uVar1,"MINOR");
+      if (cVar3 == '\0') {
+        puStack_24 = &DAT_0052b948;
+        puStack_28 = &DAT_0052b948;
+        puStack_2c = &DAT_0052b948;
+        puStack_30 = &DAT_0052b948;
+        puStack_34 = &DAT_0052b948;
+        pcStack_38 = "MAJOR or MINOR keyword expected after USER keyword, instead found \'";
+        uStack_3c = 0x52b894;
+        FUN_00582b20(uVar1,&local_134);
+        uStack_3c = local_134;
+        puStack_40 = &DAT_0052b99c;
+        uStack_44 = 0x52b8af;
+        FUN_00404f10(&local_130,3);
+        puStack_18 = (undefined1 *)0x52b8c5;
+        FUN_00404e2c(local_104,local_130,0xff);
+        puStack_18 = local_104;
+        puStack_1c = &DAT_0052b948;
+        puStack_20 = &DAT_0052b948;
+        puStack_24 = (undefined *)0x52b8eb;
+        FUN_00594f8c(*(undefined4 *)PTR_DAT_008de2c4,CONCAT22(extraout_var_03,0x2ead),&DAT_0052b948)
+        ;
+      }
+      else {
+        puStack_24 = (undefined *)0x52b706;
+        FUN_0058261c(uVar1);
+        puStack_24 = (undefined *)0x52b712;
+        cVar3 = FUN_00582c18(uVar1,"VERSION");
+        if (cVar3 == '\0') {
+          puStack_24 = &DAT_0052b948;
+          puStack_28 = &DAT_0052b948;
+          puStack_2c = &DAT_0052b948;
+          puStack_30 = &DAT_0052b948;
+          puStack_34 = &DAT_0052b948;
+          pcStack_38 = "VERSION keyword expected after MINOR keyword, instead found \'";
+          uStack_3c = 0x52b745;
+          FUN_00582b20(uVar1,&local_120);
+          uStack_3c = local_120;
+          puStack_40 = &DAT_0052b99c;
+          uStack_44 = 0x52b760;
+          FUN_00404f10(&local_11c,3);
+          puStack_18 = (undefined1 *)0x52b776;
+          FUN_00404e2c(local_104,local_11c,0xff);
+          puStack_18 = local_104;
+          puStack_1c = &DAT_0052b948;
+          puStack_20 = &DAT_0052b948;
+          puStack_24 = (undefined *)0x52b79c;
+          FUN_00594f8c(*(undefined4 *)PTR_DAT_008de2c4,CONCAT22(extraout_var_01,0x2ead),
+                       &DAT_0052b948);
+        }
+        puStack_24 = (undefined *)0x52b7a3;
+        FUN_0058261c(uVar1);
+        puStack_24 = (undefined *)0x52b7ac;
+        cVar3 = FUN_00582c80(uVar1,6);
+        if (cVar3 == '\0') {
+          puStack_24 = &DAT_0052b948;
+          puStack_28 = &DAT_0052b948;
+          puStack_2c = &DAT_0052b948;
+          puStack_30 = &DAT_0052b948;
+          puStack_34 = &DAT_0052b948;
+          pcStack_38 = "Integer value expected after VERSION keyword, instead found \'";
+          uStack_3c = 0x52b80d;
+          FUN_00582b20(uVar1,&local_12c);
+          uStack_3c = local_12c;
+          puStack_40 = &DAT_0052b99c;
+          uStack_44 = 0x52b828;
+          FUN_00404f10(&local_128,3);
+          puStack_18 = (undefined1 *)0x52b83e;
+          FUN_00404e2c(local_104,local_128,0xff);
+          puStack_18 = local_104;
+          puStack_1c = &DAT_0052b948;
+          puStack_20 = &DAT_0052b948;
+          puStack_24 = (undefined *)0x52b864;
+          FUN_00594f8c(*(undefined4 *)PTR_DAT_008de2c4,CONCAT22(extraout_var_02,0x2ead),
+                       &DAT_0052b948);
+        }
+        else {
+          puStack_24 = (undefined *)0x52b7bd;
+          FUN_00582b20(uVar1,&local_124);
+          puStack_24 = (undefined *)0x52b7c8;
+          uVar4 = FUN_0040a1d8(local_124);
+          *(undefined2 *)(param_1 + 0x8ba) = uVar4;
+          *(undefined1 *)(param_1 + 0x8cf) = 1;
+          puStack_24 = (undefined *)0x52b7dd;
+          FUN_0058261c(uVar1);
+        }
+      }
+    }
+    else {
+      puStack_24 = (undefined *)0x52b588;
+      FUN_0058261c(uVar1);
+      puStack_24 = (undefined *)0x52b594;
+      cVar3 = FUN_00582c18(uVar1,"VERSION");
+      if (cVar3 == '\0') {
+        puStack_24 = &DAT_0052b948;
+        puStack_28 = &DAT_0052b948;
+        puStack_2c = &DAT_0052b948;
+        puStack_30 = &DAT_0052b948;
+        puStack_34 = &DAT_0052b948;
+        pcStack_38 = "VERSION keyword expected after MAJOR keyword, instead found \'";
+        uStack_3c = 0x52b5c7;
+        FUN_00582b20(uVar1,&local_10c);
+        uStack_3c = local_10c;
+        puStack_40 = &DAT_0052b99c;
+        uStack_44 = 0x52b5e2;
+        FUN_00404f10(&local_108,3);
+        puStack_18 = (undefined1 *)0x52b5f8;
+        FUN_00404e2c(local_104,local_108,0xff);
+        puStack_18 = local_104;
+        puStack_1c = &DAT_0052b948;
+        puStack_20 = &DAT_0052b948;
+        puStack_24 = (undefined *)0x52b61e;
+        FUN_00594f8c(*(undefined4 *)PTR_DAT_008de2c4,CONCAT22(extraout_var,0x2ead),&DAT_0052b948);
+      }
+      puStack_24 = (undefined *)0x52b625;
+      FUN_0058261c(uVar1);
+      puStack_24 = (undefined *)0x52b62e;
+      cVar3 = FUN_00582c80(uVar1,6);
+      if (cVar3 == '\0') {
+        puStack_24 = &DAT_0052b948;
+        puStack_28 = &DAT_0052b948;
+        puStack_2c = &DAT_0052b948;
+        puStack_30 = &DAT_0052b948;
+        puStack_34 = &DAT_0052b948;
+        pcStack_38 = "Integer value expected after VERSION keyword, instead found \'";
+        uStack_3c = 0x52b68f;
+        FUN_00582b20(uVar1,&local_118);
+        uStack_3c = local_118;
+        puStack_40 = &DAT_0052b99c;
+        uStack_44 = 0x52b6aa;
+        FUN_00404f10(&local_114,3);
+        puStack_18 = (undefined1 *)0x52b6c0;
+        FUN_00404e2c(local_104,local_114,0xff);
+        puStack_18 = local_104;
+        puStack_1c = &DAT_0052b948;
+        puStack_20 = &DAT_0052b948;
+        puStack_24 = (undefined *)0x52b6e6;
+        FUN_00594f8c(*(undefined4 *)PTR_DAT_008de2c4,CONCAT22(extraout_var_00,0x2ead),&DAT_0052b948)
+        ;
+      }
+      else {
+        puStack_24 = (undefined *)0x52b63f;
+        FUN_00582b20(uVar1,&local_110);
+        puStack_24 = (undefined *)0x52b64a;
+        uVar4 = FUN_0040a1d8(local_110);
+        *(undefined2 *)(param_1 + 0x8b8) = uVar4;
+        *(undefined1 *)(param_1 + 0x8ce) = 1;
+        puStack_24 = (undefined *)0x52b65f;
+        FUN_0058261c(uVar1);
+      }
+    }
+  }
+  puVar2 = puStack_18;
+  *in_FS_OFFSET = puStack_20;
+  puStack_18 = &LAB_0052b910;
+  puStack_1c = (undefined1 *)0x52b908;
+  FUN_00404b98(&local_134,0xc,puVar2);
+  return;
+}
+

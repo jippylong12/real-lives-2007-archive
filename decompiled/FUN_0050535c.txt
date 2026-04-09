@@ -1,0 +1,44 @@
+
+void FUN_0050535c(int param_1)
+
+{
+  HGLOBAL pvVar1;
+  LPSTREAM *ppstm;
+  undefined4 *in_FS_OFFSET;
+  int *piVar2;
+  undefined4 uStack_30;
+  undefined1 *puVar3;
+  undefined4 uStack_24;
+  undefined1 *puStack_20;
+  undefined1 *puStack_1c;
+  undefined4 local_c;
+  int local_8;
+  
+  puStack_1c = &stack0xfffffffc;
+  puVar3 = &stack0xfffffffc;
+  local_c = 0;
+  puStack_20 = &LAB_00505424;
+  uStack_24 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_24;
+  local_8 = param_1;
+  FUN_0050577c(param_1);
+  uStack_30 = 0x50538c;
+  pvVar1 = GlobalAlloc(2,0);
+  *(HGLOBAL *)(local_8 + 0x214) = pvVar1;
+  if (*(int *)(local_8 + 0x214) == 0) {
+    FUN_0040eab4();
+  }
+  uStack_30 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_30;
+  ppstm = (LPSTREAM *)FUN_00406a1c(&local_c);
+  CreateStreamOnHGlobal(*(HGLOBAL *)(local_8 + 0x214),0,ppstm);
+  FUN_004a4ef8();
+  piVar2 = *(int **)(local_8 + 0x21c);
+  (**(code **)(*piVar2 + 0x18))();
+  FUN_004a4ef8();
+  *in_FS_OFFSET = piVar2;
+  *in_FS_OFFSET = uStack_30;
+  FUN_00406a1c(&local_c,uStack_30,puVar3);
+  return;
+}
+

@@ -1,0 +1,65 @@
+
+void FUN_00582470(int param_1)
+
+{
+  char *pcVar1;
+  undefined1 *puVar2;
+  undefined2 extraout_var;
+  undefined4 *in_FS_OFFSET;
+  undefined *puVar3;
+  undefined *puVar4;
+  int iVar5;
+  int iVar6;
+  undefined *puVar7;
+  undefined *puStack_11c;
+  undefined1 *puStack_118;
+  undefined1 *puStack_114;
+  undefined4 local_10c;
+  undefined4 local_108;
+  undefined1 local_104 [256];
+  
+  puStack_114 = &stack0xfffffffc;
+  local_108 = 0;
+  local_10c = 0;
+  puStack_118 = &LAB_005825d1;
+  puStack_11c = (undefined *)*in_FS_OFFSET;
+  *in_FS_OFFSET = &puStack_11c;
+  while( true ) {
+    FUN_00582450(param_1);
+    puVar2 = puStack_114;
+    pcVar1 = *(char **)(param_1 + 0x318);
+    if ((((*pcVar1 == '\0') || (*pcVar1 != '/')) || (pcVar1[1] == '\0')) || (pcVar1[1] != '*'))
+    break;
+    *(int *)(param_1 + 0x318) = *(int *)(param_1 + 0x318) + 2;
+    while ((**(char **)(param_1 + 0x318) != '\0' &&
+           ((**(char **)(param_1 + 0x318) != '*' ||
+            (((pcVar1 = *(char **)(param_1 + 0x318), *pcVar1 == '*' && (pcVar1[1] != '\0')) &&
+             (pcVar1[1] != '/'))))))) {
+      *(int *)(param_1 + 0x318) = *(int *)(param_1 + 0x318) + 1;
+    }
+    pcVar1 = *(char **)(param_1 + 0x318);
+    if (((*pcVar1 == '*') && (pcVar1[1] != '\0')) && (pcVar1[1] == '/')) {
+      *(int *)(param_1 + 0x318) = *(int *)(param_1 + 0x318) + 2;
+    }
+    else {
+      puVar7 = &DAT_005825e0;
+      iVar6 = param_1 + 10;
+      iVar5 = param_1 + 0x10a;
+      puVar4 = &DAT_005825e0;
+      puVar3 = &DAT_005825e0;
+      FUN_00404dd8(&local_10c,param_1 + 0x20a);
+      FUN_00404e9c(&local_108,"Missing ending comment slash and asterisk in ",local_10c,puVar3,
+                   puVar4,iVar5,iVar6,puVar7);
+      FUN_00404e2c(local_104,local_108,0xff);
+      puStack_11c = &DAT_005825e0;
+      FUN_00594f8c(*(undefined4 *)PTR_DAT_008de2c4,
+                   CONCAT22(extraout_var,*(undefined2 *)(param_1 + 8)),&DAT_005825e0);
+    }
+  }
+  *in_FS_OFFSET = puStack_11c;
+  puStack_114 = &LAB_005825d8;
+  puStack_118 = (undefined1 *)0x5825d0;
+  FUN_00404b98(&local_10c,2,puVar2);
+  return;
+}
+

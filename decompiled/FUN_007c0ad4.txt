@@ -1,0 +1,92 @@
+
+void FUN_007c0ad4(int param_1)
+
+{
+  undefined1 *puVar1;
+  int *piVar2;
+  uint uVar3;
+  undefined4 *in_FS_OFFSET;
+  float10 fVar4;
+  undefined2 uVar5;
+  undefined *puVar6;
+  char *pcVar7;
+  undefined4 uVar8;
+  undefined4 uStack_30;
+  undefined1 *puStack_2c;
+  undefined1 *puStack_28;
+  undefined4 local_24;
+  undefined4 local_20;
+  undefined4 local_1c;
+  undefined4 local_18;
+  undefined4 local_14;
+  undefined4 uStack_10;
+  undefined4 uStack_c;
+  int local_8;
+  
+  puStack_28 = &stack0xfffffffc;
+  uStack_c = 0;
+  uStack_10 = 0;
+  local_14 = 0;
+  local_18 = 0;
+  local_1c = 0;
+  local_20 = 0;
+  local_24 = 0;
+  puStack_2c = &LAB_007c0cba;
+  uStack_30 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_30;
+  puVar1 = &stack0xfffffffc;
+  local_8 = param_1;
+  if (((((*(char *)(param_1 + 0x6c5) != '\0') &&
+        (puVar1 = &stack0xfffffffc, 0x11 < *(int *)(param_1 + 8))) &&
+       (puVar1 = &stack0xfffffffc, *(int *)(param_1 + 8) < 0x1e)) &&
+      (puVar1 = &stack0xfffffffc, *(char *)(param_1 + 0x6a8) != '\0')) &&
+     ((*(float *)(*(int *)PTR_DAT_008de350 + 0x35c) + *(float *)(*(int *)PTR_DAT_008de350 + 0x370) <
+       *(float *)(param_1 + 0x684) ||
+      (((puVar1 = &stack0xfffffffc, *(char *)(param_1 + 0x6c5) == '\0' &&
+        (puVar1 = &stack0xfffffffc, *(int *)(param_1 + 0x65c) != 0)) &&
+       (puVar1 = &stack0xfffffffc,
+       *(float *)(*(int *)PTR_DAT_008de350 + 0x350) + *(float *)(*(int *)PTR_DAT_008de350 + 0x370) <
+       *(float *)(*(int *)(param_1 + 0x65c) + 0x684))))))) {
+    uVar8 = 0;
+    pcVar7 = 
+    "Moving out will give you control of your own household finances. However, doing so will not necessarily be advantageous financially. You are currently earning "
+    ;
+    fVar4 = (float10)*(float *)(param_1 + 0x684);
+    FUN_0040c0a0("###,###,###,##0",&local_18,0,SUB104(fVar4,0),(int)((unkuint10)fVar4 >> 0x20),
+                 (short)((unkuint10)fVar4 >> 0x40));
+    uVar5 = (undefined2)local_18;
+    puVar6 = &DAT_007c0d90;
+    piVar2 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"CurrencyPlural")
+    ;
+    (**(code **)(*piVar2 + 0x60))(piVar2,&local_1c,*piVar2,puVar6,uVar5,pcVar7,uVar8);
+    pcVar7 = ". An income of about ";
+    uVar8 = local_1c;
+    FUN_0040c0a0("###,###,###,##0",&local_20);
+    uVar5 = (undefined2)local_20;
+    puVar6 = &DAT_007c0d90;
+    piVar2 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"CurrencyPlural")
+    ;
+    (**(code **)(*piVar2 + 0x60))(piVar2,&local_24,*piVar2,puVar6,uVar5,pcVar7,uVar8);
+    FUN_00404f10(&local_14,9);
+    uVar3 = FUN_006dc398(*(undefined4 *)PTR_DAT_008de48c,
+                         "You are making enough money to move out and live on your own. Would you like to move out and establish your own household?"
+                         ,local_14);
+    if (0xffff < uVar3) {
+      uVar3 = thunk_FUN_00402974();
+    }
+    uStack_c = CONCAT22((short)uVar3,(undefined2)uStack_c);
+    puVar1 = puStack_28;
+    if ((short)uVar3 == 6) {
+      FUN_008b5728(*(undefined4 *)PTR_DAT_008de520,0);
+      puVar1 = puStack_28;
+    }
+  }
+  puStack_28 = puVar1;
+  puVar1 = puStack_28;
+  *in_FS_OFFSET = uStack_30;
+  puStack_28 = &LAB_007c0cc1;
+  puStack_2c = (undefined1 *)0x7c0cb9;
+  FUN_00404b98(&local_24,5,puVar1);
+  return;
+}
+

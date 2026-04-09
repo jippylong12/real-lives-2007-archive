@@ -1,0 +1,48 @@
+
+void FUN_00649dcc(int *param_1,ushort param_2)
+
+{
+  ushort uVar1;
+  ushort uVar2;
+  ushort local_c;
+  ushort local_a;
+  
+  if (param_2 != *(ushort *)(param_1 + 0xab)) {
+    local_c = DAT_00649ef8;
+    if ((param_2 & 0x20) != 0) {
+      local_c = DAT_00649efc | DAT_00649ef8;
+    }
+    if ((param_2 & 0x40) != 0) {
+      local_c = DAT_00649f00 | local_c;
+    }
+    if ((param_2 & 0x10) != 0) {
+      local_c = DAT_00649f04 | local_c;
+    }
+    if ((param_2 & 0x80) != 0) {
+      local_c = local_c | 0x800;
+    }
+    local_a = param_2;
+    if ((param_2 & 0x100) != 0) {
+      local_c = local_c | 0x1000;
+      local_a = param_2 & 0xfffc;
+    }
+    if ((local_a & 1) != 0) {
+      local_c = local_c | 0x400;
+    }
+    if ((local_a & 2) != 0) {
+      local_c = local_c | 0x2000;
+    }
+    FUN_004dcc1c(param_1,local_c);
+    if ((~local_a & *(ushort *)(param_1 + 0xab) & 0x1000) != 0) {
+      FUN_00645488(param_1[0xbb]);
+    }
+    uVar1 = *(ushort *)(param_1 + 0xab);
+    uVar2 = *(ushort *)(param_1 + 0xab);
+    *(ushort *)(param_1 + 0xab) = local_a;
+    if (DAT_00649ef8 != (DAT_00649f08 & ~(local_a & uVar1) & (local_a | uVar2))) {
+      (**(code **)(*param_1 + 0xf0))();
+    }
+  }
+  return;
+}
+

@@ -1,0 +1,12 @@
+
+HRESULT __stdcall SafeArrayPutElement(SAFEARRAY *psa,LONG *rgIndices,void *pv)
+
+{
+  HRESULT HVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x00411e0c. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  HVar1 = SafeArrayPutElement(psa,rgIndices,pv);
+  return HVar1;
+}
+

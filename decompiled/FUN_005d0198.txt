@@ -1,0 +1,70 @@
+
+void FUN_005d0198(int param_1,undefined2 param_2,undefined4 param_3)
+
+{
+  undefined1 *puVar1;
+  undefined4 *in_FS_OFFSET;
+  undefined4 in_stack_00000018;
+  int in_stack_0000001c;
+  undefined4 uStack_1094;
+  undefined1 *puStack_1090;
+  undefined1 *puStack_108c;
+  undefined4 *puStack_1088;
+  int *piStack_1084;
+  undefined4 uStack_1080;
+  int iStack_107c;
+  undefined4 uStack_1078;
+  undefined1 *puStack_1074;
+  undefined1 *puStack_1070;
+  undefined4 uStack_106c;
+  undefined1 *puStack_1068;
+  undefined1 *puStack_1064;
+  undefined4 local_2c;
+  int local_28 [3];
+  int local_1c;
+  undefined4 local_18;
+  undefined1 local_11;
+  undefined4 local_10;
+  undefined2 local_a;
+  int local_8;
+  
+  puStack_1064 = &stack0xfffffffc;
+  puStack_1068 = &LAB_005d05d5;
+  uStack_106c = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_106c;
+  local_11 = 0;
+  puStack_1070 = (undefined1 *)0x5d01fc;
+  local_10 = param_3;
+  local_a = param_2;
+  local_8 = param_1;
+  local_1c = FUN_00403d30(PTR_PTR_00564654,1);
+  puStack_1070 = (undefined1 *)0x5d020b;
+  local_18 = FUN_00403d30(PTR_PTR_00564654,1);
+  puStack_1074 = &LAB_005d05b0;
+  uStack_1078 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_1078;
+  iStack_107c = in_stack_0000001c;
+  uStack_1080 = in_stack_00000018;
+  piStack_1084 = local_28;
+  puStack_1088 = &local_2c;
+  puStack_108c = (undefined1 *)0x5d0242;
+  puStack_1070 = &stack0xfffffffc;
+  FUN_00598dd4(DAT_008cc4d4,local_8 + 0x110,local_10);
+  puStack_1090 = &LAB_005d02b2;
+  uStack_1094 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_1094;
+  puStack_108c = &stack0xfffffffc;
+  FUN_0058df2c(local_1c,*(undefined4 *)(local_8 + 0x393c));
+  *(undefined1 *)(local_1c + 0x1d) = 0;
+  FUN_00423d38(local_1c,1);
+  FUN_005cff24(local_8,local_8 + 0x110,local_10,0,local_1c,local_2c,local_28[0]);
+  puVar1 = puStack_108c;
+  *in_FS_OFFSET = uStack_1094;
+  puStack_108c = &LAB_005d02b9;
+  if (local_28[0] != in_stack_0000001c) {
+    puStack_1090 = (undefined1 *)0x5d02b1;
+    FUN_0055f5d0(local_28,uStack_1094,puVar1);
+  }
+  return;
+}
+

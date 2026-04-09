@@ -1,0 +1,68 @@
+
+void FUN_0047a06c(int param_1)
+
+{
+  undefined1 *puVar1;
+  BOOL BVar2;
+  HFONT pHVar3;
+  HGDIOBJ pvVar4;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_1a8;
+  undefined1 *puStack_1a4;
+  undefined1 *puStack_1a0;
+  undefined4 local_199 [40];
+  LOGFONTA local_f9;
+  LOGFONTA local_bd [2];
+  LOGFONTA local_45;
+  undefined1 local_9;
+  int local_8;
+  
+  puStack_1a0 = &stack0xfffffffc;
+  local_9 = 0;
+  if (DAT_008dfb74 != 0) {
+    local_9 = *(undefined1 *)(DAT_008dfb74 + 0x88);
+  }
+  puStack_1a4 = &LAB_0047a1c9;
+  uStack_1a8 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_1a8;
+  puVar1 = &stack0xfffffffc;
+  local_8 = param_1;
+  if (DAT_008dfb74 != 0) {
+    FUN_0047cd88(DAT_008dfb74,0);
+    puVar1 = puStack_1a0;
+  }
+  puStack_1a0 = puVar1;
+  BVar2 = SystemParametersInfoA(0x1f,0x3c,&local_45,0);
+  if (BVar2 == 0) {
+    pvVar4 = GetStockObject(0xd);
+    FUN_0042ef44(*(undefined4 *)(local_8 + 0x84),pvVar4);
+  }
+  else {
+    pHVar3 = CreateFontIndirectA(&local_45);
+    FUN_0042ef44(*(undefined4 *)(local_8 + 0x84),pHVar3);
+  }
+  local_199[0] = 0x154;
+  BVar2 = SystemParametersInfoA(0x29,0,local_199,0);
+  if (BVar2 == 0) {
+    FUN_0042f068(*(undefined4 *)(local_8 + 0x80),8);
+    pvVar4 = GetStockObject(0xd);
+    FUN_0042ef44(*(undefined4 *)(local_8 + 0x88),pvVar4);
+  }
+  else {
+    pHVar3 = CreateFontIndirectA(local_bd);
+    FUN_0042ef44(*(undefined4 *)(local_8 + 0x80),pHVar3);
+    pHVar3 = CreateFontIndirectA(&local_f9);
+    FUN_0042ef44(*(undefined4 *)(local_8 + 0x88),pHVar3);
+  }
+  FUN_0042ed60(*(undefined4 *)(local_8 + 0x80),0xff000017);
+  FUN_0042ed60(*(undefined4 *)(local_8 + 0x88),0xff000007);
+  puVar1 = puStack_1a0;
+  *in_FS_OFFSET = uStack_1a8;
+  puStack_1a0 = &LAB_0047a1d0;
+  if (DAT_008dfb74 != 0) {
+    puStack_1a4 = (undefined1 *)0x47a1c8;
+    FUN_0047cd88(DAT_008dfb74,local_9,puVar1);
+  }
+  return;
+}
+

@@ -1,0 +1,16 @@
+
+void FUN_0045dfdc(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  
+  FUN_0045f614(param_1,param_2,param_3,param_2);
+  *(undefined1 *)(param_1 + 0x2d9) = 0;
+  iVar1 = FUN_00452e18();
+  if ((iVar1 == 0x50050) && (*(int *)(param_1 + 0x2d4) != 0)) {
+    (**(code **)(**(int **)(param_1 + 0x2d4) + 0x7c))();
+  }
+  *(undefined1 *)(param_1 + 0x2c8) = 1;
+  return;
+}
+

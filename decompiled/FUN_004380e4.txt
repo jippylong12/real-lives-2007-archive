@@ -1,0 +1,13 @@
+
+void FUN_004380e4(void)
+
+{
+  HDC hdc;
+  
+  hdc = GetDC((HWND)0x0);
+  DAT_008df89c = GetDeviceCaps(hdc,0x5a);
+  ReleaseDC((HWND)0x0,hdc);
+  DAT_008df894 = FUN_00430edc(&DAT_008c5970,0xf);
+  return;
+}
+

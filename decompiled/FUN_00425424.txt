@@ -1,0 +1,15 @@
+
+void FUN_00425424(int param_1,char param_2)
+
+{
+  char cVar1;
+  
+  cVar1 = FUN_004275b0(param_1);
+  if (cVar1 != param_2) {
+    *(int *)(param_1 + 0x10) = *(int *)(param_1 + 0x10) + -1;
+    FUN_004276f4(param_1);
+    FUN_00425364();
+  }
+  return;
+}
+

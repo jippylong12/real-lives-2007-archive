@@ -1,0 +1,20 @@
+
+LONG FUN_005edf60(int param_1)
+
+{
+  HGDIOBJ h;
+  tagTEXTMETRICA local_4c;
+  HGDIOBJ local_14;
+  HDC local_10;
+  int local_8;
+  
+  local_8 = param_1;
+  local_10 = GetDC((HWND)0x0);
+  h = (HGDIOBJ)FUN_0042ed94(*(undefined4 *)(local_8 + 0x68));
+  local_14 = SelectObject(local_10,h);
+  GetTextMetricsA(local_10,&local_4c);
+  SelectObject(local_10,local_14);
+  ReleaseDC((HWND)0x0,local_10);
+  return local_4c.tmHeight;
+}
+

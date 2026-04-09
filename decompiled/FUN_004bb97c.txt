@@ -1,0 +1,20 @@
+
+char FUN_004bb97c(int *param_1)
+
+{
+  char cVar1;
+  
+  FUN_004ba57c(param_1);
+  cVar1 = *(char *)((int)param_1 + 0x9d) + -4;
+  if ((byte)(*(char *)((int)param_1 + 0x9d) - 2U) < 2) {
+    (**(code **)(*param_1 + 0xac))(param_1,7,0);
+    (**(code **)(*param_1 + 0xf4))();
+    FUN_004bbd3c(param_1);
+    (**(code **)(*param_1 + 0x10c))();
+    FUN_004b83b4(param_1,1);
+    (**(code **)(*param_1 + 0x250))(param_1,DAT_004bba10);
+    cVar1 = (**(code **)(*param_1 + 0xd0))();
+  }
+  return cVar1;
+}
+

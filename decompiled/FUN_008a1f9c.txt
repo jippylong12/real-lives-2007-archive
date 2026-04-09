@@ -1,0 +1,45 @@
+
+void FUN_008a1f9c(int param_1)
+
+{
+  int *piVar1;
+  int iVar2;
+  float10 in_ST0;
+  float10 in_ST1;
+  float10 in_ST2;
+  float10 in_ST3;
+  float10 in_ST4;
+  float10 in_ST5;
+  float10 in_ST6;
+  float10 in_ST7;
+  float10 fVar3;
+  
+  *(undefined4 *)(param_1 + 0x868) = 0;
+  *(undefined4 *)(param_1 + 0x86c) = 0;
+  *(undefined4 *)(param_1 + 0x870) = 0;
+  *(undefined4 *)(param_1 + 0x874) = 0;
+  FUN_004bb2e8(*(undefined4 *)(param_1 + 0x530));
+  while (*(char *)(*(int *)(param_1 + 0x530) + 0xa1) == '\0') {
+    piVar1 = (int *)FUN_004b9984(*(undefined4 *)(param_1 + 0x530),"Population");
+    (**(code **)(*piVar1 + 0x54))();
+    *(double *)(param_1 + 0x870) = (double)(in_ST0 + (float10)*(double *)(param_1 + 0x870));
+    piVar1 = (int *)FUN_004b9984(*(undefined4 *)(param_1 + 0x530),"Population");
+    iVar2 = (**(code **)(*piVar1 + 0x58))();
+    piVar1 = (int *)FUN_004b9984(*(undefined4 *)(param_1 + 0x530),"BirthRate");
+    in_ST0 = in_ST2;
+    in_ST2 = in_ST4;
+    in_ST4 = in_ST6;
+    (**(code **)(*piVar1 + 0x54))();
+    *(double *)(param_1 + 0x868) =
+         (double)((float10)iVar2 * in_ST1 + (float10)*(double *)(param_1 + 0x868));
+    in_ST6 = in_ST7;
+    fVar3 = in_ST7;
+    FUN_004bb63c(*(undefined4 *)(param_1 + 0x530));
+    in_ST1 = in_ST3;
+    in_ST3 = in_ST5;
+    in_ST5 = in_ST7;
+    in_ST7 = fVar3;
+  }
+  return;
+}
+

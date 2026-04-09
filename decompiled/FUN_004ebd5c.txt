@@ -1,0 +1,43 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_004ebd5c(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
+                 undefined4 param_5)
+
+{
+  undefined1 *puVar1;
+  char cVar2;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_1c;
+  undefined1 *puStack_18;
+  undefined1 *puStack_14;
+  undefined4 local_c;
+  undefined4 local_8;
+  
+  puStack_14 = &stack0xfffffffc;
+  local_8 = 0;
+  local_c = 0;
+  puStack_18 = &LAB_004ebdeb;
+  uStack_1c = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_1c;
+  puVar1 = &stack0xfffffffc;
+  if ((double)CONCAT44(param_5,param_4) < (double)_DAT_004ebdfc) {
+    FUN_00406ee0(PTR_PTR_008de2a8,&local_8);
+    FUN_0040eac0(PTR_DAT_004e88ec,1,local_8);
+    FUN_0040452c();
+    puVar1 = puStack_14;
+  }
+  puStack_14 = puVar1;
+  cVar2 = FUN_004ea8a8(param_1);
+  if (cVar2 != '\0') {
+    FUN_0040d604(&local_c);
+  }
+  FUN_004e6db4(*(undefined4 *)(param_1 + 0x90),param_1 + 8);
+  puVar1 = puStack_14;
+  *in_FS_OFFSET = uStack_1c;
+  puStack_14 = &LAB_004ebdf2;
+  puStack_18 = (undefined1 *)0x4ebdea;
+  FUN_00404b98(&local_c,2,puVar1);
+  return;
+}
+

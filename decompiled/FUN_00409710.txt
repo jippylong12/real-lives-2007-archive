@@ -1,0 +1,11 @@
+
+HRESULT FUN_00409710(void)
+
+{
+  HRESULT HVar1;
+  GUID *in_stack_00000004;
+  
+  HVar1 = CoCreateGuid(in_stack_00000004);
+  return HVar1;
+}
+

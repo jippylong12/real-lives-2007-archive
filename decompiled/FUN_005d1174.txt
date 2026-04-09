@@ -1,0 +1,54 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+int FUN_005d1174(int param_1,char param_2)
+
+{
+  char cVar1;
+  char extraout_DL;
+  char cVar2;
+  undefined4 *puVar3;
+  undefined4 *puVar4;
+  undefined4 *in_FS_OFFSET;
+  byte bVar5;
+  undefined4 uStack_24;
+  
+  bVar5 = 0;
+  cVar2 = '\0';
+  if (param_2 != '\0') {
+    param_1 = FUN_004040c4();
+    cVar2 = extraout_DL;
+  }
+  FUN_0059c13c(param_1,0);
+  cVar1 = FUN_005a6160(*(undefined4 *)(param_1 + 0x118));
+  if (cVar1 == '\0') {
+    *(undefined1 *)(param_1 + 0x368) = 0;
+  }
+  *(undefined2 *)(param_1 + 0x136c) = 0xffff;
+  puVar3 = (undefined4 *)(param_1 + 0x1372 + (uint)bVar5 * -8);
+  *(undefined4 *)(param_1 + 0x136e) = _DAT_005d1240;
+  *puVar3 = *(undefined4 *)("RecordID" + (uint)bVar5 * -8 + 3);
+  *(char *)(puVar3 + (uint)bVar5 * -2 + 1) = "RecordID"[(uint)bVar5 * -8 + (uint)bVar5 * -8 + 7];
+  *(undefined1 *)(param_1 + 0x1410) = 6;
+  *(undefined2 *)(param_1 + 0x1415) = 4;
+  *(undefined2 *)(param_1 + 0x1418) = 5;
+  *(undefined2 *)(param_1 + 0x166c) = 0xfffe;
+  puVar3 = (undefined4 *)(param_1 + 0x1672 + (uint)bVar5 * -8);
+  *(undefined4 *)(param_1 + 0x166e) = s_RecordHash_005d124c._0_4_;
+  puVar4 = puVar3 + (uint)bVar5 * -2 + 1;
+  *puVar3 = *(undefined4 *)("\nRecordHash" + (uint)bVar5 * -8 + 4);
+  *(undefined2 *)puVar4 = *(undefined2 *)("\nRecordHash" + (uint)bVar5 * -8 + (uint)bVar5 * -8 + 8);
+  *(char *)((int)puVar4 + (uint)bVar5 * -4 + 2) =
+       ("\nRecordHash" + (uint)bVar5 * -8 + (uint)bVar5 * -8 + 8)[((uint)bVar5 * -2 + 1) * 2];
+  *(undefined1 *)(param_1 + 0x1710) = 9;
+  *(undefined1 *)(param_1 + 0x1711) = 100;
+  *(undefined2 *)(param_1 + 0x1712) = 0x10;
+  *(undefined2 *)(param_1 + 0x1715) = 0x10;
+  *(undefined2 *)(param_1 + 0x1718) = 9;
+  if (cVar2 != '\0') {
+    FUN_0040411c(param_1);
+    *in_FS_OFFSET = uStack_24;
+  }
+  return param_1;
+}
+

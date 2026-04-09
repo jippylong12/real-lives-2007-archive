@@ -1,0 +1,18 @@
+
+void FUN_004097a4(void)
+
+{
+  undefined4 *puVar1;
+  code *pcVar2;
+  undefined4 *puVar3;
+  
+  puVar3 = DAT_008c5144;
+  puVar1 = DAT_008c5144 + 1;
+  DAT_008c5144 = (undefined4 *)*DAT_008c5144;
+  *(undefined4 *)PTR_DAT_008de328 = *puVar1;
+  pcVar2 = (code *)puVar3[2];
+  FUN_00402838(puVar3,0xc);
+  (*pcVar2)();
+  return;
+}
+

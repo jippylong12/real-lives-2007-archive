@@ -1,0 +1,13 @@
+
+void FUN_00516110(int *param_1,undefined4 param_2,uint param_3)
+
+{
+  if (0xfffd < param_3) {
+    *(undefined4 *)(*param_1 + 0x14) = 0xb;
+    (**(code **)*param_1)();
+  }
+  FUN_00515c08(param_1,param_2);
+  FUN_00515c28(param_1,param_3 + 2);
+  return;
+}
+

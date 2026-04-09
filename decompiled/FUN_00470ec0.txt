@@ -1,0 +1,13 @@
+
+void FUN_00470ec0(void)
+
+{
+  if (*(int *)(DAT_008dfb74 + 0x30) != 0) {
+    ShowOwnedPopups(*(HWND *)(DAT_008dfb74 + 0x30),0);
+  }
+  FUN_0047cd88(DAT_008dfb74,0);
+  FUN_0042b27c(DAT_008dfb74);
+  FUN_0042b20c(DAT_008dfb74);
+  return;
+}
+

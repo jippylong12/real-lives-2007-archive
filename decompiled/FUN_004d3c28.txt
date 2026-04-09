@@ -1,0 +1,32 @@
+
+char FUN_004d3c28(int param_1,undefined1 *param_2,undefined4 param_3)
+
+{
+  undefined1 uVar1;
+  char cVar2;
+  int iVar3;
+  undefined4 uVar4;
+  char local_11;
+  
+  local_11 = '\x01';
+  if (*(int *)(param_1 + 0x220) != 0) {
+    local_11 = '\0';
+    iVar3 = FUN_0049da24(*(undefined4 *)(param_1 + 0x220),param_3);
+    if (-1 < iVar3) {
+      cVar2 = FUN_0049d308(*(undefined4 *)(param_1 + 0x220),iVar3);
+      uVar1 = *param_2;
+      local_11 = FUN_004d3e1c(param_1,param_2,iVar3);
+      if (((local_11 == '\0') && ((byte)(cVar2 - 4U) < 2)) &&
+         (iVar3 = FUN_004d45f0(param_1,iVar3,uVar1), 0 < iVar3)) {
+        uVar4 = FUN_0049d9c8(*(undefined4 *)(param_1 + 0x220),iVar3);
+        FUN_004d2c40(param_1,uVar4);
+        return '\0';
+      }
+    }
+  }
+  if (local_11 == '\0') {
+    MessageBeep(0);
+  }
+  return local_11;
+}
+

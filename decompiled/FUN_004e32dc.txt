@@ -1,0 +1,30 @@
+
+void FUN_004e32dc(int param_1,int param_2,undefined4 param_3,int param_4)
+
+{
+  int iVar1;
+  uint uVar2;
+  uint uVar3;
+  COLORREF color;
+  HGDIOBJ pvVar4;
+  HBRUSH h;
+  
+  iVar1 = MulDiv(param_1,*(int *)(param_4 + -0x18),param_2);
+  uVar2 = (uint)(byte)((char)iVar1 + *(char *)(param_4 + -0x14));
+  iVar1 = MulDiv(param_1,*(int *)(param_4 + -0x10),param_2);
+  uVar3 = (uint)(byte)((char)iVar1 + *(char *)(param_4 + -0xc));
+  iVar1 = MulDiv(param_1,*(int *)(param_4 + -8),param_2);
+  color = FUN_00408298((char)iVar1 + *(char *)(param_4 + -4),uVar3,uVar2);
+  if (color != *(COLORREF *)(param_4 + -0x1c)) {
+    if (*(int *)(param_4 + -0x20) != 0) {
+      pvVar4 = SelectObject(*(HDC *)(param_4 + -0x24),*(HGDIOBJ *)(param_4 + -0x20));
+      DeleteObject(pvVar4);
+    }
+    h = CreateSolidBrush(color);
+    pvVar4 = SelectObject(*(HDC *)(param_4 + -0x24),h);
+    *(HGDIOBJ *)(param_4 + -0x20) = pvVar4;
+    *(COLORREF *)(param_4 + -0x1c) = color;
+  }
+  return;
+}
+

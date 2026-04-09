@@ -1,0 +1,113 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_006e35e4(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  int *piVar1;
+  int iVar2;
+  int iVar3;
+  int extraout_EDX;
+  int iVar4;
+  int extraout_EDX_00;
+  int extraout_EDX_01;
+  int extraout_EDX_02;
+  int extraout_EDX_03;
+  int extraout_EDX_04;
+  
+  if (*(char *)(*(int *)PTR_DAT_008de520 + 0xe06) == '\0') {
+    FUN_0048e2e0(*(undefined4 *)(param_1 + 0x300),"&Less Info",param_3,param_2);
+    iVar4 = *(int *)(*(int *)(param_1 + 0x2fc) + 0x44);
+    iVar2 = *(int *)(param_1 + 0x2fc);
+    iVar3 = iVar4 + *(int *)(iVar2 + 0x4c);
+    if (SCARRY4(iVar4,*(int *)(iVar2 + 0x4c))) {
+      iVar2 = thunk_FUN_00402974();
+      iVar3 = extraout_EDX_02;
+    }
+    if (SCARRY4(iVar3,0xc)) {
+      thunk_FUN_00402974(iVar2,iVar3 + 0xc);
+    }
+    FUN_0048d6b0(*(undefined4 *)(param_1 + 0x2f8));
+    iVar4 = *(int *)(param_1 + 0x30c);
+    iVar2 = *(int *)(iVar4 + 0x4c) + DAT_008de158;
+    if (SCARRY4(*(int *)(iVar4 + 0x4c),DAT_008de158)) {
+      iVar4 = thunk_FUN_00402974();
+      iVar2 = extraout_EDX_03;
+    }
+    if (SCARRY4(iVar2,DAT_008de158)) {
+      thunk_FUN_00402974(iVar4,iVar2 + DAT_008de158);
+    }
+    FUN_0048d730(*(undefined4 *)(param_1 + 0x2f8));
+    iVar4 = *(int *)(*(int *)(param_1 + 0x2f8) + 0x44);
+    iVar2 = *(int *)(param_1 + 0x2f8);
+    iVar3 = iVar4 + *(int *)(iVar2 + 0x4c);
+    if (SCARRY4(iVar4,*(int *)(iVar2 + 0x4c))) {
+      iVar2 = thunk_FUN_00402974();
+      iVar3 = extraout_EDX_04;
+    }
+    if (SCARRY4(iVar3,_DAT_008de15c)) {
+      thunk_FUN_00402974(iVar2,iVar3 + _DAT_008de15c);
+    }
+    FUN_0048d730(DAT_008e0e4c);
+    if (*(int *)(param_1 + 0x31c) != 0) {
+      iVar4 = *(int *)(*(int *)(param_1 + 0x30c) + 0x4c);
+      if (SCARRY4(iVar4,DAT_008de158)) {
+        thunk_FUN_00402974(*(int *)(param_1 + 0x30c),iVar4 + DAT_008de158);
+      }
+      FUN_0048d6b0(*(undefined4 *)(param_1 + 0x314));
+      piVar1 = (int *)(*(int *)(param_1 + 0x314) + 0x4c);
+      if (SCARRY4(*(int *)(DAT_008e0e4c + 0x4c),*piVar1)) {
+        thunk_FUN_00402974(*(int *)(param_1 + 0x314),*(int *)(DAT_008e0e4c + 0x4c) + *piVar1);
+      }
+      FUN_0048d730(DAT_008e0e4c);
+      iVar4 = *(int *)(*(int *)(param_1 + 0x2f8) + 0x4c);
+      piVar1 = (int *)(*(int *)(param_1 + 0x314) + 0x4c);
+      if (SCARRY4(iVar4,*piVar1)) {
+        thunk_FUN_00402974(*(int *)(param_1 + 0x314),iVar4 + *piVar1);
+      }
+      FUN_0048d730(*(undefined4 *)(param_1 + 0x2f8));
+    }
+    FUN_0048e0ec(*(undefined4 *)(param_1 + 0x2f8),1);
+    FUN_0048e0ec(*(undefined4 *)(param_1 + 0x30c),1);
+    if (*(int *)(param_1 + 0x31c) != 0) {
+      (**(code **)(**(int **)(param_1 + 0x314) + 100))(*(int **)(param_1 + 0x314),1);
+      FUN_0048e2e0(*(undefined4 *)(param_1 + 0x314),*(undefined4 *)(param_1 + 0x31c));
+      FUN_00404bc8(*(int *)(param_1 + 0x314) + 0x194,*(undefined4 *)(param_1 + 0x31c));
+      FUN_00404bc8(*(int *)(param_1 + 0x314) + 0x1c0,*(undefined4 *)(param_1 + 0x31c));
+      FUN_0048e0ec(*(undefined4 *)(param_1 + 0x314),1);
+    }
+    FUN_004685f0(*(undefined4 *)(param_1 + 0x2fc),1);
+    *(undefined1 *)(*(int *)PTR_DAT_008de520 + 0xe06) = 1;
+  }
+  else {
+    FUN_0048e2e0(*(undefined4 *)(param_1 + 0x300),"&Learn More",param_3,param_2);
+    FUN_0048d730(*(undefined4 *)(param_1 + 0x2f8),0);
+    iVar4 = *(int *)(*(int *)(param_1 + 0x2fc) + 0x44);
+    iVar2 = *(int *)(param_1 + 0x2fc);
+    iVar3 = iVar4 + *(int *)(iVar2 + 0x4c);
+    if (SCARRY4(iVar4,*(int *)(iVar2 + 0x4c))) {
+      iVar2 = thunk_FUN_00402974();
+      iVar3 = extraout_EDX;
+    }
+    iVar4 = iVar3 + DAT_008de158;
+    if (SCARRY4(iVar3,DAT_008de158)) {
+      iVar2 = thunk_FUN_00402974();
+      iVar4 = extraout_EDX_00;
+    }
+    iVar3 = iVar4 + _DAT_008de15c;
+    if (SCARRY4(iVar4,_DAT_008de15c)) {
+      iVar2 = thunk_FUN_00402974();
+      iVar3 = extraout_EDX_01;
+    }
+    if (SCARRY4(iVar3,2)) {
+      thunk_FUN_00402974(iVar2,iVar3 + 2);
+    }
+    FUN_0048d730(DAT_008e0e4c);
+    FUN_0048e0ec(*(undefined4 *)(param_1 + 0x30c),0);
+    FUN_0048e0ec(*(undefined4 *)(param_1 + 0x2f8),0);
+    FUN_0048e0ec(*(undefined4 *)(param_1 + 0x314),0);
+    *(undefined1 *)(*(int *)PTR_DAT_008de520 + 0xe06) = 0;
+  }
+  return;
+}
+

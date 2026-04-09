@@ -1,0 +1,19 @@
+
+undefined1 FUN_004711ac(void)
+
+{
+  DWORD dwThreadId;
+  WNDENUMPROC lpfn;
+  HWND *lParam;
+  HWND local_10;
+  undefined1 local_c;
+  
+  local_10 = GetActiveWindow();
+  local_c = 0;
+  lParam = &local_10;
+  lpfn = (WNDENUMPROC)&LAB_00471180;
+  dwThreadId = GetCurrentThreadId();
+  EnumThreadWindows(dwThreadId,lpfn,(LPARAM)lParam);
+  return local_c;
+}
+

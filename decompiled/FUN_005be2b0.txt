@@ -1,0 +1,15 @@
+
+void FUN_005be2b0(int param_1)
+
+{
+  if (*(char *)(param_1 + 0x2920) != '\0') {
+    FUN_005b9798(param_1);
+    FUN_005cb758(param_1);
+    FUN_005cb930(param_1);
+    FUN_005cba5c(param_1);
+    return;
+  }
+  FUN_005b9798(param_1);
+  return;
+}
+

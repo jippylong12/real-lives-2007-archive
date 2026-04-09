@@ -1,0 +1,221 @@
+
+void FUN_0061c238(undefined4 param_1,char param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  uint uVar3;
+  
+  DAT_008e0d90 = 0x52;
+  DAT_008e0d94 = 0x2e;
+  DAT_008e0d8c = 0x2d;
+  FUN_00404bc8(&DAT_008e042c,&DAT_0061cd34);
+  FUN_00404bc8(&DAT_008e0430,"Anurak");
+  FUN_00404bc8(&DAT_008e0434,"Baharn");
+  FUN_00404bc8(&DAT_008e0438,"Bapit");
+  FUN_00404bc8(&DAT_008e043c,"Bhumipol");
+  FUN_00404bc8(&DAT_008e0440,"Boon-Nam");
+  FUN_00404bc8(&DAT_008e0444,&DAT_0061cd9c);
+  FUN_00404bc8(&DAT_008e0448,"Chairat");
+  FUN_00404bc8(&DAT_008e044c,"Clalerm");
+  FUN_00404bc8(&DAT_008e0450,"Chanthara");
+  FUN_00404bc8(&DAT_008e0454,&DAT_0061cddc);
+  FUN_00404bc8(&DAT_008e0458,"Charoen");
+  FUN_00404bc8(&DAT_008e045c,"Chatchom");
+  FUN_00404bc8(&DAT_008e0460,"Chongrak");
+  FUN_00404bc8(&DAT_008e0464,"Chula");
+  FUN_00404bc8(&DAT_008e0468,"Chulalongkorn");
+  FUN_00404bc8(&DAT_008e046c,"Chulamai");
+  FUN_00404bc8(&DAT_008e0470,"Daeng");
+  FUN_00404bc8(&DAT_008e0474,"Dhipyamongkol");
+  FUN_00404bc8(&DAT_008e0478,"Disnadda");
+  FUN_00404bc8(&DAT_008e047c,"Ditaka");
+  FUN_00404bc8(&DAT_008e0480,&DAT_0061ceac);
+  FUN_00404bc8(&DAT_008e0484,"Erawan");
+  FUN_00404bc8(&DAT_008e0488,"Intradit");
+  FUN_00404bc8(&DAT_008e048c,"Ittiporn");
+  FUN_00404bc8(&DAT_008e0490,&DAT_0061cef0);
+  FUN_00404bc8(&DAT_008e0494,"Jarunsuk");
+  FUN_00404bc8(&DAT_008e0498,"Kamnan");
+  FUN_00404bc8(&DAT_008e049c,"Karmatha");
+  FUN_00404bc8(&DAT_008e04a0,"Kasemsan");
+  FUN_00404bc8(&DAT_008e04a4,"Khakanang");
+  FUN_00404bc8(&DAT_008e04a8,&DAT_0061cf5c);
+  FUN_00404bc8(&DAT_008e04ac,&DAT_0061cddc);
+  FUN_00404bc8(&DAT_008e04b0,"Kittichai");
+  FUN_00404bc8(&DAT_008e04b4,"Kovit");
+  FUN_00404bc8(&DAT_008e04b8,&DAT_0061cf90);
+  FUN_00404bc8(&DAT_008e04bc,&DAT_0061cf9c);
+  FUN_00404bc8(&DAT_008e04c0,"Malian");
+  FUN_00404bc8(&DAT_008e04c4,"Mengrai");
+  FUN_00404bc8(&DAT_008e04c8,&DAT_0061cfc8);
+  FUN_00404bc8(&DAT_008e04cc,"Mongkut");
+  FUN_00404bc8(&DAT_008e04d0,"Nai-Thim");
+  FUN_00404bc8(&DAT_008e04d4,"Naresuan");
+  FUN_00404bc8(&DAT_008e04d8,"Narisa");
+  FUN_00404bc8(&DAT_008e04dc,&DAT_0061d01c);
+  FUN_00404bc8(&DAT_008e04e0,&DAT_0061d028);
+  FUN_00404bc8(&DAT_008e04e4,"Nuananong");
+  FUN_00404bc8(&DAT_008e04e8,&DAT_0061d048);
+  FUN_00404bc8(&DAT_008e04ec,"Pairat");
+  FUN_00404bc8(&DAT_008e04f0,"Palat");
+  FUN_00404bc8(&DAT_008e04f4,"Pattama");
+  FUN_00404bc8(&DAT_008e04f8,"Phaibun");
+  FUN_00404bc8(&DAT_008e04fc,"Pichit");
+  FUN_00404bc8(&DAT_008e0500,"Pramoj");
+  FUN_00404bc8(&DAT_008e0504,"Pravat");
+  FUN_00404bc8(&DAT_008e0508,&DAT_0061d0c4);
+  FUN_00404bc8(&DAT_008e050c,"Sajja");
+  FUN_00404bc8(&DAT_008e0510,"Sanook");
+  FUN_00404bc8(&DAT_008e0514,&DAT_0061d0f4);
+  FUN_00404bc8(&DAT_008e0518,"Sawat");
+  FUN_00404bc8(&DAT_008e051c,&DAT_0061d110);
+  FUN_00404bc8(&DAT_008e0520,&DAT_0061d120);
+  FUN_00404bc8(&DAT_008e0524,"Sompron");
+  FUN_00404bc8(&DAT_008e0528,"Sophuk");
+  FUN_00404bc8(&DAT_008e052c,"Supoj");
+  FUN_00404bc8(&DAT_008e0530,&DAT_0061d160);
+  FUN_00404bc8(&DAT_008e0534,&DAT_0061d16c);
+  FUN_00404bc8(&DAT_008e0538,&DAT_0061d178);
+  FUN_00404bc8(&DAT_008e053c,"Thawi");
+  FUN_00404bc8(&DAT_008e0540,"Thongkon");
+  FUN_00404bc8(&DAT_008e0544,"Tiloka");
+  FUN_00404bc8(&DAT_008e0548,&DAT_0061d1b8);
+  FUN_00404bc8(&DAT_008e054c,"Totsakan");
+  FUN_00404bc8(&DAT_008e0550,&DAT_0061d1d8);
+  FUN_00404bc8(&DAT_008e0554,&DAT_0061d1e8);
+  FUN_00404bc8(&DAT_008e0558,&DAT_0061d1f8);
+  FUN_00404bc8(&DAT_008e055c,"Wiset");
+  FUN_00404bc8(&DAT_008e0560,"Witsanunat");
+  FUN_00404bc8(&DAT_008e0564,&DAT_0061d22c);
+  FUN_00404bc8(&DAT_008e0568,"Yhukon");
+  FUN_00404bc8(&DAT_008e056c,"Yongchaiyuth");
+  FUN_00404bc8(&DAT_008e0570,"Yubamrung");
+  FUN_00404bc8(&DAT_008dff7c,"Achara");
+  FUN_00404bc8(&DAT_008dff80,"Adung");
+  FUN_00404bc8(&DAT_008dff84,"Anchali");
+  FUN_00404bc8(&DAT_008dff88,&DAT_0061d2a4);
+  FUN_00404bc8(&DAT_008dff8c,"Boon-Nam");
+  FUN_00404bc8(&DAT_008dff90,"Butri");
+  FUN_00404bc8(&DAT_008dff94,"Chaiama");
+  FUN_00404bc8(&DAT_008dff98,"Chanachai");
+  FUN_00404bc8(&DAT_008dff9c,"Chanhira");
+  FUN_00404bc8(&DAT_008dffa0,"Chariya");
+  FUN_00404bc8(&DAT_008dffa4,"Charoen");
+  FUN_00404bc8(&DAT_008dffa8,"Chatmanee");
+  FUN_00404bc8(&DAT_008dffac,"Chomechai");
+  FUN_00404bc8(&DAT_008dffb0,"Dhipyamongko");
+  FUN_00404bc8(&DAT_008dffb4,&DAT_0061ceac);
+  FUN_00404bc8(&DAT_008dffb8,&DAT_0061d348);
+  FUN_00404bc8(&DAT_008dffbc,"Hansa");
+  FUN_00404bc8(&DAT_008dffc0,&DAT_0061d368);
+  FUN_00404bc8(&DAT_008dffc4,"Kamala");
+  FUN_00404bc8(&DAT_008dffc8,&DAT_0061d388);
+  FUN_00404bc8(&DAT_008dffcc,&DAT_0061cf5c);
+  FUN_00404bc8(&DAT_008dffd0,"Kohsoom");
+  FUN_00404bc8(&DAT_008dffd4,&DAT_0061cf9c);
+  FUN_00404bc8(&DAT_008dffd8,"Mae-Khao");
+  FUN_00404bc8(&DAT_008dffdc,"Mae-Noi");
+  FUN_00404bc8(&DAT_008dffe0,"Malee");
+  FUN_00404bc8(&DAT_008dffe4,"Mekhala");
+  FUN_00404bc8(&DAT_008dffe8,&DAT_0061d3ec);
+  FUN_00404bc8(&DAT_008dffec,&DAT_0061d3f8);
+  FUN_00404bc8(&DAT_008dfff0,&DAT_0061d408);
+  FUN_00404bc8(&DAT_008dfff4,&DAT_0061d418);
+  FUN_00404bc8(&DAT_008dfff8,"Pitsamai");
+  FUN_00404bc8(&DAT_008dfffc,"Prahong");
+  FUN_00404bc8(&DAT_008e0000,"Prang");
+  FUN_00404bc8(&DAT_008e0004,"Sarakit");
+  FUN_00404bc8(&DAT_008e0008,"Son-Klin");
+  FUN_00404bc8(&DAT_008e000c,"Srisuriyothai");
+  FUN_00404bc8(&DAT_008e0010,"Sukonta");
+  FUN_00404bc8(&DAT_008e0014,"Talap");
+  FUN_00404bc8(&DAT_008e0018,"Thao-Ap");
+  FUN_00404bc8(&DAT_008e001c,&DAT_0061d4c8);
+  FUN_00404bc8(&DAT_008e0020,&DAT_0061d4d4);
+  FUN_00404bc8(&DAT_008e0024,&DAT_0061d4e0);
+  FUN_00404bc8(&DAT_008e0028,"Tuptim");
+  FUN_00404bc8(&DAT_008e002c,&DAT_0061d4fc);
+  FUN_00404bc8(&DAT_008e0030,"Yomani");
+  FUN_00404bc8(&DAT_008e08dc,"Aduladej");
+  FUN_00404bc8(&DAT_008e08e0,"Benjawan");
+  FUN_00404bc8(&DAT_008e08e4,"Boonmee");
+  FUN_00404bc8(&DAT_008e08e8,"Chaiyasan");
+  FUN_00404bc8(&DAT_008e08ec,"Chalerm");
+  FUN_00404bc8(&DAT_008e08f0,"Chalor");
+  FUN_00404bc8(&DAT_008e08f4,"Chamlong");
+  FUN_00404bc8(&DAT_008e08f8,"Chamroon");
+  FUN_00404bc8(&DAT_008e08fc,&DAT_0061d5ac);
+  FUN_00404bc8(&DAT_008e0900,"Chavalit");
+  FUN_00404bc8(&DAT_008e0904,"Dabaransi");
+  FUN_00404bc8(&DAT_008e0908,"Darawan");
+  FUN_00404bc8(&DAT_008e090c,"Diskul");
+  FUN_00404bc8(&DAT_008e0910,"Khadpo");
+  FUN_00404bc8(&DAT_008e0914,"Khumpai");
+  FUN_00404bc8(&DAT_008e0918,"Klinpraneet");
+  FUN_00404bc8(&DAT_008e091c,"Kukrit");
+  FUN_00404bc8(&DAT_008e0920,"Luang");
+  FUN_00404bc8(&DAT_008e0924,&DAT_0061d658);
+  FUN_00404bc8(&DAT_008e0928,"Nakpradith");
+  FUN_00404bc8(&DAT_008e092c,"Noppachorn");
+  FUN_00404bc8(&DAT_008e0930,&DAT_0061d68c);
+  FUN_00404bc8(&DAT_008e0934,"Parnthep");
+  FUN_00404bc8(&DAT_008e0938,&DAT_0061d6ac);
+  FUN_00404bc8(&DAT_008e093c,"Pibul");
+  FUN_00404bc8(&DAT_008e0940,"Pichit");
+  FUN_00404bc8(&DAT_008e0944,"Prachuab");
+  FUN_00404bc8(&DAT_008e0948,"Pramoj");
+  FUN_00404bc8(&DAT_008e094c,"Prateung");
+  FUN_00404bc8(&DAT_008e0950,"Preecha");
+  FUN_00404bc8(&DAT_008e0954,&DAT_0061d704);
+  FUN_00404bc8(&DAT_008e0958,"Pridi");
+  FUN_00404bc8(&DAT_008e095c,"Samak");
+  FUN_00404bc8(&DAT_008e0960,"Samenem");
+  FUN_00404bc8(&DAT_008e0964,"Sivaraksa");
+  FUN_00404bc8(&DAT_008e0968,"Sriroj");
+  FUN_00404bc8(&DAT_008e096c,"Srisai");
+  FUN_00404bc8(&DAT_008e0970,"Suprija");
+  FUN_00404bc8(&DAT_008e0974,"Thabchumpon");
+  FUN_00404bc8(&DAT_008e0978,"Thawan");
+  FUN_00404bc8(&DAT_008e097c,"Tomson");
+  FUN_00404bc8(&DAT_008e0980,"Traivut");
+  FUN_00404bc8(&DAT_008e0984,"Veerapol");
+  FUN_00404bc8(&DAT_008e0988,"Yao-Yun");
+  FUN_00404bc8(&DAT_008e098c,"Yongchaiyudh");
+  if (param_2 == '\0') {
+    iVar1 = FUN_00403368(DAT_008e0d94);
+    iVar2 = iVar1 + 1;
+    if (SCARRY4(iVar1,1)) {
+      iVar2 = thunk_FUN_00402974();
+    }
+    uVar3 = iVar2 - 1;
+    if (299 < uVar3) {
+      uVar3 = thunk_FUN_00402974();
+    }
+    FUN_00404bc8(&DAT_008e0d98,(&DAT_008dff78)[uVar3 + 1]);
+  }
+  else {
+    iVar1 = FUN_00403368(DAT_008e0d90);
+    iVar2 = iVar1 + 1;
+    if (SCARRY4(iVar1,1)) {
+      iVar2 = thunk_FUN_00402974();
+    }
+    uVar3 = iVar2 - 1;
+    if (299 < uVar3) {
+      uVar3 = thunk_FUN_00402974();
+    }
+    FUN_00404bc8(&DAT_008e0d98,*(undefined4 *)(&DAT_008e0428 + (uVar3 + 1) * 4));
+  }
+  iVar1 = FUN_00403368(DAT_008e0d8c);
+  iVar2 = iVar1 + 1;
+  if (SCARRY4(iVar1,1)) {
+    iVar2 = thunk_FUN_00402974();
+  }
+  uVar3 = iVar2 - 1;
+  if (299 < uVar3) {
+    uVar3 = thunk_FUN_00402974();
+  }
+  FUN_00404bc8(&DAT_008e0d9c,*(undefined4 *)(&DAT_008e08d8 + (uVar3 + 1) * 4));
+  return;
+}
+

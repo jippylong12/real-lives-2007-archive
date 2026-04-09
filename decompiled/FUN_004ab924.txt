@@ -1,0 +1,24 @@
+
+undefined4 FUN_004ab924(char *param_1,char *param_2,int param_3)
+
+{
+  undefined4 uVar1;
+  bool bVar2;
+  
+  uVar1 = 0;
+  bVar2 = true;
+  if (param_3 != 0) {
+    do {
+      if (param_3 == 0) break;
+      param_3 = param_3 + -1;
+      bVar2 = *param_1 == *param_2;
+      param_1 = param_1 + 1;
+      param_2 = param_2 + 1;
+    } while (bVar2);
+    if (bVar2) {
+      uVar1 = 1;
+    }
+  }
+  return uVar1;
+}
+

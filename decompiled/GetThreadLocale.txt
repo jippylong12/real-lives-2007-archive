@@ -1,0 +1,12 @@
+
+LCID __stdcall GetThreadLocale(void)
+
+{
+  LCID LVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x004076e4. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  LVar1 = GetThreadLocale();
+  return LVar1;
+}
+

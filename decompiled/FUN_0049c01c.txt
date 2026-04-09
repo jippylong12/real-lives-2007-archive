@@ -1,0 +1,65 @@
+
+void FUN_0049c01c(int param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  bool bVar1;
+  int iVar2;
+  int iVar3;
+  undefined4 uVar4;
+  int iVar5;
+  
+  if ((*(int *)(param_1 + 0x14) != 0) &&
+     (*(int *)(*(int *)(param_4 + -4) + 100) != *(int *)(param_1 + 0x14))) {
+    iVar2 = FUN_00499268(*(undefined4 *)(param_1 + 0x14));
+    if (iVar2 == 1) {
+      FUN_0049c01c(*(undefined4 *)(param_1 + 0x14));
+    }
+  }
+  iVar2 = FUN_00499268(*(undefined4 *)(param_1 + 0x14));
+  if ((iVar2 == 1) || (*(int *)(param_1 + 0x24) == 0)) {
+    bVar1 = true;
+  }
+  else {
+    bVar1 = false;
+    iVar2 = *(int *)(*(int *)(param_4 + -4) + 0x18) + *(int *)(*(int *)(param_4 + -4) + 0xc) + 0xe;
+    iVar3 = FUN_00499ab0(param_1);
+    if (iVar3 == 0) {
+      iVar3 = FUN_00499a90(param_1);
+      if (iVar3 != 0) {
+        FUN_00499a90(param_1);
+        iVar3 = FUN_00499920();
+        if (iVar3 - *(int *)(param_1 + 0x24) < iVar2) {
+          bVar1 = true;
+        }
+        else {
+          iVar2 = FUN_00499300(param_1);
+          FUN_00499960(param_1,iVar2 + *(int *)(param_1 + 0x24));
+          FUN_00499a90(param_1);
+          FUN_00499a0c();
+        }
+      }
+    }
+    else {
+      uVar4 = FUN_00499ab0(param_1);
+      iVar3 = FUN_00499920(uVar4);
+      iVar5 = FUN_00499300(uVar4);
+      if ((iVar3 - iVar5) - *(int *)(param_1 + 0x24) < iVar2) {
+        bVar1 = true;
+      }
+      else {
+        iVar2 = FUN_00499920(uVar4);
+        FUN_00499960(uVar4,iVar2 - *(int *)(param_1 + 0x24));
+        iVar2 = FUN_00499920(uVar4);
+        FUN_00499960(param_1,iVar2 + *(int *)(param_1 + 0x24));
+        FUN_00499ab0(param_1);
+        FUN_00499a0c();
+      }
+    }
+  }
+  if (bVar1) {
+    FUN_00499598(*(undefined4 *)(param_1 + 0x14));
+  }
+  FUN_00499e4c(*(undefined4 *)(param_4 + -4),*(undefined4 *)(param_1 + 0x14));
+  return;
+}
+

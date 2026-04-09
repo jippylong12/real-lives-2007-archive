@@ -1,0 +1,45 @@
+
+/* WARNING: Type propagation algorithm not settling */
+
+int FUN_0049eabc(int param_1,char param_2,undefined4 param_3)
+
+{
+  undefined4 extraout_ECX;
+  char extraout_DL;
+  undefined4 *puVar1;
+  undefined4 *puVar2;
+  undefined4 *in_FS_OFFSET;
+  byte bVar3;
+  undefined4 auStack_17fc [1525];
+  undefined4 local_20;
+  undefined4 local_10;
+  char local_9;
+  int local_8;
+  
+  bVar3 = 0;
+  local_9 = '\0';
+  if (param_2 != '\0') {
+    param_1 = FUN_004040c4();
+    param_3 = extraout_ECX;
+    local_9 = extraout_DL;
+  }
+  local_10 = param_3;
+  local_8 = param_1;
+  FUN_0049f2c8(param_3,&stack0xffffffe0);
+  FUN_00403d30(local_8,0);
+  puVar1 = (undefined4 *)(local_8 + 8 + (uint)bVar3 * -8);
+  *(undefined4 *)(local_8 + 4) = local_20;
+  puVar2 = puVar1 + (uint)bVar3 * -2 + 1;
+  *puVar1 = *(undefined4 *)((int)&stack0xffffffe4 + (uint)bVar3 * 0xfffffffe * 4);
+  *puVar2 = *(undefined4 *)(&stack0xffffffe8 + (uint)bVar3 * -8 + (uint)bVar3 * -8);
+  puVar2[(uint)bVar3 * -2 + 1] =
+       *(undefined4 *)
+        ((int)(&stack0xffffffe8 + (uint)bVar3 * -8 + (uint)bVar3 * -8) + ((uint)bVar3 * -2 + 1) * 4)
+  ;
+  if (local_9 != '\0') {
+    FUN_0040411c(local_8);
+    *in_FS_OFFSET = auStack_17fc[0x5f1];
+  }
+  return local_8;
+}
+

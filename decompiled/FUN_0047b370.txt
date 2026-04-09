@@ -1,0 +1,34 @@
+
+void FUN_0047b370(int param_1)
+
+{
+  HWND hWnd;
+  HWND hWndInsertAfter;
+  int X;
+  int Y;
+  int cx;
+  int cy;
+  UINT uFlags;
+  int local_c;
+  
+  if (((*(int *)(DAT_008dfb74 + 0x30) != 0) && (0 < *(int *)(param_1 + 0x94))) &&
+     (*(int *)(param_1 + 0x94) = *(int *)(param_1 + 0x94) + -1, *(int *)(param_1 + 0x94) == 0)) {
+    local_c = *(int *)(*(int *)(param_1 + 0x90) + 8) + -1;
+    if (-1 < local_c) {
+      do {
+        uFlags = 0x213;
+        cy = 0;
+        cx = 0;
+        Y = 0;
+        X = 0;
+        hWndInsertAfter = (HWND)0xffffffff;
+        hWnd = (HWND)FUN_00420bf8(*(undefined4 *)(param_1 + 0x90),local_c);
+        SetWindowPos(hWnd,hWndInsertAfter,X,Y,cx,cy,uFlags);
+        local_c = local_c + -1;
+      } while (local_c != -1);
+    }
+    (**(code **)(**(int **)(param_1 + 0x90) + 8))();
+  }
+  return;
+}
+

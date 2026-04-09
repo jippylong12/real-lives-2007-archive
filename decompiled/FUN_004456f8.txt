@@ -1,0 +1,17 @@
+
+void FUN_004456f8(void)
+
+{
+  int iVar1;
+  char extraout_DL;
+  undefined4 extraout_EDX;
+  
+  iVar1 = FUN_0040412c();
+  FUN_00420ecc(*(undefined4 *)(*(int *)(iVar1 + 4) + 0x210),iVar1);
+  FUN_00491704(iVar1,CONCAT31((int3)((uint)extraout_EDX >> 8),extraout_DL) & 0xfffffffc);
+  if ('\0' < extraout_DL) {
+    FUN_00404114(iVar1);
+  }
+  return;
+}
+

@@ -1,0 +1,11 @@
+
+void FUN_00497d50(int param_1,char param_2)
+
+{
+  if (param_2 != *(char *)(param_1 + 0x165)) {
+    *(char *)(param_1 + 0x165) = param_2;
+    FUN_0048fb38(param_1,0xb03b,0,0);
+  }
+  return;
+}
+

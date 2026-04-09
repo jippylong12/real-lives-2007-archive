@@ -1,0 +1,61 @@
+
+void FUN_0045bef0(int param_1)
+
+{
+  HWND pHVar1;
+  uint uVar2;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uVar3;
+  int iVar4;
+  undefined1 *puVar5;
+  undefined4 uStack_24;
+  undefined1 *puStack_20;
+  undefined1 *puStack_1c;
+  int local_18;
+  uint local_14;
+  int local_10;
+  int local_c;
+  int local_8;
+  
+  puVar5 = &stack0xfffffffc;
+  puStack_1c = (undefined1 *)0x45bf01;
+  local_8 = param_1;
+  FUN_0045cd04(param_1);
+  puStack_20 = &LAB_0045bff1;
+  uStack_24 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_24;
+  puStack_1c = &stack0xfffffffc;
+  FUN_00496b98(local_8);
+  iVar4 = -0x10;
+  pHVar1 = (HWND)FUN_00496bd0(local_8);
+  local_14 = GetWindowLongA(pHVar1,iVar4);
+  uVar2 = local_14 & 0xefffffff;
+  iVar4 = -0x10;
+  pHVar1 = (HWND)FUN_00496bd0(local_8);
+  SetWindowLongA(pHVar1,iVar4,uVar2);
+  uVar3 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &stack0xffffffd0;
+  local_10 = FUN_0045cd74(local_8);
+  iVar4 = *(int *)(*(int *)(local_8 + 0x218) + 8);
+  if (-1 < iVar4 + -1) {
+    local_c = 0;
+    local_18 = iVar4;
+    do {
+      if (local_c < local_10) {
+        FUN_0045bac8(local_8,0x442,local_c,local_c);
+      }
+      else {
+        FUN_0045b8a4(local_8,0x415,local_c,local_c);
+      }
+      local_c = local_c + 1;
+      local_18 = local_18 + -1;
+    } while (local_18 != 0);
+  }
+  *in_FS_OFFSET = uVar3;
+  iVar4 = -0x10;
+  uVar2 = local_14;
+  pHVar1 = (HWND)FUN_00496bd0(local_8,uVar3,puVar5);
+  SetWindowLongA(pHVar1,iVar4,uVar2);
+  return;
+}
+

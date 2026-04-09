@@ -1,0 +1,25 @@
+
+int FUN_004710f0(undefined4 param_1)
+
+{
+  DWORD dwThreadId;
+  WNDENUMPROC lpfn;
+  LPARAM lParam;
+  int local_c;
+  
+  DAT_008c5fa8 = 0;
+  DAT_008c5fac = 0;
+  lParam = 0;
+  lpfn = (WNDENUMPROC)&LAB_00471078;
+  DAT_008c5fa4 = param_1;
+  dwThreadId = GetCurrentThreadId();
+  EnumThreadWindows(dwThreadId,lpfn,lParam);
+  if (DAT_008c5fa8 == 0) {
+    local_c = DAT_008c5fac;
+  }
+  else {
+    local_c = DAT_008c5fa8;
+  }
+  return local_c;
+}
+

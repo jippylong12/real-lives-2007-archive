@@ -1,0 +1,18 @@
+
+undefined1 FUN_004bbf6c(int *param_1)
+
+{
+  char cVar1;
+  undefined4 uVar2;
+  
+  if ((((char)param_1[0x22] == '\0') && ((byte)(*(char *)((int)param_1 + 0x9d) - 1U) < 3)) &&
+     (cVar1 = FUN_004bb110(param_1), cVar1 == '\0')) {
+    uVar2 = FUN_004baf4c(param_1);
+    cVar1 = (**(code **)(*param_1 + 0x1b8))(param_1,uVar2);
+    if (cVar1 == '\0') {
+      return 1;
+    }
+  }
+  return 0;
+}
+

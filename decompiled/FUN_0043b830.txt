@@ -1,0 +1,11 @@
+
+int FUN_0043b830(int param_1)
+
+{
+  int iVar1;
+  
+  FUN_0043b0dc(param_1,1);
+  iVar1 = GetDeviceCaps(*(HDC *)(param_1 + 0x20),8);
+  return iVar1;
+}
+

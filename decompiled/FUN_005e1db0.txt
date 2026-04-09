@@ -1,0 +1,23 @@
+
+uint FUN_005e1db0(int param_1,undefined4 param_2,uint param_3)
+
+{
+  uint local_8;
+  
+  if (*(short *)(param_1 + 0x62) == 0) {
+    if (*(char *)(DAT_008cc578 + 0x35) == '\x01') {
+      local_8 = 0;
+    }
+    else {
+      local_8 = param_3;
+      local_8 = FUN_00543c08(param_1);
+      local_8 = local_8 & 0xff;
+    }
+  }
+  else {
+    local_8 = param_3 & 0xffffff00;
+    (**(code **)(param_1 + 0x60))(*(undefined4 *)(param_1 + 100),param_1,&local_8);
+  }
+  return local_8 & 0xff;
+}
+

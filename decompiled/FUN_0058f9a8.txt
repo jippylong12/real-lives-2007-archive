@@ -1,0 +1,53 @@
+
+void FUN_0058f9a8(undefined4 *param_1,undefined4 param_2,short param_3,uint param_4,int param_5)
+
+{
+  uint *puVar1;
+  uint uVar2;
+  undefined1 *puVar3;
+  int iVar4;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_28;
+  undefined1 *puStack_24;
+  undefined1 *puStack_20;
+  
+  puStack_20 = (undefined1 *)0x58f9bf;
+  FUN_0058f4c0(param_1);
+  puStack_24 = &LAB_0058fa79;
+  uStack_28 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_28;
+  puStack_20 = &stack0xfffffffc;
+  iVar4 = (**(code **)*param_1)(param_1,param_2);
+  if (iVar4 != -1) {
+    iVar4 = FUN_00420bf8(param_1[0x4a],iVar4);
+    if (param_3 == 0) {
+      *(undefined4 *)(iVar4 + 4) = 0;
+      *(undefined4 *)(iVar4 + 8) = 0;
+      puVar1 = (uint *)(iVar4 + 4);
+      uVar2 = *puVar1;
+      *puVar1 = *puVar1 + param_4;
+      *(int *)(iVar4 + 8) = *(int *)(iVar4 + 8) + param_5 + (uint)CARRY4(uVar2,param_4);
+    }
+    else if (param_3 == 1) {
+      puVar1 = (uint *)(iVar4 + 4);
+      uVar2 = *puVar1;
+      *puVar1 = *puVar1 + param_4;
+      *(int *)(iVar4 + 8) = *(int *)(iVar4 + 8) + param_5 + (uint)CARRY4(uVar2,param_4);
+    }
+    else if (param_3 == 2) {
+      *(undefined4 *)(iVar4 + 4) = param_1[0x46];
+      *(undefined4 *)(iVar4 + 8) = param_1[0x47];
+      puVar1 = (uint *)(iVar4 + 4);
+      uVar2 = *puVar1;
+      *puVar1 = *puVar1 - param_4;
+      *(int *)(iVar4 + 8) = (*(int *)(iVar4 + 8) - param_5) - (uint)(uVar2 < param_4);
+    }
+  }
+  puVar3 = puStack_20;
+  *in_FS_OFFSET = uStack_28;
+  puStack_20 = &LAB_0058fa80;
+  puStack_24 = (undefined1 *)0x58fa78;
+  FUN_0058f4cc(param_1,uStack_28,puVar3);
+  return;
+}
+

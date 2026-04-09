@@ -1,0 +1,20 @@
+
+int FUN_00565210(void)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  int iVar5;
+  int in_stack_00000004;
+  
+  iVar1 = FUN_0056502c();
+  iVar2 = FUN_00565048();
+  iVar3 = FUN_00565084();
+  iVar4 = FUN_005650e4();
+  iVar5 = FUN_00565168();
+  return in_stack_00000004 + iVar1 * -0x57b12c00 + iVar2 * -86400000 + iVar3 * -3600000 +
+         iVar4 * -60000 + iVar5 * -1000;
+}
+

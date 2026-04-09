@@ -1,0 +1,100 @@
+
+void FUN_00413a5c(undefined4 param_1,ushort *param_2,uint param_3)
+
+{
+  ushort uVar1;
+  undefined4 uVar2;
+  
+  uVar1 = *param_2;
+  if (param_3 != uVar1) {
+    if (uVar1 == 0x400c) {
+      FUN_00413a5c(param_1,*(undefined4 *)(param_2 + 4));
+    }
+    else {
+      switch(param_3) {
+      case 0:
+        if ((*param_2 == 1) && (DAT_008c5458 != '\0')) {
+          FUN_004129b8(1,0);
+        }
+        else {
+          FUN_004131f0(param_1);
+        }
+        break;
+      case 1:
+        FUN_00412f58(param_1);
+        break;
+      case 2:
+        uVar2 = FUN_004143c8(param_2);
+        FUN_004176f4(param_1,uVar2);
+        break;
+      case 3:
+        uVar2 = FUN_00413e20(param_2);
+        FUN_00417634(param_1,uVar2);
+        break;
+      case 4:
+        FUN_0041578c(param_2);
+        FUN_00417740(param_1);
+        break;
+      case 5:
+        FUN_004153f4(param_2);
+        FUN_00417764(param_1);
+        break;
+      case 6:
+        FUN_004160cc(param_2);
+        FUN_00417790(param_1);
+        break;
+      case 7:
+        FUN_00415b64(param_2);
+        FUN_004177bc(param_1);
+        break;
+      case 8:
+        FUN_00413840(param_1,param_2);
+        break;
+      case 9:
+        FUN_004138d8(param_1,param_2);
+        break;
+      default:
+        if (param_3 == 0x100) {
+          FUN_0041388c(param_1,param_2);
+        }
+        else if (param_3 == 0x101) {
+          FUN_004129b8(uVar1,0x101);
+        }
+        else {
+          FUN_004139f0(param_1,param_2);
+        }
+        break;
+      case 0xb:
+        uVar2 = FUN_00414ee0(param_2);
+        FUN_004177e8(param_1,uVar2);
+        break;
+      case 0xd:
+        FUN_00413924(param_1,param_2);
+        break;
+      case 0x10:
+        uVar2 = FUN_00414270(param_2);
+        FUN_004176d4(param_1,uVar2);
+        break;
+      case 0x11:
+        uVar2 = FUN_00414320(param_2);
+        FUN_00417674(param_1,uVar2);
+        break;
+      case 0x12:
+        uVar2 = FUN_004144c0(param_2);
+        FUN_00417694(param_1,uVar2);
+        break;
+      case 0x13:
+        uVar2 = FUN_00414598(param_2);
+        FUN_004176b4(param_1,uVar2);
+        break;
+      case 0x14:
+        FUN_004148e4(param_2);
+        FUN_00417714(param_1);
+      }
+    }
+    return;
+  }
+  FUN_00413518(param_1,param_2);
+  return;
+}
+

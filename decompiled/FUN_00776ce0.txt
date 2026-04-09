@@ -1,0 +1,232 @@
+
+void FUN_00776ce0(undefined4 param_1)
+
+{
+  undefined1 *puVar1;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_218;
+  undefined1 *puStack_214;
+  undefined1 *puStack_210;
+  undefined1 local_20c [4];
+  undefined1 local_208 [8];
+  undefined1 local_200 [4];
+  undefined1 local_1fc [8];
+  undefined1 local_1f4 [4];
+  undefined1 local_1f0 [8];
+  undefined1 local_1e8 [4];
+  undefined1 local_1e4 [8];
+  undefined1 local_1dc [4];
+  undefined1 local_1d8 [8];
+  undefined1 local_1d0 [4];
+  undefined1 local_1cc [8];
+  undefined1 local_1c4 [12];
+  undefined1 local_1b8 [4];
+  undefined1 local_1b4 [8];
+  undefined1 local_1ac [4];
+  undefined1 local_1a8 [8];
+  undefined1 local_1a0 [4];
+  undefined1 local_19c [8];
+  undefined1 local_194 [4];
+  undefined1 local_190 [8];
+  undefined1 local_188 [4];
+  undefined1 local_184 [8];
+  undefined1 local_17c [4];
+  undefined1 local_178 [8];
+  undefined1 local_170 [4];
+  undefined1 local_16c [8];
+  undefined1 local_164 [4];
+  undefined1 local_160 [8];
+  undefined1 local_158 [4];
+  undefined1 local_154 [8];
+  undefined1 local_14c [4];
+  undefined1 local_148 [8];
+  undefined1 local_140 [4];
+  undefined1 local_13c [8];
+  undefined1 local_134 [4];
+  undefined1 local_130 [4];
+  undefined1 local_12c [4];
+  undefined1 local_128 [4];
+  undefined1 local_124 [8];
+  undefined1 local_11c [4];
+  undefined1 local_118 [8];
+  undefined1 local_110 [12];
+  undefined1 local_104 [4];
+  undefined1 local_100 [8];
+  undefined1 local_f8 [4];
+  undefined1 local_f4 [8];
+  undefined1 local_ec [4];
+  undefined1 local_e8 [8];
+  undefined1 local_e0 [4];
+  undefined1 local_dc [8];
+  undefined1 local_d4 [4];
+  undefined1 local_d0 [8];
+  undefined1 local_c8 [4];
+  undefined1 local_c4 [8];
+  undefined1 local_bc [4];
+  undefined1 local_b8 [8];
+  undefined1 local_b0 [4];
+  undefined1 local_ac [8];
+  undefined1 local_a4 [4];
+  undefined1 local_a0 [8];
+  undefined1 local_98 [4];
+  undefined1 local_94 [8];
+  undefined1 local_8c [4];
+  undefined1 local_88 [8];
+  undefined1 local_80 [4];
+  undefined1 local_7c [8];
+  undefined1 local_74 [4];
+  undefined1 local_70 [8];
+  undefined1 local_68 [4];
+  undefined1 local_64 [4];
+  undefined1 local_60 [4];
+  undefined1 local_5c [4];
+  undefined1 local_58 [8];
+  undefined1 local_50 [4];
+  undefined1 local_4c [8];
+  undefined1 local_44 [4];
+  undefined1 local_40 [8];
+  undefined1 local_38 [4];
+  undefined1 local_34 [8];
+  undefined1 local_2c [4];
+  undefined1 local_28 [8];
+  undefined1 local_20 [4];
+  undefined1 local_1c [8];
+  undefined1 local_14 [4];
+  undefined1 local_10 [8];
+  undefined4 local_8;
+  
+  puStack_210 = (undefined1 *)0x776cfd;
+  local_8 = param_1;
+  FUN_004055d0(local_20c,PTR_DAT_006eadd8);
+  puStack_214 = &LAB_00777137;
+  uStack_218 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_218;
+  puStack_210 = &stack0xfffffffc;
+  FUN_00404b74(local_20c);
+  FUN_00404b74(local_208);
+  FUN_00404b74(local_200);
+  FUN_00404b74(local_1fc);
+  FUN_00404b74(local_1f4);
+  FUN_00404b74(local_1f0);
+  FUN_00404b74(local_1e8);
+  FUN_00404b74(local_1e4);
+  FUN_00404b74(local_1dc);
+  FUN_00404b74(local_1d8);
+  FUN_00404b74(local_1d0);
+  FUN_00404b74(local_1cc);
+  FUN_00404b74(local_1c4);
+  FUN_00404b74(local_1b8);
+  FUN_00404b74(local_1b4);
+  FUN_00404b74(local_1ac);
+  FUN_00404b74(local_1a8);
+  FUN_00404b74(local_1a0);
+  FUN_00404b74(local_19c);
+  FUN_00404b74(local_194);
+  FUN_00404b74(local_190);
+  FUN_00404b74(local_188);
+  FUN_00404b74(local_184);
+  FUN_00404b74(local_17c);
+  FUN_00404b74(local_178);
+  FUN_00404b74(local_170);
+  FUN_00404b74(local_16c);
+  FUN_00404b74(local_164);
+  FUN_00404b74(local_160);
+  if (*(char *)(*(int *)PTR_DAT_008de32c + 0x7d5) == '\0') {
+    FUN_00404c0c(local_158,
+                 "Rural housing is usually made from wood with thatch or corrugated metal.");
+    FUN_00404c0c(local_154,
+                 "Rural houses are typically closely spaced.\r\rSources: Encarta 2007 and Worldbook Online."
+                );
+  }
+  else {
+    FUN_00404c0c(local_158,
+                 "Wealthy, urban Filipino families often live in large houses surrounded by walls. "
+                );
+    FUN_00404c0c(local_154,
+                 "Cities in the Philippines also have slums and government-built housing projects.\r\rSources: Encarta 2007 and Worldbook Online."
+                );
+  }
+  FUN_00404c0c(local_14c,"Most rural Filipinos earn their living farming.");
+  FUN_00404c0c(local_148,
+               "Farmers typically work for large farms rather than on their own plots. The fishing, lumber, and mining industries also employ many people.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_140,"About 84% of Filipinos are Roman Catholic.");
+  FUN_00404c0c(local_13c,
+               "10% are Protestant and 4% Muslim. There is also a small independent Catholic group called the Philippine Independent Church or Aglipayans.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_134,
+               "The Philippines government has been accused of torturing prisoners to extract confessions."
+              );
+  FUN_00404c0c(local_130,
+               "Other human rights abuses, including extrajudicial executions, have been reported. Human rights abuses have been reported in the context of labor and land disputes and in the context of armed conflict with rebel groups.\r\rSource: Amnesty International, "
+              );
+  FUN_00404c0c(local_12c,"web.amnesty.org/report2006");
+  FUN_00404b74(local_128);
+  FUN_00404b74(local_124);
+  FUN_00404b74(local_11c);
+  FUN_00404b74(local_118);
+  FUN_00404b74(local_110);
+  FUN_00404b74(local_104);
+  FUN_00404b74(local_100);
+  FUN_00404b74(local_f8);
+  FUN_00404b74(local_f4);
+  FUN_00404b74(local_ec);
+  FUN_00404b74(local_e8);
+  FUN_00404b74(local_e0);
+  FUN_00404b74(local_dc);
+  FUN_00404b74(local_d4);
+  FUN_00404b74(local_d0);
+  FUN_00404b74(local_c8);
+  FUN_00404b74(local_c4);
+  FUN_00404b74(local_bc);
+  FUN_00404b74(local_b8);
+  FUN_00404b74(local_b0);
+  FUN_00404b74(local_ac);
+  FUN_00404c0c(local_a4,"The Philippines have a hot tropical climate.");
+  FUN_00404c0c(local_a0,
+               "March until May the weather is hot and dry. Temperatures may reach 100 degrees Fahrenheit. The rest of the year is somewhat cooler and rainy. Typhoons strike about five times per year.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_98);
+  FUN_00404b74(local_94);
+  FUN_00404c0c(local_8c,"Most Filipinos eat rice at every meal and fish frequently.");
+  FUN_00404c0c(local_88,
+               "Filipino food influenced by Spanish, Malay, and Chinese food. It is typically highly seasoned. Pork is the most popular meat, except among Muslims, and beef and chicken are also popular.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_80);
+  FUN_00404b74(local_7c);
+  FUN_00404b74(local_74);
+  FUN_00404b74(local_70);
+  FUN_00404c0c(local_68,
+               "The Philippines were ceded by Spain to the US in 1898 following the Spanish-American War."
+              );
+  FUN_00404c0c(local_64,
+               "They attained their independence in 1946 after being occupied by the Japanese in World War II. The 21-year rule of Ferdinand Marcos ended in 1986 when a widespread popular rebellion forced him into exile. In 1992, the US closed down its last military bases on the islands. A quarter-century-old guerrilla war with Muslim separatists on the island of Mindanao, which had claimed 120,000 lives, ended with a treaty in 1996.\r\rQuote from: World Factbook 2007, "
+              );
+  FUN_00404c0c(local_60,"education.yahoo.com/reference/factbook/rp/");
+  FUN_00404c0c(local_5c,
+               "The islands that make up the Philippines are volcanic in origin and are all mountainous."
+              );
+  FUN_00404c0c(local_58,
+               "The largest islands in the Philippines are Luzon and Minanao. Luzon includes the capital, Manila. Mindanao is quite mountainous and features large plantations. Other important islands include Samar, Negros, Palawan, Panay, Mindoro, Leyte, Cebu, Bohol, and Masbate.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_50);
+  FUN_00404b74(local_4c);
+  FUN_00404b74(local_44);
+  FUN_00404b74(local_40);
+  FUN_00404b74(local_38);
+  FUN_00404b74(local_34);
+  FUN_00404b74(local_2c);
+  FUN_00404b74(local_28);
+  FUN_00404b74(local_20);
+  FUN_00404b74(local_1c);
+  FUN_00404b74(local_14);
+  FUN_00404b74(local_10);
+  FUN_006eb200(local_8,local_20c);
+  puVar1 = puStack_210;
+  *in_FS_OFFSET = uStack_218;
+  puStack_210 = &LAB_0077713e;
+  puStack_214 = (undefined1 *)0x777136;
+  FUN_004056a0(local_20c,PTR_DAT_006eadd8,puVar1);
+  return;
+}
+

@@ -1,0 +1,28 @@
+
+undefined4 FUN_0040a658(undefined4 param_1)
+
+{
+  LPCSTR lpFileName;
+  BOOL BVar1;
+  _WIN32_FIND_DATAA *lpFindFileData;
+  _WIN32_FIND_DATAA local_158;
+  _FILETIME local_18;
+  HANDLE local_10;
+  undefined4 local_c;
+  undefined4 local_8;
+  
+  lpFindFileData = &local_158;
+  local_c = param_1;
+  lpFileName = (LPCSTR)FUN_00405050(param_1);
+  local_10 = FindFirstFileA(lpFileName,lpFindFileData);
+  if ((local_10 != (HANDLE)0xffffffff) &&
+     (FindClose(local_10), ((byte)local_158.dwFileAttributes & 0x10) == 0)) {
+    FileTimeToLocalFileTime(&local_158.ftLastWriteTime,&local_18);
+    BVar1 = FileTimeToDosDateTime(&local_18,(LPWORD)((int)&local_8 + 2),(LPWORD)&local_8);
+    if (BVar1 != 0) {
+      return local_8;
+    }
+  }
+  return 0xffffffff;
+}
+

@@ -1,0 +1,87 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_00500fac(int *param_1)
+
+{
+  double *pdVar1;
+  double dVar2;
+  int iVar3;
+  char cVar4;
+  undefined4 uVar5;
+  int iVar6;
+  int iVar7;
+  float10 in_ST0;
+  float10 in_ST1;
+  float10 in_ST2;
+  float10 in_ST3;
+  float10 in_ST4;
+  float10 in_ST5;
+  float10 in_ST6;
+  float10 in_ST7;
+  float10 fVar8;
+  double local_20;
+  double local_18;
+  
+  local_20 = 0.0;
+  FUN_004ee9f8(param_1[0x23]);
+  dVar2 = (double)in_ST0;
+  if (dVar2 == (double)_DAT_00501104) {
+    local_18 = 0.0;
+  }
+  else {
+    local_18 = (double)CONCAT44(DAT_008c7524,DAT_008c7520) / dVar2;
+  }
+  uVar5 = FUN_004f16ac(param_1);
+  FUN_00406214(param_1 + 0x5a,PTR_DAT_004fb1d4,1,uVar5);
+  iVar6 = FUN_004f16ac(param_1);
+  if (-1 < iVar6 + -1) {
+    iVar7 = 0;
+    do {
+      pdVar1 = (double *)(param_1[0x5a] + iVar7 * 0x18);
+      if (iVar7 == 0) {
+        *(undefined4 *)pdVar1 = 0;
+        *(undefined4 *)((int)pdVar1 + 4) = 0;
+      }
+      else {
+        iVar3 = param_1[0x5a];
+        *(undefined4 *)pdVar1 = *(undefined4 *)(iVar3 + -8 + iVar7 * 0x18);
+        *(undefined4 *)((int)pdVar1 + 4) = *(undefined4 *)(iVar3 + -4 + iVar7 * 0x18);
+      }
+      if (dVar2 == (double)_DAT_00501104) {
+        *(undefined4 *)(pdVar1 + 2) = DAT_008c7520;
+        *(undefined4 *)((int)pdVar1 + 0x14) = DAT_008c7524;
+      }
+      else {
+        fVar8 = in_ST7;
+        cVar4 = FUN_00500f84(param_1,iVar7);
+        if (cVar4 == '\0') {
+          (**(code **)(*param_1 + 0x68))(param_1,iVar7);
+          local_20 = (double)(ABS(in_ST1) + (float10)local_20);
+          in_ST1 = in_ST2;
+          in_ST2 = in_ST3;
+          in_ST3 = in_ST4;
+          in_ST4 = in_ST5;
+          in_ST5 = in_ST6;
+          in_ST6 = in_ST7;
+          in_ST7 = fVar8;
+        }
+        if (local_20 == dVar2) {
+          *(undefined4 *)(pdVar1 + 2) = DAT_008c7520;
+          *(undefined4 *)((int)pdVar1 + 0x14) = DAT_008c7524;
+        }
+        else {
+          pdVar1[2] = local_20 * local_18;
+        }
+        if ((double)CONCAT44(DAT_008c7524,DAT_008c7520) < pdVar1[2] - *pdVar1) {
+          pdVar1[2] = *pdVar1 + (double)CONCAT44(DAT_008c7524,DAT_008c7520);
+        }
+      }
+      pdVar1[1] = (*pdVar1 + pdVar1[2]) * (double)_DAT_00501108;
+      iVar7 = iVar7 + 1;
+      iVar6 = iVar6 + -1;
+    } while (iVar6 != 0);
+  }
+  return;
+}
+

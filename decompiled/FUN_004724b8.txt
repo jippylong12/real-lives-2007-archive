@@ -1,0 +1,18 @@
+
+void FUN_004724b8(undefined4 param_1)
+
+{
+  char cVar1;
+  
+  FUN_00492b9c(param_1);
+  if (PTR_DAT_008dedd8[0xd] == '\0') {
+    cVar1 = FUN_0040f49c(5,1);
+    if (cVar1 == '\0') {
+      FUN_00496bd0(param_1);
+      FUN_0043be48();
+    }
+  }
+  FUN_0047277c(param_1);
+  return;
+}
+

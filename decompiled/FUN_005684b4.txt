@@ -1,0 +1,26 @@
+
+int FUN_005684b4(LCID param_1,CHAR param_2,CHAR param_3)
+
+{
+  int iVar1;
+  CHAR local_c;
+  CHAR local_b;
+  CHAR local_a [3];
+  undefined1 local_7;
+  
+  local_c = param_2;
+  local_b = param_3;
+  if (param_1 == 0) {
+    local_a[1] = 0;
+    local_7 = 0;
+    local_a[0] = param_2;
+    local_a[2] = param_3;
+    iVar1 = FUN_00567a58(local_a,local_a + 2,1,0);
+  }
+  else {
+    iVar1 = CompareStringA(param_1,0x1002,&local_c,1,&local_b,1);
+    iVar1 = iVar1 + -2;
+  }
+  return iVar1;
+}
+

@@ -1,0 +1,12 @@
+
+int __stdcall shutdown(SOCKET s,int how)
+
+{
+  int iVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x0051e2f8. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  iVar1 = shutdown(s,how);
+  return iVar1;
+}
+

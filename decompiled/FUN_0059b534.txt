@@ -1,0 +1,18 @@
+
+void FUN_0059b534(void)
+
+{
+  int *piVar1;
+  uint extraout_EDX;
+  
+  piVar1 = (int *)FUN_0040412c();
+  if (*(char *)((int)piVar1 + 0x113) != '\0') {
+    (**(code **)(*piVar1 + 0xc))();
+  }
+  FUN_00403d50(piVar1,extraout_EDX & 0xfffffffc);
+  if ('\0' < (char)extraout_EDX) {
+    FUN_00404114(piVar1);
+  }
+  return;
+}
+

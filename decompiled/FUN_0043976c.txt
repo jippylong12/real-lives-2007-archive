@@ -1,0 +1,10 @@
+
+int FUN_0043976c(HIMAGELIST param_1,HICON param_2)
+
+{
+  int iVar1;
+  
+  iVar1 = ImageList_ReplaceIcon(param_1,-1,param_2);
+  return iVar1;
+}
+

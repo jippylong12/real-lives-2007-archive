@@ -1,0 +1,10 @@
+
+undefined4 FUN_00423560(int *param_1,undefined4 param_2)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = (**(code **)(*param_1 + 0x3c))(param_1,param_2,0);
+  return uVar1;
+}
+

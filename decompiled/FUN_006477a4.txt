@@ -1,0 +1,20 @@
+
+undefined4 FUN_006477a4(undefined4 param_1)
+
+{
+  int iVar1;
+  int *piVar2;
+  undefined4 local_c;
+  
+  local_c = 0;
+  iVar1 = FUN_00647a18(param_1);
+  if (iVar1 != 0) {
+    iVar1 = FUN_00647a18(param_1);
+    if ((*(char *)(iVar1 + 0x40) == '\x01') || (*(char *)(iVar1 + 0x40) == '\x18')) {
+      piVar2 = (int *)FUN_00647a18(param_1);
+      local_c = (**(code **)(*piVar2 + 0x88))();
+    }
+  }
+  return local_c;
+}
+

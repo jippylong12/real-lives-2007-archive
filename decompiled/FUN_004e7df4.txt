@@ -1,0 +1,37 @@
+
+void FUN_004e7df4(undefined4 param_1,int param_2,int param_3,undefined4 param_4,undefined4 param_5)
+
+{
+  int iVar1;
+  undefined4 local_38;
+  undefined4 local_34;
+  undefined4 local_30;
+  undefined4 local_2c;
+  undefined4 local_28;
+  undefined4 local_24;
+  undefined4 local_20;
+  undefined4 local_1c;
+  undefined4 local_18;
+  undefined4 local_14;
+  undefined4 local_10;
+  undefined4 local_c;
+  undefined4 local_8;
+  
+  local_8 = param_1;
+  FUN_0041efec(param_5,param_2,&local_28);
+  local_20 = local_28;
+  local_1c = local_24;
+  iVar1 = param_3 + param_2 >> 1;
+  if (iVar1 < 0) {
+    iVar1 = iVar1 + (uint)((param_3 + param_2 & 1U) != 0);
+  }
+  FUN_0041efec(param_4,iVar1,&local_30);
+  local_18 = local_30;
+  local_14 = local_2c;
+  FUN_0041efec(param_5,param_3,&local_38);
+  local_10 = local_38;
+  local_c = local_34;
+  FUN_004e7cdc(local_8,&local_20,2);
+  return;
+}
+

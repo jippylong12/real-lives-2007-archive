@@ -1,0 +1,35 @@
+
+int FUN_004de440(int param_1,code *param_2)
+
+{
+  undefined2 uVar1;
+  undefined2 unaff_BP;
+  int local_28;
+  uint local_24;
+  int *local_20;
+  int local_18;
+  int local_c;
+  
+  local_18 = 0;
+  local_24 = 0;
+  while ((local_24 < *(ushort *)(param_1 + 8) && (local_18 == 0))) {
+    local_20 = *(int **)(*(int *)(param_1 + 4) + local_24 * 4);
+    if (local_20 != (int *)0x0) {
+      local_28 = 0;
+      uVar1 = *(undefined2 *)(param_1 + 0xc);
+      local_c = local_24 << ((byte)uVar1 & 0x1f);
+      while ((local_28 < (int)(uint)*(ushort *)(param_1 + 0x14) && (local_18 == 0))) {
+        if (*local_20 != 0) {
+          local_18 = (*param_2)(local_c,*local_20,uVar1);
+          uVar1 = unaff_BP;
+        }
+        local_20 = local_20 + 1;
+        local_28 = local_28 + 1;
+        local_c = local_c + 1;
+      }
+    }
+    local_24 = local_24 + 1;
+  }
+  return local_18;
+}
+

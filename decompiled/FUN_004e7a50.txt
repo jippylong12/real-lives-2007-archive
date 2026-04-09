@@ -1,0 +1,15 @@
+
+void FUN_004e7a50(int param_1,int param_2)
+
+{
+  char cVar1;
+  
+  cVar1 = FUN_00403eec(param_2,PTR_DAT_004e642c);
+  if (cVar1 != '\0') {
+    (**(code **)(**(int **)(param_1 + 8) + 8))(*(int **)(param_1 + 8),*(undefined4 *)(param_2 + 8));
+    return;
+  }
+  FUN_004215bc(param_1,param_2);
+  return;
+}
+

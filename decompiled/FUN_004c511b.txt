@@ -1,0 +1,24 @@
+
+/* WARNING: Removing unreachable block (ram,0x004c51be) */
+/* WARNING: Removing unreachable block (ram,0x004c514e) */
+/* WARNING: Removing unreachable block (ram,0x004c515c) */
+/* WARNING: Removing unreachable block (ram,0x004c5171) */
+/* WARNING: Removing unreachable block (ram,0x004c5177) */
+/* WARNING: Removing unreachable block (ram,0x004c519b) */
+/* WARNING: Removing unreachable block (ram,0x004c51ab) */
+/* WARNING: Removing unreachable block (ram,0x004c517b) */
+
+void FUN_004c511b(void)
+
+{
+  int iVar1;
+  
+  iVar1 = FUN_004c4dfc();
+  if (iVar1 != 0) {
+    FUN_004c4f57();
+    FUN_004c4f61();
+    FUN_004c4ddd();
+  }
+  return;
+}
+

@@ -1,0 +1,121 @@
+
+void FUN_005580dc(int param_1)
+
+{
+  undefined1 *puVar1;
+  undefined4 *in_FS_OFFSET;
+  float10 in_ST0;
+  undefined4 uStack_178;
+  undefined1 *puStack_174;
+  undefined1 *puStack_170;
+  undefined4 uStack_16c;
+  undefined4 uStack_168;
+  undefined1 *puStack_164;
+  undefined *puStack_160;
+  undefined4 uStack_15c;
+  undefined *puStack_158;
+  undefined4 uStack_154;
+  undefined4 uStack_150;
+  char *pcStack_14c;
+  undefined4 uStack_148;
+  char *pcStack_144;
+  undefined8 local_140;
+  undefined4 uStack_138;
+  undefined1 *puStack_134;
+  undefined1 *puStack_130;
+  undefined4 local_120;
+  undefined4 local_11c;
+  undefined4 local_118;
+  undefined4 local_114;
+  undefined4 local_110;
+  undefined4 local_10c;
+  undefined1 local_108 [256];
+  int local_8;
+  
+  puStack_130 = &stack0xfffffffc;
+  local_120 = 0;
+  local_118 = 0;
+  local_11c = 0;
+  local_10c = 0;
+  local_110 = 0;
+  local_114 = 0;
+  puStack_134 = &LAB_00558348;
+  uStack_138 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_138;
+  puVar1 = &stack0xfffffffc;
+  local_8 = param_1;
+  if (*(char *)(param_1 + 0x750) == '\0') {
+    if (*(char *)(param_1 + 0x408) == '\0') {
+      local_140 = (double)CONCAT44(0x5581e6,(undefined4)local_140);
+      FUN_0040c908();
+      local_140 = (double)in_ST0;
+      pcStack_144 = (char *)0x558201;
+      FUN_0040a09c(*(undefined4 *)(local_8 + 0x508),&local_11c);
+      pcStack_144 = (char *)0x558217;
+      FUN_00404e9c(&local_118,"Stopping server on all addresses and port ",local_11c);
+      pcStack_144 = (char *)0x55822d;
+      FUN_00404e2c(local_108,local_118,0xff);
+      pcStack_144 = local_108;
+      uStack_148 = 0;
+      pcStack_14c = (char *)0x9d08;
+      uStack_150 = 0;
+      uStack_154 = 0;
+      puStack_158 = &DAT_00558390;
+      uStack_15c = 0;
+      puStack_160 = &DAT_00558390;
+      puStack_164 = (undefined1 *)0x0;
+      uStack_168 = 0;
+      uStack_16c = 0;
+      puStack_170 = (undefined1 *)0x55825d;
+      FUN_0055743c(local_8,0,2);
+    }
+    else {
+      local_140 = (double)CONCAT44(0x558144,(undefined4)local_140);
+      puStack_130 = &stack0xfffffffc;
+      FUN_0040c908();
+      local_140 = (double)in_ST0;
+      pcStack_144 = "Stopping server on address ";
+      uStack_148 = 0x558164;
+      FUN_00404dd8(&local_110,local_8 + 0x408);
+      uStack_148 = local_110;
+      pcStack_14c = " and port ";
+      uStack_150 = 0x558183;
+      FUN_0040a09c(*(undefined4 *)(local_8 + 0x508),&local_114);
+      uStack_150 = local_114;
+      uStack_154 = 0x558199;
+      FUN_00404f10(&local_10c,4);
+      pcStack_144 = (char *)0x5581af;
+      FUN_00404e2c(local_108,local_10c,0xff);
+      pcStack_144 = local_108;
+      uStack_148 = 0;
+      pcStack_14c = (char *)0x9d08;
+      uStack_150 = 0;
+      uStack_154 = 0;
+      puStack_158 = &DAT_00558390;
+      uStack_15c = 0;
+      puStack_160 = &DAT_00558390;
+      puStack_164 = (undefined1 *)0x0;
+      uStack_168 = 0;
+      uStack_16c = 0;
+      puStack_170 = (undefined1 *)0x5581df;
+      FUN_0055743c(local_8,0,2);
+    }
+    *(undefined1 *)(local_8 + 0x750) = 1;
+    puStack_174 = &LAB_0055829e;
+    uStack_178 = *in_FS_OFFSET;
+    *in_FS_OFFSET = &uStack_178;
+    puStack_170 = &stack0xfffffffc;
+    FUN_0051f540(*(undefined4 *)(local_8 + 0x618),0);
+    FUN_0059b1f4(*(undefined4 *)PTR_DAT_008de2c4);
+    *in_FS_OFFSET = uStack_178;
+    puVar1 = puStack_130;
+  }
+  puStack_130 = puVar1;
+  puVar1 = puStack_164;
+  *in_FS_OFFSET = uStack_16c;
+  puStack_164 = &LAB_0055834f;
+  uStack_168 = 0x558347;
+  FUN_00404b98(&local_120,6,puVar1);
+  return;
+}
+

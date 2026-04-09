@@ -1,0 +1,10 @@
+
+void FUN_004c7244(undefined4 param_1)
+
+{
+  if (*(short *)(PTR_DAT_008de85c + 2) != 0) {
+    (**(code **)PTR_DAT_008de85c)(*(undefined4 *)(PTR_DAT_008de85c + 4),param_1);
+  }
+  return;
+}
+

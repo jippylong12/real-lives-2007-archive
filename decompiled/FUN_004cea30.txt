@@ -1,0 +1,37 @@
+
+void FUN_004cea30(int param_1)
+
+{
+  short sVar1;
+  int iVar2;
+  undefined4 *puVar3;
+  undefined4 *puVar4;
+  byte bVar5;
+  short local_234;
+  ushort local_230;
+  undefined2 local_22e;
+  undefined4 local_228 [118];
+  short local_4e;
+  int local_8;
+  
+  bVar5 = 0;
+  local_8 = param_1;
+  sVar1 = thunk_FUN_004c275f();
+  if (sVar1 == 0) {
+    *(char *)(local_8 + 0x1c0) = '\x01' - (local_234 == 0);
+    *(char *)(local_8 + 0x1c1) = '\x01' - (local_4e == 0);
+    if (*(char *)(local_8 + 0x1c0) == '\0') {
+      *(uint *)(local_8 + 0x1f0) = (uint)local_230;
+      puVar3 = local_228;
+      puVar4 = (undefined4 *)(local_8 + 0x1a0);
+      for (iVar2 = 8; iVar2 != 0; iVar2 = iVar2 + -1) {
+        *puVar4 = *puVar3;
+        puVar3 = puVar3 + (uint)bVar5 * -2 + 1;
+        puVar4 = puVar4 + (uint)bVar5 * -2 + 1;
+      }
+    }
+    *(undefined2 *)(local_8 + 0x1c6) = local_22e;
+  }
+  return;
+}
+

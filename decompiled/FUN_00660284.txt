@@ -1,0 +1,126 @@
+
+void FUN_00660284(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
+                 undefined4 param_5,undefined4 param_6,undefined4 param_7,undefined4 param_8,
+                 undefined4 param_9,undefined4 param_10,undefined4 param_11)
+
+{
+  undefined4 uVar1;
+  undefined1 *puVar2;
+  int *piVar3;
+  undefined4 *in_FS_OFFSET;
+  undefined1 uVar4;
+  undefined4 local_30;
+  undefined4 local_2c;
+  undefined4 local_28;
+  undefined4 local_24;
+  undefined4 local_20;
+  undefined4 local_1c;
+  undefined1 *local_18;
+  undefined1 *local_14;
+  int local_10;
+  undefined4 local_c;
+  undefined4 local_8;
+  
+  local_14 = &stack0xfffffffc;
+  local_10 = 5;
+  do {
+    local_10 = local_10 + -1;
+  } while (local_10 != 0);
+  uVar4 = 1;
+  local_18 = &LAB_00660455;
+  local_1c = *in_FS_OFFSET;
+  *in_FS_OFFSET = &local_1c;
+  local_20 = 0x6602bf;
+  local_8 = param_1;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"HealthRegion");
+  local_20 = 0x6602c7;
+  (**(code **)(*piVar3 + 0x60))(piVar3,&local_18);
+  local_20 = 0x6602d4;
+  FUN_00404f9c(local_18,&DAT_00660488);
+  if ((bool)uVar4) {
+    local_10 = param_11;
+  }
+  else {
+    local_20 = 0x6602f8;
+    piVar3 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"HealthRegion");
+    local_20 = 0x660300;
+    (**(code **)(*piVar3 + 0x60))(piVar3,&local_1c);
+    local_20 = 0x66030d;
+    FUN_00404f9c(local_1c,&DAT_00660494);
+    if ((bool)uVar4) {
+      local_10 = param_10;
+    }
+    else {
+      local_20 = 0x660331;
+      piVar3 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"HealthRegion")
+      ;
+      local_20 = 0x660339;
+      (**(code **)(*piVar3 + 0x60))(piVar3,&local_20);
+      uVar1 = local_20;
+      local_20 = 0x660346;
+      FUN_00404f9c(uVar1,"India");
+      if ((bool)uVar4) {
+        local_10 = param_9;
+      }
+      else {
+        local_20 = 0x66036a;
+        piVar3 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                                     "HealthRegion");
+        local_20 = 0x660372;
+        (**(code **)(*piVar3 + 0x60))(piVar3,&local_24);
+        local_20 = 0x66037f;
+        FUN_00404f9c(local_24,"China");
+        if ((bool)uVar4) {
+          local_10 = param_8;
+        }
+        else {
+          local_20 = 0x6603a3;
+          piVar3 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                                       "HealthRegion");
+          local_20 = 0x6603ab;
+          (**(code **)(*piVar3 + 0x60))(piVar3,&local_28);
+          local_20 = 0x6603b8;
+          FUN_00404f9c(local_28,&DAT_006604c0);
+          if ((bool)uVar4) {
+            local_10 = param_7;
+          }
+          else {
+            local_20 = 0x6603d9;
+            piVar3 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                                         "HealthRegion");
+            local_20 = 0x6603e1;
+            (**(code **)(*piVar3 + 0x60))(piVar3,&local_2c);
+            local_20 = 0x6603ee;
+            FUN_00404f9c(local_2c,&DAT_006604cc);
+            if ((bool)uVar4) {
+              local_10 = param_6;
+            }
+            else {
+              local_20 = 0x66040f;
+              piVar3 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                                           "HealthRegion");
+              local_20 = 0x660417;
+              (**(code **)(*piVar3 + 0x60))(piVar3,&local_30);
+              local_20 = 0x660424;
+              FUN_00404f9c(local_30,&DAT_006604d8);
+              if ((bool)uVar4) {
+                local_10 = param_5;
+              }
+              else {
+                local_10 = param_4;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+  puVar2 = local_14;
+  local_c = local_10;
+  *in_FS_OFFSET = local_1c;
+  local_14 = &LAB_0066045c;
+  local_18 = (undefined1 *)0x660454;
+  FUN_00404b98(&local_30,7,puVar2);
+  return;
+}
+

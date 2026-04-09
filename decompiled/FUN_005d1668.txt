@@ -1,0 +1,74 @@
+
+void FUN_005d1668(int param_1,undefined2 param_2,undefined4 *param_3)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  undefined2 extraout_var;
+  undefined2 extraout_var_00;
+  undefined4 *puVar3;
+  undefined4 *puVar4;
+  undefined4 *puVar5;
+  uint uVar6;
+  byte bVar7;
+  undefined1 *puVar8;
+  undefined1 *puVar9;
+  undefined1 local_214 [256];
+  undefined1 local_114 [256];
+  int local_14;
+  short local_e;
+  int local_c;
+  undefined4 *local_8;
+  
+  bVar7 = 0;
+  local_8 = param_3;
+  FUN_00403348(param_1 + 0x36c,0x1000,0);
+  *(undefined2 *)(param_1 + 0x197) = param_2;
+  *(undefined2 *)(param_1 + 0x199) = 0;
+  *(undefined1 *)(param_1 + 0x22d) = 1;
+  local_c = 0x19;
+  if (*(short *)(param_1 + 0x197) != 0) {
+    uVar6 = 1;
+    puVar3 = local_8;
+    local_e = *(short *)(param_1 + 0x197);
+    do {
+      uVar1 = FUN_0040977c(0x300);
+      *(undefined4 *)(param_1 + 0x368 + (uVar6 & 0xffff) * 4) = uVar1;
+      puVar4 = (undefined4 *)*puVar3;
+      puVar5 = *(undefined4 **)(param_1 + 0x368 + (uVar6 & 0xffff) * 4);
+      for (iVar2 = 0xc0; iVar2 != 0; iVar2 = iVar2 + -1) {
+        *puVar5 = *puVar4;
+        puVar4 = puVar4 + (uint)bVar7 * -2 + 1;
+        puVar5 = puVar5 + (uint)bVar7 * -2 + 1;
+      }
+      local_14 = *(int *)(param_1 + 0x368 + (uVar6 & 0xffff) * 4);
+      if (*(char *)(local_14 + 0xa4) == '\x03') {
+        if (*(short *)(param_1 + 0x199) == 0x80) {
+          FUN_0059c290(param_1,local_114,0,&LAB_005d1830);
+          FUN_0059c274(param_1,local_214);
+          FUN_00594f8c(DAT_008cc4d4,CONCAT22(extraout_var,0x251a),&LAB_005d1830);
+        }
+        *(short *)(param_1 + 0x199) = *(short *)(param_1 + 0x199) + 1;
+      }
+      if (*(char *)(local_14 + 0x1e0) == '\0') {
+        local_c = local_c + *(ushort *)(local_14 + 0xa9) + 1;
+      }
+      uVar6 = uVar6 + 1;
+      puVar3 = puVar3 + 1;
+      local_e = local_e + -1;
+    } while (local_e != 0);
+  }
+  local_c = FUN_00568a3c(local_c,8);
+  if (0x8000 < local_c) {
+    puVar9 = &LAB_005d1830;
+    FUN_0059c290(param_1,local_114);
+    puVar8 = local_114;
+    FUN_0059c274(param_1,local_214);
+    FUN_00594f8c(DAT_008cc4d4,CONCAT22(extraout_var_00,0x2505),&LAB_005d1830,&LAB_005d1830,
+                 &LAB_005d1830,&LAB_005d1830,&LAB_005d1830,&LAB_005d1830,local_214,puVar8,puVar9);
+  }
+  *(undefined2 *)(param_1 + 0x195) = (undefined2)local_c;
+  *(undefined1 *)(param_1 + 0x368) = 1;
+  return;
+}
+

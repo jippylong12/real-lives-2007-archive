@@ -1,0 +1,16 @@
+
+void FUN_005e0314(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
+                 undefined4 param_5)
+
+{
+  *(undefined4 *)(param_1 + 0xf8) = param_4;
+  *(undefined4 *)(param_1 + 0xfc) = param_5;
+  if (*(short *)(param_1 + 0xfa) == 0) {
+    FUN_00598dc4(*(undefined4 *)PTR_DAT_008de2c4,0,0);
+  }
+  else {
+    FUN_00598dc4(*(undefined4 *)PTR_DAT_008de2c4,param_1,FUN_005dfc30);
+  }
+  return;
+}
+

@@ -1,0 +1,96 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_0047aef8(int param_1)
+
+{
+  undefined1 *puVar1;
+  ATOM AVar2;
+  undefined4 uVar3;
+  BOOL BVar4;
+  uint uVar5;
+  int iVar6;
+  undefined4 uVar7;
+  LPARAM lParam;
+  LONG dwNewLong;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uVar8;
+  HINSTANCE pHVar9;
+  undefined4 uVar10;
+  undefined4 uVar11;
+  undefined4 uVar12;
+  undefined4 uVar13;
+  undefined4 uStack_44;
+  undefined1 *puStack_40;
+  undefined1 *puStack_3c;
+  undefined4 local_38;
+  tagWNDCLASSA local_34;
+  HMENU local_c;
+  int local_8;
+  
+  puStack_3c = &stack0xfffffffc;
+  local_38 = 0;
+  puStack_40 = &LAB_0047b0c8;
+  uStack_44 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_44;
+  puVar1 = &stack0xfffffffc;
+  local_8 = param_1;
+  if ((*(char *)(param_1 + 0xa4) == '\0') && (puVar1 = &stack0xfffffffc, *PTR_DAT_008deb0c == '\0'))
+  {
+    uVar3 = FUN_0042c688();
+    *(undefined4 *)(local_8 + 0x40) = uVar3;
+    PTR_DefWindowProcA_008c6098 = DefWindowProcA;
+    BVar4 = GetClassInfoA(DAT_008df668,PTR_s_TApplication_008c60b8,&local_34);
+    if (BVar4 == 0) {
+      _DAT_008c60a4 = DAT_008df668;
+      AVar2 = RegisterClassA((WNDCLASSA *)&DAT_008c6094);
+      if (AVar2 == 0) {
+        FUN_00406ee0(PTR_PTR_008de428,&local_38);
+        FUN_0040eac0(PTR_DAT_0041dce0,1,local_38);
+        FUN_0040452c();
+      }
+    }
+    uVar3 = 0;
+    (**(code **)PTR_DAT_008de628)();
+    uVar5 = (**(code **)PTR_DAT_008de628)();
+    iVar6 = (int)uVar5 >> 1;
+    if (iVar6 < 0) {
+      iVar6 = iVar6 + (uint)((uVar5 & 1) != 0);
+    }
+    uVar13 = 0;
+    uVar12 = 0;
+    uVar11 = 0;
+    uVar10 = 0;
+    uVar8 = 0;
+    pHVar9 = DAT_008df668;
+    uVar7 = FUN_00405050(*(undefined4 *)(local_8 + 0x8c));
+    uVar3 = FUN_00408424(PTR_s_TApplication_008c60b8,uVar7,0x84ca0000,uVar8,pHVar9,uVar10,uVar11,
+                         uVar12,uVar13,iVar6,uVar3);
+    *(undefined4 *)(local_8 + 0x30) = uVar3;
+    FUN_00404b74(local_8 + 0x8c);
+    *(undefined1 *)(local_8 + 0xa4) = 1;
+    SetWindowLongA(*(HWND *)(local_8 + 0x30),-4,*(LONG *)(local_8 + 0x40));
+    if (*PTR_DAT_008de778 != '\0') {
+      lParam = FUN_0047bd18(local_8);
+      SendMessageA(*(HWND *)(local_8 + 0x30),0x80,1,lParam);
+      dwNewLong = FUN_0047bd18(local_8);
+      SetClassLongA(*(HWND *)(local_8 + 0x30),-0xe,dwNewLong);
+    }
+    local_c = GetSystemMenu(*(HWND *)(local_8 + 0x30),0);
+    DeleteMenu(local_c,0xf030,0);
+    DeleteMenu(local_c,0xf000,0);
+    puVar1 = puStack_3c;
+    if (*PTR_DAT_008de778 != '\0') {
+      DeleteMenu(local_c,0xf010,0);
+      puVar1 = puStack_3c;
+    }
+  }
+  puStack_3c = puVar1;
+  puVar1 = puStack_3c;
+  *in_FS_OFFSET = uStack_44;
+  puStack_3c = &LAB_0047b0cf;
+  puStack_40 = (undefined1 *)0x47b0c7;
+  FUN_00404b74(&local_38,uStack_44,puVar1);
+  return;
+}
+

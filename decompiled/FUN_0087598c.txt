@@ -1,0 +1,193 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_0087598c(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  longlong lVar1;
+  int iVar2;
+  int iVar3;
+  uint uVar4;
+  uint extraout_EDX;
+  int extraout_EDX_00;
+  uint extraout_EDX_01;
+  int extraout_EDX_02;
+  uint extraout_EDX_03;
+  int extraout_EDX_04;
+  uint extraout_EDX_05;
+  int extraout_EDX_06;
+  
+  FUN_00404bc8(&DAT_008e0e80,"Malakal",param_3,param_1);
+  FUN_00404bc8(&DAT_008e0e84,"A\'ali an Nil (Upper Nile)");
+  DAT_008e0e88 = 0;
+  DAT_008e0e8c = 0x40230000;
+  DAT_008e0e90 = 0x9999999a;
+  DAT_008e0e94 = 0x403f9999;
+  DAT_008e0e98 = 0;
+  DAT_008e0e99 = 0;
+  FUN_00404bc8(&DAT_008e0ea8,&DAT_00875f24);
+  FUN_00404bc8(&DAT_008e0eac,"Bahr al-Ghazal");
+  _DAT_008e0eb0 = 0xcccccccd;
+  _DAT_008e0eb4 = 0x401ecccc;
+  _DAT_008e0eb8 = 0;
+  _DAT_008e0ebc = 0x403c0000;
+  DAT_008e0ec0 = 0;
+  DAT_008e0ec1 = 0;
+  FUN_00404bc8(&DAT_008e0ed0,"al-Fashir");
+  FUN_00404bc8(&DAT_008e0ed4,"Darfur");
+  _DAT_008e0ed8 = 0x33333333;
+  _DAT_008e0edc = 0x402b3333;
+  _DAT_008e0ee0 = 0x66666666;
+  _DAT_008e0ee4 = 0x40396666;
+  DAT_008e0ee8 = 0;
+  DAT_008e0ee9 = 0;
+  FUN_00404bc8(&DAT_008e0ef8,&DAT_00875f6c);
+  FUN_00404bc8(&DAT_008e0efc,"al-Istiwa\'iyah (Equatorial)");
+  _DAT_008e0f00 = 0x33333333;
+  _DAT_008e0f04 = 0x40133333;
+  _DAT_008e0f08 = 0x9999999a;
+  _DAT_008e0f0c = 0x403f9999;
+  DAT_008e0f10 = 0;
+  DAT_008e0f11 = 0;
+  FUN_00404bc8(&DAT_008e0f20,"Khartoum");
+  FUN_00404bc8(&DAT_008e0f24,"al-Khartum");
+  _DAT_008e0f28 = 0x33333333;
+  _DAT_008e0f2c = 0x402f3333;
+  _DAT_008e0f30 = 0;
+  _DAT_008e0f34 = 0x40404000;
+  DAT_008e0f38 = 0;
+  DAT_008e0f39 = 0;
+  FUN_00404bc8(&DAT_008e0f48,"al-Ubayyid");
+  FUN_00404bc8(&DAT_008e0f4c,"Kurdufan");
+  _DAT_008e0f50 = 0x66666666;
+  _DAT_008e0f54 = 0x402a6666;
+  _DAT_008e0f58 = 0x33333333;
+  _DAT_008e0f5c = 0x403e3333;
+  DAT_008e0f60 = 0;
+  DAT_008e0f61 = 0;
+  FUN_00404bc8(&DAT_008e0f70,"ad-Damir");
+  FUN_00404bc8(&DAT_008e0f74,"ash-Shamaliyah (Northern)");
+  _DAT_008e0f78 = 0x9999999a;
+  _DAT_008e0f7c = 0x40319999;
+  _DAT_008e0f80 = 0;
+  _DAT_008e0f84 = 0x40410000;
+  DAT_008e0f88 = 0;
+  DAT_008e0f89 = 0;
+  FUN_00404bc8(&DAT_008e0f98,"Kassala");
+  FUN_00404bc8(&DAT_008e0f9c,"ash-Sharquiyah (Eastern)");
+  _DAT_008e0fa0 = 0;
+  _DAT_008e0fa4 = 0x402f0000;
+  _DAT_008e0fa8 = 0x33333333;
+  _DAT_008e0fac = 0x40423333;
+  DAT_008e0fb0 = 0;
+  DAT_008e0fb1 = 0;
+  FUN_00404bc8(&DAT_008e0fc0,"Wad Madani");
+  FUN_00404bc8(&DAT_008e0fc4,"al-Wusta (Central)");
+  _DAT_008e0fc8 = 0xcccccccd;
+  _DAT_008e0fcc = 0x402ccccc;
+  _DAT_008e0fd0 = 0;
+  _DAT_008e0fd4 = 0x4040c000;
+  DAT_008e0fd8 = 0;
+  DAT_008e0fd9 = 0;
+  FUN_00404bc8(&DAT_008e0fe8,"Port Sudan");
+  FUN_00404bc8(&DAT_008e0fec,"al-Bahr al-Ahmar");
+  _DAT_008e0ff0 = 0x9999999a;
+  _DAT_008e0ff4 = 0x40339999;
+  _DAT_008e0ff8 = 0x9999999a;
+  _DAT_008e0ffc = 0x40429999;
+  DAT_008e1000 = 1;
+  DAT_008e1001 = 0;
+  FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x708,"State");
+  DAT_008e3d60 = 10;
+  iVar2 = FUN_00403368(10);
+  iVar3 = iVar2 + 1;
+  if (SCARRY4(iVar2,1)) {
+    iVar3 = thunk_FUN_00402974();
+  }
+  iVar2 = *(int *)PTR_DAT_008de32c + 0x54;
+  uVar4 = iVar3 - 1;
+  DAT_008e3d64 = iVar3;
+  if (299 < uVar4) {
+    iVar2 = thunk_FUN_00402974(iVar2);
+    uVar4 = extraout_EDX;
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar3 = (int)lVar1;
+  if (iVar3 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+    iVar3 = extraout_EDX_00;
+  }
+  FUN_00404bc8(iVar2,*(undefined4 *)(&DAT_008e0e58 + iVar3 * 8));
+  iVar2 = *(int *)PTR_DAT_008de32c + 0x718;
+  uVar4 = DAT_008e3d64 - 1;
+  if (299 < uVar4) {
+    iVar2 = thunk_FUN_00402974(iVar2);
+    uVar4 = extraout_EDX_01;
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar3 = (int)lVar1;
+  if (iVar3 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+    iVar3 = extraout_EDX_02;
+  }
+  FUN_00404bc8(iVar2,(&DAT_008e0e5c)[iVar3 * 2]);
+  iVar2 = *(int *)PTR_DAT_008de32c;
+  uVar4 = DAT_008e3d64 - 1;
+  if (299 < uVar4) {
+    iVar2 = thunk_FUN_00402974();
+    uVar4 = extraout_EDX_03;
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar3 = (int)lVar1;
+  if (iVar3 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+    iVar3 = extraout_EDX_04;
+  }
+  *(undefined4 *)(iVar2 + 0x6a0) = *(undefined4 *)(&DAT_008e0e60 + iVar3 * 8);
+  *(undefined4 *)(iVar2 + 0x6a4) = (&DAT_008e0e64)[iVar3 * 2];
+  iVar2 = *(int *)PTR_DAT_008de32c;
+  uVar4 = DAT_008e3d64 - 1;
+  if (299 < uVar4) {
+    iVar2 = thunk_FUN_00402974();
+    uVar4 = extraout_EDX_05;
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar3 = (int)lVar1;
+  if (iVar3 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+    iVar3 = extraout_EDX_06;
+  }
+  *(undefined4 *)(iVar2 + 0x6b8) = *(undefined4 *)(&DAT_008e0e68 + iVar3 * 8);
+  *(undefined4 *)(iVar2 + 0x6bc) = (&DAT_008e0e6c)[iVar3 * 2];
+  uVar4 = DAT_008e3d64 - 1;
+  if (299 < uVar4) {
+    uVar4 = thunk_FUN_00402974();
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar2 = (int)lVar1;
+  if (iVar2 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+  }
+  *(undefined *)(*(int *)PTR_DAT_008de32c + 0x738) = (&DAT_008e0e70)[iVar2 * 8];
+  uVar4 = DAT_008e3d64 - 1;
+  if (299 < uVar4) {
+    uVar4 = thunk_FUN_00402974();
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar2 = (int)lVar1;
+  if (iVar2 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+  }
+  *(undefined *)(*(int *)PTR_DAT_008de32c + 0xe4) = (&DAT_008e0e71)[iVar2 * 8];
+  FUN_0079bcdc(*(undefined4 *)PTR_DAT_008de32c);
+  FUN_007a0d64(*(undefined4 *)PTR_DAT_008de32c);
+  if ((double)_DAT_008760c4 < *(double *)(*(int *)PTR_DAT_008de32c + 0x6a0)) {
+    FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x698,"Arabic");
+    FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x71c,"Muslim");
+    return;
+  }
+  FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x698,"Dinka");
+  FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x71c,"animist");
+  return;
+}
+

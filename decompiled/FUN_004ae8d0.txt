@@ -1,0 +1,15 @@
+
+undefined1 FUN_004ae8d0(int param_1)
+
+{
+  undefined1 local_9;
+  
+  if ((*(int *)(param_1 + 0x34) == 0) || (*(int *)(param_1 + 0x98) != 0)) {
+    local_9 = 0;
+  }
+  else {
+    local_9 = (**(code **)(**(int **)(param_1 + 0x34) + 0x138))(*(int **)(param_1 + 0x34),param_1);
+  }
+  return local_9;
+}
+

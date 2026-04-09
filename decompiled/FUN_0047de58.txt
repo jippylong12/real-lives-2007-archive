@@ -1,0 +1,12 @@
+
+void FUN_0047de58(void)
+
+{
+  undefined *puVar1;
+  
+  puVar1 = PTR_DAT_008decf0;
+  *(undefined4 *)PTR_DAT_008decf0 = 0;
+  *(undefined4 *)(puVar1 + 4) = 0;
+  return;
+}
+

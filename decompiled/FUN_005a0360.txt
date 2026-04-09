@@ -1,0 +1,75 @@
+
+undefined1 FUN_005a0360(int param_1)
+
+{
+  char cVar1;
+  int iVar2;
+  undefined4 uVar3;
+  int iVar4;
+  undefined4 *in_FS_OFFSET;
+  float10 in_ST0;
+  undefined4 uStack_744;
+  undefined1 *puStack_740;
+  undefined1 *puStack_73c;
+  undefined1 local_72c [257];
+  double local_62b;
+  undefined1 local_623;
+  undefined4 local_622;
+  undefined1 local_61e;
+  undefined1 local_61d;
+  undefined1 local_61c [256];
+  undefined1 local_51c [256];
+  undefined4 local_41c;
+  undefined1 local_418 [256];
+  undefined1 local_318 [256];
+  undefined2 local_218;
+  undefined1 local_216 [256];
+  undefined4 local_116;
+  undefined2 local_112;
+  undefined1 local_110;
+  undefined4 local_10;
+  undefined4 local_c;
+  undefined1 local_5;
+  
+  puStack_73c = &stack0xfffffffc;
+  puStack_740 = &LAB_005a04dc;
+  uStack_744 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_744;
+  local_c = FUN_0056892c();
+  iVar4 = 0;
+  while( true ) {
+    cVar1 = FUN_005a0150(param_1);
+    if ((cVar1 == '\0') || (*(int *)(param_1 + 0x788) <= iVar4)) break;
+    uVar3 = FUN_00567898(*(int *)(param_1 + 0x788) - iVar4,0x10000);
+    iVar2 = FUN_005a01e8(param_1,*(int *)(param_1 + 0x794) + iVar4,uVar3);
+    iVar4 = iVar4 + iVar2;
+  }
+  local_5 = iVar4 == *(int *)(param_1 + 0x788);
+  if ((bool)local_5) {
+    uVar3 = FUN_0056892c();
+    if (*(char *)(param_1 + 0x764) != '\0') {
+      FUN_0040c908();
+      local_62b = (double)in_ST0;
+      local_623 = 3;
+      local_622 = FUN_00568934(local_c,uVar3);
+      local_61e = *(undefined1 *)(param_1 + 0x140);
+      local_61d = *(undefined1 *)(param_1 + 0x25c);
+      FUN_0040322c(local_61c,param_1 + 0x25f);
+      FUN_0040322c(local_51c,param_1 + 0x35f);
+      local_41c = *(undefined4 *)(param_1 + 0x460);
+      FUN_0040322c(local_418,param_1 + 0x464);
+      FUN_0040322c(local_318,param_1 + 0x564);
+      local_218 = *(undefined2 *)(param_1 + 0x78d);
+      FUN_0059503c(DAT_008cc4d4,local_218,local_72c);
+      FUN_0040322c(local_216,local_72c);
+      local_116 = *(undefined4 *)(param_1 + 0x788);
+      local_112 = 0;
+      local_110 = 0;
+      local_10 = 0;
+      FUN_005a0074(param_1,&local_62b);
+    }
+  }
+  *in_FS_OFFSET = uStack_744;
+  return local_5;
+}
+

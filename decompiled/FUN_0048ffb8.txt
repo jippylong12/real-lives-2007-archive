@@ -1,0 +1,17 @@
+
+void FUN_0048ffb8(undefined4 param_1,int *param_2)
+
+{
+  undefined4 uVar1;
+  undefined1 *puVar2;
+  undefined1 *puVar3;
+  undefined4 uVar4;
+  
+  puVar3 = &LAB_0048ff38;
+  puVar2 = &LAB_0048ff58;
+  uVar4 = param_1;
+  uVar1 = FUN_0048ff78();
+  (**(code **)(*param_2 + 4))(param_2,"IsControl",uVar1,puVar2,param_1,puVar3,uVar4);
+  return;
+}
+

@@ -1,0 +1,256 @@
+
+void FUN_00727918(undefined4 param_1)
+
+{
+  undefined1 *puVar1;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_21c;
+  undefined4 uStack_218;
+  undefined1 *puStack_214;
+  undefined1 *puStack_210;
+  undefined1 local_20c [4];
+  undefined1 local_208 [8];
+  undefined1 local_200 [4];
+  undefined1 local_1fc [8];
+  undefined1 local_1f4 [4];
+  undefined1 local_1f0 [8];
+  undefined1 local_1e8 [4];
+  undefined1 local_1e4 [8];
+  undefined1 local_1dc [4];
+  undefined1 local_1d8 [8];
+  undefined1 local_1d0 [4];
+  undefined1 local_1cc [8];
+  undefined1 local_1c4 [12];
+  undefined1 local_1b8 [4];
+  undefined1 local_1b4 [8];
+  undefined1 local_1ac [4];
+  undefined1 local_1a8 [8];
+  undefined1 local_1a0 [4];
+  undefined1 local_19c [8];
+  undefined1 local_194 [4];
+  undefined1 local_190 [8];
+  undefined1 local_188 [4];
+  undefined1 local_184 [8];
+  undefined1 local_17c [4];
+  undefined1 local_178 [8];
+  undefined1 local_170 [4];
+  undefined1 local_16c [8];
+  undefined1 local_164 [4];
+  undefined1 local_160 [8];
+  undefined1 local_158 [4];
+  undefined1 local_154 [8];
+  undefined1 local_14c [4];
+  undefined1 local_148 [4];
+  undefined1 local_144 [4];
+  undefined1 local_140 [4];
+  undefined1 local_13c [8];
+  undefined1 local_134 [4];
+  undefined1 local_130 [8];
+  undefined1 local_128 [4];
+  undefined1 local_124 [8];
+  undefined1 local_11c [4];
+  undefined1 local_118 [8];
+  undefined1 local_110 [4];
+  undefined1 local_10c [8];
+  undefined1 local_104 [4];
+  undefined1 local_100 [8];
+  undefined1 local_f8 [4];
+  undefined1 local_f4 [8];
+  undefined1 local_ec [4];
+  undefined1 local_e8 [8];
+  undefined1 local_e0 [4];
+  undefined1 local_dc [8];
+  undefined1 local_d4 [4];
+  undefined1 local_d0 [8];
+  undefined1 local_c8 [4];
+  undefined1 local_c4 [8];
+  undefined1 local_bc [4];
+  undefined1 local_b8 [8];
+  undefined1 local_b0 [4];
+  undefined1 local_ac [8];
+  undefined1 local_a4 [4];
+  undefined1 local_a0 [8];
+  undefined1 local_98 [4];
+  undefined1 local_94 [8];
+  undefined1 local_8c [4];
+  undefined1 local_88 [8];
+  undefined1 local_80 [4];
+  undefined1 local_7c [8];
+  undefined1 local_74 [4];
+  undefined1 local_70 [8];
+  undefined1 local_68 [4];
+  undefined1 local_64 [4];
+  undefined1 local_60 [4];
+  undefined1 local_5c [4];
+  undefined1 local_58 [8];
+  undefined1 local_50 [4];
+  undefined1 local_4c [8];
+  undefined1 local_44 [4];
+  undefined1 local_40 [8];
+  undefined1 local_38 [4];
+  undefined1 local_34 [8];
+  undefined1 local_2c [4];
+  undefined1 local_28 [8];
+  undefined1 local_20 [4];
+  undefined1 local_1c [8];
+  undefined1 local_14 [4];
+  undefined1 local_10 [8];
+  undefined4 local_8;
+  
+  puStack_210 = (undefined1 *)0x727935;
+  local_8 = param_1;
+  FUN_004055d0(local_20c,PTR_DAT_006eadd8);
+  puStack_214 = &LAB_00727dbf;
+  uStack_218 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_218;
+  puStack_210 = &stack0xfffffffc;
+  FUN_00404b74(local_20c);
+  FUN_00404b74(local_208);
+  FUN_00404b74(local_200);
+  FUN_00404b74(local_1fc);
+  FUN_00404b74(local_1f4);
+  FUN_00404b74(local_1f0);
+  FUN_00404b74(local_1e8);
+  FUN_00404b74(local_1e4);
+  FUN_00404b74(local_1dc);
+  FUN_00404b74(local_1d8);
+  FUN_00404b74(local_1d0);
+  FUN_00404b74(local_1cc);
+  FUN_00404b74(local_1c4);
+  FUN_00404b74(local_1b8);
+  FUN_00404b74(local_1b4);
+  FUN_00404b74(local_1ac);
+  FUN_00404b74(local_1a8);
+  FUN_00404b74(local_1a0);
+  FUN_00404b74(local_19c);
+  FUN_00404b74(local_194);
+  FUN_00404b74(local_190);
+  FUN_00404b74(local_188);
+  FUN_00404b74(local_184);
+  FUN_00404b74(local_17c);
+  FUN_00404b74(local_178);
+  FUN_00404b74(local_170);
+  FUN_00404b74(local_16c);
+  FUN_00404b74(local_164);
+  FUN_00404b74(local_160);
+  FUN_00404c0c(local_158,
+               "Most urban Indonesians wear western clothing. Traditional clothing is often worn in Indonesian villages."
+              );
+  FUN_00404c0c(local_154,
+               "Traditional dress varies by region. Women will often wear a wrap-around skirt called a sarong and a blouse called a kebaya. Batik shirts are popular among men for ceremonial occasions. Muslim men typically wear a black cap called a songkok.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_14c,
+               "The Indonesian government is guilty of \"systematic and widespread human rights violations.\""
+              );
+  FUN_00404c0c(local_148,
+               "Militia groups, working with the Indonesian military and police have perpetrated \"extrajudicial executions, rapes, and forcible expulsions.\" Excessive force used against demonstrators has also led to deaths. Demands for independence in East Timor, Aceh, and Irian Jaya have been forcibly and often brutally repressed by security forces.\r\rSource: Amnesty International, "
+              );
+  FUN_00404c0c(local_144,"web.amnesty.org/report2006");
+  FUN_00404c0c(local_140,"Most Indonesians (about 85%) are Muslim.");
+  FUN_00404c0c(local_13c,
+               "About 10% of Indonesians are Christian, primarily Protestant. Buddhism and Hinduism were once more prevalent. Buddhism is now practiced mostly among the Chinese population and Hinduism is now significant only on the island of Bali.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_134,"About 300 languages and dialects are spoken in Indonesia.");
+  FUN_00404c0c(local_130,
+               "Behasa Indonesia, which is based on Malay with Chinese, Indian, Dutch and English admixtures, has become the lingua franca among educated Indonesians. It is used in all schools and by the major media. Many Indonesians speak two or more languages.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  if (*(char *)(*(int *)PTR_DAT_008de32c + 0x7d5) == '\0') {
+    FUN_00404c0c(local_128,
+                 "Indonesian villages are governed by a system based on mutual cooperation.");
+    FUN_00404c0c(local_124,
+                 "Villagers often settle problems by having open discussions that do not end until an agreement is reached by all. This system is known as \"musyawarah\".\r\rSource: Worldbook Online."
+                );
+  }
+  FUN_00404c0c(local_11c,
+               "Many young Indonesians leave their villages for the city, leaving villages populated by children and older people."
+              );
+  FUN_00404c0c(local_118,
+               "Indonesian cities have not handled the resulting influx of migrants well and many migrants live in squatter settlements without toilets, plumbing, or electricity.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_110,"Indonesia\'s wealth is very unevenly distributed.");
+  FUN_00404c0c(local_10c,
+               "While wealth was previously concentrated in the hands of rich rural landowners, industrialization has brought more wealth to the cities. Wealth distribution remains unhealthy, and does not seem to be improving. Great disparities in income exist between Indonesia\'s provinces as well, with the eastern provinces poorest.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_104);
+  FUN_00404b74(local_100);
+  FUN_00404b74(local_f8);
+  FUN_00404b74(local_f4);
+  FUN_00404b74(local_ec);
+  FUN_00404b74(local_e8);
+  FUN_00404b74(local_e0);
+  FUN_00404b74(local_dc);
+  FUN_00404b74(local_d4);
+  FUN_00404b74(local_d0);
+  FUN_00404b74(local_c8);
+  FUN_00404b74(local_c4);
+  FUN_00404b74(local_bc);
+  FUN_00404b74(local_b8);
+  FUN_00404b74(local_b0);
+  FUN_00404b74(local_ac);
+  FUN_00404c0c(local_a4,
+               "Coastal regions of Indonesia are hot and humid year-round. Upland areas are cooler."
+              );
+  FUN_00404c0c(local_a0,
+               "From November until March Indonesia experiences a wet monsoon. A dry monsoon occurs from June until October. Between the monsoons weather is more moderate. Most of Indonesia is outside of the typhoon belt.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_98,
+               "In the cities, Indonesians live in western style houses or apartment buildings. Housing types in rural areas are varied."
+              );
+  FUN_00404c0c(local_94,
+               "A traditional Indonesian village house is built on stilts about 6 feet above the ground. The area beneath the house is used for storage or animals. Roofing materials include tile, bamboo thatch, and iron. Some ethnic groups in Indonesia build large communal dwellings that house many families.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_8c,
+               "The staple food of Indonesia is rice, often served with fish, meat, or vegetables.")
+  ;
+  FUN_00404c0c(local_88,
+               "Indonesians often simmer food in coconut milk. Hot spices are frequently used for flavoring. Most Indonesians drink weak black tea with their food.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_80);
+  FUN_00404b74(local_7c);
+  FUN_00404c0c(local_74,"Soccer and badminton are the most popular sports in Indonesia.");
+  FUN_00404c0c(local_70,
+               "Tennis is also popular. Cockfighting, though illegal, is a popular spectator activity. Many Indonesians take part in martial arts, including styles that use sticks and knives.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_68,
+               "The world\'s largest archipelago, Indonesia achieved independence from the Netherlands in 1949."
+              );
+  FUN_00404c0c(local_64,
+               "Current issues include: implementing IMF-mandated reforms of the banking sector, effecting a transition to a popularly elected government after years of rule by dictators, addressing charges of cronyism and corruption among the Chinese-dominated business class, dealing with alleged human rights violations by the military, and resolving growing pressures for some form of autonomy or independence in certain regions such as Aceh and Irian Jaya. On 30 August 1999 a provincial referendum for independence was overwhelmingly approved by the people of Timor Timur. Concurrence followed by Indonesia\'s national legislature, and the name East Timor was provisionally adopted. The independent status of East Timor has yet to be formally established.\r\rQuote from: World Factbook 2007, "
+              );
+  FUN_00404c0c(local_60,"education.yahoo.com/reference/factbook/id/");
+  FUN_00404c0c(local_5c,
+               "Indonesia is a tropical country in southeast Asia and consists entirely of islands."
+              );
+  FUN_00404c0c(local_58,
+               "The major Indonesian islands are Java, Sumatra, Kalimantan, Madura, Nusa Tenggara, Maluku, and Sulawesi. Indonesia also includes the western half of New Guinea. There are about 400 volcanoes in Indonesia and the country is prone to earthquakes. Much of Indonesia is covered in tropical rainforest, though the rainforest is quickly disappearing due to exploitation and fires.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_50);
+  FUN_00404b74(local_4c);
+  FUN_00404b74(local_44);
+  FUN_00404b74(local_40);
+  FUN_00404b74(local_38);
+  FUN_00404b74(local_34);
+  FUN_00404b74(local_2c);
+  FUN_00404b74(local_28);
+  FUN_00404b74(local_20);
+  FUN_00404b74(local_1c);
+  FUN_00404b74(local_14);
+  FUN_00404b74(local_10);
+  uStack_21c = 0x727d6b;
+  FUN_006eb200(local_8,local_20c);
+  if ((*(char *)(*(int *)PTR_DAT_008de32c + 0x6c5) != '\0') &&
+     (*(int *)(*(int *)PTR_DAT_008de32c + 8) == 0xb)) {
+    uStack_21c = 0;
+    FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,
+                 "Most Indonesian boys are circumcised when they are about 11 or 12 years old.",
+                 "A party is often given at the time of the circumcision and friends and family invited. The day of circumcision is usually looked forward to with pride."
+                );
+  }
+  puVar1 = puStack_214;
+  *in_FS_OFFSET = uStack_21c;
+  puStack_214 = &LAB_00727dc6;
+  uStack_218 = 0x727dbe;
+  FUN_004056a0(local_20c,PTR_DAT_006eadd8,puVar1);
+  return;
+}
+

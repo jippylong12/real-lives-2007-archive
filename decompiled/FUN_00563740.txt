@@ -1,0 +1,73 @@
+
+undefined4 FUN_00563740(int *param_1,int param_2)
+
+{
+  byte bVar1;
+  char cVar2;
+  int iVar3;
+  undefined3 uVar4;
+  int local_10;
+  
+  local_10 = 0;
+  do {
+    if ((uint)param_1[0x1b] < 0x106) {
+      FUN_00563518(param_1);
+      if (((uint)param_1[0x1b] < 0x106) && (param_2 == 0)) {
+        return 0;
+      }
+      if (param_1[0x1b] == 0) {
+        FUN_00563638(param_1,param_2 == 4);
+        uVar4 = (undefined3)((uint)*param_1 >> 8);
+        if (*(int *)(*param_1 + 0x10) != 0) {
+          if (param_2 == 4) {
+            return CONCAT31(uVar4,3);
+          }
+          return CONCAT31(uVar4,1);
+        }
+        if (param_2 == 4) {
+          return CONCAT31(uVar4,2);
+        }
+        return 0;
+      }
+    }
+    if (2 < (uint)param_1[0x1b]) {
+      FUN_00562bc0(param_1,param_1[0x19],&local_10);
+    }
+    if (((local_10 != 0) && ((uint)(param_1[0x19] - local_10) <= param_1[9] - 0x106U)) &&
+       (param_1[0x1f] != 2)) {
+      iVar3 = FUN_00563398(param_1,local_10);
+      param_1[0x16] = iVar3;
+    }
+    if ((uint)param_1[0x16] < 3) {
+      cVar2 = FUN_00562ab0(param_1,0,*(undefined1 *)(param_1[0xc] + param_1[0x19]));
+      param_1[0x1b] = param_1[0x1b] + -1;
+      param_1[0x19] = param_1[0x19] + 1;
+    }
+    else {
+      cVar2 = FUN_00562ab0(param_1,param_1[0x19] - param_1[0x1a],param_1[0x16] - 3);
+      param_1[0x1b] = param_1[0x1b] - param_1[0x16];
+      if (((uint)param_1[0x5ae] < (uint)param_1[0x16]) || ((uint)param_1[0x1b] < 3)) {
+        param_1[0x19] = param_1[0x19] + param_1[0x16];
+        param_1[0x16] = 0;
+        bVar1 = *(byte *)(param_1[0xc] + param_1[0x19]);
+        param_1[0x10] = (uint)bVar1;
+        param_1[0x10] =
+             ((uint)bVar1 << ((byte)param_1[0x14] & 0x1f) ^
+             (uint)*(byte *)(param_1[0xc] + 1 + param_1[0x19])) & param_1[0x13];
+      }
+      else {
+        param_1[0x16] = param_1[0x16] + -1;
+        do {
+          param_1[0x19] = param_1[0x19] + 1;
+          FUN_00562bc0(param_1,param_1[0x19],&local_10);
+          param_1[0x16] = param_1[0x16] + -1;
+        } while (param_1[0x16] != 0);
+        param_1[0x19] = param_1[0x19] + 1;
+      }
+    }
+    if ((cVar2 != '\0') && (FUN_00563638(param_1,0), *(int *)(*param_1 + 0x10) == 0)) {
+      return 0;
+    }
+  } while( true );
+}
+

@@ -1,0 +1,12 @@
+
+void FUN_005e11c4(int param_1)
+
+{
+  if (*(int *)(param_1 + 0x30) != 0) {
+    FUN_005990ac(*(undefined4 *)PTR_DAT_008de2c4);
+    return;
+  }
+  FUN_005e13ac(param_1,1);
+  return;
+}
+

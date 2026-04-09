@@ -1,0 +1,10 @@
+
+void FUN_00494cac(int param_1)
+
+{
+  if (*(short *)(param_1 + 0x1ca) != 0) {
+    (**(code **)(param_1 + 0x1c8))(*(undefined4 *)(param_1 + 0x1cc),param_1);
+  }
+  return;
+}
+

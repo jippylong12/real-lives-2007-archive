@@ -1,0 +1,351 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_0082d400(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  longlong lVar1;
+  int iVar2;
+  int iVar3;
+  uint uVar4;
+  uint extraout_EDX;
+  int extraout_EDX_00;
+  uint extraout_EDX_01;
+  int extraout_EDX_02;
+  uint extraout_EDX_03;
+  int extraout_EDX_04;
+  uint extraout_EDX_05;
+  int extraout_EDX_06;
+  undefined1 uVar5;
+  
+  FUN_00404bc8(&DAT_008e0e80,"Orumiyeh",param_3,param_1);
+  FUN_00404bc8(&DAT_008e0e84,"Azarbayjan-e Gharbi");
+  DAT_008e0e88 = 0xcccccccd;
+  DAT_008e0e8c = 0x4042cccc;
+  DAT_008e0e90 = 0xcccccccd;
+  DAT_008e0e94 = 0x40468ccc;
+  DAT_008e0e98 = 0;
+  DAT_008e0e99 = 0;
+  FUN_00404bc8(&DAT_008e0ea8,"Tabriz");
+  FUN_00404bc8(&DAT_008e0eac,"Azarbayjan-e Sharqi");
+  _DAT_008e0eb0 = 0xcccccccd;
+  _DAT_008e0eb4 = 0x40430ccc;
+  _DAT_008e0eb8 = 0x66666666;
+  _DAT_008e0ebc = 0x40472666;
+  DAT_008e0ec0 = 0;
+  DAT_008e0ec1 = 0;
+  FUN_00404bc8(&DAT_008e0ed0,"Tehran");
+  FUN_00404bc8(&DAT_008e0ed4,"Tehran");
+  _DAT_008e0ed8 = 0x9999999a;
+  _DAT_008e0edc = 0x4041d999;
+  _DAT_008e0ee0 = 0x33333333;
+  _DAT_008e0ee4 = 0x4049b333;
+  DAT_008e0ee8 = 0;
+  DAT_008e0ee9 = 0;
+  FUN_00404bc8(&DAT_008e0ef8,"Bushehr");
+  FUN_00404bc8(&DAT_008e0efc,"Bushehr");
+  _DAT_008e0f00 = 0;
+  _DAT_008e0f04 = 0x403d0000;
+  _DAT_008e0f08 = 0x66666666;
+  _DAT_008e0f0c = 0x40496666;
+  DAT_008e0f10 = 1;
+  DAT_008e0f11 = 0;
+  FUN_00404bc8(&DAT_008e0f20,"Shahr Kord");
+  FUN_00404bc8(&DAT_008e0f24,"Chahar Mahail va Bakhtiari");
+  _DAT_008e0f28 = 0x66666666;
+  _DAT_008e0f2c = 0x40402666;
+  _DAT_008e0f30 = 0x66666666;
+  _DAT_008e0f34 = 0x40496666;
+  DAT_008e0f38 = 0;
+  DAT_008e0f39 = 0;
+  FUN_00404bc8(&DAT_008e0f48,"Esfahan");
+  FUN_00404bc8(&DAT_008e0f4c,"Esfahan");
+  _DAT_008e0f50 = 0x9999999a;
+  _DAT_008e0f54 = 0x40405999;
+  _DAT_008e0f58 = 0xcccccccd;
+  _DAT_008e0f5c = 0x4049cccc;
+  DAT_008e0f60 = 0;
+  DAT_008e0f61 = 0;
+  FUN_00404bc8(&DAT_008e0f70,"Shiraz");
+  FUN_00404bc8(&DAT_008e0f74,&DAT_0082e078);
+  _DAT_008e0f78 = 0x9999999a;
+  _DAT_008e0f7c = 0x403d9999;
+  _DAT_008e0f80 = 0;
+  _DAT_008e0f84 = 0x404a4000;
+  DAT_008e0f88 = 0;
+  DAT_008e0f89 = 0;
+  FUN_00404bc8(&DAT_008e0f98,"Rasht");
+  FUN_00404bc8(&DAT_008e0f9c,"Gilan");
+  _DAT_008e0fa0 = 0x66666666;
+  _DAT_008e0fa4 = 0x4042a666;
+  _DAT_008e0fa8 = 0xcccccccd;
+  _DAT_008e0fac = 0x4048cccc;
+  DAT_008e0fb0 = 0;
+  DAT_008e0fb1 = 0;
+  FUN_00404bc8(&DAT_008e0fc0,"Hamadan");
+  FUN_00404bc8(&DAT_008e0fc4,"Hamadan");
+  _DAT_008e0fc8 = 0x66666666;
+  _DAT_008e0fcc = 0x40416666;
+  _DAT_008e0fd0 = 0;
+  _DAT_008e0fd4 = 0x40484000;
+  DAT_008e0fd8 = 0;
+  DAT_008e0fd9 = 0;
+  FUN_00404bc8(&DAT_008e0fe8,"Bandar \'Abbas");
+  FUN_00404bc8(&DAT_008e0fec,"Hormozgan");
+  _DAT_008e0ff0 = 0x33333333;
+  _DAT_008e0ff4 = 0x403b3333;
+  _DAT_008e0ff8 = 0x66666666;
+  _DAT_008e0ffc = 0x404c2666;
+  DAT_008e1000 = 1;
+  DAT_008e1001 = 0;
+  FUN_00404bc8(&DAT_008e1010,&DAT_0082e0e4);
+  FUN_00404bc8(&DAT_008e1014,&DAT_0082e0e4);
+  _DAT_008e1018 = 0xcccccccd;
+  _DAT_008e101c = 0x4040cccc;
+  _DAT_008e1020 = 0x33333333;
+  _DAT_008e1024 = 0x40473333;
+  DAT_008e1028 = 0;
+  DAT_008e1029 = 0;
+  FUN_00404bc8(&DAT_008e1038,"Kerman");
+  FUN_00404bc8(&DAT_008e103c,"Kerman");
+  _DAT_008e1040 = 0xcccccccd;
+  _DAT_008e1044 = 0x403e4ccc;
+  _DAT_008e1048 = 0xcccccccd;
+  _DAT_008e104c = 0x404c8ccc;
+  DAT_008e1050 = 0;
+  DAT_008e1051 = 0;
+  FUN_00404bc8(&DAT_008e1060,"Mashhad");
+  FUN_00404bc8(&DAT_008e1064,"Khorasan");
+  _DAT_008e1068 = 0x66666666;
+  _DAT_008e106c = 0x40422666;
+  _DAT_008e1070 = 0xcccccccd;
+  _DAT_008e1074 = 0x404dcccc;
+  DAT_008e1078 = 0;
+  DAT_008e1079 = 0;
+  FUN_00404bc8(&DAT_008e1088,"Ahvaz");
+  FUN_00404bc8(&DAT_008e108c,"Khuzestan");
+  _DAT_008e1090 = 0xcccccccd;
+  _DAT_008e1094 = 0x403f4ccc;
+  _DAT_008e1098 = 0x9999999a;
+  _DAT_008e109c = 0x40485999;
+  DAT_008e10a0 = 0;
+  DAT_008e10a1 = 0;
+  FUN_00404bc8(&DAT_008e10b0,"Yasuj");
+  FUN_00404bc8(&DAT_008e10b4,"Kohkiluyeh va Buyer Ahmadi");
+  _DAT_008e10b8 = 0xcccccccd;
+  _DAT_008e10bc = 0x403ecccc;
+  _DAT_008e10c0 = 0xcccccccd;
+  _DAT_008e10c4 = 0x4049cccc;
+  DAT_008e10c8 = 0;
+  DAT_008e10c9 = 0;
+  FUN_00404bc8(&DAT_008e10d8,"Sanandaj");
+  FUN_00404bc8(&DAT_008e10dc,"Kordestan");
+  _DAT_008e10e0 = 0x66666666;
+  _DAT_008e10e4 = 0x4041a666;
+  _DAT_008e10e8 = 0;
+  _DAT_008e10ec = 0x40478000;
+  DAT_008e10f0 = 0;
+  DAT_008e10f1 = 0;
+  FUN_00404bc8(&DAT_008e1100,"Khorramabad");
+  FUN_00404bc8(&DAT_008e1104,"Lorestan");
+  _DAT_008e1108 = 0;
+  _DAT_008e110c = 0x4040c000;
+  _DAT_008e1110 = 0x66666666;
+  _DAT_008e1114 = 0x40482666;
+  DAT_008e1118 = 0;
+  DAT_008e1119 = 0;
+  FUN_00404bc8(&DAT_008e1128,&DAT_0082e1d0);
+  FUN_00404bc8(&DAT_008e112c,"Markazi");
+  _DAT_008e1130 = 0xcccccccd;
+  _DAT_008e1134 = 0x40414ccc;
+  _DAT_008e1138 = 0x9999999a;
+  _DAT_008e113c = 0x4048d999;
+  DAT_008e1140 = 0;
+  DAT_008e1141 = 0;
+  FUN_00404bc8(&DAT_008e1150,&DAT_0082e1f0);
+  FUN_00404bc8(&DAT_008e1154,"Mazandaran");
+  _DAT_008e1158 = 0xcccccccd;
+  _DAT_008e115c = 0x40424ccc;
+  _DAT_008e1160 = 0xcccccccd;
+  _DAT_008e1164 = 0x404a8ccc;
+  DAT_008e1168 = 0;
+  DAT_008e1169 = 0;
+  FUN_00404bc8(&DAT_008e1178,"Zahedan");
+  FUN_00404bc8(&DAT_008e117c,"Sistan va Baluchestan");
+  _DAT_008e1180 = 0;
+  _DAT_008e1184 = 0x403d8000;
+  _DAT_008e1188 = 0x33333333;
+  _DAT_008e118c = 0x404e7333;
+  DAT_008e1190 = 0;
+  DAT_008e1191 = 0;
+  FUN_00404bc8(&DAT_008e11a0,"Tehran");
+  FUN_00404bc8(&DAT_008e11a4,"Tehran");
+  _DAT_008e11a8 = 0x9999999a;
+  _DAT_008e11ac = 0x4041d999;
+  _DAT_008e11b0 = 0x33333333;
+  _DAT_008e11b4 = 0x4049b333;
+  DAT_008e11b8 = 0;
+  DAT_008e11b9 = 0;
+  FUN_00404bc8(&DAT_008e11c8,&DAT_0082e244);
+  FUN_00404bc8(&DAT_008e11cc,&DAT_0082e244);
+  _DAT_008e11d0 = 0x66666666;
+  _DAT_008e11d4 = 0x403fe666;
+  _DAT_008e11d8 = 0x33333333;
+  _DAT_008e11dc = 0x404b3333;
+  DAT_008e11e0 = 0;
+  DAT_008e11e1 = 0;
+  FUN_00404bc8(&DAT_008e11f0,"Zanjan");
+  FUN_00404bc8(&DAT_008e11f4,"Zanjan");
+  _DAT_008e11f8 = 0x9999999a;
+  _DAT_008e11fc = 0x40425999;
+  _DAT_008e1200 = 0;
+  _DAT_008e1204 = 0x40484000;
+  DAT_008e1208 = 0;
+  DAT_008e1209 = 0;
+  FUN_00404bc8(&DAT_008e1218,&DAT_0082e264);
+  FUN_00404bc8(&DAT_008e121c,"Tehran");
+  _DAT_008e1220 = 0xcccccccd;
+  _DAT_008e1224 = 0x40414ccc;
+  _DAT_008e1228 = 0x33333333;
+  _DAT_008e122c = 0x40497333;
+  DAT_008e1230 = 0;
+  DAT_008e1231 = 0;
+  FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x708,"Province");
+  DAT_008e3d60 = 0x18;
+  iVar2 = FUN_00403368(0x18);
+  iVar3 = iVar2 + 1;
+  if (SCARRY4(iVar2,1)) {
+    iVar3 = thunk_FUN_00402974();
+  }
+  iVar2 = *(int *)PTR_DAT_008de32c + 0x54;
+  uVar4 = iVar3 - 1;
+  DAT_008e3d64 = iVar3;
+  if (299 < uVar4) {
+    iVar2 = thunk_FUN_00402974(iVar2);
+    uVar4 = extraout_EDX;
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar3 = (int)lVar1;
+  if (iVar3 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+    iVar3 = extraout_EDX_00;
+  }
+  FUN_00404bc8(iVar2,*(undefined4 *)(&DAT_008e0e58 + iVar3 * 8));
+  iVar2 = *(int *)PTR_DAT_008de32c + 0x718;
+  uVar4 = DAT_008e3d64 - 1;
+  if (299 < uVar4) {
+    iVar2 = thunk_FUN_00402974(iVar2);
+    uVar4 = extraout_EDX_01;
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar3 = (int)lVar1;
+  if (iVar3 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+    iVar3 = extraout_EDX_02;
+  }
+  FUN_00404bc8(iVar2,(&DAT_008e0e5c)[iVar3 * 2]);
+  iVar2 = *(int *)PTR_DAT_008de32c;
+  uVar4 = DAT_008e3d64 - 1;
+  if (299 < uVar4) {
+    iVar2 = thunk_FUN_00402974();
+    uVar4 = extraout_EDX_03;
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar3 = (int)lVar1;
+  if (iVar3 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+    iVar3 = extraout_EDX_04;
+  }
+  *(undefined4 *)(iVar2 + 0x6a0) = *(undefined4 *)(&DAT_008e0e60 + iVar3 * 8);
+  *(undefined4 *)(iVar2 + 0x6a4) = (&DAT_008e0e64)[iVar3 * 2];
+  iVar2 = *(int *)PTR_DAT_008de32c;
+  uVar4 = DAT_008e3d64 - 1;
+  if (299 < uVar4) {
+    iVar2 = thunk_FUN_00402974();
+    uVar4 = extraout_EDX_05;
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar3 = (int)lVar1;
+  if (iVar3 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+    iVar3 = extraout_EDX_06;
+  }
+  *(undefined4 *)(iVar2 + 0x6b8) = *(undefined4 *)(&DAT_008e0e68 + iVar3 * 8);
+  *(undefined4 *)(iVar2 + 0x6bc) = (&DAT_008e0e6c)[iVar3 * 2];
+  uVar4 = DAT_008e3d64 - 1;
+  if (299 < uVar4) {
+    uVar4 = thunk_FUN_00402974();
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar2 = (int)lVar1;
+  if (iVar2 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+  }
+  *(undefined *)(*(int *)PTR_DAT_008de32c + 0x738) = (&DAT_008e0e70)[iVar2 * 8];
+  uVar4 = DAT_008e3d64 - 1;
+  if (299 < uVar4) {
+    uVar4 = thunk_FUN_00402974();
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar2 = (int)lVar1;
+  if (iVar2 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+  }
+  *(undefined *)(*(int *)PTR_DAT_008de32c + 0xe4) = (&DAT_008e0e71)[iVar2 * 8];
+  FUN_0079bcdc(*(undefined4 *)PTR_DAT_008de32c);
+  FUN_007a0d64(*(undefined4 *)PTR_DAT_008de32c);
+  FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x698,"Farsi");
+  uVar5 = *(int *)PTR_DAT_008de32c + 0x71c == 0;
+  FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x71c,"Shi\'a Muslim");
+  FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x718),"Azarbayjan-e Gharbi");
+  if (((bool)uVar5) ||
+     (FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x718),"Azarbayjan-e Sharqi"),
+     (bool)uVar5)) {
+    FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x698,"Azerbaijani");
+    FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x71c,"Shi\'a Muslim");
+    return;
+  }
+  FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x718),"Sistan va Baluchestan");
+  if ((bool)uVar5) {
+    FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x698,"Balochi");
+    FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x71c,"Sunni Muslim");
+  }
+  else {
+    FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x718),"Gilan");
+    if ((bool)uVar5) {
+      FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x698,"Gilaki");
+    }
+    else {
+      FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x718),"Kordestan");
+      if ((bool)uVar5) {
+        FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x698,"Kurdi");
+        FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x71c,"Muslim");
+      }
+      else {
+        FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x718),"Lorestan");
+        if ((!(bool)uVar5) &&
+           ((FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x718),&DAT_0082e0e4),
+            !(bool)uVar5 ||
+            (uVar5 = *(char *)(*(int *)PTR_DAT_008de32c + 0x7d5) == '\0', !(bool)uVar5)))) {
+          FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x718),"Mazandaran");
+          if ((bool)uVar5) {
+            FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x698,"Mazanderani");
+            return;
+          }
+          FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x718),&DAT_0082e078);
+          if (!(bool)uVar5) {
+            return;
+          }
+          if (*(char *)(*(int *)PTR_DAT_008de32c + 0x7d5) != '\0') {
+            return;
+          }
+          FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x698,"Qashqa\'i");
+          return;
+        }
+        FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x698,&DAT_0082e318);
+      }
+    }
+  }
+  return;
+}
+

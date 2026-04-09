@@ -1,0 +1,18 @@
+
+void FUN_0059c370(int param_1,int param_2)
+
+{
+  if ((*(int *)(param_1 + 0x138) != 0) && (*(int *)(param_1 + 0x13c) != 0)) {
+    *(undefined4 *)(param_2 + 0x20) = 0;
+    *(undefined4 *)(param_2 + 0x1c) = *(undefined4 *)(param_1 + 0x138);
+    *(int *)(*(int *)(param_1 + 0x138) + 0x20) = param_2;
+    *(int *)(param_1 + 0x138) = param_2;
+    return;
+  }
+  *(undefined4 *)(param_2 + 0x20) = 0;
+  *(undefined4 *)(param_2 + 0x1c) = 0;
+  *(int *)(param_1 + 0x138) = param_2;
+  *(int *)(param_1 + 0x13c) = param_2;
+  return;
+}
+

@@ -1,0 +1,27 @@
+
+int FUN_00644180(int *param_1)
+
+{
+  char cVar1;
+  int iVar2;
+  int iVar3;
+  undefined4 uVar4;
+  
+  iVar2 = FUN_006442a4(param_1);
+  if (param_1[3] == 0) {
+    iVar3 = FUN_00404e50(param_1[4]);
+    if ((0 < iVar3) && (iVar2 != 0)) {
+      iVar3 = FUN_004b62ac(*(undefined4 *)(iVar2 + 700));
+      if (iVar3 != 0) {
+        iVar2 = FUN_004b62ac(*(undefined4 *)(iVar2 + 700));
+        cVar1 = FUN_004b88b0(iVar2);
+        if ((cVar1 != '\0') || (*(char *)(iVar2 + 0xa6) == '\0')) {
+          uVar4 = FUN_004b9a2c(iVar2,param_1[4]);
+          (**(code **)(*param_1 + 0x24))(param_1,uVar4);
+        }
+      }
+    }
+  }
+  return param_1[3];
+}
+

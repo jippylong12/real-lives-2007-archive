@@ -1,0 +1,16 @@
+
+void FUN_0046753c(undefined4 param_1,int *param_2)
+
+{
+  BOOL BVar1;
+  
+  if ((*param_2 == 7) && (*(int *)PTR_DAT_008deda8 == 1)) {
+    BVar1 = IsWindow((HWND)param_2[1]);
+    if (BVar1 == 0) {
+      param_2[1] = 0;
+    }
+  }
+  FUN_00493a3c(param_1,param_2);
+  return;
+}
+

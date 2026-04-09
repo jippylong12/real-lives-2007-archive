@@ -1,0 +1,21 @@
+
+void FUN_004a01e0(int param_1,undefined2 *param_2,int param_3,char param_4)
+
+{
+  undefined2 uVar1;
+  char cVar2;
+  undefined4 uVar3;
+  
+  if ((param_4 != '\0') && (cVar2 = FUN_0041ab44(param_1,param_3), cVar2 != '\0')) {
+    FUN_0041ab24(param_1,param_2,param_3);
+    return;
+  }
+  uVar1 = *(undefined2 *)(param_1 + 4);
+  *param_2 = uVar1;
+  uVar3 = FUN_0049fef8(PTR_PTR_0049f76c,
+                       CONCAT31((int3)(CONCAT22((short)((uint)param_1 >> 0x10),uVar1) >> 8),1),
+                       *(undefined4 *)(param_3 + 8));
+  *(undefined4 *)(param_2 + 4) = uVar3;
+  return;
+}
+

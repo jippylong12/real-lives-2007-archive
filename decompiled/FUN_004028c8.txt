@@ -1,0 +1,14 @@
+
+undefined4 FUN_004028c8(void)
+
+{
+  int *piVar1;
+  
+  piVar1 = (int *)FUN_0040714c();
+  if (*piVar1 != 0) {
+    piVar1 = (int *)FUN_0040714c();
+    return *(undefined4 *)(*piVar1 + 4);
+  }
+  return 0;
+}
+

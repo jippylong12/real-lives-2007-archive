@@ -1,0 +1,51 @@
+
+void FUN_00469428(int param_1,WPARAM param_2,undefined4 param_3)
+
+{
+  undefined1 *puVar1;
+  LPARAM lParam;
+  HWND hWnd;
+  LRESULT LVar2;
+  undefined4 *in_FS_OFFSET;
+  UINT Msg;
+  WPARAM wParam;
+  undefined4 uStack_24;
+  undefined1 *puStack_20;
+  undefined1 *puStack_1c;
+  undefined4 local_14;
+  undefined4 local_10;
+  WPARAM local_c;
+  int local_8;
+  
+  puStack_1c = &stack0xfffffffc;
+  local_14 = 0;
+  puStack_20 = &LAB_004694bb;
+  uStack_24 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_24;
+  puVar1 = &stack0xfffffffc;
+  local_10 = param_3;
+  local_c = param_2;
+  local_8 = param_1;
+  if (1 < (byte)(*(char *)(*(int *)(param_1 + 0x10) + 0x238) - 3U)) {
+    lParam = FUN_00405050(param_3);
+    Msg = 0x181;
+    wParam = local_c;
+    hWnd = (HWND)FUN_00496bd0(*(undefined4 *)(local_8 + 0x10));
+    LVar2 = SendMessageA(hWnd,Msg,wParam,lParam);
+    puVar1 = puStack_1c;
+    if (LVar2 < 0) {
+      FUN_00406ee0(PTR_PTR_008de544,&local_14);
+      FUN_0040eac0(PTR_DAT_0041dce0,1,local_14);
+      FUN_0040452c();
+      puVar1 = puStack_1c;
+    }
+  }
+  puStack_1c = puVar1;
+  puVar1 = puStack_1c;
+  *in_FS_OFFSET = uStack_24;
+  puStack_1c = &LAB_004694c2;
+  puStack_20 = (undefined1 *)0x4694ba;
+  FUN_00404b74(&local_14,uStack_24,puVar1);
+  return;
+}
+

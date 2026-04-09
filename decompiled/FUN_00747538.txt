@@ -1,0 +1,230 @@
+
+void FUN_00747538(undefined4 param_1)
+
+{
+  undefined1 *puVar1;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_218;
+  undefined1 *puStack_214;
+  undefined1 *puStack_210;
+  undefined1 local_20c [4];
+  undefined1 local_208 [8];
+  undefined1 local_200 [4];
+  undefined1 local_1fc [8];
+  undefined1 local_1f4 [4];
+  undefined1 local_1f0 [8];
+  undefined1 local_1e8 [4];
+  undefined1 local_1e4 [8];
+  undefined1 local_1dc [4];
+  undefined1 local_1d8 [8];
+  undefined1 local_1d0 [4];
+  undefined1 local_1cc [8];
+  undefined1 local_1c4 [12];
+  undefined1 local_1b8 [4];
+  undefined1 local_1b4 [8];
+  undefined1 local_1ac [4];
+  undefined1 local_1a8 [8];
+  undefined1 local_1a0 [4];
+  undefined1 local_19c [8];
+  undefined1 local_194 [4];
+  undefined1 local_190 [8];
+  undefined1 local_188 [4];
+  undefined1 local_184 [8];
+  undefined1 local_17c [4];
+  undefined1 local_178 [8];
+  undefined1 local_170 [4];
+  undefined1 local_16c [8];
+  undefined1 local_164 [4];
+  undefined1 local_160 [8];
+  undefined1 local_158 [4];
+  undefined1 local_154 [4];
+  undefined1 local_150 [4];
+  undefined1 local_14c [4];
+  undefined1 local_148 [4];
+  undefined1 local_144 [4];
+  undefined1 local_140 [4];
+  undefined1 local_13c [8];
+  undefined1 local_134 [4];
+  undefined1 local_130 [8];
+  undefined1 local_128 [4];
+  undefined1 local_124 [8];
+  undefined1 local_11c [4];
+  undefined1 local_118 [8];
+  undefined1 local_110 [4];
+  undefined1 local_10c [8];
+  undefined1 local_104 [4];
+  undefined1 local_100 [8];
+  undefined1 local_f8 [4];
+  undefined1 local_f4 [8];
+  undefined1 local_ec [4];
+  undefined1 local_e8 [8];
+  undefined1 local_e0 [4];
+  undefined1 local_dc [8];
+  undefined1 local_d4 [4];
+  undefined1 local_d0 [8];
+  undefined1 local_c8 [4];
+  undefined1 local_c4 [8];
+  undefined1 local_bc [4];
+  undefined1 local_b8 [8];
+  undefined1 local_b0 [4];
+  undefined1 local_ac [8];
+  undefined1 local_a4 [4];
+  undefined1 local_a0 [8];
+  undefined1 local_98 [4];
+  undefined1 local_94 [8];
+  undefined1 local_8c [4];
+  undefined1 local_88 [8];
+  undefined1 local_80 [4];
+  undefined1 local_7c [8];
+  undefined1 local_74 [4];
+  undefined1 local_70 [8];
+  undefined1 local_68 [4];
+  undefined1 local_64 [4];
+  undefined1 local_60 [4];
+  undefined1 local_5c [4];
+  undefined1 local_58 [8];
+  undefined1 local_50 [4];
+  undefined1 local_4c [8];
+  undefined1 local_44 [4];
+  undefined1 local_40 [8];
+  undefined1 local_38 [4];
+  undefined1 local_34 [8];
+  undefined1 local_2c [4];
+  undefined1 local_28 [8];
+  undefined1 local_20 [4];
+  undefined1 local_1c [8];
+  undefined1 local_14 [4];
+  undefined1 local_10 [8];
+  undefined4 local_8;
+  
+  puStack_210 = (undefined1 *)0x747555;
+  local_8 = param_1;
+  FUN_004055d0(local_20c,PTR_DAT_006eadd8);
+  puStack_214 = &LAB_00747996;
+  uStack_218 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_218;
+  puStack_210 = &stack0xfffffffc;
+  FUN_00404b74(local_20c);
+  FUN_00404b74(local_208);
+  FUN_00404b74(local_200);
+  FUN_00404b74(local_1fc);
+  FUN_00404b74(local_1f4);
+  FUN_00404b74(local_1f0);
+  FUN_00404b74(local_1e8);
+  FUN_00404b74(local_1e4);
+  FUN_00404b74(local_1dc);
+  FUN_00404b74(local_1d8);
+  FUN_00404b74(local_1d0);
+  FUN_00404b74(local_1cc);
+  FUN_00404b74(local_1c4);
+  FUN_00404b74(local_1b8);
+  FUN_00404b74(local_1b4);
+  FUN_00404b74(local_1ac);
+  FUN_00404b74(local_1a8);
+  FUN_00404b74(local_1a0);
+  FUN_00404b74(local_19c);
+  FUN_00404b74(local_194);
+  FUN_00404b74(local_190);
+  FUN_00404b74(local_188);
+  FUN_00404b74(local_184);
+  FUN_00404b74(local_17c);
+  FUN_00404b74(local_178);
+  FUN_00404b74(local_170);
+  FUN_00404b74(local_16c);
+  FUN_00404b74(local_164);
+  FUN_00404b74(local_160);
+  FUN_00404c0c(local_158,
+               "The population of Nigeria is made up of over 250 different tribes, most of which have their own language. "
+              );
+  FUN_00404c0c(local_154,
+               "The main tribes are the Hausa in the north, the Yoruba in the southwest, and the Ibo in the southeast. Other smaller groups include the Idoma, Igala, Igbirra and Nupe in the north; the Efik, Ekoi, Ibibio and Ijaw in the east; and the Edo, Ijaw, Itsekiri and Urhobo in the west.\r\rSource: World Travel Guide, "
+              );
+  FUN_00404c0c(local_150,"www.travel-guide.com/data/nga/nga.asp");
+  FUN_00404c0c(local_14c,"Nigeria has made remarkable progress in human rights in recent years.");
+  FUN_00404c0c(local_148,
+               "Inter-ethnic killings and communal unrest are on the rise however. Police have been accused of using excessive and sometimes lethal force in quelling uprisings in the Niger delta area.\r\rSource: Amnesty International, "
+              );
+  FUN_00404c0c(local_144,"web.amnesty.org/report2006");
+  FUN_00404c0c(local_140,"In Nigeria, wealth and power are distributed extremely unequally.");
+  FUN_00404c0c(local_13c,
+               "While the majority of Nigerians are desperately poor, some Nigerians associated with local or national government or with local or international trade accumulate and flaunt massive wealth.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_134,"About half of Nigeria\'s population is Muslim.");
+  FUN_00404c0c(local_130,
+               "Muslims make up most of the population of northern Nigeria. The central and southern portions of the country are mostly Christian. Various tribal religions are also practiced and are sometimes combined with elements of Christianity or Islam.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_128,"One fifth of Nigerian children die before the age of five.");
+  FUN_00404c0c(local_124,
+               "Treatable diseases are a major cause of death among children. Each year thousands of children die from malaria, measles, whooping cough, diarrhea, and pneumonia. Many of these deaths would not occur if health care and immunization were more generally available and affordable.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_11c,"Crime is a big problem in Nigeria and it got worse in the mid-1990s.");
+  FUN_00404c0c(local_118,
+               "Inefficient or corrupt local police and customs officials contribute to crime in Nigeria, as do poverty and inequality of wealth and opportunity. Drug and fraud rings are common and often operate with impunity.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_110);
+  FUN_00404b74(local_10c);
+  FUN_00404b74(local_104);
+  FUN_00404b74(local_100);
+  FUN_00404b74(local_f8);
+  FUN_00404b74(local_f4);
+  FUN_00404b74(local_ec);
+  FUN_00404b74(local_e8);
+  FUN_00404b74(local_e0);
+  FUN_00404b74(local_dc);
+  FUN_00404b74(local_d4);
+  FUN_00404b74(local_d0);
+  FUN_00404b74(local_c8);
+  FUN_00404b74(local_c4);
+  FUN_00404b74(local_bc);
+  FUN_00404b74(local_b8);
+  FUN_00404b74(local_b0);
+  FUN_00404b74(local_ac);
+  FUN_00404c0c(local_a4,"Nigeria has a tropical climate and is quite warm all year long.");
+  FUN_00404c0c(local_a0,
+               "The north of Nigeria tends to be somewhat hotter than the south and is much drier. The rainy season is from April to October, longer in the south.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_98);
+  FUN_00404b74(local_94);
+  FUN_00404c0c(local_8c,"Most Nigerians eat little meat.");
+  FUN_00404c0c(local_88,
+               "Staple foods include corn, yams, rice, beans, cassava, and plantains. Root based dishes are more common in the south; grain and meat are more common in the north. Food is often cooked in oil and spiced with peppers.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_80);
+  FUN_00404b74(local_7c);
+  FUN_00404c0c(local_74,"Football (soccer) is by far the most popular sport in Nigeria.");
+  FUN_00404c0c(local_70,
+               "All of the major Nigerian cities have teams that participate in Nigeria\'s national soccer league. Some of the best Nigerian players have gone on to successful careers in Europe. The success or failure of the national team is an issue of importance to many Nigerians.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_68,
+               "Following nearly 16 years of military rule, a new constitution was adopted in 1999 and a peaceful transition to civilian government completed."
+              );
+  FUN_00404c0c(local_64,
+               "The new president faces the daunting task of rebuilding a petroleum-based economy, whose revenues have been squandered through corruption and mismanagement, and institutionalizing democracy. In addition, the Obasanjo administration must defuse longstanding ethnic and religious tensions, if it is to build a sound foundation for economic growth and political stability.\r\rQuote from: World Factbook 2007, "
+              );
+  FUN_00404c0c(local_60,"education.yahoo.com/reference/factbook/ni/");
+  FUN_00404c0c(local_5c,
+               "The Niger and Benue Rivers meet in central Nigeria and together form a Y shape.");
+  FUN_00404c0c(local_58,
+               "The southern end of the Y shape is the Niger River Delta which empties into the Atlantic Ocean. The densest population concentration is to the west of the Niger River. The capital, Lagos, is in this region on the coast. Much of southern Nigeria is forested and swampy. Vegetation gets thinner as one proceeds north.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_50);
+  FUN_00404b74(local_4c);
+  FUN_00404b74(local_44);
+  FUN_00404b74(local_40);
+  FUN_00404b74(local_38);
+  FUN_00404b74(local_34);
+  FUN_00404b74(local_2c);
+  FUN_00404b74(local_28);
+  FUN_00404b74(local_20);
+  FUN_00404b74(local_1c);
+  FUN_00404b74(local_14);
+  FUN_00404b74(local_10);
+  FUN_006eb200(local_8,local_20c);
+  puVar1 = puStack_210;
+  *in_FS_OFFSET = uStack_218;
+  puStack_210 = &LAB_0074799d;
+  puStack_214 = (undefined1 *)0x747995;
+  FUN_004056a0(local_20c,PTR_DAT_006eadd8,puVar1);
+  return;
+}
+

@@ -1,0 +1,12 @@
+
+u_short __stdcall ntohs(u_short netshort)
+
+{
+  u_short uVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x0051e2d8. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  uVar1 = ntohs(netshort);
+  return uVar1;
+}
+

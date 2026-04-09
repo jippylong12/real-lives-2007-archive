@@ -1,0 +1,10 @@
+
+bool FUN_0051e224(SOCKET param_1,fd_set *param_2)
+
+{
+  int iVar1;
+  
+  iVar1 = __WSAFDIsSet(param_1,param_2);
+  return iVar1 != 0;
+}
+

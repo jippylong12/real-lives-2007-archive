@@ -1,0 +1,42 @@
+
+void FUN_005491b0(undefined4 param_1,int param_2)
+
+{
+  undefined2 uVar1;
+  float10 in_ST0;
+  undefined4 local_102c;
+  undefined4 local_1028;
+  undefined4 local_1024;
+  undefined4 local_1020;
+  double local_101c;
+  undefined1 local_1014;
+  undefined1 local_1013;
+  undefined1 local_1012 [10];
+  undefined4 uStack_1008;
+  
+  uStack_1008 = param_1;
+  local_102c = FUN_005bc988(param_2);
+  FUN_00545478(param_1,&local_102c,4);
+  local_102c = FUN_005bc9b8(param_2);
+  FUN_00545478(param_1,&local_102c,4);
+  local_1028 = FUN_005bca04(param_2);
+  FUN_00545478(param_1,&local_1028,4);
+  local_1024 = FUN_005cd778(param_2);
+  FUN_00545478(param_1,&local_1024,4);
+  local_1020 = FUN_005acd40(param_2);
+  FUN_00545478(param_1,&local_1020,4);
+  FUN_005cd7ec(param_2);
+  local_101c = (double)in_ST0;
+  FUN_00545478(param_1,&local_101c,8);
+  local_1028 = FUN_005bca50(param_2);
+  FUN_00545478(param_1,&local_1028,4);
+  FUN_005c483c(param_2,local_1012);
+  uVar1 = FUN_005be130(param_2);
+  FUN_00545478(param_1,local_1012,uVar1);
+  local_1014 = *(undefined1 *)(param_2 + 0x8f2);
+  FUN_00545478(param_1,&local_1014,1);
+  local_1013 = *(undefined1 *)(param_2 + 0x8f1);
+  FUN_00545478(param_1,&local_1013,1);
+  return;
+}
+

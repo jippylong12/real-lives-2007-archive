@@ -1,0 +1,17 @@
+
+void FUN_004a4f18(IID *param_1,undefined4 param_2)
+
+{
+  LPOLESTR local_10;
+  undefined4 local_c;
+  IID *local_8;
+  
+  local_c = param_2;
+  local_8 = param_1;
+  StringFromCLSID(param_1,&local_10);
+  FUN_004a4ef8();
+  FUN_00404d9c(local_c,local_10);
+  CoTaskMemFree(local_10);
+  return;
+}
+

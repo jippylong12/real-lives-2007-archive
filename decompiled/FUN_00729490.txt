@@ -1,0 +1,227 @@
+
+void FUN_00729490(undefined4 param_1)
+
+{
+  undefined1 *puVar1;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_218;
+  undefined1 *puStack_214;
+  undefined1 *puStack_210;
+  undefined1 local_20c [4];
+  undefined1 local_208 [8];
+  undefined1 local_200 [4];
+  undefined1 local_1fc [8];
+  undefined1 local_1f4 [4];
+  undefined1 local_1f0 [8];
+  undefined1 local_1e8 [4];
+  undefined1 local_1e4 [8];
+  undefined1 local_1dc [4];
+  undefined1 local_1d8 [8];
+  undefined1 local_1d0 [4];
+  undefined1 local_1cc [8];
+  undefined1 local_1c4 [12];
+  undefined1 local_1b8 [4];
+  undefined1 local_1b4 [8];
+  undefined1 local_1ac [4];
+  undefined1 local_1a8 [8];
+  undefined1 local_1a0 [4];
+  undefined1 local_19c [8];
+  undefined1 local_194 [4];
+  undefined1 local_190 [8];
+  undefined1 local_188 [4];
+  undefined1 local_184 [8];
+  undefined1 local_17c [4];
+  undefined1 local_178 [8];
+  undefined1 local_170 [4];
+  undefined1 local_16c [8];
+  undefined1 local_164 [4];
+  undefined1 local_160 [8];
+  undefined1 local_158 [4];
+  undefined1 local_154 [8];
+  undefined1 local_14c [4];
+  undefined1 local_148 [8];
+  undefined1 local_140 [4];
+  undefined1 local_13c [8];
+  undefined1 local_134 [4];
+  undefined1 local_130 [4];
+  undefined1 local_12c [4];
+  undefined1 local_128 [4];
+  undefined1 local_124 [8];
+  undefined1 local_11c [4];
+  undefined1 local_118 [8];
+  undefined1 local_110 [12];
+  undefined1 local_104 [4];
+  undefined1 local_100 [8];
+  undefined1 local_f8 [4];
+  undefined1 local_f4 [8];
+  undefined1 local_ec [4];
+  undefined1 local_e8 [8];
+  undefined1 local_e0 [4];
+  undefined1 local_dc [8];
+  undefined1 local_d4 [4];
+  undefined1 local_d0 [8];
+  undefined1 local_c8 [4];
+  undefined1 local_c4 [8];
+  undefined1 local_bc [4];
+  undefined1 local_b8 [8];
+  undefined1 local_b0 [4];
+  undefined1 local_ac [8];
+  undefined1 local_a4 [4];
+  undefined1 local_a0 [8];
+  undefined1 local_98 [4];
+  undefined1 local_94 [8];
+  undefined1 local_8c [4];
+  undefined1 local_88 [8];
+  undefined1 local_80 [4];
+  undefined1 local_7c [8];
+  undefined1 local_74 [4];
+  undefined1 local_70 [8];
+  undefined1 local_68 [4];
+  undefined1 local_64 [4];
+  undefined1 local_60 [4];
+  undefined1 local_5c [4];
+  undefined1 local_58 [8];
+  undefined1 local_50 [4];
+  undefined1 local_4c [8];
+  undefined1 local_44 [4];
+  undefined1 local_40 [8];
+  undefined1 local_38 [4];
+  undefined1 local_34 [8];
+  undefined1 local_2c [4];
+  undefined1 local_28 [8];
+  undefined1 local_20 [4];
+  undefined1 local_1c [8];
+  undefined1 local_14 [4];
+  undefined1 local_10 [8];
+  undefined4 local_8;
+  
+  puStack_210 = (undefined1 *)0x7294ad;
+  local_8 = param_1;
+  FUN_004055d0(local_20c,PTR_DAT_006eadd8);
+  puStack_214 = &LAB_007298bf;
+  uStack_218 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_218;
+  puStack_210 = &stack0xfffffffc;
+  FUN_00404b74(local_20c);
+  FUN_00404b74(local_208);
+  FUN_00404b74(local_200);
+  FUN_00404b74(local_1fc);
+  FUN_00404b74(local_1f4);
+  FUN_00404b74(local_1f0);
+  FUN_00404b74(local_1e8);
+  FUN_00404b74(local_1e4);
+  FUN_00404b74(local_1dc);
+  FUN_00404b74(local_1d8);
+  FUN_00404b74(local_1d0);
+  FUN_00404b74(local_1cc);
+  FUN_00404b74(local_1c4);
+  FUN_00404b74(local_1b8);
+  FUN_00404b74(local_1b4);
+  FUN_00404b74(local_1ac);
+  FUN_00404b74(local_1a8);
+  FUN_00404b74(local_1a0);
+  FUN_00404b74(local_19c);
+  FUN_00404b74(local_194);
+  FUN_00404b74(local_190);
+  FUN_00404b74(local_188);
+  FUN_00404b74(local_184);
+  FUN_00404b74(local_17c);
+  FUN_00404b74(local_178);
+  FUN_00404b74(local_170);
+  FUN_00404b74(local_16c);
+  FUN_00404b74(local_164);
+  FUN_00404b74(local_160);
+  FUN_00404c0c(local_158,"Shia Muslims make up 95% of Iran\'s population.");
+  FUN_00404c0c(local_154,
+               "Sunni Muslims are about 4%. There are also small communities of Christians, Jews, Parsis, and Bahais, all of whom face repression from the Iranian government. Bahais in particular are singled out for persecution.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_14c,"The Islamic Government strongly affects everyday life throughout Iran.");
+  FUN_00404c0c(local_148,
+               "Iranian women are subject to strict dress codes. Entertainment is restricted to activities the government considers to be consistent with Islam. Freedom of speech and other civil rights are restricted.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_140,
+               "In the cities, women usually wear black chadors over their other clothing.");
+  FUN_00404c0c(local_13c,
+               "The chador cover all or most of the head, and body. In villages, women often wear a scarf over their heads instead of a chador.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_134,"Iran has jailed advocates of free expression and sentenced some to death."
+              );
+  FUN_00404c0c(local_130,
+               "Journalists and students have faced arrest and interrogation. Torture and other ill treatment continues to be imposed in Iran and special courts often act in ways that do not meet international standards for fairness. The special courts are perceived by many as a means of silencing criticism of the government.\r\rSource: Amnesty International, "
+              );
+  FUN_00404c0c(local_12c,"web.amnesty.org/report2006");
+  FUN_00404b74(local_128);
+  FUN_00404b74(local_124);
+  FUN_00404b74(local_11c);
+  FUN_00404b74(local_118);
+  FUN_00404b74(local_110);
+  FUN_00404b74(local_104);
+  FUN_00404b74(local_100);
+  FUN_00404b74(local_f8);
+  FUN_00404b74(local_f4);
+  FUN_00404b74(local_ec);
+  FUN_00404b74(local_e8);
+  FUN_00404b74(local_e0);
+  FUN_00404b74(local_dc);
+  FUN_00404b74(local_d4);
+  FUN_00404b74(local_d0);
+  FUN_00404b74(local_c8);
+  FUN_00404b74(local_c4);
+  FUN_00404b74(local_bc);
+  FUN_00404b74(local_b8);
+  FUN_00404b74(local_b0);
+  FUN_00404b74(local_ac);
+  FUN_00404c0c(local_a4,
+               "Most of Iran has a dry climate. Only the Caspian seacoast receives abundant rainfall."
+              );
+  FUN_00404c0c(local_a0,
+               "The Khuzistan Plain, near the Persian Gulf, is extremely hot in the summer but mild in the winter. Portions of northwestern Iraq can be extremely cold in the winter, but have mild summers. The interior plateau has mostly mild temperatures but very little rainfall.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_98,
+               "Traditional Iranian houses are made from mud or brick and have a central courtyard and high walls."
+              );
+  FUN_00404c0c(local_94,
+               "A small pool of water is common in the center of the courtyard. Rugs, felt mats and cushions are the main furnishings. Modern apartment buildings are common in Iran\'s cities.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_8c,"Bread and rice are the staples of the Iranian diet.");
+  FUN_00404c0c(local_88,
+               "Meat and vegetables in a spicy sauce are often served with rice. Bread is eaten at most meals. Sweetened tea is a common beverage.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_80);
+  FUN_00404b74(local_7c);
+  FUN_00404b74(local_74);
+  FUN_00404b74(local_70);
+  FUN_00404c0c(local_68,
+               "Known as Persia until 1935, Iran became an Islamic republic in 1979 after the ruling shah was forced into exile."
+              );
+  FUN_00404c0c(local_64,
+               "Conservative clerical forces subsequently crushed westernizing liberal elements. Militant Iranian students seized the US Embassy in Tehran on 4 November 1979 and held it until 20 January 1981. During 1980-88, Iran fought a bloody, indecisive war with Iraq over disputed territory. The key current issue is how rapidly the country should open up to the modernizing influences of the outside world.\r\rQuote from: World Factbook 2007, "
+              );
+  FUN_00404c0c(local_60,"education.yahoo.com/reference/factbook/ir/");
+  FUN_00404c0c(local_5c,
+               "Iran can be divided into 4 primary regions: the interior plateau, the Elburz and Zagros mountains, the Caspian seacoast, and the Khuzistan Plain."
+              );
+  FUN_00404c0c(local_58,
+               "Iran\'s interior plateau makes up about half of Iran\'s area and lies in the the central and eastern parts of the country. Most of the plateau is desert. Between the interior plateau and the Caspian seacoast are the Elburz Mountains, including Iran\'s highest point, Mt. Damavand (18,386 ft.). The Zagros Mountains extend along the entire western portion of the country. Many people live in the fertile valleys in the northern portion of the Zagros Mountains; the southern portion is very dry and rugged. The Caspian seacoast is the most heavily populated region of Iran, due to its fertility and pleasant climate. The Khuzistan Plain is between the Zagros Mountains and the Iraqi border, just north of the Persian Gulf. This region contains most of Iran\'s oil and is also an important agricultural area.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_50);
+  FUN_00404b74(local_4c);
+  FUN_00404b74(local_44);
+  FUN_00404b74(local_40);
+  FUN_00404b74(local_38);
+  FUN_00404b74(local_34);
+  FUN_00404b74(local_2c);
+  FUN_00404b74(local_28);
+  FUN_00404b74(local_20);
+  FUN_00404b74(local_1c);
+  FUN_00404b74(local_14);
+  FUN_00404b74(local_10);
+  FUN_006eb200(local_8,local_20c);
+  puVar1 = puStack_210;
+  *in_FS_OFFSET = uStack_218;
+  puStack_210 = &LAB_007298c6;
+  puStack_214 = (undefined1 *)0x7298be;
+  FUN_004056a0(local_20c,PTR_DAT_006eadd8,puVar1);
+  return;
+}
+

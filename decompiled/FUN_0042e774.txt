@@ -1,0 +1,13 @@
+
+uint FUN_0042e774(uint param_1)
+
+{
+  uint local_c;
+  
+  local_c = param_1;
+  if ((int)param_1 < 0) {
+    local_c = GetSysColor(param_1 & 0xff);
+  }
+  return local_c;
+}
+

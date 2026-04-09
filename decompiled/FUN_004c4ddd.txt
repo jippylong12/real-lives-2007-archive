@@ -1,0 +1,11 @@
+
+void FUN_004c4ddd(void)
+
+{
+  if (DAT_008c71a4 != 0) {
+    DAT_008c71a4 = 0;
+    DeleteCriticalSection((LPCRITICAL_SECTION)&DAT_008dfc84);
+  }
+  return;
+}
+

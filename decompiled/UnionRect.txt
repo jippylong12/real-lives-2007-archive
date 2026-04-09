@@ -1,0 +1,12 @@
+
+BOOL __stdcall UnionRect(LPRECT lprcDst,RECT *lprcSrc1,RECT *lprcSrc2)
+
+{
+  BOOL BVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x0040816c. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  BVar1 = UnionRect(lprcDst,lprcSrc1,lprcSrc2);
+  return BVar1;
+}
+

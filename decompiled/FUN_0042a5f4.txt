@@ -1,0 +1,12 @@
+
+void FUN_0042a5f4(void)
+
+{
+  InitializeCriticalSection((LPCRITICAL_SECTION)&DAT_008df86c);
+  DAT_008df854 = CreateEventA((LPSECURITY_ATTRIBUTES)0x0,-1,0,"");
+  if (DAT_008df854 == (HANDLE)0x0) {
+    FUN_00410664();
+  }
+  return;
+}
+

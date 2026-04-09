@@ -1,0 +1,205 @@
+
+void FUN_00626980(undefined4 param_1,char param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  uint uVar3;
+  
+  DAT_008e0d90 = 0x36;
+  DAT_008e0d94 = 0x25;
+  DAT_008e0d8c = 0x43;
+  FUN_00404bc8(&DAT_008e042c,"Adolfs");
+  FUN_00404bc8(&DAT_008e0430,"Albertas");
+  FUN_00404bc8(&DAT_008e0434,"Alfred");
+  FUN_00404bc8(&DAT_008e0438,"Andrejs");
+  FUN_00404bc8(&DAT_008e043c,"Andrejus");
+  FUN_00404bc8(&DAT_008e0440,"Andris");
+  FUN_00404bc8(&DAT_008e0444,"Arnas");
+  FUN_00404bc8(&DAT_008e0448,"Arnold");
+  FUN_00404bc8(&DAT_008e044c,"Arvids");
+  FUN_00404bc8(&DAT_008e0450,"Budrys");
+  FUN_00404bc8(&DAT_008e0454,"Danukos");
+  FUN_00404bc8(&DAT_008e0458,"Didzis");
+  FUN_00404bc8(&DAT_008e045c,"Edgarras");
+  FUN_00404bc8(&DAT_008e0460,"Einars");
+  FUN_00404bc8(&DAT_008e0464,"Emils");
+  FUN_00404bc8(&DAT_008e0468,"Eriks");
+  FUN_00404bc8(&DAT_008e046c,"Eriks");
+  FUN_00404bc8(&DAT_008e0470,"Evaldas");
+  FUN_00404bc8(&DAT_008e0474,"Girdenis");
+  FUN_00404bc8(&DAT_008e0478,"Grigas");
+  FUN_00404bc8(&DAT_008e047c,"Gunars");
+  FUN_00404bc8(&DAT_008e0480,"Igors");
+  FUN_00404bc8(&DAT_008e0484,"Ivars");
+  FUN_00404bc8(&DAT_008e0488,"Jazeps");
+  FUN_00404bc8(&DAT_008e048c,"Jecis");
+  FUN_00404bc8(&DAT_008e0490,"Juzos");
+  FUN_00404bc8(&DAT_008e0494,"Karlis");
+  FUN_00404bc8(&DAT_008e0498,"Laimonas");
+  FUN_00404bc8(&DAT_008e049c,"Linas");
+  FUN_00404bc8(&DAT_008e04a0,"Lukas");
+  FUN_00404bc8(&DAT_008e04a4,"Marijus");
+  FUN_00404bc8(&DAT_008e04a8,"Maris");
+  FUN_00404bc8(&DAT_008e04ac,"Mihalje");
+  FUN_00404bc8(&DAT_008e04b0,"Mikelis");
+  FUN_00404bc8(&DAT_008e04b4,"Mikelis");
+  FUN_00404bc8(&DAT_008e04b8,"Olegs");
+  FUN_00404bc8(&DAT_008e04bc,&DAT_006275c0);
+  FUN_00404bc8(&DAT_008e04c0,"Petras");
+  FUN_00404bc8(&DAT_008e04c4,"Remis");
+  FUN_00404bc8(&DAT_008e04c8,"Rimvydas");
+  FUN_00404bc8(&DAT_008e04cc,"Roberts");
+  FUN_00404bc8(&DAT_008e04d0,"Samuelis");
+  FUN_00404bc8(&DAT_008e04d4,"Sarunas");
+  FUN_00404bc8(&DAT_008e04d8,"Serejs");
+  FUN_00404bc8(&DAT_008e04dc,"Steponas");
+  FUN_00404bc8(&DAT_008e04e0,"Tanas");
+  FUN_00404bc8(&DAT_008e04e4,"Teodors");
+  FUN_00404bc8(&DAT_008e04e8,"Tomas");
+  FUN_00404bc8(&DAT_008e04ec,"Tomas");
+  FUN_00404bc8(&DAT_008e04f0,"Valdas");
+  FUN_00404bc8(&DAT_008e04f4,"Valdis");
+  FUN_00404bc8(&DAT_008e04f8,"Viktors");
+  FUN_00404bc8(&DAT_008e04fc,"Vladis");
+  FUN_00404bc8(&DAT_008e0500,"Zigmantas");
+  FUN_00404bc8(&DAT_008dff7c,&DAT_006276e0);
+  FUN_00404bc8(&DAT_008dff80,"Anele");
+  FUN_00404bc8(&DAT_008dff84,"Annika");
+  FUN_00404bc8(&DAT_008dff88,&DAT_00627710);
+  FUN_00404bc8(&DAT_008dff8c,"Astra");
+  FUN_00404bc8(&DAT_008dff90,"Birute");
+  FUN_00404bc8(&DAT_008dff94,"Danute");
+  FUN_00404bc8(&DAT_008dff98,"Dyemma");
+  FUN_00404bc8(&DAT_008dff9c,"Elzbieta");
+  FUN_00404bc8(&DAT_008dffa0,"Erene");
+  FUN_00404bc8(&DAT_008dffa4,"Evalda");
+  FUN_00404bc8(&DAT_008dffa8,"Gella");
+  FUN_00404bc8(&DAT_008dffac,"Gundega");
+  FUN_00404bc8(&DAT_008dffb0,"Ilona");
+  FUN_00404bc8(&DAT_008dffb4,"Indra");
+  FUN_00404bc8(&DAT_008dffb8,"Inese");
+  FUN_00404bc8(&DAT_008dffbc,"Ingrida");
+  FUN_00404bc8(&DAT_008dffc0,"Jelena");
+  FUN_00404bc8(&DAT_008dffc4,"Judyta");
+  FUN_00404bc8(&DAT_008dffc8,"Juliya");
+  FUN_00404bc8(&DAT_008dffcc,"Kazimiera");
+  FUN_00404bc8(&DAT_008dffd0,"Kristina");
+  FUN_00404bc8(&DAT_008dffd4,"Laima");
+  FUN_00404bc8(&DAT_008dffd8,&DAT_0062785c);
+  FUN_00404bc8(&DAT_008dffdc,&DAT_0062786c);
+  FUN_00404bc8(&DAT_008dffe0,"Lizina");
+  FUN_00404bc8(&DAT_008dffe4,"Maija");
+  FUN_00404bc8(&DAT_008dffe8,&DAT_0062789c);
+  FUN_00404bc8(&DAT_008dffec,"Marcella");
+  FUN_00404bc8(&DAT_008dfff0,"Ramune");
+  FUN_00404bc8(&DAT_008dfff4,"Rozele");
+  FUN_00404bc8(&DAT_008dfff8,"Rozete");
+  FUN_00404bc8(&DAT_008dfffc,"Sigita");
+  FUN_00404bc8(&DAT_008e0000,"Taska");
+  FUN_00404bc8(&DAT_008e0004,&DAT_00627910);
+  FUN_00404bc8(&DAT_008e0008,"Viera");
+  FUN_00404bc8(&DAT_008e000c,&DAT_00627930);
+  FUN_00404bc8(&DAT_008e08dc,"Abisala");
+  FUN_00404bc8(&DAT_008e08e0,"Abrutis");
+  FUN_00404bc8(&DAT_008e08e4,"Aleksynas");
+  FUN_00404bc8(&DAT_008e08e8,"Alunans");
+  FUN_00404bc8(&DAT_008e08ec,"Andraitis");
+  FUN_00404bc8(&DAT_008e08f0,"Andriulis");
+  FUN_00404bc8(&DAT_008e08f4,"Anelauskas");
+  FUN_00404bc8(&DAT_008e08f8,"Azhukas");
+  FUN_00404bc8(&DAT_008e08fc,"Babrys");
+  FUN_00404bc8(&DAT_008e0900,"Balciunis");
+  FUN_00404bc8(&DAT_008e0904,"Baleikonis");
+  FUN_00404bc8(&DAT_008e0908,"Baliunas");
+  FUN_00404bc8(&DAT_008e090c,"Barons");
+  FUN_00404bc8(&DAT_008e0910,"Berzins");
+  FUN_00404bc8(&DAT_008e0914,"Bilmanis");
+  FUN_00404bc8(&DAT_008e0918,"Blazevica");
+  FUN_00404bc8(&DAT_008e091c,"Brasla");
+  FUN_00404bc8(&DAT_008e0920,"Butkus");
+  FUN_00404bc8(&DAT_008e0924,"Cherkis");
+  FUN_00404bc8(&DAT_008e0928,"Domarkas");
+  FUN_00404bc8(&DAT_008e092c,"Edykes");
+  FUN_00404bc8(&DAT_008e0930,"Egils");
+  FUN_00404bc8(&DAT_008e0934,"Ezergailis");
+  FUN_00404bc8(&DAT_008e0938,"Franks");
+  FUN_00404bc8(&DAT_008e093c,"Gaidys");
+  FUN_00404bc8(&DAT_008e0940,"Gailis");
+  FUN_00404bc8(&DAT_008e0944,"Galdikas");
+  FUN_00404bc8(&DAT_008e0948,"Gilis");
+  FUN_00404bc8(&DAT_008e094c,"Ginaitis");
+  FUN_00404bc8(&DAT_008e0950,"Grinaveckis");
+  FUN_00404bc8(&DAT_008e0954,"Gudauskas");
+  FUN_00404bc8(&DAT_008e0958,"Iskauskas");
+  FUN_00404bc8(&DAT_008e095c,"Jancys");
+  FUN_00404bc8(&DAT_008e0960,"Jansons");
+  FUN_00404bc8(&DAT_008e0964,"Kalnberzins");
+  FUN_00404bc8(&DAT_008e0968,"Kalvaitis");
+  FUN_00404bc8(&DAT_008e096c,"Karalavecius");
+  FUN_00404bc8(&DAT_008e0970,"Kiskis");
+  FUN_00404bc8(&DAT_008e0974,"Klavins");
+  FUN_00404bc8(&DAT_008e0978,"Kreitus");
+  FUN_00404bc8(&DAT_008e097c,"Kucinskas");
+  FUN_00404bc8(&DAT_008e0980,"Kuprys");
+  FUN_00404bc8(&DAT_008e0984,"Kurtinitis");
+  FUN_00404bc8(&DAT_008e0988,"Maluhins");
+  FUN_00404bc8(&DAT_008e098c,"Marazas");
+  FUN_00404bc8(&DAT_008e0990,"Marchelonis");
+  FUN_00404bc8(&DAT_008e0994,"Matuliauskas");
+  FUN_00404bc8(&DAT_008e0998,"Mazrocis");
+  FUN_00404bc8(&DAT_008e099c,"Mikulenas");
+  FUN_00404bc8(&DAT_008e09a0,"Mirvis");
+  FUN_00404bc8(&DAT_008e09a4,"Olijars");
+  FUN_00404bc8(&DAT_008e09a8,"Ozols");
+  FUN_00404bc8(&DAT_008e09ac,"Pauls");
+  FUN_00404bc8(&DAT_008e09b0,"Peders");
+  FUN_00404bc8(&DAT_008e09b4,"Podnieks");
+  FUN_00404bc8(&DAT_008e09b8,"Puodzius");
+  FUN_00404bc8(&DAT_008e09bc,"Rainis");
+  FUN_00404bc8(&DAT_008e09c0,"Sabonis");
+  FUN_00404bc8(&DAT_008e09c4,"Smetona");
+  FUN_00404bc8(&DAT_008e09c8,"Tupuritis");
+  FUN_00404bc8(&DAT_008e09cc,"Ubartas");
+  FUN_00404bc8(&DAT_008e09d0,"Vaitkus");
+  FUN_00404bc8(&DAT_008e09d4,&DAT_00627d9c);
+  FUN_00404bc8(&DAT_008e09d8,"Zemlinskis");
+  FUN_00404bc8(&DAT_008e09dc,"Zurauskas");
+  FUN_00404bc8(&DAT_008e09e0,"Zymonas");
+  if (param_2 == '\0') {
+    iVar1 = FUN_00403368(DAT_008e0d94);
+    iVar2 = iVar1 + 1;
+    if (SCARRY4(iVar1,1)) {
+      iVar2 = thunk_FUN_00402974();
+    }
+    uVar3 = iVar2 - 1;
+    if (299 < uVar3) {
+      uVar3 = thunk_FUN_00402974();
+    }
+    FUN_00404bc8(&DAT_008e0d98,(&DAT_008dff78)[uVar3 + 1]);
+  }
+  else {
+    iVar1 = FUN_00403368(DAT_008e0d90);
+    iVar2 = iVar1 + 1;
+    if (SCARRY4(iVar1,1)) {
+      iVar2 = thunk_FUN_00402974();
+    }
+    uVar3 = iVar2 - 1;
+    if (299 < uVar3) {
+      uVar3 = thunk_FUN_00402974();
+    }
+    FUN_00404bc8(&DAT_008e0d98,*(undefined4 *)(&DAT_008e0428 + (uVar3 + 1) * 4));
+  }
+  iVar1 = FUN_00403368(DAT_008e0d8c);
+  iVar2 = iVar1 + 1;
+  if (SCARRY4(iVar1,1)) {
+    iVar2 = thunk_FUN_00402974();
+  }
+  uVar3 = iVar2 - 1;
+  if (299 < uVar3) {
+    uVar3 = thunk_FUN_00402974();
+  }
+  FUN_00404bc8(&DAT_008e0d9c,*(undefined4 *)(&DAT_008e08d8 + (uVar3 + 1) * 4));
+  return;
+}
+

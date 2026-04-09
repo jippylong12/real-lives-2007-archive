@@ -1,0 +1,19 @@
+
+void FUN_005a8b1c(int param_1,int param_2,undefined4 param_3)
+
+{
+  if (*(int *)(*(int *)(param_1 + 0x18) + 0xc) < param_2) {
+    FUN_00580ea0(*(int *)(param_1 + 0x18),param_2);
+  }
+  FUN_00580f3c(*(undefined4 *)(param_1 + 0x18),param_2);
+  if (*(char *)(param_1 + 0x1d) == '\0') {
+    FUN_005cc5f0(*(undefined4 *)(param_1 + 4),param_3,param_2,0,0,*(undefined4 *)(param_1 + 0xc),
+                 *(undefined4 *)(param_1 + 0x18));
+  }
+  else {
+    FUN_005cc5f0(*(undefined4 *)(param_1 + 4),param_3,param_2,*(undefined4 *)(param_1 + 0x14),
+                 *(undefined4 *)(param_1 + 0x10),0,*(undefined4 *)(param_1 + 0x18));
+  }
+  return;
+}
+

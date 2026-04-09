@@ -1,0 +1,25 @@
+
+void FUN_004799e4(int param_1)
+
+{
+  HCURSOR pHVar1;
+  HINSTANCE local_10;
+  int local_c;
+  
+  pHVar1 = LoadCursorA((HINSTANCE)0x0,&DAT_00007f00);
+  *(HCURSOR *)(param_1 + 0x60) = pHVar1;
+  local_c = -0x16;
+  do {
+    if (((local_c < -0x11) || (-0xc < local_c)) && (local_c != -0x15)) {
+      local_10 = (HINSTANCE)0x0;
+    }
+    else {
+      local_10 = DAT_008df668;
+    }
+    pHVar1 = LoadCursorA(local_10,*(LPCSTR *)(local_c * 4 + 0x8c608c));
+    FUN_00479bc4(param_1,local_c,pHVar1);
+    local_c = local_c + 1;
+  } while (local_c != -1);
+  return;
+}
+

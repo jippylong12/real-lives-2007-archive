@@ -1,0 +1,10 @@
+
+bool FUN_00567b24(LCID param_1)
+
+{
+  BOOL BVar1;
+  
+  BVar1 = IsValidLocale(param_1,1);
+  return BVar1 != 0;
+}
+

@@ -1,0 +1,21 @@
+
+void FUN_0040c414(undefined2 param_1,undefined2 param_2,undefined2 param_3,undefined2 param_4)
+
+{
+  char cVar1;
+  undefined1 local_14 [10];
+  undefined2 local_a;
+  undefined2 local_8;
+  undefined2 local_6;
+  
+  local_a = param_3;
+  local_8 = param_2;
+  local_6 = param_1;
+  cVar1 = FUN_0040c394(CONCAT22((short)((uint)local_14 >> 0x10),param_1),param_2,param_3,local_14,
+                       param_4);
+  if (cVar1 == '\0') {
+    FUN_004096b8(PTR_PTR_008de7f4);
+  }
+  return;
+}
+

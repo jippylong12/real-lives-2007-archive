@@ -1,0 +1,11 @@
+
+void FUN_005eba8c(undefined4 param_1,undefined1 param_2)
+
+{
+  int iVar1;
+  
+  iVar1 = FUN_005eba6c(param_1);
+  *(undefined1 *)(iVar1 + 0x10) = param_2;
+  return;
+}
+

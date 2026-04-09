@@ -1,0 +1,16 @@
+
+void FUN_0053cd98(int param_1,undefined4 param_2)
+
+{
+  undefined2 extraout_var;
+  
+  FUN_00576ab8(0x532ead,&DAT_0053ce2c,&DAT_0053ce2c,param_2,1,&LAB_0053d0cc,param_1,0,
+               *(undefined4 *)(param_1 + 0x698),&DAT_0053ce14);
+  if (*(char *)(*(int *)(param_1 + 0x698) + 0x236) != '\x04') {
+    FUN_00594f8c(*(undefined4 *)PTR_DAT_008de2c4,CONCAT22(extraout_var,0x2ead),&DAT_0053ce2c,
+                 &DAT_0053ce2c,&DAT_0053ce2c,"1WHERE or JOIN clause must be a boolean expression",
+                 &DAT_0053ce2c,&DAT_0053ce2c,&DAT_0053ce2c,&DAT_0053ce2c,&DAT_0053ce2c);
+  }
+  return;
+}
+

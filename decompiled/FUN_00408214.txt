@@ -1,0 +1,11 @@
+
+void FUN_00408214(UINT param_1,SIZE_T param_2)
+
+{
+  HGLOBAL hMem;
+  
+  hMem = GlobalAlloc(param_1,param_2);
+  GlobalLock(hMem);
+  return;
+}
+

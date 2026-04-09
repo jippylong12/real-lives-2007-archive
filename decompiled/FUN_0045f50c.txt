@@ -1,0 +1,30 @@
+
+LRESULT FUN_0045f50c(void)
+
+{
+  undefined4 uVar1;
+  LRESULT LVar2;
+  int in_stack_00000004;
+  WPARAM in_stack_00000008;
+  undefined4 *in_stack_0000000c;
+  
+  if (in_stack_00000004 == 0) {
+    if (in_stack_0000000c[1] == 0xb001) {
+      FUN_00403f5c(DAT_008dfb30);
+    }
+    else if (in_stack_0000000c[1] == 0x111) {
+      FUN_0045f5ec();
+    }
+    else if ((DAT_008dfb28 == 0) &&
+            ((((in_stack_0000000c[1] == 0x102 || (in_stack_0000000c[1] == 0x100)) ||
+              (in_stack_0000000c[1] == 0x101)) ||
+             ((in_stack_0000000c[1] == 0x104 || (in_stack_0000000c[1] == 0x105)))))) {
+      uVar1 = FUN_00496bd0(DAT_008dfb30);
+      *in_stack_0000000c = uVar1;
+    }
+  }
+  LVar2 = CallNextHookEx(DAT_008dfb48,in_stack_00000004,in_stack_00000008,(LPARAM)in_stack_0000000c)
+  ;
+  return LVar2;
+}
+

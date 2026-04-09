@@ -1,0 +1,27 @@
+
+int FUN_00474cd8(int param_1)
+
+{
+  int iVar1;
+  undefined4 local_14;
+  undefined4 local_10;
+  undefined4 local_c;
+  
+  local_c = 0;
+  if ((*(char *)(param_1 + 0x22f) == '\x02') && (*(int *)(param_1 + 0x254) != 0)) {
+    local_14 = FUN_00479820(DAT_008dfb78);
+    if (-1 < local_14 + -1) {
+      local_10 = 0;
+      do {
+        iVar1 = FUN_004797fc(DAT_008dfb78,local_10);
+        if (*(char *)(iVar1 + 0x22f) == '\x01') {
+          local_c = local_c + 1;
+        }
+        local_10 = local_10 + 1;
+        local_14 = local_14 + -1;
+      } while (local_14 != 0);
+    }
+  }
+  return local_c;
+}
+

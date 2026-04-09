@@ -1,0 +1,94 @@
+
+void FUN_00493dac(int param_1,HDC param_2,int param_3)
+
+{
+  BOOL BVar1;
+  COLORREF CVar2;
+  HBRUSH pHVar3;
+  RECT local_3c;
+  int local_2c;
+  int local_28;
+  int local_24;
+  HBRUSH local_20;
+  int local_1c;
+  int local_18;
+  int local_14;
+  int local_10;
+  HDC local_c;
+  int local_8;
+  
+  local_10 = param_3;
+  local_c = param_2;
+  local_8 = param_1;
+  if (((*(char *)(param_1 + 0x1a8) != '\0') && (*(char *)(param_1 + 0x1a7) != '\0')) &&
+     (*(int *)(param_1 + 0x17c) != 0)) {
+    (**(code **)(**(int **)(param_1 + 0x17c) + 0x20))(*(int **)(param_1 + 0x17c),param_2);
+  }
+  if (*(int *)(local_8 + 0x198) != 0) {
+    local_14 = 0;
+    if (local_10 != 0) {
+      local_14 = FUN_00420c98(*(undefined4 *)(local_8 + 0x198),local_10);
+      if (local_14 < 0) {
+        local_14 = 0;
+      }
+    }
+    local_18 = *(int *)(*(int *)(local_8 + 0x198) + 8);
+    if (local_14 < local_18) {
+      do {
+        local_24 = FUN_00420bf8(*(undefined4 *)(local_8 + 0x198),local_14);
+        if ((*(char *)(local_24 + 0x57) != '\0') ||
+           (((*(byte *)(local_24 + 0x1c) & 0x10) != 0 && ((*(byte *)(local_24 + 0x51) & 4) == 0))))
+        {
+          FUN_0041f038(*(undefined4 *)(local_24 + 0x40),*(undefined4 *)(local_24 + 0x44),
+                       *(int *)(local_24 + 0x40) + *(int *)(local_24 + 0x48),&local_3c,
+                       *(int *)(local_24 + 0x44) + *(int *)(local_24 + 0x4c));
+          BVar1 = RectVisible(local_c,&local_3c);
+          if (BVar1 != 0) {
+            if ((*(byte *)(local_8 + 0x54) & 0x80) != 0) {
+              *(ushort *)(local_24 + 0x54) = *(ushort *)(local_24 + 0x54) | 0x80;
+            }
+            local_1c = SaveDC(local_c);
+            FUN_0048c34c(local_c,*(undefined4 *)(local_24 + 0x40),*(undefined4 *)(local_24 + 0x44));
+            IntersectClipRect(local_c,0,0,*(int *)(local_24 + 0x48),*(int *)(local_24 + 0x4c));
+            FUN_0048fb38(local_24,0xf,local_c,0);
+            RestoreDC(local_c,local_1c);
+            *(ushort *)(local_24 + 0x54) = *(ushort *)(local_24 + 0x54) & 0xff7f;
+          }
+        }
+        local_14 = local_14 + 1;
+      } while (local_14 < local_18);
+    }
+  }
+  if ((*(int *)(local_8 + 0x19c) != 0) &&
+     (local_28 = *(int *)(*(int *)(local_8 + 0x19c) + 8), -1 < local_28 + -1)) {
+    local_14 = 0;
+    do {
+      local_2c = FUN_00420bf8(*(undefined4 *)(local_8 + 0x19c),local_14);
+      if (((*(char *)(local_2c + 0x1a5) != '\0') && ((*(byte *)(local_2c + 0x50) & 0x10) != 0)) &&
+         ((*(char *)(local_2c + 0x57) != '\0' ||
+          (((*(byte *)(local_2c + 0x1c) & 0x10) != 0 && ((*(byte *)(local_2c + 0x51) & 4) == 0))))))
+      {
+        CVar2 = FUN_0042e774(0xff000010);
+        pHVar3 = CreateSolidBrush(CVar2);
+        local_20 = pHVar3;
+        FUN_0041f038(*(int *)(local_2c + 0x40) + -1,*(int *)(local_2c + 0x44) + -1,
+                     *(int *)(local_2c + 0x40) + *(int *)(local_2c + 0x48),&local_3c,
+                     *(int *)(local_2c + 0x44) + *(int *)(local_2c + 0x4c));
+        FrameRect(local_c,&local_3c,pHVar3);
+        DeleteObject(local_20);
+        CVar2 = FUN_0042e774(0xff000014);
+        pHVar3 = CreateSolidBrush(CVar2);
+        local_20 = pHVar3;
+        FUN_0041f038(*(undefined4 *)(local_2c + 0x40),*(undefined4 *)(local_2c + 0x44),
+                     *(int *)(local_2c + 0x40) + *(int *)(local_2c + 0x48) + 1,&local_3c,
+                     *(int *)(local_2c + 0x44) + *(int *)(local_2c + 0x4c) + 1);
+        FrameRect(local_c,&local_3c,pHVar3);
+        DeleteObject(local_20);
+      }
+      local_14 = local_14 + 1;
+      local_28 = local_28 + -1;
+    } while (local_28 != 0);
+  }
+  return;
+}
+

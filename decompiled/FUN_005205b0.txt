@@ -1,0 +1,14 @@
+
+void FUN_005205b0(void)
+
+{
+  int iVar1;
+  
+  iVar1 = WSAStartup(0x101,(LPWSADATA)&DAT_008dfda4);
+  if (iVar1 != 0) {
+    FUN_0040eac0(PTR_DAT_0051e4c8,1,"WSAStartup");
+    FUN_0040452c();
+  }
+  return;
+}
+

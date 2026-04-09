@@ -1,0 +1,14 @@
+
+void FUN_004e80fc(void)
+
+{
+  int in_stack_00000004;
+  
+  if (*(char *)(in_stack_00000004 + -7) != '\0') {
+    FUN_004e80cc();
+    return;
+  }
+  FUN_004e8090();
+  return;
+}
+

@@ -1,0 +1,228 @@
+
+void FUN_0076fdd0(undefined4 param_1)
+
+{
+  undefined1 *puVar1;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_218;
+  undefined1 *puStack_214;
+  undefined1 *puStack_210;
+  undefined1 local_20c [4];
+  undefined1 local_208 [8];
+  undefined1 local_200 [4];
+  undefined1 local_1fc [8];
+  undefined1 local_1f4 [4];
+  undefined1 local_1f0 [8];
+  undefined1 local_1e8 [4];
+  undefined1 local_1e4 [8];
+  undefined1 local_1dc [4];
+  undefined1 local_1d8 [8];
+  undefined1 local_1d0 [4];
+  undefined1 local_1cc [8];
+  undefined1 local_1c4 [12];
+  undefined1 local_1b8 [4];
+  undefined1 local_1b4 [8];
+  undefined1 local_1ac [4];
+  undefined1 local_1a8 [8];
+  undefined1 local_1a0 [4];
+  undefined1 local_19c [8];
+  undefined1 local_194 [4];
+  undefined1 local_190 [8];
+  undefined1 local_188 [4];
+  undefined1 local_184 [8];
+  undefined1 local_17c [4];
+  undefined1 local_178 [8];
+  undefined1 local_170 [4];
+  undefined1 local_16c [8];
+  undefined1 local_164 [4];
+  undefined1 local_160 [8];
+  undefined1 local_158 [4];
+  undefined1 local_154 [8];
+  undefined1 local_14c [4];
+  undefined1 local_148 [8];
+  undefined1 local_140 [4];
+  undefined1 local_13c [8];
+  undefined1 local_134 [4];
+  undefined1 local_130 [8];
+  undefined1 local_128 [4];
+  undefined1 local_124 [4];
+  undefined1 local_120 [4];
+  undefined1 local_11c [4];
+  undefined1 local_118 [8];
+  undefined1 local_110 [12];
+  undefined1 local_104 [4];
+  undefined1 local_100 [8];
+  undefined1 local_f8 [4];
+  undefined1 local_f4 [8];
+  undefined1 local_ec [4];
+  undefined1 local_e8 [8];
+  undefined1 local_e0 [4];
+  undefined1 local_dc [8];
+  undefined1 local_d4 [4];
+  undefined1 local_d0 [8];
+  undefined1 local_c8 [4];
+  undefined1 local_c4 [8];
+  undefined1 local_bc [4];
+  undefined1 local_b8 [8];
+  undefined1 local_b0 [4];
+  undefined1 local_ac [8];
+  undefined1 local_a4 [4];
+  undefined1 local_a0 [8];
+  undefined1 local_98 [4];
+  undefined1 local_94 [8];
+  undefined1 local_8c [4];
+  undefined1 local_88 [8];
+  undefined1 local_80 [4];
+  undefined1 local_7c [8];
+  undefined1 local_74 [4];
+  undefined1 local_70 [8];
+  undefined1 local_68 [4];
+  undefined1 local_64 [4];
+  undefined1 local_60 [4];
+  undefined1 local_5c [4];
+  undefined1 local_58 [8];
+  undefined1 local_50 [4];
+  undefined1 local_4c [8];
+  undefined1 local_44 [4];
+  undefined1 local_40 [8];
+  undefined1 local_38 [4];
+  undefined1 local_34 [8];
+  undefined1 local_2c [4];
+  undefined1 local_28 [8];
+  undefined1 local_20 [4];
+  undefined1 local_1c [8];
+  undefined1 local_14 [4];
+  undefined1 local_10 [8];
+  undefined4 local_8;
+  
+  puStack_210 = (undefined1 *)0x76fded;
+  local_8 = param_1;
+  FUN_004055d0(local_20c,PTR_DAT_006eadd8);
+  puStack_214 = &LAB_00770209;
+  uStack_218 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_218;
+  puStack_210 = &stack0xfffffffc;
+  FUN_00404b74(local_20c);
+  FUN_00404b74(local_208);
+  FUN_00404b74(local_200);
+  FUN_00404b74(local_1fc);
+  FUN_00404b74(local_1f4);
+  FUN_00404b74(local_1f0);
+  FUN_00404b74(local_1e8);
+  FUN_00404b74(local_1e4);
+  FUN_00404b74(local_1dc);
+  FUN_00404b74(local_1d8);
+  FUN_00404b74(local_1d0);
+  FUN_00404b74(local_1cc);
+  FUN_00404b74(local_1c4);
+  FUN_00404b74(local_1b8);
+  FUN_00404b74(local_1b4);
+  FUN_00404b74(local_1ac);
+  FUN_00404b74(local_1a8);
+  FUN_00404b74(local_1a0);
+  FUN_00404b74(local_19c);
+  FUN_00404b74(local_194);
+  FUN_00404b74(local_190);
+  FUN_00404b74(local_188);
+  FUN_00404b74(local_184);
+  FUN_00404b74(local_17c);
+  FUN_00404b74(local_178);
+  FUN_00404b74(local_170);
+  FUN_00404b74(local_16c);
+  FUN_00404b74(local_164);
+  FUN_00404b74(local_160);
+  FUN_00404c0c(local_158,"Ethnic rivalry is a chronic problem in the Congo Democratic Republic.");
+  FUN_00404c0c(local_154,
+               "In spite of government programs aimed at easing ethnic tensions, many people still look down on people of other tribes.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_14c,
+               "The government of the Congo Democratic Republic has done little to address the root causes of poverty in the country."
+              );
+  FUN_00404c0c(local_148,
+               "Corruption, vast differences in wealth, lack of adequate employment in cities, and inadequate education and health care all contribute to the persistence of abject poverty in the Congo Democratic Republic. The gap between rich and poor has widened since independence.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_140,"Most Congolese live in small villages and farm a small plot of land.");
+  FUN_00404c0c(local_13c,
+               "Rural Congolese villages often grow most of their own food and create their own tools and furnishings. Little is wasted and few people have more than they need. Indeed, many people do not get all they need to live healthy, productive lives. Malnutrition, disease, and illiteracy are all pervasive problems.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_134,"Three quarters of Congolese are Christian.");
+  FUN_00404c0c(local_130,
+               "Roman Catholicism is the largest Christian group. Some Congolese mix African traditional beliefs with Christianity. Muslims are a large minority group."
+              );
+  FUN_00404c0c(local_128,
+               "Many human rights abuses have taken place in the Congo Democratic Republic in the context of the country\'s civil war.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_124,
+               "Unarmed civilians have been executed by both sides during the war. Children as young as 10 years old have been recruited to take part in the fighting. Members of opposition political parties, Human rights workers, journalists, trade unionists, and student leaders are frequently arrested. Security forces have been accused of torturing detainees.\r\rSource: Amnesty International, "
+              );
+  FUN_00404c0c(local_120,"web.amnesty.org/report2006");
+  FUN_00404b74(local_11c);
+  FUN_00404b74(local_118);
+  FUN_00404b74(local_110);
+  FUN_00404b74(local_104);
+  FUN_00404b74(local_100);
+  FUN_00404b74(local_f8);
+  FUN_00404b74(local_f4);
+  FUN_00404b74(local_ec);
+  FUN_00404b74(local_e8);
+  FUN_00404b74(local_e0);
+  FUN_00404b74(local_dc);
+  FUN_00404b74(local_d4);
+  FUN_00404b74(local_d0);
+  FUN_00404b74(local_c8);
+  FUN_00404b74(local_c4);
+  FUN_00404b74(local_bc);
+  FUN_00404b74(local_b8);
+  FUN_00404b74(local_b0);
+  FUN_00404b74(local_ac);
+  FUN_00404c0c(local_a4,"Most of the Congo Democratic Republic has a hot, humid climate.");
+  FUN_00404c0c(local_a0,
+               "The rainy season comes between April and November north of the equator and and between October and May south of the equator. Near the equator the rainfall is fairly evenly distributed between seasons. February is typically the hottest month. Temperatures are highest in the lowland areas.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_98,
+               "Typical rural Congolese houses are of mud bricks and sticks, with thatch roofs.");
+  FUN_00404c0c(local_94,
+               "Some wealthier Congolese have metal roofs. In the cities wealthy Congolese and foreigners live in modern bungalows. Others live in small, crowded homes made from cinder blocks or baked mud bricks.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_8c,"Cassava is the staple starch in the Congo Democratic Republic.");
+  FUN_00404c0c(local_88,
+               "The most popular dish is moambe, a spicy chicken stew. It is commonly served with mashed cassava (fufu), yams, or rice. Other popular foods include bananas, sweet potatoes, corn, various tropical fruits, and fish. Protein deficiency is a common problem. Many Congolese suffer from malnutrition.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_80);
+  FUN_00404b74(local_7c);
+  FUN_00404b74(local_74);
+  FUN_00404b74(local_70);
+  FUN_00404c0c(local_68,
+               "Since 1994 the Democratic Republic of the Congo (DROC; formerly called Zaire) has been rent by ethnic strife and civil war, touched off by a massive inflow of refugees from the fighting in Rwanda and Burundi."
+              );
+  FUN_00404c0c(local_64,
+               "Troops from Uganda, Rwanda, Zimbabwe, Angola, and Namibia have intervened in this devastating conflict. A cease-fire was signed on 10 July 1999, but skirmishing continues.\r\rQuote from: World Factbook 2007, "
+              );
+  FUN_00404c0c(local_60,"education.yahoo.com/reference/factbook/cg/");
+  FUN_00404c0c(local_5c,
+               "The Congo Democratic Republic is the third largest country in Africa, after Sudan and Algeria."
+              );
+  FUN_00404c0c(local_58,
+               "The Congo River basin covers the entire country, from headwater tributaries in the Ruwenzori Mountains and the Kananga Plateau to the river\'s outlet to the Atlantic Ocean. Thick tropical rainforest covers about a third of the country in the north. Much of the southern part of the country is grassland, or savanna. The eastern and southeastern portions of the country have high mountains.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_50);
+  FUN_00404b74(local_4c);
+  FUN_00404b74(local_44);
+  FUN_00404b74(local_40);
+  FUN_00404b74(local_38);
+  FUN_00404b74(local_34);
+  FUN_00404b74(local_2c);
+  FUN_00404b74(local_28);
+  FUN_00404b74(local_20);
+  FUN_00404b74(local_1c);
+  FUN_00404b74(local_14);
+  FUN_00404b74(local_10);
+  FUN_006eb200(local_8,local_20c);
+  puVar1 = puStack_210;
+  *in_FS_OFFSET = uStack_218;
+  puStack_210 = &LAB_00770210;
+  puStack_214 = (undefined1 *)0x770208;
+  FUN_004056a0(local_20c,PTR_DAT_006eadd8,puVar1);
+  return;
+}
+

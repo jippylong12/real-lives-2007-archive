@@ -1,0 +1,19 @@
+
+int FUN_0049be9c(int param_1,int param_2)
+
+{
+  int iVar1;
+  undefined4 local_c;
+  
+  if (*(int *)(param_2 + 0xc) == 0) {
+    local_c = FUN_00499920(param_2);
+    iVar1 = FUN_00499378(param_2);
+    local_c = local_c + iVar1;
+  }
+  else {
+    local_c = FUN_00499920(*(undefined4 *)(param_2 + 0xc));
+  }
+  FUN_0049bde8(*(undefined4 *)(*(int *)(param_1 + 100) + 8));
+  return local_c;
+}
+

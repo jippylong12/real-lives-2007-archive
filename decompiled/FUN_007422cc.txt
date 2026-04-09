@@ -1,0 +1,252 @@
+
+void FUN_007422cc(undefined4 param_1)
+
+{
+  undefined1 *puVar1;
+  undefined4 *in_FS_OFFSET;
+  bool bVar2;
+  undefined4 uStack_21c;
+  undefined4 uStack_218;
+  undefined1 *puStack_214;
+  undefined1 *puStack_210;
+  undefined1 local_20c [4];
+  undefined1 local_208 [8];
+  undefined1 local_200 [4];
+  undefined1 local_1fc [8];
+  undefined1 local_1f4 [4];
+  undefined1 local_1f0 [8];
+  undefined1 local_1e8 [4];
+  undefined1 local_1e4 [8];
+  undefined1 local_1dc [4];
+  undefined1 local_1d8 [8];
+  undefined1 local_1d0 [4];
+  undefined1 local_1cc [8];
+  undefined1 local_1c4 [12];
+  undefined1 local_1b8 [4];
+  undefined1 local_1b4 [8];
+  undefined1 local_1ac [4];
+  undefined1 local_1a8 [8];
+  undefined1 local_1a0 [4];
+  undefined1 local_19c [8];
+  undefined1 local_194 [4];
+  undefined1 local_190 [8];
+  undefined1 local_188 [4];
+  undefined1 local_184 [8];
+  undefined1 local_17c [4];
+  undefined1 local_178 [8];
+  undefined1 local_170 [4];
+  undefined1 local_16c [8];
+  undefined1 local_164 [4];
+  undefined1 local_160 [8];
+  undefined1 local_158 [4];
+  undefined1 local_154 [8];
+  undefined1 local_14c [4];
+  undefined1 local_148 [8];
+  undefined1 local_140 [4];
+  undefined1 local_13c [8];
+  undefined1 local_134 [4];
+  undefined1 local_130 [4];
+  undefined1 local_12c [4];
+  undefined1 local_128 [4];
+  undefined1 local_124 [8];
+  undefined1 local_11c [4];
+  undefined1 local_118 [8];
+  undefined1 local_110 [12];
+  undefined1 local_104 [4];
+  undefined1 local_100 [8];
+  undefined1 local_f8 [4];
+  undefined1 local_f4 [8];
+  undefined1 local_ec [4];
+  undefined1 local_e8 [8];
+  undefined1 local_e0 [4];
+  undefined1 local_dc [8];
+  undefined1 local_d4 [4];
+  undefined1 local_d0 [8];
+  undefined1 local_c8 [4];
+  undefined1 local_c4 [8];
+  undefined1 local_bc [4];
+  undefined1 local_b8 [8];
+  undefined1 local_b0 [4];
+  undefined1 local_ac [8];
+  undefined1 local_a4 [4];
+  undefined1 local_a0 [8];
+  undefined1 local_98 [4];
+  undefined1 local_94 [8];
+  undefined1 local_8c [4];
+  undefined1 local_88 [8];
+  undefined1 local_80 [4];
+  undefined1 local_7c [8];
+  undefined1 local_74 [4];
+  undefined1 local_70 [8];
+  undefined1 local_68 [4];
+  undefined1 local_64 [4];
+  undefined1 local_60 [4];
+  undefined1 local_5c [4];
+  undefined1 local_58 [8];
+  undefined1 local_50 [4];
+  undefined1 local_4c [8];
+  undefined1 local_44 [4];
+  undefined1 local_40 [8];
+  undefined1 local_38 [4];
+  undefined1 local_34 [8];
+  undefined1 local_2c [4];
+  undefined1 local_28 [8];
+  undefined1 local_20 [4];
+  undefined1 local_1c [8];
+  undefined1 local_14 [4];
+  undefined1 local_10 [8];
+  undefined4 local_8;
+  
+  puStack_210 = (undefined1 *)0x7422e9;
+  local_8 = param_1;
+  FUN_004055d0(local_20c,PTR_DAT_006eadd8);
+  puStack_214 = &LAB_0074277b;
+  uStack_218 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_218;
+  puStack_210 = &stack0xfffffffc;
+  FUN_00404b74(local_20c);
+  FUN_00404b74(local_208);
+  FUN_00404b74(local_200);
+  FUN_00404b74(local_1fc);
+  FUN_00404b74(local_1f4);
+  FUN_00404b74(local_1f0);
+  FUN_00404b74(local_1e8);
+  FUN_00404b74(local_1e4);
+  FUN_00404b74(local_1dc);
+  FUN_00404b74(local_1d8);
+  FUN_00404b74(local_1d0);
+  FUN_00404b74(local_1cc);
+  FUN_00404b74(local_1c4);
+  FUN_00404b74(local_1b8);
+  FUN_00404b74(local_1b4);
+  FUN_00404b74(local_1ac);
+  FUN_00404b74(local_1a8);
+  FUN_00404b74(local_1a0);
+  FUN_00404b74(local_19c);
+  FUN_00404b74(local_194);
+  FUN_00404b74(local_190);
+  FUN_00404b74(local_188);
+  FUN_00404b74(local_184);
+  FUN_00404b74(local_17c);
+  FUN_00404b74(local_178);
+  FUN_00404b74(local_170);
+  FUN_00404b74(local_16c);
+  FUN_00404b74(local_164);
+  FUN_00404b74(local_160);
+  FUN_00404c0c(local_158,"Most people in Burma live in villages and work on farms.");
+  FUN_00404c0c(local_154,
+               "Villages typically have 50 to 100 houses and a Buddhist temple. Houses are generally built of bamboo. They have thatch roofs and are raised on stilts to guard against flooding and wild animals.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_14c,"Most people in Burma wear a tubular cotton skirt called a longyi.");
+  FUN_00404c0c(local_148,
+               "Men tie the longyi in the front and women tie theirs on the side.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_140,
+               "Due in part to its slow development, Burma has retained much of its virgin forest and wild animals."
+              );
+  FUN_00404c0c(local_13c,
+               "Tigers, leopards, and elephants are common in Burma. Houses are built on stilts in part to protect people from wild animal attacks.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_134,
+               "In Burma, people are routinely arrested for political reasons and are sometimes killed or spend years in prison."
+              );
+  FUN_00404c0c(local_130,
+               "Ethnic minorities are subject to forced labor and sometimes killed in counter-insurgency operations, even when they are not taking part in fighting. Ethnic minorities are also forcibly relocated and lose their land and livelihood without compensation.\r\rSource: Amnesty International, "
+              );
+  FUN_00404c0c(local_12c,"web.amnesty.org/report2006");
+  FUN_00404b74(local_128);
+  FUN_00404b74(local_124);
+  FUN_00404b74(local_11c);
+  FUN_00404b74(local_118);
+  FUN_00404b74(local_110);
+  FUN_00404b74(local_104);
+  FUN_00404b74(local_100);
+  FUN_00404b74(local_f8);
+  FUN_00404b74(local_f4);
+  FUN_00404b74(local_ec);
+  FUN_00404b74(local_e8);
+  FUN_00404b74(local_e0);
+  FUN_00404b74(local_dc);
+  FUN_00404b74(local_d4);
+  FUN_00404b74(local_d0);
+  FUN_00404b74(local_c8);
+  FUN_00404b74(local_c4);
+  FUN_00404b74(local_bc);
+  FUN_00404b74(local_b8);
+  FUN_00404b74(local_b0);
+  FUN_00404b74(local_ac);
+  FUN_00404c0c(local_a4,"Burma has a tropical climate with three well defined seasons.");
+  FUN_00404c0c(local_a0,
+               "The rainy season, during which the country receives nearly all of its rain, lasts from late May until October. Rainfall varies between 30 and 200 inches per year, with coastal areas typically wetter than inland areas. The cool season follows the rainy season and lasts from late October until mid-February. The hot season follows, during which temperatures may exceed 100 degrees Fahrenheit in parts of the country. \r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_98);
+  FUN_00404b74(local_94);
+  FUN_00404c0c(local_8c,
+               "Food in Burma is based on vegetables, rice, and noodles, typically highly spiced.");
+  FUN_00404c0c(local_88,
+               "Fish and chicken in small quantities are eaten by Burmese but beef is rare. Tropical fruits such as coconuts and bananas are common. The favorite drink is weak green tea.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_80);
+  FUN_00404b74(local_7c);
+  FUN_00404b74(local_74);
+  FUN_00404b74(local_70);
+  FUN_00404c0c(local_68,
+               "Despite multiparty elections in 1990 that resulted in the main opposition party winning a decisive victory, the military junta ruling the country refused to hand over power."
+              );
+  FUN_00404c0c(local_64,
+               "Key opposition leader and Nobel Peace Prize recipient Aung San Suu Kyi, under house arrest from 1989 to 1995, continues to have her activities restricted; her supporters are routinely harassed or jailed.\r\rQuote from: World Factbook 2007, "
+              );
+  FUN_00404c0c(local_60,"education.yahoo.com/reference/factbook/bm/");
+  FUN_00404c0c(local_5c,
+               "Burma consists of a coastal region known as Lower Myanmar and an interior region known as Upper Myanmar."
+              );
+  FUN_00404c0c(local_58,
+               "Upper Myanmar is enclosed by mountains in the west, north, and east. The Irawaddy River system drains Burma within this ring and empties into the Andaman Sea. The mountains reach nearly 20,000 feet in the far north of the country. Mandalay, Burma\'s second largest city, lies on the Irawaddy in the center of Upper Myanmar. Yangon (formerly Rangoon), the country\'s capital and largest city, is in Lower Myanmar on the Andaman seacoast.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_50);
+  FUN_00404b74(local_4c);
+  FUN_00404b74(local_44);
+  FUN_00404b74(local_40);
+  FUN_00404b74(local_38);
+  FUN_00404b74(local_34);
+  FUN_00404b74(local_2c);
+  FUN_00404b74(local_28);
+  FUN_00404b74(local_20);
+  FUN_00404b74(local_1c);
+  FUN_00404b74(local_14);
+  FUN_00404b74(local_10);
+  uStack_21c = 0x7426d2;
+  FUN_006eb200(local_8,local_20c);
+  if (*(int *)(*(int *)PTR_DAT_008de32c + 8) == 0xc) {
+    bVar2 = *(char *)(*(int *)PTR_DAT_008de32c + 0x6c5) == '\0';
+    if (!bVar2) {
+      FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x71c),"Buddhist");
+      if (bVar2) {
+        uStack_21c = 0;
+        FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,
+                     "You are no longer a child and it is time for you to celebrate the ceremony of Shinphyu."
+                     ,
+                     "For Shinphyu, your head will be shaved and you will briefly relive the life of Gautama, who became the Buddha.You will then enter a Buddhist monastery as a novice monk for a period of a few days to several months. You will then be a man. Later in life you may wish to return to the monastery. As a novice monk you will walk through your neighborhood with a bowl begging your food. Monks are not to work but are fed by the village or neighborhood community. In return for giving food to the monks, people earn merit.\r\rSources: Encarta 2007 and Worldbook Online."
+                    );
+        FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,
+                     "I celebrated shinphyu and became a man this year.");
+        goto LAB_0074275c;
+      }
+    }
+    uStack_21c = 0;
+    FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,
+                 "You will mark the beginning of adulthood this year with the nahtwin ceremony.",
+                 "For the nahtwin ceremony, your ears will be pierced and you will receive a special pair of earrings that show that you are a woman.\r\rSources: Encarta 2007 and Worldbook Online."
+                );
+    FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,
+                 "I became a woman this year after the ceremony of nahtwin.");
+  }
+LAB_0074275c:
+  puVar1 = puStack_214;
+  *in_FS_OFFSET = uStack_21c;
+  puStack_214 = &LAB_00742782;
+  uStack_218 = 0x74277a;
+  FUN_004056a0(local_20c,PTR_DAT_006eadd8,puVar1);
+  return;
+}
+

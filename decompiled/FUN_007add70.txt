@@ -1,0 +1,454 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_007add70(int param_1)
+
+{
+  undefined4 uVar1;
+  undefined1 *puVar2;
+  char cVar3;
+  short sVar4;
+  uint uVar5;
+  int *piVar6;
+  int iVar7;
+  undefined4 *in_FS_OFFSET;
+  float10 in_ST0;
+  float10 fVar8;
+  float10 in_ST1;
+  float10 in_ST2;
+  float10 in_ST3;
+  float10 in_ST4;
+  float10 in_ST5;
+  char *local_68;
+  undefined1 local_64 [4];
+  undefined4 local_60;
+  char *local_5c;
+  undefined1 local_58 [4];
+  undefined4 local_54;
+  char *local_50;
+  undefined4 local_4c;
+  undefined *local_48;
+  char *local_44;
+  undefined *puStack_40;
+  undefined2 uStack_3c;
+  undefined2 uStack_3a;
+  char *local_38;
+  char *local_34;
+  char *local_30;
+  char *local_2c;
+  undefined2 local_28;
+  undefined2 uStack_26;
+  char *local_24;
+  undefined4 local_20;
+  undefined4 local_1c;
+  undefined1 *local_18;
+  undefined1 *local_14;
+  undefined4 uStack_10;
+  int local_c;
+  int local_8;
+  
+  local_14 = &stack0xfffffffc;
+  uStack_10 = 0xc;
+  do {
+    uStack_10 = uStack_10 + -1;
+  } while (uStack_10 != 0);
+  local_18 = &LAB_007ae540;
+  local_1c = *in_FS_OFFSET;
+  *in_FS_OFFSET = &local_1c;
+  puVar2 = &stack0xfffffffc;
+  local_8 = param_1;
+  if (((5 < *(int *)(param_1 + 8)) &&
+      (puVar2 = &stack0xfffffffc, *(char *)(param_1 + 0x6a8) != '\0')) &&
+     (puVar2 = &stack0xfffffffc, *(char *)(param_1 + 0x616) == '\0')) {
+    local_20 = 0x7addd3;
+    cVar3 = (**(code **)(**(int **)(*(int *)PTR_DAT_008de3fc + 0x3fc) + 200))();
+    puVar2 = local_14;
+    if (cVar3 != '\0') {
+      local_c = 1;
+      do {
+        uVar5 = local_c - 1;
+        if (0xb < uVar5) {
+          local_20 = 0x7addf0;
+          uVar5 = thunk_FUN_00402974();
+        }
+        if (*(int *)(local_8 + 0x73c + (uVar5 + 1) * 4) != 0) {
+          uVar5 = local_c - 1;
+          if (0xb < uVar5) {
+            local_20 = 0x7ade10;
+            uVar5 = thunk_FUN_00402974();
+          }
+          if (*(char *)(*(int *)(local_8 + 0x73c + (uVar5 + 1) * 4) + 0x616) != '\0') {
+            local_20 = 0;
+            local_24 = "Your ";
+            uVar5 = local_c - 1;
+            if (0xb < uVar5) {
+              local_28 = 0xde3d;
+              uStack_26 = 0x7a;
+              uVar5 = thunk_FUN_00402974();
+            }
+            uVar1 = *(undefined4 *)(*(int *)(local_8 + 0x73c + (uVar5 + 1) * 4) + 0x660);
+            local_28 = (undefined2)uVar1;
+            uStack_26 = (undefined2)((uint)uVar1 >> 0x10);
+            local_2c = " is starving. Will you give up a portion of your food?";
+            local_30 = (char *)0x7ade60;
+            FUN_00404f10(&local_18,3);
+            local_20 = 0x7ade74;
+            uVar5 = FUN_006dc398(*(undefined4 *)PTR_DAT_008de48c,local_18,
+                                 "Since your are barely getting enough to eat, giving your sibling your food will adversely affect your own health."
+                                );
+            if (0xffff < uVar5) {
+              local_20 = 0x7ade80;
+              uVar5 = thunk_FUN_00402974();
+            }
+            sVar4 = (short)uVar5;
+            uStack_10 = CONCAT22(sVar4,(undefined2)uStack_10);
+            if (sVar4 == 6) {
+              local_20 = 0x7adead;
+              FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,
+                           "Gave up my food to help a family member.");
+              uVar5 = local_c - 1;
+              if (0xb < uVar5) {
+                local_20 = 0x7adebb;
+                uVar5 = thunk_FUN_00402974();
+              }
+              *(undefined1 *)(*(int *)(local_8 + 0x73c + (uVar5 + 1) * 4) + 0x616) = 0;
+              *(undefined1 *)(local_8 + 0x616) = 1;
+              local_20 = 0x7adeea;
+              FUN_00796830(local_8,local_8 + 0x794,1);
+              local_20 = 0;
+              local_24 = "Your ";
+              uVar5 = local_c - 1;
+              if (0xb < uVar5) {
+                local_28 = 0xdeff;
+                uStack_26 = 0x7a;
+                uVar5 = thunk_FUN_00402974();
+              }
+              uVar1 = *(undefined4 *)(*(int *)(local_8 + 0x73c + (uVar5 + 1) * 4) + 0x660);
+              local_28 = (undefined2)uVar1;
+              uStack_26 = (undefined2)((uint)uVar1 >> 0x10);
+              local_2c = " is doing better now but your health has been adversely affected.";
+              local_30 = (char *)0x7adf22;
+              FUN_00404f10(&local_1c,3);
+              local_30 = (char *)0x7adf33;
+              FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_1c,0);
+              local_30 = "Shared my food with my ";
+              uVar5 = local_c - 1;
+              if (0xb < uVar5) {
+                local_34 = (char *)0x7adf46;
+                uVar5 = thunk_FUN_00402974();
+              }
+              local_34 = *(char **)(*(int *)(local_8 + 0x73c + (uVar5 + 1) * 4) + 0x660);
+              local_38 = ". I\'m very hungry now as a result.";
+              uStack_3c = 0xdf69;
+              uStack_3a = 0x7a;
+              FUN_00404f10(&local_20,3);
+              uVar1 = local_20;
+              local_20 = 0x7adf78;
+              FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,uVar1);
+              puVar2 = local_14;
+              break;
+            }
+            if (sVar4 == 7) {
+              local_20 = 0x7adf8b;
+              FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,
+                           "Refused to give up my food to help a family member.");
+              local_20 = 0x7adf9e;
+              FUN_00796830(local_8,local_8 + 0x794,0);
+            }
+          }
+        }
+        local_c = local_c + 1;
+        puVar2 = local_14;
+      } while (local_c != 0xb);
+    }
+  }
+  local_14 = puVar2;
+  local_20 = 0x7adfb0;
+  FUN_00403384();
+  if ((in_ST0 < _DAT_007ae720) && (0xf < *(int *)(local_8 + 8))) {
+    local_20 = 0x7adfe3;
+    cVar3 = (**(code **)(**(int **)(*(int *)PTR_DAT_008de3fc + 0x3fc) + 200))();
+    if (cVar3 != '\0') {
+      local_20 = 0x7ae002;
+      piVar6 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                                   "Civil Liberties");
+      local_20 = 0x7ae007;
+      iVar7 = (**(code **)(*piVar6 + 0x58))();
+      if (5 < iVar7) {
+        local_20 = 0;
+        local_24 = 
+        "Your risk of getting in trouble is about 1 in 10. Civil liberties are not generally available in "
+        ;
+        local_28 = (undefined2)*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x888);
+        uStack_26 = (undefined2)((uint)*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x888) >> 0x10);
+        local_2c = ". It has a rating of ";
+        local_30 = (char *)0x7ae040;
+        piVar6 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                                     "Civil Liberties");
+        local_30 = (char *)0x7ae048;
+        (**(code **)(*piVar6 + 0x60))(piVar6,&local_28);
+        local_30 = (char *)CONCAT22(uStack_26,local_28);
+        local_34 = " on a scale of 1 to 7, where 1 indicates ";
+        local_38 = 
+        "general availability of civil liberties and 7 indicates general lack of civil liberties.";
+        uStack_3c = 0xe870;
+        uStack_3a = 0x7a;
+        puStack_40 = &DAT_007ae870;
+        local_44 = 
+        "Source:  Freedom House, 1999-2000 Annual Survey of Political Rights and Civil Liberties.";
+        local_48 = (undefined *)0x7ae071;
+        FUN_00404f10(&local_24,9);
+        local_20 = 0x7ae085;
+        uVar5 = FUN_006dc398(*(undefined4 *)PTR_DAT_008de48c,
+                             "A neighbor of yours risks getting into trouble with the government unjustly. The consequences might include prison. You can help him at some risk of running afoul of the government yourself. Will you take that risk?"
+                             ,local_24);
+        if (0xffff < uVar5) {
+          local_20 = 0x7ae091;
+          uVar5 = thunk_FUN_00402974();
+        }
+        sVar4 = (short)uVar5;
+        uStack_10 = CONCAT22(sVar4,(undefined2)uStack_10);
+        if (sVar4 == 6) {
+          local_20 = 0x7ae0be;
+          FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,
+                       "Helped a neighbor get out of trouble with the government.");
+          local_20 = 0x7ae0d1;
+          FUN_00796830(local_8,local_8 + 0x794,1);
+          local_20 = 0x7ae0d6;
+          FUN_00403384();
+          if (_DAT_007ae9fc <= in_ST1) {
+            local_20 = 0;
+            local_24 = "Civil liberties are not generally available in ";
+            local_28 = (undefined2)*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x888);
+            uStack_26 = (undefined2)
+                        ((uint)*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x888) >> 0x10);
+            local_2c = ". It has a rating of ";
+            local_30 = (char *)0x7ae1ac;
+            piVar6 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                                         "Civil Liberties");
+            local_30 = (char *)0x7ae1b4;
+            (**(code **)(*piVar6 + 0x60))(piVar6,&local_38);
+            local_30 = local_38;
+            local_34 = " on a scale of 1 to 7, where 1 indicates ";
+            local_38 = 
+            "general availability of civil liberties and 7 indicates general lack of civil liberties."
+            ;
+            uStack_3c = 0xe870;
+            uStack_3a = 0x7a;
+            puStack_40 = &DAT_007ae870;
+            local_44 = 
+            "Source:  Freedom House, 1999-2000 Annual Survey of Political Rights and Civil Liberties."
+            ;
+            local_48 = (undefined *)0x7ae1dd;
+            FUN_00404f10(&local_34,9);
+            local_20 = 0x7ae1f1;
+            FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,
+                         "You have managed to help your neighbor avoid prison.",local_34);
+            in_ST1 = in_ST2;
+            in_ST2 = in_ST3;
+            in_ST3 = in_ST4;
+            in_ST4 = in_ST5;
+          }
+          else {
+            local_20 = 0;
+            local_24 = "Civil liberties are not generally available in ";
+            local_28 = (undefined2)*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x888);
+            uStack_26 = (undefined2)
+                        ((uint)*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x888) >> 0x10);
+            local_2c = ". It has a rating of ";
+            local_30 = (char *)0x7ae117;
+            piVar6 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                                         "Civil Liberties");
+            local_30 = (char *)0x7ae11f;
+            (**(code **)(*piVar6 + 0x60))(piVar6,&local_30);
+            local_34 = " on a scale of 1 to 7, where 1 indicates ";
+            local_38 = 
+            "general availability of civil liberties and 7 indicates general lack of civil liberties."
+            ;
+            uStack_3c = 0xe870;
+            uStack_3a = 0x7a;
+            puStack_40 = &DAT_007ae870;
+            local_44 = 
+            "Source:  Freedom House, 1999-2000 Annual Survey of Political Rights and Civil Liberties."
+            ;
+            local_48 = (undefined *)0x7ae148;
+            FUN_00404f10(&local_2c,9);
+            local_20 = 0x7ae15c;
+            FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,
+                         "You have been apprehended with your friend and both of you have received two-year prison terms"
+                         ,local_2c);
+            local_20 = 0x7ae16d;
+            FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,
+                         "Sent to prison by the government unjustly.");
+            local_20 = 0x7ae17a;
+            FUN_007e2c10(local_8,2);
+            in_ST1 = in_ST2;
+            in_ST2 = in_ST3;
+            in_ST3 = in_ST4;
+            in_ST4 = in_ST5;
+          }
+          local_20 = 0x7ae202;
+          FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Helped keep my neighbor out of prison.");
+        }
+        else if (sVar4 == 7) {
+          local_20 = 0x7ae215;
+          FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,
+                       "Refused to help a neighbor get out of trouble with the government.");
+          local_20 = 0x7ae228;
+          FUN_00796830(local_8,local_8 + 0x794,0);
+        }
+      }
+    }
+  }
+  local_20 = 0x7ae22d;
+  FUN_00403384();
+  if (((in_ST1 < _DAT_007ae720) && (*(char *)(local_8 + 0x617) != '\0')) &&
+     (*(char *)(local_8 + 0x66f) == '\0')) {
+    local_20 = 0x7ae273;
+    cVar3 = (**(code **)(**(int **)(*(int *)PTR_DAT_008de3fc + 0x3f4) + 200))();
+    if (cVar3 != '\0') {
+      *(undefined1 *)(local_8 + 0x66f) = 1;
+      local_20 = 0x7ae28a;
+      FUN_00403384();
+      if (in_ST2 < _DAT_007aeb98) {
+        fVar8 = ABS((float10)*(float *)(local_8 + 0x64c));
+        local_44 = SUB104(fVar8,0);
+        puStack_40 = (undefined *)((unkuint10)fVar8 >> 0x20);
+        uStack_3c = (undefined2)((unkuint10)fVar8 >> 0x40);
+        local_20 = 0x7ae2af;
+        FUN_00403384();
+        local_14 = (undefined1 *)
+                   (float)((float10)CONCAT28(uStack_3c,CONCAT44(puStack_40,local_44)) * in_ST3 *
+                          (float10)_DAT_007aeba4);
+        local_20 = 0x7ae2d1;
+        FUN_00796830(local_8,local_8 + 0x7a4,1);
+        local_20 = 0;
+        local_24 = "You have received ";
+        fVar8 = (float10)(float)local_14;
+        local_30 = SUB104(fVar8,0);
+        local_2c = (char *)((unkuint10)fVar8 >> 0x20);
+        local_28 = (undefined2)((unkuint10)fVar8 >> 0x40);
+        local_34 = (char *)0x7ae2ef;
+        FUN_0040c0a0("###,###,##0",&local_4c);
+        local_28 = (undefined2)local_4c;
+        uStack_26 = (undefined2)((uint)local_4c >> 0x10);
+        local_2c = " ";
+        local_30 = (char *)0x7ae30e;
+        piVar6 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                                     "CurrencyPlural");
+        local_30 = (char *)0x7ae316;
+        (**(code **)(*piVar6 + 0x60))(piVar6,&local_50);
+        local_30 = local_50;
+        local_34 = 
+        " unexpectedly. Will you share your good fortune with others you know in your community?";
+        local_38 = (char *)0x7ae32b;
+        FUN_00404f10(&local_48,5);
+        local_20 = 0x7ae33f;
+        uVar5 = FUN_006dc398(*(undefined4 *)PTR_DAT_008de48c,local_48,
+                             "Sharing in the benefits of good fortune is most common in traditional cultures, in which each person in the community depends on others in the community. Sharing in this way seems to be less common in modern western cultures, in which a spirit of independence is pervasive."
+                            );
+        if (0xffff < uVar5) {
+          local_20 = 0x7ae34b;
+          uVar5 = thunk_FUN_00402974();
+        }
+        sVar4 = (short)uVar5;
+        uStack_10 = CONCAT22(sVar4,(undefined2)uStack_10);
+        if (sVar4 == 6) {
+          local_20 = 0x7ae374;
+          FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Shared some money with my community.");
+          local_20 = 0x7ae387;
+          FUN_00796830(local_8,local_8 + 0x794,1);
+          fVar8 = ABS((float10)*(float *)(local_8 + 0x64c));
+          local_44 = SUB104(fVar8,0);
+          puStack_40 = (undefined *)((unkuint10)fVar8 >> 0x20);
+          uStack_3c = (undefined2)((unkuint10)fVar8 >> 0x40);
+          local_20 = 0x7ae39b;
+          FUN_00403384();
+          local_14 = (undefined1 *)
+                     (float)((float10)CONCAT28(uStack_3c,CONCAT44(puStack_40,local_44)) * in_ST4 *
+                            (float10)_DAT_007aeda8);
+          local_1c = 0;
+          local_24 = (char *)0x7ae3c2;
+          FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,
+                       "You have earned the appreciation of others in your community.",
+                       "Sharing in the benefits of good fortune is most common in traditional cultures, in which each person in the community depends on others in the community. Sharing in this way seems to be less common in modern western cultures, in which a spirit of independence is pervasive."
+                      );
+          local_24 = (char *)0x7ae3d3;
+          FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Shared some money I received.");
+        }
+        else if (sVar4 == 7) {
+          local_20 = 0x7ae3e9;
+          FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Refused to share money with my community.");
+          local_20 = 0x7ae3fc;
+          FUN_00796830(local_8,local_8 + 0x794,0);
+          fVar8 = ABS((float10)*(float *)(local_8 + 0x64c));
+          local_44 = SUB104(fVar8,0);
+          puStack_40 = (undefined *)((unkuint10)fVar8 >> 0x20);
+          uStack_3c = (undefined2)((unkuint10)fVar8 >> 0x40);
+          local_20 = 0x7ae410;
+          FUN_00403384();
+          local_14 = (undefined1 *)
+                     (float)((float10)CONCAT28(uStack_3c,CONCAT44(puStack_40,local_44)) * in_ST4 *
+                            (float10)_DAT_007aeba4);
+          local_20 = 0;
+          local_24 = "You\'ve added ";
+          fVar8 = (float10)(float)local_14;
+          local_30 = SUB104(fVar8,0);
+          local_2c = (char *)((unkuint10)fVar8 >> 0x20);
+          local_28 = (undefined2)((unkuint10)fVar8 >> 0x40);
+          local_34 = (char *)0x7ae43d;
+          FUN_0040c0a0("###,###,##0",local_58);
+          local_28 = local_58._0_2_;
+          uStack_26 = local_58._2_2_;
+          local_2c = " ";
+          local_30 = (char *)0x7ae45c;
+          piVar6 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                                       "CurrencyPlural");
+          local_30 = (char *)0x7ae464;
+          (**(code **)(*piVar6 + 0x60))(piVar6,&local_5c);
+          local_30 = local_5c;
+          local_34 = " on the deal.";
+          local_38 = (char *)0x7ae479;
+          FUN_00404f10(&local_54,5);
+          local_38 = (char *)0x7ae48d;
+          FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_54,
+                       "You\'ve missed the opportunity to earn the appreciation of others in your community."
+                      );
+          local_38 = "Unexpectedly made ";
+          fVar8 = (float10)(float)local_14;
+          local_44 = SUB104(fVar8,0);
+          puStack_40 = (undefined *)((unkuint10)fVar8 >> 0x20);
+          uStack_3c = (undefined2)((unkuint10)fVar8 >> 0x40);
+          local_48 = (undefined *)0x7ae4a9;
+          FUN_0040c0a0("###,###,##0",local_64);
+          uStack_3c = local_64._0_2_;
+          uStack_3a = local_64._2_2_;
+          puStack_40 = &DAT_007aebe0;
+          local_44 = (char *)0x7ae4c8;
+          piVar6 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                                       "CurrencyPlural");
+          local_44 = (char *)0x7ae4d0;
+          (**(code **)(*piVar6 + 0x60))(piVar6,&local_68);
+          local_44 = local_68;
+          local_48 = &DAT_007aef00;
+          local_4c = 0x7ae4e5;
+          FUN_00404f10(&local_60,5);
+          local_20 = 0x7ae4f4;
+          FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_60);
+          *(float *)(local_8 + 0x64c) = *(float *)(local_8 + 0x64c) + (float)local_14;
+          local_20 = 0x7ae518;
+          FUN_006de790(*(undefined4 *)PTR_DAT_008dea04,0);
+        }
+      }
+    }
+  }
+  puVar2 = local_14;
+  *in_FS_OFFSET = local_1c;
+  local_14 = &LAB_007ae547;
+  local_18 = (undefined1 *)0x7ae532;
+  FUN_00404b98(&local_68,9,puVar2);
+  local_18 = (undefined1 *)0x7ae53f;
+  FUN_00404b98(&local_38,9);
+  return;
+}
+

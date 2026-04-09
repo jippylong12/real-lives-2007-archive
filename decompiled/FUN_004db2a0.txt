@@ -1,0 +1,35 @@
+
+void FUN_004db2a0(void)
+
+{
+  int iVar1;
+  HWND hWnd;
+  int in_stack_00000004;
+  int nMinPos;
+  BOOL bRedraw;
+  undefined4 local_8;
+  
+  if ((*(char *)(in_stack_00000004 + -0x79) == '\x01') ||
+     (*(char *)(in_stack_00000004 + -0x79) == '\x03')) {
+    if (*(int *)(*(int *)(in_stack_00000004 + -8) + 0x21c) == 1) {
+      local_8 = FUN_004dc644(*(undefined4 *)(in_stack_00000004 + -8),0);
+      iVar1 = FUN_0048da78(*(undefined4 *)(in_stack_00000004 + -8));
+      local_8 = local_8 - iVar1;
+      if (local_8 < 0) {
+        local_8 = 0;
+      }
+      bRedraw = -1;
+      nMinPos = 0;
+      iVar1 = 0;
+      hWnd = (HWND)FUN_00496bd0(*(undefined4 *)(in_stack_00000004 + -8));
+      SetScrollRange(hWnd,iVar1,nMinPos,local_8,bRedraw);
+    }
+    else {
+      FUN_004db21c(in_stack_00000004 + -0x70,in_stack_00000004 + -0x78,
+                   *(int *)(in_stack_00000004 + -8) + 600,
+                   *(undefined4 *)(*(int *)(in_stack_00000004 + -8) + 0x238),0);
+    }
+  }
+  return;
+}
+

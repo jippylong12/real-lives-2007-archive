@@ -1,0 +1,114 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_0069316c(undefined4 param_1,int param_2)
+
+{
+  undefined4 uVar1;
+  float *in_FS_OFFSET;
+  float10 in_ST0;
+  float10 in_ST1;
+  float10 in_ST2;
+  float fVar2;
+  undefined4 uVar3;
+  undefined4 local_40;
+  undefined4 local_3c;
+  undefined4 local_38;
+  undefined4 local_34;
+  undefined4 local_30;
+  undefined4 local_2c;
+  undefined4 uStack_28;
+  undefined4 uStack_24;
+  undefined4 uStack_20;
+  float local_1c;
+  undefined1 *local_18;
+  undefined1 *local_14;
+  int local_10;
+  int local_c;
+  undefined4 local_8;
+  
+  local_14 = &stack0xfffffffc;
+  local_10 = 7;
+  do {
+    local_10 = local_10 + -1;
+  } while (local_10 != 0);
+  local_18 = &LAB_006935ba;
+  local_1c = *in_FS_OFFSET;
+  *in_FS_OFFSET = (float)&local_1c;
+  uStack_20 = DAT_008d3800;
+  uStack_24 = DAT_008d3804;
+  uStack_28 = DAT_008d3808;
+  local_2c = DAT_008d380c;
+  local_30 = DAT_008d3810;
+  local_34 = DAT_008d3814;
+  local_38 = DAT_008d3818;
+  local_3c = DAT_008d381c;
+  local_40 = DAT_008d3820;
+  fVar2 = DAT_008d393c;
+  uVar3 = DAT_008d3934;
+  local_c = param_2;
+  local_8 = param_1;
+  FUN_0065f990(param_1,param_2,0,DAT_008d393c,DAT_008d3938,DAT_008d3934,DAT_008d3930,DAT_008d392c,
+               DAT_008d3928,DAT_008d3924,DAT_008d3920,DAT_008d391c,DAT_008d3918,DAT_008d3914,
+               DAT_008d3910,DAT_008d390c,DAT_008d3908,DAT_008d3904,DAT_008d3900,DAT_008d38fc,
+               DAT_008d38f8,DAT_008d38f4,DAT_008d38f0,DAT_008d38ec,DAT_008d38e8,DAT_008d38e4,
+               DAT_008d38e0,DAT_008d38dc,DAT_008d38d8,DAT_008d38d4,DAT_008d38d0,DAT_008d38cc,
+               DAT_008d38c8,DAT_008d38c4,DAT_008d38c0,DAT_008d38bc,DAT_008d38b8,DAT_008d38b4,
+               DAT_008d38b0,DAT_008d38ac,DAT_008d38a8,DAT_008d38a4,DAT_008d38a0,DAT_008d389c,
+               DAT_008d3898,DAT_008d3894,DAT_008d3890,DAT_008d388c,DAT_008d3888,DAT_008d3884,
+               DAT_008d3880,DAT_008d387c,DAT_008d3878,DAT_008d3874,DAT_008d3870,DAT_008d386c,
+               DAT_008d3868,DAT_008d3864,DAT_008d3860,DAT_008d385c,DAT_008d3858,DAT_008d3854,
+               DAT_008d3850,DAT_008d384c,DAT_008d3848,DAT_008d3844,DAT_008d3840,DAT_008d383c,
+               DAT_008d3838,DAT_008d3834,DAT_008d3830,DAT_008d382c,DAT_008d3828,DAT_008d3824);
+  local_1c = (float)in_ST0;
+  FUN_00403384();
+  local_18 = (undefined1 *)
+             (float)(((float10)_DAT_006935c8 - (float10)*(float *)(local_c + 0x714)) + in_ST1);
+  local_1c = local_1c * (float)local_18;
+  if (*(int *)PTR_DAT_008de32c == local_c) {
+    FUN_00404c0c(&local_10,"You have ");
+    FUN_00404c0c(&local_14,"I have ");
+  }
+  else {
+    FUN_00404f10(&local_10,3);
+    FUN_00404f10(&local_14,3);
+  }
+  FUN_00403384();
+  if (in_ST2 < (float10)local_1c / (float10)_DAT_0069361c) {
+    *(undefined4 *)(local_c + 0x618) = 0;
+    if (*(char *)(local_c + 0xc) == '\0') {
+      FUN_0040c0a0("###,###,##0",&local_30);
+      FUN_00404f10(&local_2c,0xb);
+      uVar1 = local_2c;
+      FUN_00404e9c(&local_34,local_10,"died of dehydration caused by acute diarrhea.");
+      FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_34,uVar1);
+    }
+    if (*(int *)PTR_DAT_008de32c == local_c) {
+      FUN_0040a09c(*(undefined4 *)(local_c + 8),&local_3c);
+      FUN_00404f10(&local_38,3);
+      FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_38);
+    }
+    else {
+      FUN_00404e9c(&local_40,local_14,"died from dehydration.");
+      FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_40);
+    }
+    FUN_00793c54(local_c);
+  }
+  if (100 < *(int *)(local_c + 0x618)) {
+    *(undefined4 *)(local_c + 0x618) = 100;
+  }
+  if (*(int *)(local_c + 0x618) < 0) {
+    *(undefined4 *)(local_c + 0x618) = 0;
+  }
+  if (100 < *(int *)(local_c + 0x72c)) {
+    *(undefined4 *)(local_c + 0x72c) = 100;
+  }
+  if (*(int *)(local_c + 0x72c) < 0) {
+    *(undefined4 *)(local_c + 0x72c) = 0;
+  }
+  *in_FS_OFFSET = fVar2;
+  FUN_00404b98(&local_40,6,uVar3,&LAB_006935c1);
+  FUN_00404b98(&local_14,2);
+  return;
+}
+

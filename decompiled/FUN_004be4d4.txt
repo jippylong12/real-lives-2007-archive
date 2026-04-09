@@ -1,0 +1,15 @@
+
+undefined4 FUN_004be4d4(int param_1,uint param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  
+  uVar1 = FUN_004bf0b0(param_1,5,0xe,3);
+  FUN_004bf114(param_1,uVar1,0,*(undefined1 *)(param_1 + 8 + (param_2 & 0xff)));
+  FUN_004bf114(param_1,uVar1,1,param_4);
+  uVar2 = FUN_004be664(param_1,param_3,param_4);
+  FUN_004bf114(param_1,uVar1,2,uVar2);
+  return uVar1;
+}
+

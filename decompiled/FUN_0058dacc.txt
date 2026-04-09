@@ -1,0 +1,15 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_0058dacc(char param_1,undefined4 *param_2)
+
+{
+  *param_2 = _DAT_0058daf0;
+  *(undefined2 *)(param_2 + 1) = s_False_0058daf1._3_2_;
+  if (param_1 != '\0') {
+    *param_2 = DAT_0058daf8;
+    *(undefined1 *)(param_2 + 1) = DAT_0058dafc;
+  }
+  return;
+}
+

@@ -1,0 +1,20 @@
+
+void FUN_0055b714(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  iVar1 = (**(code **)(**(int **)(param_1 + 600) + 0x14))();
+  if (-1 < iVar1 + -1) {
+    iVar2 = 0;
+    do {
+      (**(code **)(**(int **)(param_1 + 600) + 0x18))(*(int **)(param_1 + 600),iVar2);
+      FUN_00403d60();
+      iVar2 = iVar2 + 1;
+      iVar1 = iVar1 + -1;
+    } while (iVar1 != 0);
+  }
+  return;
+}
+

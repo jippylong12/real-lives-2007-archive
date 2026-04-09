@@ -1,0 +1,47 @@
+
+int FUN_004214c8(int param_1)
+
+{
+  int iVar1;
+  bool bVar2;
+  int local_20;
+  byte local_15;
+  undefined4 local_14;
+  int local_10;
+  int local_8;
+  
+  local_8 = param_1;
+  local_20 = *(int *)(param_1 + 4) + 0x1f;
+  if (local_20 < 0) {
+    local_20 = *(int *)(param_1 + 4) + 0x3e;
+  }
+  local_20 = local_20 >> 5;
+  if (-1 < local_20 + -1) {
+    local_10 = 0;
+    do {
+      if (DAT_0042157c != *(int *)(*(int *)(param_1 + 8) + local_10 * 4)) {
+        local_14 = *(undefined4 *)(*(int *)(param_1 + 8) + local_10 * 4);
+        local_15 = 0;
+        do {
+          bVar2 = local_15 < 0x1f;
+          if (local_15 < 0x20) {
+            bVar2 = (*(byte *)((int)&local_14 + ((int)(local_15 & 0x7f) >> 3)) >> (local_15 & 7) & 1
+                    ) != 0;
+          }
+          if (!bVar2) {
+            iVar1 = local_10 * 0x20 + (uint)local_15;
+            if (iVar1 < *(int *)(param_1 + 4)) {
+              return iVar1;
+            }
+            return *(int *)(param_1 + 4);
+          }
+          local_15 = local_15 + 1;
+        } while (local_15 != 0x20);
+      }
+      local_10 = local_10 + 1;
+      local_20 = local_20 + -1;
+    } while (local_20 != 0);
+  }
+  return *(int *)(param_1 + 4);
+}
+

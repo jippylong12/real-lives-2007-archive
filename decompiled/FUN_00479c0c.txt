@@ -1,0 +1,94 @@
+
+void FUN_00479c0c(int param_1)
+
+{
+  undefined1 *puVar1;
+  char cVar2;
+  undefined4 uVar3;
+  LPCSTR lpSubKey;
+  LSTATUS LVar4;
+  undefined4 *in_FS_OFFSET;
+  DWORD ulOptions;
+  REGSAM samDesired;
+  HKEY *phkResult;
+  undefined4 uStack_27c;
+  undefined1 *puStack_278;
+  undefined1 *puStack_274;
+  undefined4 local_26c;
+  HKL local_268;
+  undefined1 local_264;
+  undefined1 local_260 [64];
+  BYTE local_220 [256];
+  HKL local_120 [64];
+  int local_20;
+  HKEY local_1c;
+  DWORD local_18;
+  int local_14;
+  int local_10;
+  undefined4 local_c;
+  int local_8;
+  
+  puStack_274 = &stack0xfffffffc;
+  local_26c = 0;
+  puStack_278 = &LAB_00479dd7;
+  uStack_27c = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_27c;
+  puVar1 = &stack0xfffffffc;
+  local_8 = param_1;
+  if (*(int *)(param_1 + 0x34) == 0) {
+    uVar3 = FUN_00403d30(PTR_PTR_0041e400,1);
+    *(undefined4 *)(local_8 + 0x34) = uVar3;
+    FUN_00404b74(local_8 + 0x38);
+    local_10 = GetKeyboardLayoutList(0x40,local_120);
+    if (-1 < local_10 + -1) {
+      local_20 = local_10;
+      local_14 = 0;
+      do {
+        cVar2 = FUN_0049cf50(local_120[local_14]);
+        if (cVar2 != '\0') {
+          phkResult = &local_1c;
+          samDesired = 0x20019;
+          ulOptions = 0;
+          local_268 = local_120[local_14];
+          local_264 = 0;
+          lpSubKey = (LPCSTR)FUN_0040b4c4(local_260,
+                                          "System\\CurrentControlSet\\Control\\Keyboard Layouts\\%.8x"
+                                          ,&local_268,0);
+          LVar4 = RegOpenKeyExA((HKEY)0x80000002,lpSubKey,ulOptions,samDesired,phkResult);
+          if (LVar4 == 0) {
+            uVar3 = *in_FS_OFFSET;
+            *in_FS_OFFSET = &stack0xfffffd78;
+            local_18 = 0x100;
+            LVar4 = RegQueryValueExA(local_1c,"layout text",(LPDWORD)0x0,(LPDWORD)0x0,local_220,
+                                     &local_18);
+            if (LVar4 == 0) {
+              FUN_00404de4(&local_26c,local_220,0x100);
+              (**(code **)(**(int **)(local_8 + 0x34) + 0x3c))
+                        (*(int **)(local_8 + 0x34),local_26c,local_120[local_14]);
+              if (local_120[local_14] == *(HKL *)(local_8 + 0x3c)) {
+                FUN_00404de4(local_8 + 0x38,local_220,0x100);
+              }
+            }
+            *in_FS_OFFSET = uVar3;
+            RegCloseKey(local_1c);
+            return;
+          }
+        }
+        local_14 = local_14 + 1;
+        local_20 = local_20 + -1;
+      } while (local_20 != 0);
+    }
+    *(undefined1 *)(*(int *)(local_8 + 0x34) + 0x1d) = 0;
+    FUN_00423d38(*(undefined4 *)(local_8 + 0x34),1);
+    puVar1 = puStack_274;
+  }
+  puStack_274 = puVar1;
+  puVar1 = puStack_274;
+  local_c = *(undefined4 *)(local_8 + 0x34);
+  *in_FS_OFFSET = uStack_27c;
+  puStack_274 = &LAB_00479dde;
+  puStack_278 = (undefined1 *)0x479dd6;
+  FUN_00404b74(&local_26c,uStack_27c,puVar1);
+  return;
+}
+

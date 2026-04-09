@@ -1,0 +1,27 @@
+
+char FUN_004b0c00(int param_1,uint *param_2)
+
+{
+  char cVar1;
+  uint local_14 [2];
+  uint *local_c;
+  int local_8;
+  
+  local_14[0] = 0;
+  local_c = param_2;
+  local_8 = param_1;
+  cVar1 = FUN_004ae51c(param_1,local_14,1);
+  if (cVar1 != '\0') {
+    if (*(char *)(local_8 + 0x40) == '\x02') {
+      *local_c = (int)(short)local_14[0];
+    }
+    else if (*(char *)(local_8 + 0x40) == '\x04') {
+      *local_c = local_14[0] & 0xffff;
+    }
+    else {
+      *local_c = local_14[0];
+    }
+  }
+  return cVar1;
+}
+

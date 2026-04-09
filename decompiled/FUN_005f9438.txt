@@ -1,0 +1,242 @@
+
+void FUN_005f9438(undefined4 param_1,char param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  uint uVar3;
+  
+  DAT_008e0d90 = 0x47;
+  DAT_008e0d94 = 0x2f;
+  DAT_008e0d8c = 0x4d;
+  FUN_00404bc8(&DAT_008e042c,&DAT_005fa070);
+  FUN_00404bc8(&DAT_008e0430,"Agostinho");
+  FUN_00404bc8(&DAT_008e0434,"Alberto");
+  FUN_00404bc8(&DAT_008e0438,"Alexandre");
+  FUN_00404bc8(&DAT_008e043c,"Andre");
+  FUN_00404bc8(&DAT_008e0440,"Carlos");
+  FUN_00404bc8(&DAT_008e0444,"Cristovao");
+  FUN_00404bc8(&DAT_008e0448,"Domingos");
+  FUN_00404bc8(&DAT_008e044c,"Estevao");
+  FUN_00404bc8(&DAT_008e0450,"Eugenio");
+  FUN_00404bc8(&DAT_008e0454,"Marcelino");
+  FUN_00404bc8(&DAT_008e0458,"Fabiao");
+  FUN_00404bc8(&DAT_008e045c,"Filipe");
+  FUN_00404bc8(&DAT_008e0460,"Florencio");
+  FUN_00404bc8(&DAT_008e0464,"Francisco");
+  FUN_00404bc8(&DAT_008e0468,"Germano");
+  FUN_00404bc8(&DAT_008e046c,"Goncalvo");
+  FUN_00404bc8(&DAT_008e0470,"Guilherme");
+  FUN_00404bc8(&DAT_008e0474,"Heitor");
+  FUN_00404bc8(&DAT_008e0478,"Hipolito");
+  FUN_00404bc8(&DAT_008e047c,"Jacinto");
+  FUN_00404bc8(&DAT_008e0480,"Javier");
+  FUN_00404bc8(&DAT_008e0484,&DAT_005fa1f8);
+  FUN_00404bc8(&DAT_008e0488,"Joaquim");
+  FUN_00404bc8(&DAT_008e048c,"Joreao");
+  FUN_00404bc8(&DAT_008e0490,"Edmundo");
+  FUN_00404bc8(&DAT_008e0494,"Jorge");
+  FUN_00404bc8(&DAT_008e0498,&DAT_005fa248);
+  FUN_00404bc8(&DAT_008e049c,"Laurenco");
+  FUN_00404bc8(&DAT_008e04a0,"Leandro");
+  FUN_00404bc8(&DAT_008e04a4,&DAT_005fa27c);
+  FUN_00404bc8(&DAT_008e04a8,"Leonardo");
+  FUN_00404bc8(&DAT_008e04ac,"Leopoldo");
+  FUN_00404bc8(&DAT_008e04b0,"Lopes");
+  FUN_00404bc8(&DAT_008e04b4,"Liberio");
+  FUN_00404bc8(&DAT_008e04b8,&DAT_005fa2d4);
+  FUN_00404bc8(&DAT_008e04bc,"Marario");
+  FUN_00404bc8(&DAT_008e04c0,"Manuel");
+  FUN_00404bc8(&DAT_008e04c8,"Mario");
+  FUN_00404bc8(&DAT_008e04cc,"Martinho");
+  FUN_00404bc8(&DAT_008e04d0,"Mateus");
+  FUN_00404bc8(&DAT_008e04d4,"Medardo");
+  FUN_00404bc8(&DAT_008e04d8,"Modesto");
+  FUN_00404bc8(&DAT_008e04dc,"Narciso");
+  FUN_00404bc8(&DAT_008e04e0,"Nazario");
+  FUN_00404bc8(&DAT_008e04e4,"Odoardo");
+  FUN_00404bc8(&DAT_008e04e8,"Paolo");
+  FUN_00404bc8(&DAT_008e04ec,"Pascoal");
+  FUN_00404bc8(&DAT_008e04f0,"Paulino");
+  FUN_00404bc8(&DAT_008e04f4,"Pedro");
+  FUN_00404bc8(&DAT_008e04f8,&DAT_005fa3c8);
+  FUN_00404bc8(&DAT_008e04fc,"Ricardo");
+  FUN_00404bc8(&DAT_008e0500,"Roldao");
+  FUN_00404bc8(&DAT_008e0504,"Romao");
+  FUN_00404bc8(&DAT_008e0508,"Ronaldo");
+  FUN_00404bc8(&DAT_008e050c,"Roque");
+  FUN_00404bc8(&DAT_008e0510,&DAT_005fa424);
+  FUN_00404bc8(&DAT_008e0514,"Sansao");
+  FUN_00404bc8(&DAT_008e0518,"Santos");
+  FUN_00404bc8(&DAT_008e051c,"Serafino");
+  FUN_00404bc8(&DAT_008e0520,"Severino");
+  FUN_00404bc8(&DAT_008e0524,"Simao");
+  FUN_00404bc8(&DAT_008e0528,"Tadeu");
+  FUN_00404bc8(&DAT_008e052c,"Teodosio");
+  FUN_00404bc8(&DAT_008e0530,"Teofilo");
+  FUN_00404bc8(&DAT_008e0534,"Timoteo");
+  FUN_00404bc8(&DAT_008e0538,"Tomas");
+  FUN_00404bc8(&DAT_008e053c,&DAT_005fa4dc);
+  FUN_00404bc8(&DAT_008e0540,"Vitorino");
+  FUN_00404bc8(&DAT_008e0544,"Zemario");
+  FUN_00404bc8(&DAT_008dff7c,"Albertina");
+  FUN_00404bc8(&DAT_008dff80,&DAT_005fa524);
+  FUN_00404bc8(&DAT_008dff84,"Branca");
+  FUN_00404bc8(&DAT_008dff88,"Caridade");
+  FUN_00404bc8(&DAT_008dff8c,"Carmo");
+  FUN_00404bc8(&DAT_008dff90,"Catarina");
+  FUN_00404bc8(&DAT_008dff94,"Cebria");
+  FUN_00404bc8(&DAT_008dff98,"Clara");
+  FUN_00404bc8(&DAT_008dff9c,"Conceicao");
+  FUN_00404bc8(&DAT_008dffa0,"Cristina");
+  FUN_00404bc8(&DAT_008dffa4,"Dores");
+  FUN_00404bc8(&DAT_008dffa8,"Elana");
+  FUN_00404bc8(&DAT_008dffac,"Emilia");
+  FUN_00404bc8(&DAT_008dffb0,"Eufemia");
+  FUN_00404bc8(&DAT_008dffb4,"Fatima");
+  FUN_00404bc8(&DAT_008dffb8,"Felicidade");
+  FUN_00404bc8(&DAT_008dffbc,"Fernanda");
+  FUN_00404bc8(&DAT_008dffc0,"Filipa");
+  FUN_00404bc8(&DAT_008dffc4,"Gertrudes");
+  FUN_00404bc8(&DAT_008dffc8,"Gloria");
+  FUN_00404bc8(&DAT_008dffcc,"Graca");
+  FUN_00404bc8(&DAT_008dffd0,"Heila");
+  FUN_00404bc8(&DAT_008dffd4,"Helena");
+  FUN_00404bc8(&DAT_008dffd8,"Hermin");
+  FUN_00404bc8(&DAT_008dffdc,"Hilma");
+  FUN_00404bc8(&DAT_008dffe0,&DAT_005fa6bc);
+  FUN_00404bc8(&DAT_008dffe4,&DAT_005fa6c8);
+  FUN_00404bc8(&DAT_008dffe8,"Irene");
+  FUN_00404bc8(&DAT_008dffec,"Isabel");
+  FUN_00404bc8(&DAT_008dfff0,"Joana");
+  FUN_00404bc8(&DAT_008dfff4,"Julia");
+  FUN_00404bc8(&DAT_008dfff8,"Laocadia");
+  FUN_00404bc8(&DAT_008dfffc,"Leonor");
+  FUN_00404bc8(&DAT_008e0000,"Luciana");
+  FUN_00404bc8(&DAT_008e0004,"Lucrecia");
+  FUN_00404bc8(&DAT_008e0008,"Luisa");
+  FUN_00404bc8(&DAT_008e000c,"Margarida");
+  FUN_00404bc8(&DAT_008e0010,"Maria");
+  FUN_00404bc8(&DAT_008e0014,"Raisa");
+  FUN_00404bc8(&DAT_008e0018,&DAT_005fa7a4);
+  FUN_00404bc8(&DAT_008e001c,"Sofia");
+  FUN_00404bc8(&DAT_008e0020,"Teodora");
+  FUN_00404bc8(&DAT_008e0024,"Teresa");
+  FUN_00404bc8(&DAT_008e0028,&DAT_005fa7e4);
+  FUN_00404bc8(&DAT_008e002c,"Trinidade");
+  FUN_00404bc8(&DAT_008e0030,"Verna");
+  FUN_00404bc8(&DAT_008e0034,"Visitacao");
+  FUN_00404bc8(&DAT_008e08dc,"Aldair");
+  FUN_00404bc8(&DAT_008e08e0,"Acuna");
+  FUN_00404bc8(&DAT_008e08e4,"Alvares");
+  FUN_00404bc8(&DAT_008e08e8,"Alves");
+  FUN_00404bc8(&DAT_008e08ec,"Andrade");
+  FUN_00404bc8(&DAT_008e08f0,"Azevedo");
+  FUN_00404bc8(&DAT_008e08f4,&DAT_005fa88c);
+  FUN_00404bc8(&DAT_008e08f8,"Baiano");
+  FUN_00404bc8(&DAT_008e08fc,"Barbosa");
+  FUN_00404bc8(&DAT_008e0900,"Barrios");
+  FUN_00404bc8(&DAT_008e0904,"Bastos");
+  FUN_00404bc8(&DAT_008e0908,"Branco");
+  FUN_00404bc8(&DAT_008e090c,"Cabral");
+  FUN_00404bc8(&DAT_008e0910,"Caeiro");
+  FUN_00404bc8(&DAT_008e0914,&DAT_005fa90c);
+  FUN_00404bc8(&DAT_008e0918,"Carvalhal");
+  FUN_00404bc8(&DAT_008e091c,"Castro");
+  FUN_00404bc8(&DAT_008e0920,"Chagas");
+  FUN_00404bc8(&DAT_008e0924,"Coelho");
+  FUN_00404bc8(&DAT_008e0928,"Coimbra");
+  FUN_00404bc8(&DAT_008e092c,"Conceicao");
+  FUN_00404bc8(&DAT_008e0930,"Correia");
+  FUN_00404bc8(&DAT_008e0934,"Costa");
+  FUN_00404bc8(&DAT_008e0938,"Couto");
+  FUN_00404bc8(&DAT_008e093c,&DAT_005fa9a0);
+  FUN_00404bc8(&DAT_008e0940,"Cunha");
+  FUN_00404bc8(&DAT_008e0944,"Da Silva");
+  FUN_00404bc8(&DAT_008e0948,&DAT_005fa9d4);
+  FUN_00404bc8(&DAT_008e094c,"Domingues");
+  FUN_00404bc8(&DAT_008e0950,"Dos Santos");
+  FUN_00404bc8(&DAT_008e0954,"Dourado");
+  FUN_00404bc8(&DAT_008e0958,"Dunga");
+  FUN_00404bc8(&DAT_008e095c,"Feijo");
+  FUN_00404bc8(&DAT_008e0960,"Fernandes");
+  FUN_00404bc8(&DAT_008e0964,&DAT_005faa50);
+  FUN_00404bc8(&DAT_008e0968,"Figuiera");
+  FUN_00404bc8(&DAT_008e096c,"Filho");
+  FUN_00404bc8(&DAT_008e0970,"Guera");
+  FUN_00404bc8(&DAT_008e0974,"Jardim");
+  FUN_00404bc8(&DAT_008e0978,"Junqueira");
+  FUN_00404bc8(&DAT_008e097c,&DAT_005faab8);
+  FUN_00404bc8(&DAT_008e0980,"Lopes");
+  FUN_00404bc8(&DAT_008e0984,"Machado");
+  FUN_00404bc8(&DAT_008e0988,"Madeira");
+  FUN_00404bc8(&DAT_008e098c,"Monteiro");
+  FUN_00404bc8(&DAT_008e0990,&DAT_005faafc);
+  FUN_00404bc8(&DAT_008e0994,"Negrao");
+  FUN_00404bc8(&DAT_008e0998,&DAT_005fab1c);
+  FUN_00404bc8(&DAT_008e099c,"Nunho");
+  FUN_00404bc8(&DAT_008e09a0,"Oliveira");
+  FUN_00404bc8(&DAT_008e09a4,"Paneira");
+  FUN_00404bc8(&DAT_008e09a8,"Parrela");
+  FUN_00404bc8(&DAT_008e09ac,"Pauleta");
+  FUN_00404bc8(&DAT_008e09b0,"Pereira");
+  FUN_00404bc8(&DAT_008e09b4,"Pinto");
+  FUN_00404bc8(&DAT_008e09b8,"Ramos");
+  FUN_00404bc8(&DAT_008e09bc,"Regalo");
+  FUN_00404bc8(&DAT_008e09c0,&DAT_005fabc0);
+  FUN_00404bc8(&DAT_008e09c4,"Ribeiro");
+  FUN_00404bc8(&DAT_008e09c8,&DAT_005fabe0);
+  FUN_00404bc8(&DAT_008e09cc,"Rivaldo");
+  FUN_00404bc8(&DAT_008e09d0,"Rocha");
+  FUN_00404bc8(&DAT_008e09d4,"Rodrigues");
+  FUN_00404bc8(&DAT_008e09d8,&DAT_005fa424);
+  FUN_00404bc8(&DAT_008e09dc,"Sa Pinto");
+  FUN_00404bc8(&DAT_008e09e0,"Sacramento");
+  FUN_00404bc8(&DAT_008e09e4,"Salazar");
+  FUN_00404bc8(&DAT_008e09e8,"Sampaio");
+  FUN_00404bc8(&DAT_008e09ec,"Santos");
+  FUN_00404bc8(&DAT_008e09f0,"Secretario");
+  FUN_00404bc8(&DAT_008e09f4,"Serpa");
+  FUN_00404bc8(&DAT_008e09f8,"Simoes");
+  FUN_00404bc8(&DAT_008e09fc,"Soares");
+  FUN_00404bc8(&DAT_008e0a00,"Sousa");
+  FUN_00404bc8(&DAT_008e0a04,"Taffarel");
+  FUN_00404bc8(&DAT_008e0a08,"Torres");
+  FUN_00404bc8(&DAT_008e0a0c,"Vieira");
+  if (param_2 == '\0') {
+    iVar1 = FUN_00403368(DAT_008e0d94);
+    iVar2 = iVar1 + 1;
+    if (SCARRY4(iVar1,1)) {
+      iVar2 = thunk_FUN_00402974();
+    }
+    uVar3 = iVar2 - 1;
+    if (299 < uVar3) {
+      uVar3 = thunk_FUN_00402974();
+    }
+    FUN_00404bc8(&DAT_008e0d98,(&DAT_008dff78)[uVar3 + 1]);
+  }
+  else {
+    iVar1 = FUN_00403368(DAT_008e0d90);
+    iVar2 = iVar1 + 1;
+    if (SCARRY4(iVar1,1)) {
+      iVar2 = thunk_FUN_00402974();
+    }
+    uVar3 = iVar2 - 1;
+    if (299 < uVar3) {
+      uVar3 = thunk_FUN_00402974();
+    }
+    FUN_00404bc8(&DAT_008e0d98,*(undefined4 *)(&DAT_008e0428 + (uVar3 + 1) * 4));
+  }
+  iVar1 = FUN_00403368(DAT_008e0d8c);
+  iVar2 = iVar1 + 1;
+  if (SCARRY4(iVar1,1)) {
+    iVar2 = thunk_FUN_00402974();
+  }
+  uVar3 = iVar2 - 1;
+  if (299 < uVar3) {
+    uVar3 = thunk_FUN_00402974();
+  }
+  FUN_00404bc8(&DAT_008e0d9c,*(undefined4 *)(&DAT_008e08d8 + (uVar3 + 1) * 4));
+  return;
+}
+

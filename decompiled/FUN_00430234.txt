@@ -1,0 +1,9 @@
+
+void FUN_00430234(int param_1,LPPOINT param_2)
+
+{
+  FUN_0043048c(param_1,DAT_00430264);
+  GetCurrentPositionEx(*(HDC *)(param_1 + 4),param_2);
+  return;
+}
+

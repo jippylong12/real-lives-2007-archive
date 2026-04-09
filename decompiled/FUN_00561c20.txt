@@ -1,0 +1,19 @@
+
+void FUN_00561c20(int param_1)
+
+{
+  FUN_00561bb0();
+  *(undefined4 *)(param_1 + 0x16a4) = 0;
+  *(int *)(param_1 + 0xb0c) = param_1 + 0x88;
+  *(undefined ***)(param_1 + 0xb14) = &PTR_DAT_008cc400;
+  *(int *)(param_1 + 0xb18) = param_1 + 0x97c;
+  *(undefined ***)(param_1 + 0xb20) = &PTR_DAT_008cc414;
+  *(int *)(param_1 + 0xb24) = param_1 + 0xa70;
+  *(undefined **)(param_1 + 0xb2c) = &DAT_008cc428;
+  *(undefined2 *)(param_1 + 0x16b0) = 0;
+  *(undefined4 *)(param_1 + 0x16b4) = 0;
+  *(undefined4 *)(param_1 + 0x16ac) = 8;
+  FUN_00561bb4(param_1);
+  return;
+}
+

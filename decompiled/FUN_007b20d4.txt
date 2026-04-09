@@ -1,0 +1,242 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_007b20d4(int param_1)
+
+{
+  float10 fVar1;
+  float10 fVar2;
+  int iVar3;
+  uint uVar4;
+  float10 in_ST0;
+  float10 fVar5;
+  float10 fVar6;
+  float10 fVar7;
+  float10 in_ST1;
+  float10 in_ST2;
+  float10 in_ST3;
+  float10 in_ST4;
+  float10 in_ST5;
+  float10 in_ST6;
+  short local_a;
+  
+  fVar6 = in_ST0;
+  if ((0x12 < *(int *)(param_1 + 8)) && (*(char *)(param_1 + 0x617) != '\0')) {
+    FUN_00403384();
+    iVar3 = 100 - *(int *)(param_1 + 0x794);
+    fVar5 = in_ST1;
+    fVar6 = in_ST2;
+    fVar7 = in_ST3;
+    fVar1 = in_ST4;
+    fVar2 = in_ST5;
+    if (SBORROW4(100,*(int *)(param_1 + 0x794))) {
+      iVar3 = thunk_FUN_00402974();
+      fVar5 = in_ST1;
+      fVar6 = in_ST2;
+      fVar7 = in_ST3;
+      fVar1 = in_ST4;
+      fVar2 = in_ST5;
+    }
+    in_ST5 = in_ST6;
+    in_ST4 = fVar2;
+    in_ST3 = fVar1;
+    in_ST2 = fVar7;
+    in_ST1 = fVar6;
+    fVar6 = fVar5;
+    in_ST6 = in_ST5;
+    if ((in_ST0 < ((float10)iVar3 / (float10)_DAT_007b25c8) / (float10)_DAT_007b25cc) &&
+       (*(char *)(param_1 + 0x66b) == '\0')) {
+      *(undefined1 *)(param_1 + 0x66b) = 1;
+      fVar6 = in_ST1;
+      in_ST1 = in_ST2;
+      in_ST2 = in_ST3;
+      in_ST3 = in_ST4;
+      in_ST4 = in_ST5;
+      FUN_00403384();
+      in_ST6 = in_ST5;
+      if (fVar5 < _DAT_007b25d0) {
+        uVar4 = FUN_006dc398(*(undefined4 *)PTR_DAT_008de48c,
+                             "You have the opportunity to avoid a substantial payment by making a \"white lie\". Shading the truth in this way is common in these circumstances. Will you?"
+                             ,
+                             "This kind of lying is common and can perhaps save you some money. Being truthful instead has its benefits, not least of which is the reputation you might eventually gain of being a person worthy of trust."
+                             ,0);
+        if (0xffff < uVar4) {
+          uVar4 = thunk_FUN_00402974();
+        }
+        if ((short)uVar4 == 6) {
+          FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,
+                       "Saved myself some money with a \"white lie\".");
+          FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,"You have saved yourself some money.",
+                       "This kind of lying is common and can perhaps save you some money. Being truthful instead has its benefits, not least of which is the reputation you might eventually gain of being a person worthy of trust."
+                       ,0);
+          FUN_00796830(param_1,param_1 + 0x794,0);
+        }
+        else if ((short)uVar4 == 7) {
+          FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,
+                       "Told the truth even though I risked losing some money.");
+          FUN_00796830(param_1,param_1 + 0x794,1);
+        }
+      }
+    }
+  }
+  fVar5 = fVar6;
+  if (((*(int *)(param_1 + 8) < 0x12) && (*(char *)(param_1 + 0x617) == '\0')) &&
+     (6 < *(int *)(param_1 + 8))) {
+    FUN_00403384();
+    iVar3 = 100 - *(int *)(param_1 + 0x794);
+    fVar7 = in_ST1;
+    fVar5 = in_ST2;
+    fVar1 = in_ST3;
+    fVar2 = in_ST4;
+    if (SBORROW4(100,*(int *)(param_1 + 0x794))) {
+      iVar3 = thunk_FUN_00402974();
+      fVar7 = in_ST1;
+      fVar5 = in_ST2;
+      fVar1 = in_ST3;
+      fVar2 = in_ST4;
+    }
+    in_ST4 = in_ST5;
+    in_ST3 = fVar2;
+    in_ST2 = fVar1;
+    in_ST1 = fVar5;
+    fVar5 = fVar7;
+    if ((fVar6 < ((float10)iVar3 / (float10)_DAT_007b25c8) / (float10)_DAT_007b25cc) &&
+       (*(char *)(param_1 + 0x66c) == '\0')) {
+      *(undefined1 *)(param_1 + 0x66c) = 1;
+      fVar5 = in_ST1;
+      in_ST1 = in_ST2;
+      in_ST2 = in_ST3;
+      in_ST3 = in_ST4;
+      in_ST4 = in_ST6;
+      FUN_00403384();
+      if (fVar7 < _DAT_007b25d0) {
+        uVar4 = FUN_006dc398(*(undefined4 *)PTR_DAT_008de48c,
+                             "You have the opportunity to avoid a punishment by making a \"white lie\". Shading the truth in this way is common in these circumstances. Will you?"
+                             ,
+                             "This kind of lying is common and can perhaps save you from a punishment. Being truthful instead has its benefits, not least of which is the reputation you might eventually gain of being a person worthy of trust."
+                             ,0);
+        if (0xffff < uVar4) {
+          uVar4 = thunk_FUN_00402974();
+        }
+        if ((short)uVar4 == 6) {
+          FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Avoided a punishment with a \"white lie\".")
+          ;
+          FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,"You have saved yourself from a punishment.",
+                       "This kind of lying is common and can perhaps save you from punishment. Being truthful instead has its benefits, not least of which is the reputation you might eventually gain of being a person worthy of trust."
+                       ,0);
+          FUN_00796830(param_1,param_1 + 0x794,0);
+        }
+        else if ((short)uVar4 == 7) {
+          FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Risked punishment by telling the truth.");
+          FUN_00796830(param_1,param_1 + 0x794,1);
+        }
+      }
+    }
+  }
+  fVar6 = fVar5;
+  if (10 < *(int *)(param_1 + 8)) {
+    FUN_00403384();
+    iVar3 = 100 - *(int *)(param_1 + 0x794);
+    fVar7 = in_ST1;
+    fVar6 = in_ST2;
+    if (SBORROW4(100,*(int *)(param_1 + 0x794))) {
+      iVar3 = thunk_FUN_00402974();
+      fVar7 = in_ST1;
+      fVar6 = in_ST2;
+    }
+    in_ST2 = in_ST3;
+    in_ST1 = fVar6;
+    fVar6 = fVar7;
+    if ((fVar5 < ((float10)iVar3 / (float10)_DAT_007b25c8) / (float10)_DAT_007b25cc) &&
+       (*(char *)(param_1 + 0x66d) == '\0')) {
+      *(undefined1 *)(param_1 + 0x66d) = 1;
+      fVar6 = in_ST1;
+      in_ST1 = in_ST2;
+      in_ST2 = in_ST4;
+      FUN_00403384();
+      if (fVar7 < _DAT_007b25d0) {
+        if (*(char *)(param_1 + 0x6c5) == '\0') {
+          uVar4 = FUN_006dc398(*(undefined4 *)PTR_DAT_008de48c,
+                               "A friend of yours has asked your opinion of something she has done. Clearly this friend would like you to voice your approval, but you don\'t like what she\'s done.Will you give your friend a positive, but untruthful reply?"
+                               ,
+                               "This kind of lying is common and can perhaps save you from offending your friend. Being truthful instead has its benefits, not least of which is the reputation you might eventually gain of being a person who gives an honest answer even when it is difficult to do so."
+                               ,0);
+          if (0xffff < uVar4) {
+            uVar4 = thunk_FUN_00402974();
+          }
+          local_a = (short)uVar4;
+        }
+        else {
+          uVar4 = FUN_006dc398(*(undefined4 *)PTR_DAT_008de48c,
+                               "A friend of yours has asked your opinion of something he has done. Clearly this friend would like you to voice your approval, but you don\'t like what he\'s done.Will you give your friend a positive, but untruthful reply?"
+                               ,
+                               "This kind of lying is common and can perhaps save you from offending your friend. Being truthful instead has its benefits, not least of which is the reputation you might eventually gain of being a person who gives an honest answer even when it is difficult to do so."
+                               ,0);
+          if (0xffff < uVar4) {
+            uVar4 = thunk_FUN_00402974();
+          }
+          local_a = (short)uVar4;
+        }
+        if (local_a == 6) {
+          FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Lied to avoid offending a friend.");
+          FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,
+                       "You have saved yourself the awkwardness of offending your friend.",
+                       "This kind of lying is common and can perhaps save you from offending your friend. Being truthful instead has its benefits, not least of which is the reputation you might eventually gain of being a person who gives an honest answer even when it is difficult to do so."
+                       ,0);
+          FUN_00796830(param_1,param_1 + 0x794,0);
+        }
+        else if (local_a == 7) {
+          FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,
+                       "Told the truth at the risk of offending a friend..");
+          FUN_00796830(param_1,param_1 + 0x794,1);
+        }
+      }
+    }
+  }
+  if (8 < *(int *)(param_1 + 8)) {
+    FUN_00403384();
+    iVar3 = 100 - *(int *)(param_1 + 0x794);
+    if (SBORROW4(100,*(int *)(param_1 + 0x794))) {
+      iVar3 = thunk_FUN_00402974();
+    }
+    if ((fVar6 < ((float10)iVar3 / (float10)_DAT_007b25c8) / (float10)_DAT_007b25cc) &&
+       (*(char *)(param_1 + 0x66e) == '\0')) {
+      *(undefined1 *)(param_1 + 0x66e) = 1;
+      FUN_00403384();
+      if (in_ST1 < _DAT_007b25d0) {
+        uVar4 = FUN_006dc398(*(undefined4 *)PTR_DAT_008de48c,
+                             "You made the mistake of lying about the details of something and now a friend is asking to know more. You could confess that you stretched the truth and lose a bit of credibility with your friend or you could lie further to make your story consistent. Will you stretch the truth further?"
+                             ,
+                             "One of the problems with small lies is that they can lead to larger ones. Sometimes it becomes difficult to remember what story to tell. Always giving a true account makes things simpler and will help to make you more trusted among your friends and associates."
+                             ,0);
+        if (0xffff < uVar4) {
+          uVar4 = thunk_FUN_00402974();
+        }
+        if ((short)uVar4 == 6) {
+          FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Lied to cover up another lie.");
+          FUN_00403384();
+          if (_DAT_007b30d8 <= in_ST2) {
+            FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,
+                         "Your friend has discovered your lie and called you on it.",
+                         "One of the problems with small lies is that they can lead to larger ones. Sometimes it becomes difficult to remember what story to tell. Always giving a true account makes things simpler and will help to make you more trusted among your friends and associates."
+                         ,0);
+            FUN_00796830(param_1,param_1 + 0x7a4,0);
+          }
+          else {
+            FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,"Your friend has bought your story.",
+                         "One of the problems with small lies is that they can lead to larger ones. Sometimes it becomes difficult to remember what story to tell. Always giving a true account makes things simpler and will help to make you more trusted among your friends and associates."
+                         ,0);
+          }
+          FUN_00796830(param_1,param_1 + 0x794,0);
+        }
+        else if ((short)uVar4 == 7) {
+          FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,
+                       "Told the truth about a previous lie I had made.");
+          FUN_00796830(param_1,param_1 + 0x794,1);
+        }
+      }
+    }
+  }
+  return;
+}
+

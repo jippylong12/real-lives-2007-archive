@@ -1,0 +1,22 @@
+
+undefined1 FUN_0043cd34(void)
+
+{
+  int iVar1;
+  undefined1 local_5;
+  
+  if (DAT_008dfa48 == 0) {
+    local_5 = 0;
+  }
+  else {
+    iVar1 = (*DAT_008dfa1c)();
+    if ((iVar1 == 0) || (iVar1 = (*DAT_008dfa18)(), iVar1 == 0)) {
+      local_5 = 0;
+    }
+    else {
+      local_5 = 1;
+    }
+  }
+  return local_5;
+}
+

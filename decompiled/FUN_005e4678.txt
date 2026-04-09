@@ -1,0 +1,66 @@
+
+void FUN_005e4678(undefined4 param_1,ushort *param_2,uint *param_3,undefined1 *param_4,
+                 undefined1 *param_5,undefined4 param_6,undefined4 param_7,undefined4 param_8,
+                 undefined4 param_9,undefined1 *param_10,ushort *param_11,undefined1 *param_12,
+                 undefined4 param_13)
+
+{
+  char cVar1;
+  byte bVar2;
+  
+  FUN_00404dd8(param_13,param_2 + 1);
+  bVar2 = (byte)param_2[0x52];
+  if (bVar2 < 0x18) {
+    *param_12 = (&DAT_008cc54c)[bVar2];
+  }
+  else {
+    *param_12 = 0;
+  }
+  *param_11 = 0;
+  switch(bVar2) {
+  case 1:
+  case 9:
+  case 0xf:
+    *param_11 = param_2[0x53];
+    cVar1 = *(char *)((int)param_2 + 0xa5);
+    if (cVar1 == '\x1f') {
+      *param_12 = 0x17;
+    }
+    else if (cVar1 == ' ') {
+      *param_12 = 0x18;
+    }
+    else if (cVar1 == '2') {
+      *param_12 = 0x23;
+    }
+    break;
+  case 3:
+    *param_11 = 0;
+    bVar2 = *(byte *)((int)param_2 + 0xa5);
+    if ((0x15 < bVar2) && (bVar2 < 0x25)) {
+      *param_12 = (&DAT_008cc54e)[bVar2];
+    }
+    break;
+  case 6:
+    if (*(char *)((int)param_2 + 0xa5) == '\x1d') {
+      *param_12 = 0xe;
+    }
+    break;
+  case 7:
+    if (*(char *)((int)param_2 + 0xa5) == '\x15') {
+      *param_12 = 7;
+    }
+    break;
+  case 8:
+    *param_11 = (ushort)(byte)param_2[0x54];
+  }
+  *param_10 = (char)param_2[0x57];
+  FUN_00404dd8(param_9,param_2 + 0xbd);
+  FUN_00404dd8(param_8,param_2 + 0x58);
+  FUN_00404dd8(param_7,(int)param_2 + 0x115);
+  FUN_00404dd8(param_6,(int)param_2 + 0x3f);
+  *param_5 = *(undefined1 *)((int)param_2 + 0xaf);
+  *param_4 = *(undefined1 *)((int)param_2 + 0x1df);
+  *param_3 = (uint)*param_2;
+  return;
+}
+

@@ -1,0 +1,87 @@
+
+undefined4
+FUN_00562c00(int param_1,int param_2,int param_3,int param_4,char *param_5,int param_6,int param_7,
+            int param_8)
+
+{
+  undefined4 uVar1;
+  int *piVar2;
+  int iVar3;
+  bool bVar4;
+  uint local_10;
+  int local_8;
+  
+  if (((param_5 == (char *)0x0) || (*param_5 != s_1_1_2_008ca589[0])) || (param_4 != 0x134)) {
+    uVar1 = 0xfffffffa;
+  }
+  else {
+    *(undefined1 *)(param_1 + 0x18) = 0;
+    if (*(int *)(param_1 + 0x11c) == 0) {
+      *(undefined1 **)(param_1 + 0x11c) = &LAB_0055f558;
+      *(undefined4 *)(param_1 + 0x124) = 0;
+    }
+    if (*(int *)(param_1 + 0x120) == 0) {
+      *(undefined1 **)(param_1 + 0x120) = &LAB_0055f548;
+    }
+    local_8 = param_2;
+    if (param_2 == -1) {
+      local_8 = 6;
+    }
+    bVar4 = param_8 < 0;
+    if (bVar4) {
+      param_8 = -param_8;
+    }
+    local_10 = (uint)bVar4;
+    if (((((param_7 < 1) || (9 < param_7)) || ((param_3 != 8 || ((param_8 < 8 || (0xf < param_8)))))
+         ) || (local_8 < 0)) || (((9 < local_8 || (param_6 < 0)) || (2 < param_6)))) {
+      uVar1 = 0xfffffffe;
+    }
+    else {
+      piVar2 = (int *)FUN_0055f594(param_1,1,0x16bc);
+      if (piVar2 == (int *)0x0) {
+        uVar1 = 0xfffffffc;
+      }
+      else {
+        *(int **)(param_1 + 0x118) = piVar2;
+        *piVar2 = param_1;
+        piVar2[6] = local_10;
+        piVar2[10] = param_8;
+        iVar3 = 1 << ((byte)param_8 & 0x1f);
+        piVar2[9] = iVar3;
+        piVar2[0xb] = iVar3 + -1;
+        piVar2[0x12] = param_7 + 7;
+        iVar3 = 1 << ((byte)(param_7 + 7) & 0x1f);
+        piVar2[0x11] = iVar3;
+        piVar2[0x13] = iVar3 + -1;
+        piVar2[0x14] = (piVar2[0x12] + 2U) / 3;
+        iVar3 = FUN_0055f594(param_1,piVar2[9],2);
+        piVar2[0xc] = iVar3;
+        iVar3 = FUN_0055f594(param_1,piVar2[9],2);
+        piVar2[0xe] = iVar3;
+        iVar3 = FUN_0055f594(param_1,piVar2[0x11],2);
+        piVar2[0xf] = iVar3;
+        iVar3 = 1 << ((char)param_7 + 6U & 0x1f);
+        piVar2[0x5a4] = iVar3;
+        iVar3 = FUN_0055f594(param_1,iVar3,4);
+        piVar2[2] = iVar3;
+        piVar2[3] = piVar2[0x5a4] << 2;
+        if (((piVar2[0xc] == 0) || (piVar2[0xe] == 0)) || ((piVar2[0xf] == 0 || (piVar2[2] == 0))))
+        {
+          FUN_0040322c(param_1 + 0x18,&DAT_008ca618);
+          FUN_00563224(param_1);
+          uVar1 = 0xfffffffc;
+        }
+        else {
+          piVar2[0x5a6] = iVar3 + (piVar2[0x5a4] & 0xfffffffeU);
+          piVar2[0x5a3] = piVar2[2] + piVar2[0x5a4] * 3;
+          piVar2[0x1e] = local_8;
+          piVar2[0x1f] = param_6;
+          *(undefined1 *)((int)piVar2 + 0x1d) = 8;
+          uVar1 = FUN_00562e84(param_1);
+        }
+      }
+    }
+  }
+  return uVar1;
+}
+

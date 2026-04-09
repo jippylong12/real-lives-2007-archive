@@ -1,0 +1,22 @@
+
+void FUN_0042c038(void)
+
+{
+  int iVar1;
+  undefined4 extraout_EDX;
+  undefined4 uVar2;
+  
+  iVar1 = FUN_0040412c();
+  uVar2 = extraout_EDX;
+  if (*(char *)(iVar1 + 0x10) == '\x01') {
+    FUN_00403d60(*(undefined4 *)(iVar1 + 0xc));
+    uVar2 = 0;
+    *(undefined4 *)(iVar1 + 0xc) = 0;
+  }
+  FUN_00403d50(iVar1,CONCAT31((int3)((uint)uVar2 >> 8),(char)extraout_EDX) & 0xfffffffc);
+  if ('\0' < (char)extraout_EDX) {
+    FUN_00404114(iVar1);
+  }
+  return;
+}
+

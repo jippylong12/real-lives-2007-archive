@@ -1,0 +1,60 @@
+
+void FUN_005e6fe4(int param_1,char param_2)
+
+{
+  char cVar1;
+  int iVar2;
+  undefined2 extraout_var;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uVar3;
+  undefined4 uStack_1c;
+  undefined1 *puStack_18;
+  undefined1 *puStack_14;
+  
+  if ((*(byte *)(param_1 + 0x1c) & 0x10) != 0) {
+    puStack_14 = (undefined1 *)0x5e7006;
+    cVar1 = FUN_005a222c(*(undefined4 *)(*(int *)(param_1 + 0x344) + 0x40));
+    if (cVar1 != '\0') {
+      if (param_2 == '\0') {
+        puStack_14 = (undefined1 *)0x5e70a0;
+        cVar1 = FUN_005e7824(param_1);
+        if (cVar1 != '\0') {
+          puStack_18 = &LAB_005e70c3;
+          uStack_1c = *in_FS_OFFSET;
+          *in_FS_OFFSET = &uStack_1c;
+          puStack_14 = &stack0xfffffffc;
+          FUN_005e879c(param_1);
+          *in_FS_OFFSET = uStack_1c;
+        }
+      }
+      else {
+        puStack_14 = (undefined1 *)0x5e7021;
+        iVar2 = FUN_00421f24(*(undefined4 *)(param_1 + 0x354));
+        if (iVar2 < 1) {
+          puStack_14 = (undefined1 *)0x5e7092;
+          FUN_0040eac0(PTR_DAT_00408a88,1,
+                       "You must define at least one field before you can open an in-memory table at design-time"
+                      );
+          puStack_14 = (undefined1 *)0x5e7097;
+          FUN_0040452c();
+        }
+        else {
+          puStack_14 = (undefined1 *)0x5e702c;
+          cVar1 = FUN_005e7824(param_1);
+          if (cVar1 == '\0') {
+            puStack_18 = &LAB_005e7075;
+            uStack_1c = *in_FS_OFFSET;
+            *in_FS_OFFSET = &uStack_1c;
+            uVar3 = 0;
+            puStack_14 = &stack0xfffffffc;
+            FUN_005e7c88(param_1,0,CONCAT22(extraout_var,1),0,0,0,0,0xffffffff,0x200,0x1000,0,0,0,0)
+            ;
+            *in_FS_OFFSET = uVar3;
+          }
+        }
+      }
+    }
+  }
+  return;
+}
+

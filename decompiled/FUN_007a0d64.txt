@@ -1,0 +1,74 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_007a0d64(int param_1)
+
+{
+  undefined1 *puVar1;
+  int *piVar2;
+  undefined4 *in_FS_OFFSET;
+  undefined1 uVar3;
+  undefined4 uStack_24;
+  undefined1 *puStack_20;
+  undefined1 *puStack_1c;
+  undefined4 local_18;
+  undefined4 local_14;
+  undefined4 local_10;
+  undefined4 local_c;
+  int local_8;
+  
+  puStack_1c = &stack0xfffffffc;
+  local_c = 0;
+  local_10 = 0;
+  local_14 = 0;
+  local_18 = 0;
+  puStack_20 = &LAB_007a0ec2;
+  uStack_24 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_24;
+  local_8 = param_1;
+  if (_DAT_007a0ed0 <= (float10)*(float *)(param_1 + 0x714)) {
+    if (_DAT_007a0ef4 <= (float10)*(float *)(param_1 + 0x714)) {
+      if (_DAT_007a0f18 <= (float10)*(float *)(param_1 + 0x714)) {
+        piVar2 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                                     "FourthReligion");
+        (**(code **)(*piVar2 + 0x60))(piVar2,&local_18);
+        uVar3 = local_8 + 0x71c == 0;
+        FUN_00404bc8(local_8 + 0x71c,local_18);
+      }
+      else {
+        puStack_1c = &stack0xfffffffc;
+        piVar2 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                                     "ThirdReligion");
+        (**(code **)(*piVar2 + 0x60))(piVar2,&local_14);
+        uVar3 = local_8 + 0x71c == 0;
+        FUN_00404bc8(local_8 + 0x71c,local_14);
+      }
+    }
+    else {
+      puStack_1c = &stack0xfffffffc;
+      piVar2 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                                   "SecondReligion");
+      (**(code **)(*piVar2 + 0x60))(piVar2,&local_10);
+      uVar3 = local_8 + 0x71c == 0;
+      FUN_00404bc8(local_8 + 0x71c,local_10);
+    }
+  }
+  else {
+    puStack_1c = &stack0xfffffffc;
+    piVar2 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"FirstReligion");
+    (**(code **)(*piVar2 + 0x60))(piVar2,&local_c);
+    uVar3 = local_8 + 0x71c == 0;
+    FUN_00404bc8(local_8 + 0x71c,local_c);
+  }
+  FUN_00404f9c(*(undefined4 *)(local_8 + 0x71c),&DAT_007a0f5c);
+  if ((bool)uVar3) {
+    FUN_00404bc8(local_8 + 0x71c,"non-religious");
+  }
+  puVar1 = puStack_1c;
+  *in_FS_OFFSET = uStack_24;
+  puStack_1c = &LAB_007a0ec9;
+  puStack_20 = (undefined1 *)0x7a0ec1;
+  FUN_00404b98(&local_18,4,puVar1);
+  return;
+}
+

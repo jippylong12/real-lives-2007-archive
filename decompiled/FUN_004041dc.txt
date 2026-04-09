@@ -1,0 +1,21 @@
+
+undefined4 * FUN_004041dc(undefined4 *param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined4 uStack_10;
+  undefined4 uStack_c;
+  undefined4 uStack_8;
+  undefined1 *puStack_4;
+  
+  if (1 < DAT_008c502c) {
+    uStack_10 = 0x4041ed;
+    uStack_c = param_3;
+    uStack_8 = param_2;
+    puStack_4 = (undefined1 *)param_1;
+    FUN_004041bc();
+    param_1 = &uStack_10;
+    (*DAT_008df014)();
+  }
+  return param_1;
+}
+

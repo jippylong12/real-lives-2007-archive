@@ -1,0 +1,828 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_008a5cc0(int param_1)
+
+{
+  char *pcVar1;
+  char cVar2;
+  int *piVar3;
+  int iVar4;
+  int iVar5;
+  int iVar6;
+  char *unaff_EBX;
+  float *in_FS_OFFSET;
+  bool bVar7;
+  undefined1 uVar8;
+  float10 in_ST0;
+  float10 fVar9;
+  float10 in_ST1;
+  float10 in_ST2;
+  undefined4 local_100;
+  char *local_fc;
+  undefined *local_f8;
+  char *local_f4;
+  undefined4 local_f0;
+  undefined1 local_ec [4];
+  char *local_e8;
+  undefined *local_e4;
+  char *local_e0;
+  undefined4 local_dc;
+  undefined1 local_d8 [4];
+  char *local_d4;
+  undefined4 local_d0;
+  undefined *local_cc;
+  char *local_c8;
+  undefined *local_c4;
+  undefined *local_c0;
+  char *local_bc;
+  char *local_b8;
+  char *local_b4;
+  char *local_b0;
+  undefined8 local_ac;
+  char *local_a4;
+  char *local_a0;
+  undefined2 local_9c;
+  undefined2 uStack_9a;
+  char *local_98;
+  char *local_94;
+  char *local_90;
+  char *local_8c;
+  char *local_88;
+  char *local_84;
+  char *local_80;
+  char *local_7c;
+  undefined *local_78;
+  char *local_74;
+  char *local_70;
+  char *local_6c;
+  char *local_68;
+  char *local_64;
+  int local_60;
+  char *local_5c;
+  char *local_58;
+  char *local_54;
+  char *local_50;
+  undefined *local_4c;
+  undefined *local_48;
+  undefined *puStack_44;
+  undefined2 uStack_40;
+  undefined2 uStack_3e;
+  char *local_3c;
+  char *local_38;
+  char *local_34;
+  char *pcStack_30;
+  undefined4 uStack_2c;
+  char *local_28;
+  char *local_24;
+  float local_20;
+  char *local_1c;
+  char *local_18;
+  int local_10;
+  char *local_c;
+  int local_8;
+  
+  local_18 = &stack0xfffffffc;
+  local_10 = 0x1f;
+  do {
+    local_10 = local_10 + -1;
+  } while (local_10 != 0);
+  local_1c = &LAB_008a6dcd;
+  local_20 = *in_FS_OFFSET;
+  *in_FS_OFFSET = (float)&local_20;
+  local_8 = param_1;
+  if (*(char *)(*(int *)PTR_DAT_008de32c + 0x6c5) == '\0') {
+    local_24 = (char *)0x8a5d0e;
+    FUN_00404c0c(&local_c,&DAT_008a6df0);
+  }
+  else {
+    local_24 = (char *)0x8a5cff;
+    local_18 = &stack0xfffffffc;
+    FUN_00404c0c(&local_c,&DAT_008a6de4);
+  }
+  local_24 = (char *)0x8a5d21;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"Population");
+  local_24 = (char *)0x8a5d26;
+  iVar4 = (**(code **)(*piVar3 + 0x58))();
+  if (iVar4 < 0x989681) {
+    local_24 = (char *)0x8a5d49;
+    FUN_00404c0c(&stack0xffffffec,&DAT_008a6e24);
+  }
+  else {
+    local_24 = (char *)0x8a5d3a;
+    FUN_00404c0c(&stack0xffffffec,&DAT_008a6e14);
+  }
+  if (*(char *)(*(int *)PTR_DAT_008de32c + 0x7d5) == '\0') {
+    local_24 = (char *)0x8a5da9;
+    piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"ProdPerCapita");
+    local_24 = (char *)0x8a5dae;
+    iVar4 = (**(code **)(*piVar3 + 0x58))();
+    if (4999 < iVar4) {
+      local_24 = (char *)0x8a5dc8;
+      piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"Population");
+      local_24 = "=@B\x0f";
+      iVar4 = (**(code **)(*piVar3 + 0x58))();
+      if (999999 < iVar4) {
+        local_24 = (char *)0x8a5df0;
+        FUN_00404c0c(&local_10," in a small town");
+        goto LAB_008a5df0;
+      }
+    }
+    local_24 = (char *)0x8a5de1;
+    FUN_00404c0c(&local_10," in a village");
+  }
+  else {
+    local_24 = (char *)0x8a5d6c;
+    piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"Population");
+    local_24 = (char *)0x8a5d71;
+    iVar4 = (**(code **)(*piVar3 + 0x58))();
+    if (iVar4 < 0x989681) {
+      local_24 = (char *)0x8a5d94;
+      FUN_00404c0c(&local_10," in the town of ");
+    }
+    else {
+      local_24 = (char *)0x8a5d85;
+      FUN_00404c0c(&local_10," in the city of ");
+    }
+  }
+LAB_008a5df0:
+  local_24 = (char *)0x8a5e03;
+  iVar4 = FUN_00405194(&DAT_008a6eb8,*(undefined4 *)(local_8 + 0x888));
+  local_24 = (char *)0x8a5e13;
+  iVar5 = FUN_00404e50(*(undefined4 *)(local_8 + 0x888));
+  iVar6 = iVar5 + -1;
+  if (SBORROW4(iVar5,1)) {
+    local_24 = (char *)0x8a5e1d;
+    iVar6 = thunk_FUN_00402974();
+  }
+  if (iVar4 == iVar6) {
+    local_24 = (char *)0x8a5e2e;
+    FUN_00404c0c(&local_18,&DAT_008a6ec4);
+  }
+  else {
+    local_24 = (char *)0x8a5e3d;
+    FUN_00404c0c(&local_18,&DAT_008a6ed0);
+  }
+  local_24 = (char *)0x8a5e50;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"PercentUrban");
+  local_24 = (char *)0x8a5e55;
+  iVar4 = (**(code **)(*piVar3 + 0x58))();
+  if (*(char *)(*(int *)PTR_DAT_008de32c + 0x7d5) == '\0') {
+    if (SBORROW4(100,iVar4)) {
+      local_24 = (char *)0x8a5eaa;
+      thunk_FUN_00402974(100 - iVar4,&local_38);
+    }
+    local_24 = (char *)0x8a5eaf;
+    FUN_0040a09c();
+    local_24 = local_38;
+    local_28 = "% of ";
+    uStack_2c = *(undefined4 *)(local_8 + 0x888);
+    pcStack_30 = "\'s population is rural.";
+    local_34 = (char *)0x8a5ed2;
+    FUN_00404f10(&local_28,4);
+  }
+  else {
+    local_24 = (char *)0x8a5e73;
+    FUN_0040a09c(iVar4,&local_34);
+    local_24 = local_34;
+    local_28 = "% of ";
+    uStack_2c = *(undefined4 *)(local_8 + 0x888);
+    pcStack_30 = "\'s population is urban.";
+    local_34 = (char *)0x8a5e96;
+    FUN_00404f10(&local_28,4);
+  }
+  local_34 = (char *)0x8a5ee5;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"Population");
+  local_34 = (char *)0x8a5eea;
+  local_3c = (char *)(**(code **)(*piVar3 + 0x58))();
+  fVar9 = (float10)(int)local_3c;
+  local_48 = SUB104(fVar9,0);
+  puStack_44 = (undefined *)((unkuint10)fVar9 >> 0x20);
+  uStack_40 = (undefined2)((unkuint10)fVar9 >> 0x40);
+  local_34 = (char *)0x8a5f07;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"BirthRate");
+  local_34 = (char *)0x8a5f0c;
+  (**(code **)(*piVar3 + 0x54))();
+  local_20 = (float)((float10)*(double *)(local_8 + 0x868) /
+                    ((float10)CONCAT28(uStack_40,CONCAT44(puStack_44,local_48)) * in_ST0));
+  if (_DAT_008a6f50 <= local_20) {
+    local_34 = "The odds of being born in ";
+    local_38 = *(char **)(local_8 + 0x888);
+    local_3c = " are 1 in ";
+    fVar9 = (float10)local_20;
+    local_48 = SUB104(fVar9,0);
+    puStack_44 = (undefined *)((unkuint10)fVar9 >> 0x20);
+    uStack_40 = (undefined2)((unkuint10)fVar9 >> 0x40);
+    local_4c = (undefined *)0x8a5fa6;
+    FUN_0040c0a0("###,##0",&local_50);
+    uStack_40 = SUB42(local_50,0);
+    uStack_3e = (undefined2)((uint)local_50 >> 0x10);
+    puStack_44 = &DAT_008a6fa4;
+    local_48 = &DAT_008a6fb0;
+    local_4c = &DAT_008a6fb0;
+    local_50 = "Source: US Census Bureau International Database";
+    local_54 = (char *)0x8a5fca;
+    FUN_00404f10(&local_1c,8);
+  }
+  else {
+    local_34 = "The odds of being born in ";
+    local_38 = *(char **)(local_8 + 0x888);
+    local_3c = " are 1 in ";
+    fVar9 = (float10)local_20;
+    local_48 = SUB104(fVar9,0);
+    puStack_44 = (undefined *)((unkuint10)fVar9 >> 0x20);
+    uStack_40 = (undefined2)((unkuint10)fVar9 >> 0x40);
+    local_4c = (undefined *)0x8a5f56;
+    FUN_0040c0a0("###.#",&local_4c);
+    uStack_40 = SUB42(local_4c,0);
+    uStack_3e = (undefined2)((uint)local_4c >> 0x10);
+    puStack_44 = &DAT_008a6fa4;
+    local_48 = &DAT_008a6fb0;
+    local_4c = &DAT_008a6fb0;
+    local_50 = "Source: US Census Bureau International Database";
+    local_54 = (char *)0x8a5f7a;
+    FUN_00404f10(&local_1c,8);
+  }
+  bVar7 = *(char *)(*(int *)PTR_DAT_008de32c + 0x7d5) == '\0';
+  if (bVar7) {
+    local_54 = (char *)0x8a6415;
+    FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x708),"state");
+    local_80 = unaff_EBX;
+    if (!bVar7) {
+      local_54 = (char *)0x8a642e;
+      FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x708),"county");
+      if (!bVar7) {
+        local_54 = (char *)0x8a6447;
+        FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x708),"canton");
+        if (!bVar7) {
+          local_54 = (char *)0x8a6460;
+          FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x708),"republic");
+          if (!bVar7) {
+            local_54 = (char *)0x8a653d;
+            FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x708),"island");
+            if (bVar7) {
+              local_54 = "www.census.gov/ipc/www/idbnew.html";
+              local_58 = "You were born today a ";
+              local_5c = local_c;
+              local_60 = local_10;
+              local_64 = " on the ";
+              local_68 = *(char **)(*(int *)PTR_DAT_008de32c + 0x708);
+              local_6c = " of ";
+              local_70 = *(char **)(*(int *)PTR_DAT_008de32c + 0x718);
+              local_74 = " in ";
+              local_78 = *(undefined **)(local_8 + 0x888);
+              local_7c = ", not far from ";
+              local_80 = *(char **)(*(int *)PTR_DAT_008de32c + 0x54);
+              local_84 = ". Your parents have named you ";
+              local_88 = *(char **)(*(int *)PTR_DAT_008de32c + 0xe0);
+              local_8c = ". ";
+              local_90 = *(char **)(*(int *)PTR_DAT_008de32c + 0x278);
+              local_94 = "...";
+              local_98 = (char *)0x8a65ca;
+              FUN_00404f10(&local_84,0x10);
+              local_98 = local_84;
+              local_9c = SUB42(local_28,0);
+              uStack_9a = (undefined2)((uint)local_28 >> 0x10);
+              local_a0 = " ";
+              local_a4 = local_1c;
+              local_ac = (double)CONCAT44(0x8a65e9,(undefined4)local_ac);
+              FUN_00404f10(&local_88,3);
+              pcVar1 = local_90;
+              local_90 = (char *)0x8a65fc;
+              FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,pcVar1,local_88);
+            }
+            else {
+              local_54 = (char *)0x8a6618;
+              FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x708),"Island");
+              if (bVar7) {
+                local_54 = "www.census.gov/ipc/www/idbnew.html";
+                local_58 = "You were born today a ";
+                local_5c = local_c;
+                local_60 = local_10;
+                local_64 = " on ";
+                local_68 = *(char **)(local_8 + 0x888);
+                local_6c = local_18;
+                local_70 = *(char **)(*(int *)PTR_DAT_008de32c + 0x718);
+                local_74 = " ";
+                local_78 = *(undefined **)(*(int *)PTR_DAT_008de32c + 0x708);
+                local_7c = ", not far from the ";
+                local_84 = " of ";
+                local_88 = *(char **)(*(int *)PTR_DAT_008de32c + 0x54);
+                local_8c = ". Your parents have named you ";
+                local_90 = *(char **)(*(int *)PTR_DAT_008de32c + 0xe0);
+                local_94 = ". ";
+                local_98 = *(char **)(*(int *)PTR_DAT_008de32c + 0x278);
+                local_9c = 0x7094;
+                uStack_9a = 0x8a;
+                local_a0 = (char *)0x8a66ae;
+                FUN_00404f10(&local_8c,0x12);
+                local_a0 = local_8c;
+                local_a4 = local_28;
+                local_ac = (double)CONCAT44(&DAT_008a70a0,local_1c);
+                local_b0 = (char *)0x8a66d0;
+                FUN_00404f10(&local_90,3);
+                pcVar1 = local_90;
+                local_90 = (char *)0x8a66e3;
+                FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,pcVar1,pcVar1);
+              }
+              else {
+                local_54 = "www.census.gov/ipc/www/idbnew.html";
+                local_58 = "You were born today a ";
+                local_5c = local_c;
+                local_60 = local_10;
+                local_64 = " in ";
+                local_68 = *(char **)(local_8 + 0x888);
+                local_6c = local_18;
+                local_70 = *(char **)(*(int *)PTR_DAT_008de32c + 0x718);
+                local_74 = " ";
+                local_78 = *(undefined **)(*(int *)PTR_DAT_008de32c + 0x708);
+                local_7c = ", not far from the ";
+                local_84 = " of ";
+                local_88 = *(char **)(*(int *)PTR_DAT_008de32c + 0x54);
+                local_8c = ". Your parents have named you ";
+                local_90 = *(char **)(*(int *)PTR_DAT_008de32c + 0xe0);
+                local_94 = ". ";
+                local_98 = *(char **)(*(int *)PTR_DAT_008de32c + 0x278);
+                local_9c = 0x7094;
+                uStack_9a = 0x8a;
+                local_a0 = (char *)0x8a6778;
+                FUN_00404f10(&local_94,0x12);
+                local_a0 = local_94;
+                local_a4 = local_28;
+                local_ac = (double)CONCAT44(&DAT_008a70a0,local_1c);
+                local_b0 = (char *)0x8a679a;
+                FUN_00404f10(&local_98,3);
+                pcVar1 = local_90;
+                local_90 = (char *)0x8a67ad;
+                FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,pcVar1,local_98);
+              }
+            }
+            goto LAB_008a67ad;
+          }
+        }
+      }
+    }
+    local_54 = "www.census.gov/ipc/www/idbnew.html";
+    local_58 = "You were born today a ";
+    local_5c = local_c;
+    local_60 = local_10;
+    local_64 = " in the ";
+    local_68 = *(char **)(*(int *)PTR_DAT_008de32c + 0x708);
+    local_6c = " of ";
+    local_70 = *(char **)(*(int *)PTR_DAT_008de32c + 0x718);
+    local_74 = " in ";
+    local_78 = *(undefined **)(local_8 + 0x888);
+    local_7c = ", not far from the ";
+    local_84 = " of ";
+    local_88 = *(char **)(*(int *)PTR_DAT_008de32c + 0x54);
+    local_8c = ". Your parents have named you ";
+    local_90 = *(char **)(*(int *)PTR_DAT_008de32c + 0xe0);
+    local_94 = ". ";
+    local_98 = *(char **)(*(int *)PTR_DAT_008de32c + 0x278);
+    local_9c = 0x7094;
+    uStack_9a = 0x8a;
+    local_a0 = (char *)0x8a64f5;
+    FUN_00404f10(&local_7c,0x12);
+    local_a0 = local_7c;
+    local_a4 = local_28;
+    local_ac = (double)CONCAT44(&DAT_008a70a0,local_1c);
+    local_b0 = (char *)0x8a6511;
+    FUN_00404f10(&local_80,3);
+    pcVar1 = local_90;
+    local_90 = (char *)0x8a6521;
+    FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,pcVar1,local_80);
+  }
+  else {
+    local_54 = (char *)0x8a5ffb;
+    FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x54),
+                 *(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x718));
+    if (bVar7) {
+      local_54 = "www.census.gov/ipc/www/idbnew.html";
+      local_58 = "You were born today a ";
+      local_5c = local_c;
+      local_60 = local_10;
+      local_64 = *(char **)(*(int *)PTR_DAT_008de32c + 0x54);
+      local_68 = " in ";
+      local_6c = *(char **)(local_8 + 0x888);
+      local_70 = ". Your parents have named you ";
+      local_74 = *(char **)(*(int *)PTR_DAT_008de32c + 0xe0);
+      local_78 = &DAT_008a7088;
+      local_7c = *(char **)(*(int *)PTR_DAT_008de32c + 0x278);
+      local_80 = "...";
+      local_84 = (char *)0x8a605f;
+      FUN_00404f10(&local_54,0xb);
+      local_84 = local_54;
+      local_88 = local_28;
+      local_8c = " ";
+      local_90 = local_1c;
+      local_94 = (char *)0x8a607b;
+      FUN_00404f10(&local_58,3);
+      pcVar1 = local_90;
+      local_90 = (char *)0x8a608b;
+      FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,pcVar1,local_58);
+    }
+    else {
+      local_54 = (char *)0x8a60a7;
+      FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x708),"state");
+      if (!bVar7) {
+        local_54 = (char *)0x8a60c0;
+        FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x708),"county");
+        if (!bVar7) {
+          local_54 = (char *)0x8a60d9;
+          FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x708),"canton");
+          if (!bVar7) {
+            local_54 = (char *)0x8a60f2;
+            FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x708),"republic");
+            if (!bVar7) {
+              local_54 = (char *)0x8a61c2;
+              FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x708),"island");
+              if (bVar7) {
+                local_54 = "www.census.gov/ipc/www/idbnew.html";
+                local_58 = "You were born today a ";
+                local_5c = local_c;
+                local_60 = local_10;
+                local_64 = *(char **)(*(int *)PTR_DAT_008de32c + 0x54);
+                local_68 = " on the ";
+                local_6c = *(char **)(*(int *)PTR_DAT_008de32c + 0x708);
+                local_70 = " of ";
+                local_74 = *(char **)(*(int *)PTR_DAT_008de32c + 0x718);
+                local_78 = &DAT_008a7050;
+                local_7c = *(char **)(local_8 + 0x888);
+                local_80 = ". Your parents have named you ";
+                local_84 = *(char **)(*(int *)PTR_DAT_008de32c + 0xe0);
+                local_88 = ". ";
+                local_8c = *(char **)(*(int *)PTR_DAT_008de32c + 0x278);
+                local_90 = "...";
+                local_94 = (char *)0x8a624a;
+                FUN_00404f10(&local_64,0xf);
+                local_94 = local_64;
+                local_98 = local_28;
+                local_9c = 0x70a0;
+                uStack_9a = 0x8a;
+                local_a0 = local_1c;
+                local_a4 = (char *)0x8a6266;
+                FUN_00404f10(&local_68,3);
+                pcVar1 = local_90;
+                local_90 = (char *)0x8a6276;
+                FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,pcVar1,local_68);
+              }
+              else {
+                local_54 = (char *)0x8a6292;
+                FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x708),"Island");
+                if (bVar7) {
+                  local_54 = "www.census.gov/ipc/www/idbnew.html";
+                  local_58 = "You were born today a ";
+                  local_5c = local_c;
+                  local_60 = local_10;
+                  local_64 = *(char **)(*(int *)PTR_DAT_008de32c + 0x54);
+                  local_68 = " on ";
+                  local_6c = *(char **)(local_8 + 0x888);
+                  local_70 = "\'s ";
+                  local_74 = *(char **)(*(int *)PTR_DAT_008de32c + 0x718);
+                  local_78 = &DAT_008a70a0;
+                  local_7c = *(char **)(*(int *)PTR_DAT_008de32c + 0x708);
+                  local_80 = ". Your parents have named you ";
+                  local_84 = *(char **)(*(int *)PTR_DAT_008de32c + 0xe0);
+                  local_88 = ". ";
+                  local_8c = *(char **)(*(int *)PTR_DAT_008de32c + 0x278);
+                  local_90 = "...";
+                  local_94 = (char *)0x8a631a;
+                  FUN_00404f10(&local_6c,0xf);
+                  local_94 = local_6c;
+                  local_98 = local_28;
+                  local_9c = 0x70a0;
+                  uStack_9a = 0x8a;
+                  local_a0 = local_1c;
+                  local_a4 = (char *)0x8a6336;
+                  FUN_00404f10(&local_70,3);
+                  pcVar1 = local_90;
+                  local_90 = (char *)0x8a6346;
+                  FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,pcVar1,local_70);
+                }
+                else {
+                  local_54 = "www.census.gov/ipc/www/idbnew.html";
+                  local_58 = "You were born today a ";
+                  local_5c = local_c;
+                  local_60 = local_10;
+                  local_64 = *(char **)(*(int *)PTR_DAT_008de32c + 0x54);
+                  local_68 = " in ";
+                  local_6c = *(char **)(local_8 + 0x888);
+                  local_70 = "\'s ";
+                  local_74 = *(char **)(*(int *)PTR_DAT_008de32c + 0x718);
+                  local_78 = &DAT_008a70a0;
+                  local_7c = *(char **)(*(int *)PTR_DAT_008de32c + 0x708);
+                  local_80 = ". Your parents have named you ";
+                  local_84 = *(char **)(*(int *)PTR_DAT_008de32c + 0xe0);
+                  local_88 = ". ";
+                  local_8c = *(char **)(*(int *)PTR_DAT_008de32c + 0x278);
+                  local_90 = "...";
+                  local_94 = (char *)0x8a63cd;
+                  FUN_00404f10(&local_74,0xf);
+                  local_94 = local_74;
+                  local_98 = local_28;
+                  local_9c = 0x70a0;
+                  uStack_9a = 0x8a;
+                  local_a0 = local_1c;
+                  local_a4 = (char *)0x8a63e9;
+                  FUN_00404f10(&local_78,3);
+                  pcVar1 = local_90;
+                  local_90 = (char *)0x8a63f9;
+                  FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,pcVar1,local_78);
+                }
+              }
+              goto LAB_008a67ad;
+            }
+          }
+        }
+      }
+      local_54 = "www.census.gov/ipc/www/idbnew.html";
+      local_58 = "You were born today a ";
+      local_5c = local_c;
+      local_60 = local_10;
+      local_64 = *(char **)(*(int *)PTR_DAT_008de32c + 0x54);
+      local_68 = " in the ";
+      local_6c = *(char **)(*(int *)PTR_DAT_008de32c + 0x708);
+      local_70 = " of ";
+      local_74 = *(char **)(*(int *)PTR_DAT_008de32c + 0x718);
+      local_78 = &DAT_008a7050;
+      local_7c = *(char **)(local_8 + 0x888);
+      local_80 = ". Your parents have named you ";
+      local_84 = *(char **)(*(int *)PTR_DAT_008de32c + 0xe0);
+      local_88 = ". ";
+      local_8c = *(char **)(*(int *)PTR_DAT_008de32c + 0x278);
+      local_90 = "...";
+      local_94 = (char *)0x8a617a;
+      FUN_00404f10(&local_5c,0xf);
+      local_94 = local_5c;
+      local_98 = local_28;
+      local_9c = 0x70a0;
+      uStack_9a = 0x8a;
+      local_a0 = local_1c;
+      local_a4 = (char *)0x8a6196;
+      FUN_00404f10(&local_60,3);
+      pcVar1 = local_90;
+      local_90 = (char *)0x8a61a6;
+      FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,pcVar1,local_60);
+    }
+  }
+LAB_008a67ad:
+  local_90 = (char *)0x8a67c0;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"AtWar");
+  local_90 = (char *)0x8a67c5;
+  cVar2 = (**(code **)(*piVar3 + 0x44))();
+  uVar8 = cVar2 == '\0';
+  if ((bool)uVar8) goto LAB_008a6d85;
+  *(undefined1 *)(*(int *)PTR_DAT_008de32c + 0x14) = 1;
+  *(undefined1 *)(*(int *)PTR_DAT_008de32c + 0x7e4) = 1;
+  local_90 = (char *)0x8a67f9;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"WarProvince");
+  local_90 = (char *)0x8a6804;
+  (**(code **)(*piVar3 + 0x60))(piVar3,&local_9c);
+  local_90 = (char *)0x8a6814;
+  FUN_00404f9c(CONCAT22(uStack_9a,local_9c),&DAT_008a71b0);
+  if ((bool)uVar8) {
+    local_90 = "users.erols.com/mwhite28/20centry.htm";
+    local_94 = *(char **)(DAT_008e3db0 + 0x888);
+    local_98 = " has participated in war or had widespread political violence in ";
+    local_9c = 0x6842;
+    uStack_9a = 0x8a;
+    piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"DomesticWarFrequency");
+    local_9c = 0x6847;
+    uStack_9a = 0x8a;
+    (**(code **)(*piVar3 + 0x54))();
+    local_ac = (double)in_ST1;
+    local_9c = 0x6861;
+    uStack_9a = 0x8a;
+    piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"ForeignWarFrequency");
+    local_9c = 0x6866;
+    uStack_9a = 0x8a;
+    (**(code **)(*piVar3 + 0x54))();
+    fVar9 = (in_ST2 + (float10)local_ac) * (float10)_DAT_008a726c;
+    local_a4 = SUB104(fVar9,0);
+    local_a0 = (char *)((unkuint10)fVar9 >> 0x20);
+    local_9c = (undefined2)((unkuint10)fVar9 >> 0x40);
+    local_ac = (double)CONCAT44(0x8a6889,(undefined4)local_ac);
+    FUN_0040c0a0(&DAT_008a7278,&local_a4);
+    local_9c = SUB42(local_a4,0);
+    uStack_9a = (undefined2)((uint)local_a4 >> 0x10);
+    local_a0 = " percent of years in the last quarter century.";
+    local_a4 = "\r";
+    local_ac = 4.705813924111753e-306;
+    local_b0 = (char *)0x8a68b3;
+    FUN_00404f10(&local_a0,7);
+    local_b0 = local_a0;
+    local_b4 = "There is currently unrest throughout ";
+    local_b8 = *(char **)(local_8 + 0x888);
+    local_bc = ".";
+    local_c0 = (undefined *)0x8a68dd;
+    FUN_00404f10(&local_b0,3);
+    pcVar1 = local_90;
+    local_90 = (char *)0x8a68f0;
+    FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_b0,pcVar1);
+    local_90 = (char *)0x8a6906;
+    FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0xdc,&DAT_008a71b0);
+    goto LAB_008a6d85;
+  }
+  local_90 = (char *)0x8a6920;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(DAT_008e3db0 + 0x530),"ProvinceString");
+  local_90 = (char *)0x8a692b;
+  (**(code **)(*piVar3 + 0x60))(piVar3,&local_b4);
+  local_90 = (char *)0x8a693b;
+  FUN_00404f9c(local_b4,"district");
+  if ((bool)uVar8) {
+LAB_008a6973:
+    local_90 = "users.erols.com/mwhite28/20centry.htm";
+    local_94 = *(char **)(DAT_008e3db0 + 0x888);
+    local_98 = " has participated in war or had significant political violence in ";
+    local_9c = 0x699b;
+    uStack_9a = 0x8a;
+    piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"DomesticWarFrequency");
+    local_9c = 0x69a0;
+    uStack_9a = 0x8a;
+    (**(code **)(*piVar3 + 0x54))();
+    local_ac = (double)in_ST1;
+    local_9c = 0x69ba;
+    uStack_9a = 0x8a;
+    piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"ForeignWarFrequency");
+    local_9c = 0x69bf;
+    uStack_9a = 0x8a;
+    (**(code **)(*piVar3 + 0x54))();
+    fVar9 = (in_ST2 + (float10)local_ac) * (float10)_DAT_008a726c;
+    local_a4 = SUB104(fVar9,0);
+    local_a0 = (char *)((unkuint10)fVar9 >> 0x20);
+    local_9c = (undefined2)((unkuint10)fVar9 >> 0x40);
+    local_ac = (double)CONCAT44(0x8a69e2,(undefined4)local_ac);
+    FUN_0040c0a0(&DAT_008a7278,&local_c0);
+    local_9c = SUB42(local_c0,0);
+    uStack_9a = (undefined2)((uint)local_c0 >> 0x10);
+    local_a0 = " percent of years in the last quarter century.";
+    local_a4 = "\r";
+    local_ac = 4.705813924111753e-306;
+    local_b0 = (char *)0x8a6a0c;
+    FUN_00404f10(&local_bc,7);
+    local_b0 = local_bc;
+    local_b4 = *(char **)(DAT_008e3db0 + 0x888);
+    local_b8 = " is currently at war in the ";
+    local_bc = (char *)0x8a6a36;
+    piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"WarProvince");
+    local_bc = (char *)0x8a6a41;
+    (**(code **)(*piVar3 + 0x60))(piVar3,&local_c8);
+    local_bc = local_c8;
+    local_c0 = &DAT_008a70a0;
+    local_c4 = (undefined *)0x8a6a5f;
+    piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"ProvinceString");
+    local_c4 = (undefined *)0x8a6a6a;
+    (**(code **)(*piVar3 + 0x60))(piVar3,&local_cc);
+    local_c4 = local_cc;
+    local_c8 = ".";
+    local_cc = (undefined *)0x8a6a85;
+    FUN_00404f10(&local_c4,6);
+    pcVar1 = local_c8;
+    local_c8 = (char *)0x8a6a98;
+    FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_c4,pcVar1);
+  }
+  else {
+    local_90 = (char *)0x8a6952;
+    piVar3 = (int *)FUN_004b9984(*(undefined4 *)(DAT_008e3db0 + 0x530),"ProvinceString");
+    local_90 = (char *)0x8a695d;
+    (**(code **)(*piVar3 + 0x60))(piVar3,&local_b8);
+    local_90 = (char *)0x8a696d;
+    FUN_00404f9c(local_b8,"region");
+    if ((bool)uVar8) goto LAB_008a6973;
+    local_90 = (char *)0x8a6ab2;
+    piVar3 = (int *)FUN_004b9984(*(undefined4 *)(DAT_008e3db0 + 0x530),"ProvinceString");
+    local_90 = (char *)0x8a6abd;
+    (**(code **)(*piVar3 + 0x60))(piVar3,&local_d0);
+    local_90 = (char *)0x8a6acd;
+    FUN_00404f9c(local_d0,"island");
+    if ((bool)uVar8) {
+      local_90 = "users.erols.com/mwhite28/20centry.htm";
+      local_94 = *(char **)(DAT_008e3db0 + 0x888);
+      local_98 = " has participated in war or had significant political violence in ";
+      local_9c = 0x6afb;
+      uStack_9a = 0x8a;
+      piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"DomesticWarFrequency");
+      local_9c = 0x6b00;
+      uStack_9a = 0x8a;
+      (**(code **)(*piVar3 + 0x54))();
+      local_ac = (double)in_ST1;
+      local_9c = 0x6b1a;
+      uStack_9a = 0x8a;
+      piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"ForeignWarFrequency");
+      local_9c = 0x6b1f;
+      uStack_9a = 0x8a;
+      (**(code **)(*piVar3 + 0x54))();
+      fVar9 = (in_ST2 + (float10)local_ac) * (float10)_DAT_008a726c;
+      local_a4 = SUB104(fVar9,0);
+      local_a0 = (char *)((unkuint10)fVar9 >> 0x20);
+      local_9c = (undefined2)((unkuint10)fVar9 >> 0x40);
+      local_ac = (double)CONCAT44(0x8a6b42,(undefined4)local_ac);
+      FUN_0040c0a0(&DAT_008a7278,local_d8);
+      local_9c = local_d8._0_2_;
+      uStack_9a = local_d8._2_2_;
+      local_a0 = " percent of years in the last quarter century.";
+      local_a4 = "\r";
+      local_ac = 4.705813924111753e-306;
+      local_b0 = (char *)0x8a6b6c;
+      FUN_00404f10(&local_d4,7);
+      local_b0 = local_d4;
+      local_b4 = *(char **)(DAT_008e3db0 + 0x888);
+      local_b8 = " is currently at war on ";
+      local_bc = (char *)0x8a6b96;
+      piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"WarProvince");
+      local_bc = (char *)0x8a6ba1;
+      (**(code **)(*piVar3 + 0x60))(piVar3,&local_e0);
+      local_bc = local_e0;
+      local_c0 = &DAT_008a70a0;
+      local_c4 = (undefined *)0x8a6bbf;
+      piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"ProvinceString");
+      local_c4 = (undefined *)0x8a6bca;
+      (**(code **)(*piVar3 + 0x60))(piVar3,&local_e4);
+      local_c4 = local_e4;
+      local_c8 = ".";
+      local_cc = (undefined *)0x8a6be5;
+      FUN_00404f10(&local_dc,6);
+      pcVar1 = local_c8;
+      local_c8 = (char *)0x8a6bf8;
+      FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_dc,pcVar1);
+    }
+    else {
+      local_90 = "users.erols.com/mwhite28/20centry.htm";
+      local_94 = *(char **)(DAT_008e3db0 + 0x888);
+      local_98 = " has participated in war or had significant political violence in ";
+      local_9c = 0x6c25;
+      uStack_9a = 0x8a;
+      piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"DomesticWarFrequency");
+      local_9c = 0x6c2a;
+      uStack_9a = 0x8a;
+      (**(code **)(*piVar3 + 0x54))();
+      local_ac = (double)in_ST1;
+      local_9c = 0x6c44;
+      uStack_9a = 0x8a;
+      piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"ForeignWarFrequency");
+      local_9c = 0x6c49;
+      uStack_9a = 0x8a;
+      (**(code **)(*piVar3 + 0x54))();
+      fVar9 = (in_ST2 + (float10)local_ac) * (float10)_DAT_008a726c;
+      local_a4 = SUB104(fVar9,0);
+      local_a0 = (char *)((unkuint10)fVar9 >> 0x20);
+      local_9c = (undefined2)((unkuint10)fVar9 >> 0x40);
+      local_ac = (double)CONCAT44(0x8a6c6c,(undefined4)local_ac);
+      FUN_0040c0a0(&DAT_008a7278,local_ec);
+      local_9c = local_ec._0_2_;
+      uStack_9a = local_ec._2_2_;
+      local_a0 = " percent of years in the last quarter century.";
+      local_a4 = "\r";
+      local_ac = 4.705813924111753e-306;
+      local_b0 = (char *)0x8a6c96;
+      FUN_00404f10(&local_e8,7);
+      local_b0 = local_e8;
+      local_b4 = *(char **)(DAT_008e3db0 + 0x888);
+      local_b8 = " is currently at war in ";
+      local_bc = (char *)0x8a6cc0;
+      piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"WarProvince");
+      local_bc = (char *)0x8a6ccb;
+      (**(code **)(*piVar3 + 0x60))(piVar3,&local_f4);
+      local_bc = local_f4;
+      local_c0 = &DAT_008a70a0;
+      local_c4 = (undefined *)0x8a6ce9;
+      piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"ProvinceString");
+      local_c4 = (undefined *)0x8a6cf4;
+      (**(code **)(*piVar3 + 0x60))(piVar3,&local_f8);
+      local_c4 = local_f8;
+      local_c8 = ".";
+      local_cc = (undefined *)0x8a6d0f;
+      FUN_00404f10(&local_f0,6);
+      pcVar1 = local_c8;
+      local_c8 = (char *)0x8a6d22;
+      FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_f0,pcVar1);
+    }
+  }
+  local_c8 = (char *)0x8a6d35;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"WarProvince");
+  local_c8 = (char *)0x8a6d40;
+  (**(code **)(*piVar3 + 0x60))(piVar3,&local_fc);
+  local_c8 = local_fc;
+  local_cc = &DAT_008a70a0;
+  local_d0 = 0x8a6d5e;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"ProvinceString");
+  local_d0 = 0x8a6d69;
+  (**(code **)(*piVar3 + 0x60))(piVar3,&local_100);
+  local_d0 = local_100;
+  local_d4 = (char *)0x8a6d85;
+  FUN_00404f10(*(int *)PTR_DAT_008de32c + 0xdc,3);
+LAB_008a6d85:
+  pcVar1 = local_84;
+  *in_FS_OFFSET = (float)local_8c;
+  local_84 = &LAB_008a6dd4;
+  local_88 = (char *)0x8a6da2;
+  FUN_00404b98(&local_100,0x15,pcVar1);
+  local_88 = (char *)0x8a6db2;
+  FUN_00404b98(&local_a4,0x17);
+  local_88 = (char *)0x8a6dbf;
+  FUN_00404b98(&local_38,5);
+  local_88 = (char *)0x8a6dcc;
+  FUN_00404b98(&local_1c,5);
+  return;
+}
+

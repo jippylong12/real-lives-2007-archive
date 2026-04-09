@@ -1,0 +1,12 @@
+
+UINT __stdcall EnumClipboardFormats(UINT format)
+
+{
+  UINT UVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x00407d2c. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  UVar1 = EnumClipboardFormats(format);
+  return UVar1;
+}
+

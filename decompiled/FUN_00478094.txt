@@ -1,0 +1,46 @@
+
+void FUN_00478094(int *param_1)
+
+{
+  char cVar1;
+  char local_9;
+  int *local_8;
+  
+  if ((*(byte *)(param_1 + 0xbd) & 8) == 0) {
+    local_8 = param_1;
+    cVar1 = (**(code **)(*param_1 + 0xe4))();
+    if (cVar1 != '\0') {
+      if (*(char *)((int)local_8 + 0x22f) == '\x01') {
+        if ((*(byte *)(local_8 + 0x8a) & 2) == 0) {
+          local_9 = '\0';
+        }
+        else {
+          local_9 = '\x03';
+        }
+      }
+      else {
+        local_9 = '\x01';
+      }
+      FUN_00403f5c(local_8,&local_9);
+      if (local_9 != '\0') {
+        if (*(int **)(DAT_008dfb74 + 0x44) == local_8) {
+          FUN_0047c744(DAT_008dfb74);
+        }
+        else if (local_9 == '\x01') {
+          FUN_0047826c(local_8);
+        }
+        else if (local_9 == '\x03') {
+          FUN_00475620(local_8,1);
+        }
+        else {
+          FUN_00478324(local_8);
+        }
+      }
+    }
+  }
+  else {
+    param_1[0x93] = 2;
+  }
+  return;
+}
+

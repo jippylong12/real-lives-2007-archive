@@ -1,0 +1,76 @@
+
+undefined4 FUN_00485d70(int param_1,int param_2)
+
+{
+  int iVar1;
+  SHORT SVar2;
+  undefined4 uVar3;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStackY_34;
+  undefined1 *puStackY_30;
+  undefined1 *puStackY_2c;
+  undefined4 uStackY_28;
+  undefined1 *puStackY_24;
+  undefined1 *puVar4;
+  int local_1c;
+  char local_16;
+  undefined1 local_15;
+  int local_14;
+  int local_10;
+  ushort local_a;
+  int local_8;
+  
+  puVar4 = &stack0xfffffffc;
+  local_15 = 0;
+  local_a = (ushort)*(byte *)(param_2 + 4);
+  if (local_a == 0) {
+    return 0;
+  }
+  puStackY_24 = (undefined1 *)0x485d9d;
+  local_14 = param_2;
+  local_10 = param_1;
+  SVar2 = GetKeyState(0x10);
+  if (SVar2 < 0) {
+    local_a = local_a + 0x2000;
+  }
+  puStackY_24 = (undefined1 *)0x485daf;
+  SVar2 = GetKeyState(0x11);
+  if (SVar2 < 0) {
+    local_a = local_a + 0x4000;
+  }
+  if ((*(byte *)(local_14 + 0xb) & 0x20) != 0) {
+    local_a = local_a + 0x8000;
+  }
+  local_1c = *(int *)(local_10 + 0x34);
+  FUN_00439520(DAT_008dfba4,&local_1c);
+  puStackY_24 = &LAB_00485e75;
+  uStackY_28 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStackY_28;
+  iVar1 = local_8;
+  do {
+    local_8 = iVar1;
+    local_16 = '\0';
+    puStackY_2c = (undefined1 *)0x485dff;
+    local_8 = FUN_00485984(local_10,local_a,2);
+    if (local_8 != 0) {
+      puStackY_2c = (undefined1 *)0x485e15;
+      FUN_00439520(DAT_008dfba4,&local_8);
+      puStackY_30 = &LAB_00485e4a;
+      uStackY_34 = *in_FS_OFFSET;
+      *in_FS_OFFSET = &uStackY_34;
+      puStackY_2c = &stack0xfffffffc;
+      local_16 = FUN_00485bf4(&local_8,0);
+      puVar4 = puStackY_2c;
+      *in_FS_OFFSET = uStackY_34;
+      puStackY_2c = (undefined1 *)0x485e51;
+      puStackY_30 = (undefined1 *)0x485e49;
+      uVar3 = FUN_00439504(DAT_008dfba4,uStackY_34,puVar4);
+      return uVar3;
+    }
+  } while ((local_1c != 0) && (iVar1 = 0, local_16 == '\x02'));
+  *in_FS_OFFSET = uStackY_28;
+  puStackY_24 = (undefined1 *)0x485e74;
+  uVar3 = FUN_00439504(DAT_008dfba4,uStackY_28,puVar4);
+  return uVar3;
+}
+

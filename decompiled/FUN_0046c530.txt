@@ -1,0 +1,28 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_0046c530(void)
+
+{
+  undefined4 uVar1;
+  undefined4 *in_FS_OFFSET;
+  bool bVar2;
+  undefined4 uStack_10;
+  undefined1 *puStack_c;
+  undefined1 *puStack_8;
+  
+  puStack_8 = &stack0xfffffffc;
+  puStack_c = &LAB_0046c582;
+  uStack_10 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_10;
+  bVar2 = _DAT_008dfb64 == 0;
+  _DAT_008dfb64 = _DAT_008dfb64 + -1;
+  if (bVar2) {
+    DAT_008dfb68 = FUN_0046c428(PTR_DAT_0046b810,1);
+    uVar1 = FUN_00406a1c(DAT_008dfb68 + 0x1c);
+    FUN_00439c48(DAT_008dfb6c,uVar1);
+  }
+  *in_FS_OFFSET = uStack_10;
+  return;
+}
+

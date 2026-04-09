@@ -1,0 +1,12 @@
+
+servent * __stdcall getservbyname(char *name,char *proto)
+
+{
+  servent *psVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x0051e310. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  psVar1 = getservbyname(name,proto);
+  return psVar1;
+}
+

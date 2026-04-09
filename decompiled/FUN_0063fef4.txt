@@ -1,0 +1,432 @@
+
+/* WARNING: Removing unreachable block (ram,0x0063ff39) */
+
+void FUN_0063fef4(undefined4 param_1)
+
+{
+  undefined1 *puVar1;
+  undefined4 *in_FS_OFFSET;
+  bool bVar2;
+  undefined4 uStack_28;
+  undefined1 *puStack_24;
+  undefined1 *puStack_20;
+  undefined4 local_1c;
+  int *local_18;
+  char local_11;
+  uint local_10;
+  undefined4 local_c;
+  undefined4 local_8;
+  
+  local_1c = 0;
+  local_c = 0;
+  puStack_24 = &LAB_0064058c;
+  uStack_28 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_28;
+  local_11 = '\0';
+  local_18 = (int *)(*(int *)PTR_DAT_008de32c + 0x784);
+  local_10 = (uint)(0x5a < *local_18);
+  puStack_20 = &stack0xfffffffc;
+  local_8 = param_1;
+  if ((0x5a < *(int *)(*(int *)PTR_DAT_008de32c + 0x788)) &&
+     (bVar2 = SCARRY4(local_10,1), local_10 = local_10 + 1, bVar2)) {
+    thunk_FUN_00402974();
+  }
+  if ((0x5a < local_18[2]) && (bVar2 = SCARRY4(local_10,1), local_10 = local_10 + 1, bVar2)) {
+    thunk_FUN_00402974();
+  }
+  if ((0x5a < local_18[3]) && (bVar2 = SCARRY4(local_10,1), local_10 = local_10 + 1, bVar2)) {
+    thunk_FUN_00402974();
+  }
+  if ((0x5a < local_18[4]) && (bVar2 = SCARRY4(local_10,1), local_10 = local_10 + 1, bVar2)) {
+    thunk_FUN_00402974();
+  }
+  if ((0x5a < local_18[5]) && (bVar2 = SCARRY4(local_10,1), local_10 = local_10 + 1, bVar2)) {
+    thunk_FUN_00402974();
+  }
+  if ((0x5a < local_18[6]) && (bVar2 = SCARRY4(local_10,1), local_10 = local_10 + 1, bVar2)) {
+    thunk_FUN_00402974();
+  }
+  if ((0x5a < local_18[7]) && (bVar2 = SCARRY4(local_10,1), local_10 = local_10 + 1, bVar2)) {
+    thunk_FUN_00402974();
+  }
+  if (0 < (int)local_10) {
+    local_11 = '\x01';
+  }
+  if (*local_18 < 99) {
+    if (0x5a < *local_18) {
+      if (local_10 == 1) {
+        FUN_00404e58(&local_c," exceptional intelligence");
+        bVar2 = SBORROW4(local_10,1);
+        local_10 = local_10 - 1;
+        if (bVar2) {
+          thunk_FUN_00402974();
+        }
+      }
+      else if (local_10 == 2) {
+        FUN_00404e58(&local_c," exceptional intelligence and");
+        bVar2 = SBORROW4(local_10,1);
+        local_10 = local_10 - 1;
+        if (bVar2) {
+          thunk_FUN_00402974();
+        }
+      }
+      else {
+        FUN_00404e58(&local_c," exceptional intelligence,");
+        bVar2 = SBORROW4(local_10,1);
+        local_10 = local_10 - 1;
+        if (bVar2) {
+          thunk_FUN_00402974();
+        }
+      }
+    }
+  }
+  else if (local_10 == 1) {
+    FUN_00404e58(&local_c," extraordinary intelligence");
+    bVar2 = SBORROW4(local_10,1);
+    local_10 = local_10 - 1;
+    if (bVar2) {
+      thunk_FUN_00402974();
+    }
+  }
+  else if (local_10 == 2) {
+    FUN_00404e58(&local_c," extraordinary intelligence and");
+    bVar2 = SBORROW4(local_10,1);
+    local_10 = local_10 - 1;
+    if (bVar2) {
+      thunk_FUN_00402974();
+    }
+  }
+  else {
+    FUN_00404e58(&local_c," extraordinary intelligence,");
+    bVar2 = SBORROW4(local_10,1);
+    local_10 = local_10 - 1;
+    if (bVar2) {
+      thunk_FUN_00402974();
+    }
+  }
+  if (local_18[1] < 99) {
+    if (0x5a < local_18[1]) {
+      if (local_10 == 1) {
+        FUN_00404e58(&local_c," exceptional artistic ability");
+        bVar2 = SBORROW4(local_10,1);
+        local_10 = local_10 - 1;
+        if (bVar2) {
+          thunk_FUN_00402974();
+        }
+      }
+      else if (local_10 == 2) {
+        FUN_00404e58(&local_c," exceptional artistic ability and");
+        bVar2 = SBORROW4(local_10,1);
+        local_10 = local_10 - 1;
+        if (bVar2) {
+          thunk_FUN_00402974();
+        }
+      }
+      else {
+        FUN_00404e58(&local_c," exceptional artistic ability,");
+        bVar2 = SBORROW4(local_10,1);
+        local_10 = local_10 - 1;
+        if (bVar2) {
+          thunk_FUN_00402974();
+        }
+      }
+    }
+  }
+  else if (local_10 == 1) {
+    FUN_00404e58(&local_c," extraordinary artistic ability");
+    bVar2 = SBORROW4(local_10,1);
+    local_10 = local_10 - 1;
+    if (bVar2) {
+      thunk_FUN_00402974();
+    }
+  }
+  else if (local_10 == 2) {
+    FUN_00404e58(&local_c," extraordinary artistic ability and");
+    bVar2 = SBORROW4(local_10,1);
+    local_10 = local_10 - 1;
+    if (bVar2) {
+      thunk_FUN_00402974();
+    }
+  }
+  else {
+    FUN_00404e58(&local_c," extraordinary artistic ability,");
+    bVar2 = SBORROW4(local_10,1);
+    local_10 = local_10 - 1;
+    if (bVar2) {
+      thunk_FUN_00402974();
+    }
+  }
+  if (local_18[2] < 99) {
+    if (0x5a < local_18[2]) {
+      if (local_10 == 1) {
+        FUN_00404e58(&local_c," exceptional musical ability");
+        bVar2 = SBORROW4(local_10,1);
+        local_10 = local_10 - 1;
+        if (bVar2) {
+          thunk_FUN_00402974();
+        }
+      }
+      else if (local_10 == 2) {
+        FUN_00404e58(&local_c," exceptional musical ability and");
+        bVar2 = SBORROW4(local_10,1);
+        local_10 = local_10 - 1;
+        if (bVar2) {
+          thunk_FUN_00402974();
+        }
+      }
+      else {
+        FUN_00404e58(&local_c," exceptional musical ability,");
+        bVar2 = SBORROW4(local_10,1);
+        local_10 = local_10 - 1;
+        if (bVar2) {
+          thunk_FUN_00402974();
+        }
+      }
+    }
+  }
+  else if (local_10 == 1) {
+    FUN_00404e58(&local_c," extraordinary musical ability");
+    bVar2 = SBORROW4(local_10,1);
+    local_10 = local_10 - 1;
+    if (bVar2) {
+      thunk_FUN_00402974();
+    }
+  }
+  else if (local_10 == 2) {
+    FUN_00404e58(&local_c," extraordinary musical ability and");
+    bVar2 = SBORROW4(local_10,1);
+    local_10 = local_10 - 1;
+    if (bVar2) {
+      thunk_FUN_00402974();
+    }
+  }
+  else {
+    FUN_00404e58(&local_c," extraordinary musical ability,");
+    bVar2 = SBORROW4(local_10,1);
+    local_10 = local_10 - 1;
+    if (bVar2) {
+      thunk_FUN_00402974();
+    }
+  }
+  if (local_18[3] < 99) {
+    if (0x5a < local_18[3]) {
+      if (local_10 == 1) {
+        FUN_00404e58(&local_c," exceptional athletic ability");
+        bVar2 = SBORROW4(local_10,1);
+        local_10 = local_10 - 1;
+        if (bVar2) {
+          thunk_FUN_00402974();
+        }
+      }
+      else if (local_10 == 2) {
+        FUN_00404e58(&local_c," exceptional athletic ability and");
+        bVar2 = SBORROW4(local_10,1);
+        local_10 = local_10 - 1;
+        if (bVar2) {
+          thunk_FUN_00402974();
+        }
+      }
+      else {
+        FUN_00404e58(&local_c," exceptional athletic ability,");
+        bVar2 = SBORROW4(local_10,1);
+        local_10 = local_10 - 1;
+        if (bVar2) {
+          thunk_FUN_00402974();
+        }
+      }
+    }
+  }
+  else if (local_10 == 1) {
+    FUN_00404e58(&local_c," extraordinary athletic ability");
+    bVar2 = SBORROW4(local_10,1);
+    local_10 = local_10 - 1;
+    if (bVar2) {
+      thunk_FUN_00402974();
+    }
+  }
+  else if (local_10 == 2) {
+    FUN_00404e58(&local_c," extraordinary athletic ability and");
+    bVar2 = SBORROW4(local_10,1);
+    local_10 = local_10 - 1;
+    if (bVar2) {
+      thunk_FUN_00402974();
+    }
+  }
+  else {
+    FUN_00404e58(&local_c," extraordinary athletic ability,");
+    bVar2 = SBORROW4(local_10,1);
+    local_10 = local_10 - 1;
+    if (bVar2) {
+      thunk_FUN_00402974();
+    }
+  }
+  if (local_18[5] < 99) {
+    if (0x5a < local_18[5]) {
+      if (local_10 == 1) {
+        FUN_00404e58(&local_c," exceptional physical strength");
+        bVar2 = SBORROW4(local_10,1);
+        local_10 = local_10 - 1;
+        if (bVar2) {
+          thunk_FUN_00402974();
+        }
+      }
+      else if (local_10 == 2) {
+        FUN_00404e58(&local_c," exceptional physical strength and");
+        bVar2 = SBORROW4(local_10,1);
+        local_10 = local_10 - 1;
+        if (bVar2) {
+          thunk_FUN_00402974();
+        }
+      }
+      else {
+        FUN_00404e58(&local_c," exceptional physical strength,");
+        bVar2 = SBORROW4(local_10,1);
+        local_10 = local_10 - 1;
+        if (bVar2) {
+          thunk_FUN_00402974();
+        }
+      }
+    }
+  }
+  else if (local_10 == 1) {
+    FUN_00404e58(&local_c," extraordinary physical strength");
+    bVar2 = SBORROW4(local_10,1);
+    local_10 = local_10 - 1;
+    if (bVar2) {
+      thunk_FUN_00402974();
+    }
+  }
+  else if (local_10 == 2) {
+    FUN_00404e58(&local_c," extraordinary physical strength and");
+    bVar2 = SBORROW4(local_10,1);
+    local_10 = local_10 - 1;
+    if (bVar2) {
+      thunk_FUN_00402974();
+    }
+  }
+  else {
+    FUN_00404e58(&local_c," extraordinary physical strength,");
+    bVar2 = SBORROW4(local_10,1);
+    local_10 = local_10 - 1;
+    if (bVar2) {
+      thunk_FUN_00402974();
+    }
+  }
+  if (local_18[6] < 99) {
+    if (0x5a < local_18[6]) {
+      if (local_10 == 1) {
+        FUN_00404e58(&local_c," exceptional physical endurance");
+        bVar2 = SBORROW4(local_10,1);
+        local_10 = local_10 - 1;
+        if (bVar2) {
+          thunk_FUN_00402974();
+        }
+      }
+      else if (local_10 == 2) {
+        FUN_00404e58(&local_c," exceptional physical endurance and");
+        bVar2 = SBORROW4(local_10,1);
+        local_10 = local_10 - 1;
+        if (bVar2) {
+          thunk_FUN_00402974();
+        }
+      }
+      else {
+        FUN_00404e58(&local_c," exceptional physical endurance,");
+        bVar2 = SBORROW4(local_10,1);
+        local_10 = local_10 - 1;
+        if (bVar2) {
+          thunk_FUN_00402974();
+        }
+      }
+    }
+  }
+  else if (local_10 == 1) {
+    FUN_00404e58(&local_c," extraordinary physical endurance");
+    bVar2 = SBORROW4(local_10,1);
+    local_10 = local_10 - 1;
+    if (bVar2) {
+      thunk_FUN_00402974();
+    }
+  }
+  else if (local_10 == 2) {
+    FUN_00404e58(&local_c," extraordinary physical endurance and");
+    bVar2 = SBORROW4(local_10,1);
+    local_10 = local_10 - 1;
+    if (bVar2) {
+      thunk_FUN_00402974();
+    }
+  }
+  else {
+    FUN_00404e58(&local_c," extraordinary physical endurance,");
+    bVar2 = SBORROW4(local_10,1);
+    local_10 = local_10 - 1;
+    if (bVar2) {
+      thunk_FUN_00402974();
+    }
+  }
+  if (local_18[7] < 99) {
+    if (0x5a < local_18[7]) {
+      if (local_10 == 1) {
+        FUN_00404e58(&local_c," exceptional good looks");
+        bVar2 = SBORROW4(local_10,1);
+        local_10 = local_10 - 1;
+        if (bVar2) {
+          thunk_FUN_00402974();
+        }
+      }
+      else if (local_10 == 2) {
+        FUN_00404e58(&local_c," exceptional good looks and");
+        bVar2 = SBORROW4(local_10,1);
+        local_10 = local_10 - 1;
+        if (bVar2) {
+          thunk_FUN_00402974();
+        }
+      }
+      else {
+        FUN_00404e58(&local_c," exceptional good looks,");
+        bVar2 = SBORROW4(local_10,1);
+        local_10 = local_10 - 1;
+        if (bVar2) {
+          thunk_FUN_00402974();
+        }
+      }
+    }
+  }
+  else if (local_10 == 1) {
+    FUN_00404e58(&local_c," extraordinary good looks");
+    bVar2 = SBORROW4(local_10,1);
+    local_10 = local_10 - 1;
+    if (bVar2) {
+      thunk_FUN_00402974();
+    }
+  }
+  else if (local_10 == 2) {
+    FUN_00404e58(&local_c," extraordinary good looks and");
+    bVar2 = SBORROW4(local_10,1);
+    local_10 = local_10 - 1;
+    if (bVar2) {
+      thunk_FUN_00402974();
+    }
+  }
+  else {
+    FUN_00404e58(&local_c," extraordinary good looks,");
+    bVar2 = SBORROW4(local_10,1);
+    local_10 = local_10 - 1;
+    if (bVar2) {
+      thunk_FUN_00402974();
+    }
+  }
+  if (local_11 != '\0') {
+    FUN_00404f10(&local_1c,3);
+    FUN_0063f250(local_8,local_1c);
+  }
+  puVar1 = puStack_20;
+  *in_FS_OFFSET = uStack_28;
+  puStack_20 = &LAB_00640593;
+  puStack_24 = (undefined1 *)0x640583;
+  FUN_00404b74(&local_1c,uStack_28,puVar1);
+  puStack_24 = (undefined1 *)0x64058b;
+  FUN_00404b74(&local_c);
+  return;
+}
+

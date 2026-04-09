@@ -1,0 +1,76 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_00411e60(void)
+
+{
+  HMODULE pHVar1;
+  undefined1 *puVar2;
+  undefined1 *puVar3;
+  undefined1 *puVar4;
+  undefined1 *puVar5;
+  undefined1 *puVar6;
+  undefined1 *puVar7;
+  undefined1 *puVar8;
+  undefined1 *puVar9;
+  undefined1 *puVar10;
+  undefined1 *puVar11;
+  undefined1 *puVar12;
+  undefined1 *puVar13;
+  undefined1 *puVar14;
+  undefined1 *puVar15;
+  undefined1 *puVar16;
+  undefined1 *puVar17;
+  undefined1 *puVar18;
+  undefined1 *puVar19;
+  undefined1 *puVar20;
+  undefined1 *puVar21;
+  undefined1 *puVar22;
+  
+  puVar2 = &stack0xfffffffc;
+  puVar3 = &stack0xfffffffc;
+  puVar4 = &stack0xfffffffc;
+  puVar5 = &stack0xfffffffc;
+  puVar6 = &stack0xfffffffc;
+  puVar7 = &stack0xfffffffc;
+  puVar8 = &stack0xfffffffc;
+  puVar9 = &stack0xfffffffc;
+  puVar10 = &stack0xfffffffc;
+  puVar11 = &stack0xfffffffc;
+  puVar12 = &stack0xfffffffc;
+  puVar13 = &stack0xfffffffc;
+  puVar14 = &stack0xfffffffc;
+  puVar15 = &stack0xfffffffc;
+  puVar16 = &stack0xfffffffc;
+  puVar17 = &stack0xfffffffc;
+  puVar18 = &stack0xfffffffc;
+  puVar19 = &stack0xfffffffc;
+  puVar20 = &stack0xfffffffc;
+  puVar21 = &stack0xfffffffc;
+  puVar22 = &stack0xfffffffc;
+  pHVar1 = GetModuleHandleA("oleaut32.dll");
+  DAT_008df7a4 = FUN_00411e1c("VariantChangeTypeEx",&LAB_00411928);
+  _DAT_008df7a8 = FUN_00411e1c("VarNeg",&LAB_00411960,puVar2,&stack0xfffffffc,pHVar1);
+  _DAT_008df7ac = FUN_00411e1c("VarNot",&LAB_00411960,puVar3);
+  _DAT_008df7b0 = FUN_00411e1c("VarAdd",FUN_00411974,puVar4);
+  _DAT_008df7b4 = FUN_00411e1c("VarSub",FUN_00411974,puVar5);
+  _DAT_008df7b8 = FUN_00411e1c("VarMul",FUN_00411974,puVar6);
+  _DAT_008df7bc = FUN_00411e1c("VarDiv",FUN_00411974,puVar7);
+  _DAT_008df7c0 = FUN_00411e1c("VarIdiv",FUN_00411974,puVar8);
+  _DAT_008df7c4 = FUN_00411e1c("VarMod",FUN_00411974,puVar9);
+  _DAT_008df7c8 = FUN_00411e1c("VarAnd",FUN_00411974,puVar10);
+  _DAT_008df7cc = FUN_00411e1c("VarOr",FUN_00411974,puVar11);
+  _DAT_008df7d0 = FUN_00411e1c("VarXor",FUN_00411974,puVar12);
+  _DAT_008df7d4 = FUN_00411e1c("VarCmp",FUN_00411988,puVar13);
+  DAT_008df7d8 = FUN_00411e1c("VarI4FromStr",&LAB_0041199c,puVar14);
+  _DAT_008df7dc = FUN_00411e1c("VarR4FromStr",&LAB_00411a10,puVar15);
+  DAT_008df7e0 = FUN_00411e1c("VarR8FromStr",&LAB_00411a84,puVar16);
+  DAT_008df7e4 = FUN_00411e1c("VarDateFromStr",&LAB_00411af8,puVar17);
+  DAT_008df7e8 = FUN_00411e1c("VarCyFromStr",&LAB_00411b6c,puVar18);
+  DAT_008df7ec = FUN_00411e1c("VarBoolFromStr",&LAB_00411be0,puVar19);
+  DAT_008df7f0 = FUN_00411e1c("VarBstrFromCy",&LAB_00411c64,puVar20);
+  DAT_008df7f4 = FUN_00411e1c("VarBstrFromDate",&LAB_00411ce0,puVar21);
+  DAT_008df7f8 = FUN_00411e1c("VarBstrFromBool",&LAB_00411d5c,puVar22,&stack0xfffffffc);
+  return;
+}
+

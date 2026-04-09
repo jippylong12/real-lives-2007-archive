@@ -1,0 +1,28 @@
+
+void FUN_00493514(int param_1,HWND param_2)
+
+{
+  undefined4 uVar1;
+  undefined2 extraout_var;
+  undefined4 uVar2;
+  
+  if ((*(int *)(param_1 + 0x30) == 0) && (*(HWND *)(param_1 + 400) != param_2)) {
+    if ((*(int *)(param_1 + 0x180) == 0) ||
+       ((*(int *)(param_1 + 400) == 0 || (param_2 == (HWND)0x0)))) {
+      FUN_004932c0(param_1);
+      *(HWND *)(param_1 + 400) = param_2;
+    }
+    else {
+      *(HWND *)(param_1 + 400) = param_2;
+      SetParent(*(HWND *)(param_1 + 0x180),param_2);
+      if ((4 < *(int *)PTR_DAT_008de5f4) && (*(int *)PTR_DAT_008deda8 == 2)) {
+        uVar2 = 0;
+        uVar1 = FUN_00408368(3,CONCAT22(extraout_var,3));
+        FUN_0048fb38(param_1,0x127,uVar1,uVar2);
+      }
+    }
+    FUN_004934b8(param_1);
+  }
+  return;
+}
+

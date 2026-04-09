@@ -1,0 +1,12 @@
+
+UINT __stdcall GetEnhMetaFileHeader(HENHMETAFILE hemf,UINT nSize,LPENHMETAHEADER lpEnhMetaHeader)
+
+{
+  UINT UVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x004079fc. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  UVar1 = GetEnhMetaFileHeader(hemf,nSize,lpEnhMetaHeader);
+  return UVar1;
+}
+

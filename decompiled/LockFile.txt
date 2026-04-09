@@ -1,0 +1,15 @@
+
+BOOL __stdcall
+LockFile(HANDLE hFile,DWORD dwFileOffsetLow,DWORD dwFileOffsetHigh,DWORD nNumberOfBytesToLockLow,
+        DWORD nNumberOfBytesToLockHigh)
+
+{
+  BOOL BVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x0040779c. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  BVar1 = LockFile(hFile,dwFileOffsetLow,dwFileOffsetHigh,nNumberOfBytesToLockLow,
+                   nNumberOfBytesToLockHigh);
+  return BVar1;
+}
+

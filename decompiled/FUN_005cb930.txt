@@ -1,0 +1,60 @@
+
+void FUN_005cb930(int param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int iVar3;
+  int iVar4;
+  
+  if (((*(char *)(param_1 + 0x2934) == '\0') && (*(char *)(param_1 + 0x2935) == '\0')) &&
+     (*(char *)(param_1 + 0x2920) != '\0')) {
+    iVar4 = *(int *)(*(int *)(param_1 + 0x2924) + 0xc);
+    if (iVar4 < 1) {
+      *(undefined4 *)(param_1 + 0x8fc) = 0;
+    }
+    else {
+      *(int *)(param_1 + 0x8fc) = iVar4;
+      if (*(char *)(param_1 + 0x2914) == '\0') {
+        FUN_00581448(*(undefined4 *)(param_1 + 0x2924));
+        iVar4 = *(int *)(*(int *)(param_1 + 0x291c) + 8);
+        if (0 < iVar4) {
+          if (-1 < iVar4 + -1) {
+            iVar3 = 0;
+            do {
+              iVar1 = FUN_00420bf8(*(undefined4 *)(param_1 + 0x291c),iVar3);
+              if (*(char *)(iVar1 + 0x1c) != '\0') {
+                iVar1 = FUN_00420bf8(*(undefined4 *)(param_1 + 0x291c),iVar3);
+                FUN_0058122c(*(undefined4 *)(param_1 + 0x2924),*(undefined4 *)(iVar1 + 0x18));
+              }
+              iVar3 = iVar3 + 1;
+              iVar4 = iVar4 + -1;
+            } while (iVar4 != 0);
+          }
+          uVar2 = FUN_00580fac(*(undefined4 *)(param_1 + 0x2924));
+          *(undefined4 *)(param_1 + 0x8fc) = uVar2;
+        }
+      }
+      else {
+        FUN_005814bc(*(undefined4 *)(param_1 + 0x2924),*(undefined4 *)(param_1 + 0x2930));
+        iVar4 = *(int *)(*(int *)(param_1 + 0x291c) + 8);
+        if ((0 < iVar4) && (-1 < iVar4 + -1)) {
+          iVar3 = 0;
+          do {
+            iVar1 = FUN_00420bf8(*(undefined4 *)(param_1 + 0x291c),iVar3);
+            if (*(char *)(iVar1 + 0x1c) != '\0') {
+              iVar1 = FUN_00420bf8(*(undefined4 *)(param_1 + 0x291c),iVar3);
+              FUN_0058122c(*(undefined4 *)(param_1 + 0x2924),*(undefined4 *)(iVar1 + 0x18));
+            }
+            iVar3 = iVar3 + 1;
+            iVar4 = iVar4 + -1;
+          } while (iVar4 != 0);
+        }
+        uVar2 = FUN_00580fac(*(undefined4 *)(param_1 + 0x2924));
+        *(undefined4 *)(param_1 + 0x8fc) = uVar2;
+      }
+    }
+  }
+  return;
+}
+

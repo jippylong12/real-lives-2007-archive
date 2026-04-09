@@ -1,0 +1,320 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_007aef04(int param_1)
+
+{
+  float10 fVar1;
+  float10 fVar2;
+  char cVar3;
+  int *piVar4;
+  int iVar5;
+  undefined1 *puVar6;
+  undefined1 *puVar7;
+  uint uVar8;
+  undefined4 *in_FS_OFFSET;
+  float10 in_ST0;
+  float10 fVar9;
+  float10 fVar10;
+  float10 fVar11;
+  float10 in_ST1;
+  float10 in_ST2;
+  float10 in_ST3;
+  float10 in_ST4;
+  float10 in_ST5;
+  float10 in_ST6;
+  char *local_40;
+  undefined1 local_3c [4];
+  undefined4 local_38;
+  char *local_34;
+  char *local_30;
+  char *local_2c;
+  undefined2 local_28;
+  undefined2 uStack_26;
+  char *local_24;
+  undefined4 local_20;
+  undefined4 local_1c;
+  undefined1 *local_18;
+  undefined1 *local_14;
+  float local_10;
+  short local_a;
+  int local_8;
+  
+  local_14 = &stack0xfffffffc;
+  local_10 = 9.80909e-45;
+  do {
+    local_10 = (float)((int)local_10 + -1);
+  } while (local_10 != 0.0);
+  local_18 = &LAB_007af47a;
+  local_1c = *in_FS_OFFSET;
+  *in_FS_OFFSET = &local_1c;
+  puVar6 = &stack0xfffffffc;
+  local_8 = param_1;
+  if ((0x11 < *(int *)(param_1 + 8)) &&
+     (puVar6 = &stack0xfffffffc, *(char *)(param_1 + 0x617) != '\0')) {
+    local_20 = 0x7aef57;
+    cVar3 = (**(code **)(**(int **)(*(int *)PTR_DAT_008de3fc + 0x408) + 200))();
+    puVar6 = local_14;
+    if (cVar3 != '\0') {
+      local_20 = 0x7aef76;
+      piVar4 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),&DAT_007af490);
+      local_20 = 0x7aef7b;
+      (**(code **)(*piVar4 + 0x54))();
+      fVar11 = in_ST1;
+      if ((float10)_DAT_007af498 < in_ST0) {
+        local_20 = 0x7aefa1;
+        piVar4 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),&DAT_007af4a4
+                                    );
+        local_20 = 0x7aefa6;
+        fVar11 = in_ST2;
+        in_ST2 = in_ST3;
+        in_ST3 = in_ST4;
+        (**(code **)(*piVar4 + 0x54))();
+        if (_DAT_007af4a8 < in_ST1) {
+          local_20 = 0x7aefca;
+          iVar5 = FUN_00405194("Muslim",*(undefined4 *)(local_8 + 0x71c));
+          if (iVar5 == 0) {
+            local_20 = 0x7aefd7;
+            FUN_00403384();
+            puVar6 = (undefined1 *)(100 - *(int *)(local_8 + 0x784));
+            if (SBORROW4(100,*(int *)(local_8 + 0x784))) {
+              local_20 = 0x7aefec;
+              puVar6 = (undefined1 *)thunk_FUN_00402974();
+            }
+            fVar9 = (float10)(int)puVar6 / (float10)_DAT_007af4c4;
+            puVar7 = (undefined1 *)(100 - *(int *)(local_8 + 0x794));
+            fVar10 = fVar11;
+            fVar1 = in_ST2;
+            fVar2 = in_ST3;
+            local_14 = puVar6;
+            if (SBORROW4(100,*(int *)(local_8 + 0x794))) {
+              local_20 = 0x7af00d;
+              puVar7 = (undefined1 *)thunk_FUN_00402974();
+              fVar10 = fVar11;
+              fVar1 = in_ST2;
+              fVar2 = in_ST3;
+            }
+            in_ST3 = in_ST5;
+            in_ST2 = fVar2;
+            fVar11 = fVar1;
+            local_18 = puVar7;
+            if (fVar10 < (((float10)(int)puVar7 / (float10)_DAT_007af4c4) * fVar9) /
+                         (float10)_DAT_007af4c8) {
+              local_20 = 0;
+              local_24 = "Would you like to risk five ";
+              local_28 = 0xf04a;
+              uStack_26 = 0x7a;
+              piVar4 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                                           "CurrencyPlural");
+              local_28 = 0xf052;
+              uStack_26 = 0x7a;
+              (**(code **)(*piVar4 + 0x60))(piVar4,&local_20);
+              local_28 = (undefined2)local_20;
+              uStack_26 = (undefined2)((uint)local_20 >> 0x10);
+              local_2c = " with the chance to win five million in the lottery?";
+              local_30 = (char *)0x7af067;
+              FUN_00404f10(&local_1c,3);
+              local_20 = 0x7af07b;
+              uVar8 = FUN_006dc398(*(undefined4 *)PTR_DAT_008de48c,local_1c,
+                                   "The chance of winning the prize in this lottery is one in 1.1 million."
+                                  );
+              if (0xffff < uVar8) {
+                local_20 = 0x7af087;
+                uVar8 = thunk_FUN_00402974();
+              }
+              local_a = (short)uVar8;
+              if (local_a == 6) {
+                local_20 = 0x7af0b4;
+                FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,
+                             "Risked money on a get-rich-quick scheme.");
+                local_20 = 0x7af0c7;
+                FUN_00796830(local_8,local_8 + 0x794,0);
+                local_20 = 0x7af0cc;
+                FUN_00403384();
+                if (_DAT_007af5d0 <= fVar11) {
+                  local_1c = 0;
+                  local_24 = (char *)0x7af191;
+                  FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,"No lottery win this time.",
+                               "The chance of winning the prize in this lottery was one in 1.1 million."
+                              );
+                  fVar11 = in_ST2;
+                  in_ST2 = in_ST3;
+                  in_ST3 = in_ST6;
+                }
+                else {
+                  local_20 = 0;
+                  local_24 = "You\'ve won the lottery. Five million ";
+                  local_28 = 0xf0fb;
+                  uStack_26 = 0x7a;
+                  piVar4 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                                               "CurrencyPlural");
+                  local_28 = 0xf103;
+                  uStack_26 = 0x7a;
+                  (**(code **)(*piVar4 + 0x60))(piVar4,&local_28);
+                  local_2c = ".";
+                  local_30 = (char *)0x7af118;
+                  FUN_00404f10(&local_24,3);
+                  local_20 = 0x7af12c;
+                  FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_24,
+                               "The chance of winning the prize in this lottery was one in 1.1 million."
+                              );
+                  local_20 = 0x7af13d;
+                  FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Won five million in the lottery.");
+                  *(float *)(local_8 + 0x64c) = *(float *)(local_8 + 0x64c) + _DAT_007af694;
+                  local_20 = 0x7af164;
+                  FUN_006de790(*(undefined4 *)PTR_DAT_008dea04,0);
+                  local_20 = 0x7af177;
+                  FUN_00796830(local_8,local_8 + 0x7a4,1);
+                  fVar11 = in_ST2;
+                  in_ST2 = in_ST3;
+                  in_ST3 = in_ST6;
+                }
+                local_20 = 0x7af1a2;
+                FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,
+                             "Tried the lottery but didn\'t win anything.");
+              }
+              else if (local_a == 7) {
+                local_20 = 0x7af1b5;
+                FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,
+                             "Refused to risk money on a get-rich-quick scheme.");
+              }
+            }
+          }
+        }
+      }
+      puVar6 = local_14;
+      if (_DAT_007af72c < *(float *)(local_8 + 0x64c)) {
+        local_20 = 0x7af1d2;
+        FUN_00403384();
+        puVar6 = (undefined1 *)(100 - *(int *)(local_8 + 0x784));
+        if (SBORROW4(100,*(int *)(local_8 + 0x784))) {
+          local_20 = 0x7af1e7;
+          puVar6 = (undefined1 *)thunk_FUN_00402974();
+        }
+        fVar10 = (float10)(int)puVar6 / (float10)_DAT_007af4c4;
+        iVar5 = 100 - *(int *)(local_8 + 0x794);
+        local_14 = puVar6;
+        if (SBORROW4(100,*(int *)(local_8 + 0x794))) {
+          local_20 = 0x7af208;
+          iVar5 = thunk_FUN_00402974();
+        }
+        puVar6 = local_14;
+        if (fVar11 < (((float10)iVar5 / (float10)_DAT_007af4c4) * fVar10) / (float10)_DAT_007af730)
+        {
+          local_20 = 0;
+          local_24 = 
+          "You have the opportunity to make a huge profit at what is described as \'very little risk\'. The nature of the deal is somewhat cloudy, but you\'ve been assured by a friend that it\'s a good opportunity. Will you risk "
+          ;
+          fVar11 = (float10)*(float *)(local_8 + 0x64c) / (float10)_DAT_007af4c8;
+          local_30 = SUB104(fVar11,0);
+          local_2c = (char *)((unkuint10)fVar11 >> 0x20);
+          local_28 = (undefined2)((unkuint10)fVar11 >> 0x40);
+          local_34 = (char *)0x7af251;
+          local_18 = (undefined1 *)iVar5;
+          FUN_0040c0a0("###,###,##0",&local_30);
+          local_28 = SUB42(local_30,0);
+          uStack_26 = (undefined2)((uint)local_30 >> 0x10);
+          local_2c = " ";
+          local_30 = (char *)0x7af270;
+          piVar4 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                                       "CurrencyPlural");
+          local_30 = (char *)0x7af278;
+          (**(code **)(*piVar4 + 0x60))(piVar4,&local_34);
+          local_30 = local_34;
+          local_34 = " on this deal?";
+          local_38 = 0x7af28d;
+          FUN_00404f10(&local_2c,5);
+          local_20 = 0x7af2a1;
+          uVar8 = FUN_006dc398(*(undefined4 *)PTR_DAT_008de48c,local_2c,
+                               "Deals that seem too good to be true usually are. It is recommended that you avoid this kind of deal."
+                              );
+          if (0xffff < uVar8) {
+            local_20 = 0x7af2ad;
+            uVar8 = thunk_FUN_00402974();
+          }
+          local_a = (short)uVar8;
+          if (local_a == 6) {
+            local_20 = 0x7af2da;
+            FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Invested money blindly in a risky deal.");
+            local_20 = 0x7af2ed;
+            FUN_00796830(local_8,local_8 + 0x794,0);
+            local_20 = 0x7af2f2;
+            FUN_00403384();
+            if (_DAT_007af8ec <= in_ST2) {
+              local_1c = 0;
+              local_24 = (char *)0x7af3ee;
+              FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,"You\'ve lost the entire investment.",
+                           "Deals that seem too good to be true usually are. It is recommended that you avoid kind of this deal."
+                          );
+              local_24 = (char *)0x7af3ff;
+              FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Lost money on a risky deal.");
+              *(float *)(local_8 + 0x64c) = *(float *)(local_8 + 0x64c) / _DAT_007af4c8;
+              local_24 = (char *)0x7af426;
+              FUN_006de790(*(undefined4 *)PTR_DAT_008dea04,0);
+              local_24 = (char *)0x7af439;
+              FUN_00796830(local_8,local_8 + 0x7a4,0);
+              puVar6 = local_14;
+            }
+            else {
+              local_20 = 0x7af308;
+              FUN_00403384();
+              local_10 = (float)(in_ST3 * (float10)*(float *)(local_8 + 0x64c) *
+                                (float10)_DAT_007af8f8);
+              local_20 = 0;
+              local_24 = "You\'ve made ";
+              fVar11 = (float10)local_10;
+              local_30 = SUB104(fVar11,0);
+              local_2c = (char *)((unkuint10)fVar11 >> 0x20);
+              local_28 = (undefined2)((unkuint10)fVar11 >> 0x40);
+              local_34 = (char *)0x7af339;
+              FUN_0040c0a0("###,###,##0",local_3c);
+              local_28 = local_3c._0_2_;
+              uStack_26 = local_3c._2_2_;
+              local_2c = " ";
+              local_30 = (char *)0x7af358;
+              piVar4 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                                           "CurrencyPlural");
+              local_30 = (char *)0x7af360;
+              (**(code **)(*piVar4 + 0x60))(piVar4,&local_40);
+              local_30 = local_40;
+              local_34 = " on the deal.";
+              local_38 = 0x7af375;
+              FUN_00404f10(&local_38,5);
+              local_20 = 0x7af389;
+              FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_38,
+                           "Deals that seem too good to be true usually are. It is recommended that you avoid kind of this deal."
+                          );
+              local_20 = 0x7af39a;
+              FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Made money on a risky deal.");
+              *(float *)(local_8 + 0x64c) = *(float *)(local_8 + 0x64c) + local_10;
+              local_20 = 0x7af3be;
+              FUN_006de790(*(undefined4 *)PTR_DAT_008dea04,0);
+              local_20 = 0x7af3d1;
+              FUN_00796830(local_8,local_8 + 0x7a4,1);
+              puVar6 = local_14;
+            }
+          }
+          else {
+            puVar6 = local_14;
+            if (local_a == 7) {
+              local_20 = 0x7af44c;
+              FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,
+                           "Refused to invest in a risky deal to make money.");
+              local_20 = 0x7af45f;
+              FUN_00796830(local_8,local_8 + 0x794,1);
+              puVar6 = local_14;
+            }
+          }
+        }
+      }
+    }
+  }
+  local_14 = puVar6;
+  puVar6 = local_14;
+  *in_FS_OFFSET = local_1c;
+  local_14 = &LAB_007af481;
+  local_18 = (undefined1 *)0x7af479;
+  FUN_00404b98(&local_40,10,puVar6);
+  return;
+}
+

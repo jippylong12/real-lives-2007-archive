@@ -1,0 +1,100 @@
+
+void FUN_008c1a0c(int param_1)
+
+{
+  undefined1 *puVar1;
+  char cVar2;
+  int iVar3;
+  undefined4 *in_FS_OFFSET;
+  bool bVar4;
+  char *pcStack_1f8;
+  undefined1 *puStack_1f4;
+  undefined1 *puStack_1f0;
+  undefined4 local_1ec [2];
+  undefined1 local_1e4 [468];
+  int local_10;
+  int local_c;
+  int local_8;
+  
+  puStack_1f0 = &stack0xfffffffc;
+  local_1ec[0] = 0;
+  puStack_1f4 = &LAB_008c1c03;
+  pcStack_1f8 = (char *)*in_FS_OFFSET;
+  *in_FS_OFFSET = &pcStack_1f8;
+  local_8 = param_1;
+  FUN_004030dc(local_1e4,"Real Lives.rlr");
+  cVar2 = FUN_0040a6c8("Real Lives.rlr");
+  if (cVar2 == '\0') {
+    FUN_0044071c(
+                "Missing license file. Please visit the Educational Simulations online store at www.educationalsimulations.com/store.php to order or e-mail info@educationalsimulations.com."
+                );
+    FUN_0047c744(*(undefined4 *)PTR_DAT_008de9dc);
+  }
+  else {
+    FUN_00402e60(local_1e4);
+    FUN_00402980();
+    local_c = FUN_00403454(local_1e4);
+    FUN_004034ac(local_1e4);
+    FUN_00402980();
+    FUN_004031a4(local_1e4);
+    FUN_00402980();
+    if (local_c % DAT_008de23c == 0) {
+      local_10 = local_c / DAT_008de23c;
+      FUN_0040a09c(local_10,local_1ec);
+      FUN_00404bc8(local_8 + 0x884,local_1ec[0]);
+      iVar3 = -DAT_008de23c;
+      if (SBORROW4(0,DAT_008de23c)) {
+        iVar3 = thunk_FUN_00402974();
+      }
+      if (iVar3 == local_c) {
+        *(undefined1 *)(local_8 + 0x87c) = 0;
+        FUN_00483eac(*(undefined4 *)(local_8 + 0x860),0);
+        FUN_00483eac(*(undefined4 *)(local_8 + 0x85c),0);
+      }
+      else {
+        *(undefined1 *)(local_8 + 0x87c) = 1;
+        if (DAT_008e3db4 != '\0') {
+          if (local_10 < 3) {
+            bVar4 = SCARRY4(local_c,DAT_008de23c);
+            local_c = local_c + DAT_008de23c;
+            if (bVar4) {
+              thunk_FUN_00402974();
+            }
+            FUN_00402e6c(local_1e4);
+            FUN_00402980();
+            FUN_00403790(local_1e4,local_c);
+            FUN_004037c0();
+            FUN_00402980();
+            FUN_004031a4(local_1e4);
+            FUN_00402980();
+          }
+          else {
+            *(undefined1 *)(local_8 + 0x87d) = 1;
+            (**(code **)(**(int **)(local_8 + 0x370) + 100))(*(int **)(local_8 + 0x370),0);
+            pcStack_1f8 = (char *)0x8c1b6e;
+            FUN_00483cc4(*(undefined4 *)(local_8 + 0x340),0);
+            pcStack_1f8 = "www.educationalsimulations.com/store.php";
+            FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,
+                         "The evaluation version of Real Lives allows you to live three free lives. The retail versions of Real Lives allow unlimited lives.  Please visit our online store to register your copy."
+                         ,
+                         "The Download Edition gives you a serial number to license this evaluation for perpetual use and to open up the character designer feature.  The Home Edition comes with a CD and includes all the features of the Download Edition plus higher resolution maps.  The Site License Edition is designed for schools. Multiple copy discounts are available.  See the web store for more information."
+                        );
+          }
+        }
+      }
+    }
+    else {
+      FUN_0044071c(
+                  "Real Lives: Invalid license. Please contact Educational Simulations at support@educationalsimulations.com."
+                  );
+      FUN_0047c744(*(undefined4 *)PTR_DAT_008de9dc);
+    }
+  }
+  puVar1 = puStack_1f0;
+  *in_FS_OFFSET = pcStack_1f8;
+  puStack_1f0 = &LAB_008c1c0a;
+  puStack_1f4 = (undefined1 *)0x8c1c02;
+  FUN_00404b74(local_1ec,pcStack_1f8,puVar1);
+  return;
+}
+

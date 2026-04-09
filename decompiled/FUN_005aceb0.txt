@@ -1,0 +1,22 @@
+
+void FUN_005aceb0(undefined4 param_1,int param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 uVar3;
+  
+  FUN_005d1098(param_2,1);
+  iVar1 = FUN_005ace68(param_1);
+  iVar2 = FUN_005cd778(param_1);
+  if (iVar1 == iVar2 + 1) {
+    FUN_005d1114(param_2,0);
+  }
+  else {
+    uVar3 = FUN_005ace68(param_1);
+    FUN_005d1114(param_2,uVar3);
+  }
+  FUN_005ace74(param_1,*(undefined4 *)(param_2 + 0xc));
+  return;
+}
+

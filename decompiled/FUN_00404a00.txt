@@ -1,0 +1,60 @@
+
+void FUN_00404a00(void)
+
+{
+  HMODULE hLibModule;
+  code *pcVar1;
+  int iVar2;
+  undefined4 *puVar3;
+  undefined4 *puVar4;
+  byte bVar5;
+  
+  bVar5 = 0;
+  pcVar1 = DAT_008df048;
+  if (DAT_008df660 == 0) {
+    while (DAT_008df048 = pcVar1, pcVar1 != (code *)0x0) {
+      DAT_008df048 = (code *)0x0;
+      (*pcVar1)();
+      pcVar1 = DAT_008df048;
+    }
+  }
+  if (DAT_008c5004 != 0) {
+    FUN_004048e8();
+    FUN_00404974();
+    DAT_008c5004 = 0;
+  }
+  while( true ) {
+    if ((DAT_008df660 == 2) && (DAT_008c5000 == 0)) {
+      DAT_008df644 = 0;
+    }
+    FUN_00404778();
+    if (((DAT_008df660 < 2) || (DAT_008c5000 != 0)) && (DAT_008df648 != 0)) {
+      FUN_004069ac();
+      hLibModule = *(HMODULE *)(DAT_008df648 + 0x10);
+      if ((hLibModule != *(HMODULE *)(DAT_008df648 + 4)) && (hLibModule != (HMODULE)0x0)) {
+        FreeLibrary(hLibModule);
+      }
+    }
+    FUN_00404750();
+    if (DAT_008df660 == 1) {
+      (*DAT_008df65c)();
+    }
+    if (DAT_008df660 != 0) {
+      FUN_00404944();
+    }
+    if (DAT_008df638 == (undefined4 *)0x0) break;
+    puVar3 = DAT_008df638;
+    puVar4 = &DAT_008df638;
+    for (iVar2 = 0xb; iVar2 != 0; iVar2 = iVar2 + -1) {
+      *puVar4 = *puVar3;
+      puVar3 = puVar3 + (uint)bVar5 * -2 + 1;
+      puVar4 = puVar4 + (uint)bVar5 * -2 + 1;
+    }
+  }
+  if (DAT_008df028 != (code *)0x0) {
+    (*DAT_008df028)();
+  }
+                    /* WARNING: Subroutine does not return */
+  ExitProcess(DAT_008c5000);
+}
+

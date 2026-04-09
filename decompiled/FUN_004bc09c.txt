@@ -1,0 +1,14 @@
+
+void FUN_004bc09c(int *param_1,int param_2)
+
+{
+  if (param_2 != 0) {
+    FUN_004bc324(param_1);
+    (**(code **)(*param_1 + 0xfc))();
+    (**(code **)(*param_1 + 0x1cc))(param_1,param_2);
+    (**(code **)(*param_1 + 0x250))(param_1,DAT_004bc0f0);
+    (**(code **)(*param_1 + 0xd8))();
+  }
+  return;
+}
+

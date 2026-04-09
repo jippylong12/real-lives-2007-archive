@@ -1,0 +1,46 @@
+
+void FUN_00467434(int param_1)
+
+{
+  HGDIOBJ h;
+  int iVar1;
+  tagTEXTMETRICA local_84;
+  tagTEXTMETRICA local_4c;
+  int local_14;
+  HGDIOBJ local_10;
+  HDC local_c;
+  int local_8;
+  
+  local_8 = param_1;
+  local_c = GetDC((HWND)0x0);
+  GetTextMetricsA(local_c,&local_4c);
+  h = (HGDIOBJ)FUN_0042ed94(*(undefined4 *)(local_8 + 0x68));
+  local_10 = SelectObject(local_c,h);
+  GetTextMetricsA(local_c,&local_84);
+  SelectObject(local_c,local_10);
+  ReleaseDC((HWND)0x0,local_c);
+  if (*PTR_DAT_008de778 == '\0') {
+    local_14 = local_4c.tmHeight;
+    if (local_84.tmHeight < local_4c.tmHeight) {
+      local_14 = local_84.tmHeight;
+    }
+    iVar1 = GetSystemMetrics(6);
+    if (local_14 < 0) {
+      local_14 = local_14 + 3;
+    }
+    local_14 = iVar1 * 4 + (local_14 >> 2);
+  }
+  else {
+    if (*(char *)(local_8 + 0x1a5) == '\0') {
+      local_14 = 6;
+    }
+    else {
+      local_14 = 8;
+    }
+    iVar1 = GetSystemMetrics(6);
+    local_14 = iVar1 * local_14;
+  }
+  FUN_0048d730(local_8,local_84.tmHeight + local_14);
+  return;
+}
+

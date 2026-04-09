@@ -1,0 +1,60 @@
+
+void FUN_005546ac(int param_1)
+
+{
+  char cVar1;
+  undefined2 extraout_var;
+  undefined2 extraout_var_00;
+  undefined2 extraout_var_01;
+  int *in_FS_OFFSET;
+  undefined *in_stack_fffffc98;
+  int iStack_324;
+  undefined1 *puStack_320;
+  undefined1 *puStack_31c;
+  undefined1 local_30c [256];
+  char local_20c;
+  undefined1 local_20b [255];
+  undefined1 local_10c;
+  undefined1 local_10b [255];
+  undefined4 local_c;
+  int local_8;
+  
+  puStack_31c = &stack0xfffffffc;
+  puStack_320 = &LAB_0055483e;
+  iStack_324 = *in_FS_OFFSET;
+  *in_FS_OFFSET = (int)&iStack_324;
+  local_8 = param_1;
+  local_10c = FUN_00545368(param_1,local_10b);
+  local_20c = FUN_00545368(local_8,local_20b);
+  if (local_20c == '\0') {
+    FUN_00594f8c(*(undefined4 *)PTR_DAT_008de2c4,CONCAT22(extraout_var,0x2c26),&DAT_00554868,
+                 &DAT_00554868,&local_10c,&DAT_00554868,&DAT_00554868,&DAT_00554868,&DAT_00554868,
+                 &DAT_00554868,&local_20c);
+  }
+  FUN_00545368(local_8,&local_c);
+  cVar1 = FUN_0055e67c(*(undefined4 *)(*(int *)(local_8 + 0x48) + 0x404),&local_10c,local_30c,0xff);
+  if (cVar1 == '\0') {
+    in_stack_fffffc98 = &DAT_00554868;
+    FUN_00594f8c(*(undefined4 *)PTR_DAT_008de2c4,CONCAT22(extraout_var_00,0x2c24),&DAT_00554868,
+                 &DAT_00554868,&local_10c,&DAT_00554868,&DAT_00554868,&DAT_00554868,&DAT_00554868,
+                 &DAT_00554868,&DAT_00554868);
+  }
+  else {
+    cVar1 = FUN_0055e750(*(undefined4 *)(*(int *)(local_8 + 0x48) + 0x404),&local_10c,&local_20c,
+                         local_c);
+    if (cVar1 == '\0') {
+      in_stack_fffffc98 = &local_10c;
+      FUN_00594f8c(*(undefined4 *)PTR_DAT_008de2c4,CONCAT22(extraout_var_01,0x2c28),&DAT_00554868,
+                   &DAT_00554868,in_stack_fffffc98,&DAT_00554868,&DAT_00554868,&DAT_00554868,
+                   &DAT_00554868,&DAT_00554868,&local_20c);
+    }
+    else {
+      *(undefined2 *)(local_8 + 0x2b1) = 0;
+    }
+  }
+  FUN_00545454(local_8);
+  FUN_005454e8(local_8);
+  *in_FS_OFFSET = (int)in_stack_fffffc98;
+  return;
+}
+

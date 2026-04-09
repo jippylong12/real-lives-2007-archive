@@ -1,0 +1,16 @@
+
+void FUN_0042036c(undefined4 param_1)
+
+{
+  int iVar1;
+  
+  if (DAT_008df864 == 0) {
+    DAT_008df864 = FUN_00403d30(PTR_PTR_0041dd9c,1);
+  }
+  iVar1 = FUN_00420c98(DAT_008df864,param_1);
+  if (iVar1 < 0) {
+    FUN_00420964(DAT_008df864,param_1);
+  }
+  return;
+}
+

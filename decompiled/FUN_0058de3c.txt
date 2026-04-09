@@ -1,0 +1,44 @@
+
+void FUN_0058de3c(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined1 *puVar1;
+  undefined4 uVar2;
+  int *in_FS_OFFSET;
+  float10 in_ST0;
+  undefined4 *puVar3;
+  undefined1 *puStack_12c;
+  undefined1 *puStack_128;
+  undefined1 *puStack_124;
+  undefined4 local_11c;
+  undefined4 local_118;
+  undefined4 local_114;
+  undefined4 local_110;
+  undefined1 local_10c [256];
+  longlong local_c;
+  
+  puStack_124 = &stack0xfffffffc;
+  local_11c = 0;
+  local_110 = 0;
+  local_114 = 0;
+  local_118 = 0;
+  puStack_128 = &LAB_0058df09;
+  puStack_12c = (undefined1 *)*in_FS_OFFSET;
+  *in_FS_OFFSET = (int)&puStack_12c;
+  puVar3 = &local_110;
+  FUN_00404d5c(&local_114,CONCAT31((int3)((uint)PTR_DAT_008ded28 >> 8),*PTR_DAT_008ded28),param_3,
+               puVar3,DAT_0058df18);
+  uVar2 = local_114;
+  FUN_00404dd8(&local_118,param_1);
+  FUN_00410500(local_118,&DAT_0058df24,uVar2);
+  FUN_00404e2c(local_10c,local_110,0xff);
+  FUN_00404dd8(&local_11c,local_10c);
+  FUN_0040c228(local_11c);
+  puVar1 = puStack_12c;
+  local_c = (longlong)ROUND(in_ST0);
+  *in_FS_OFFSET = (int)puVar3;
+  puStack_12c = &LAB_0058df10;
+  FUN_00404b98(&local_11c,4,puVar1);
+  return;
+}
+

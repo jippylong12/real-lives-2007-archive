@@ -1,0 +1,413 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_0082c064(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  longlong lVar1;
+  int iVar2;
+  int iVar3;
+  uint uVar4;
+  uint extraout_EDX;
+  int extraout_EDX_00;
+  uint extraout_EDX_01;
+  int extraout_EDX_02;
+  uint extraout_EDX_03;
+  int extraout_EDX_04;
+  uint extraout_EDX_05;
+  int extraout_EDX_06;
+  undefined1 uVar5;
+  bool bVar6;
+  
+  FUN_00404bc8(&DAT_008e0e80,"Jakarta",param_3,param_1);
+  FUN_00404bc8(&DAT_008e0e84,"Jakarta Raya");
+  DAT_008e0e88 = 0xcccccccd;
+  DAT_008e0e8c = 0xc018cccc;
+  DAT_008e0e90 = 0x33333333;
+  DAT_008e0e94 = 0x405ab333;
+  DAT_008e0e98 = 1;
+  DAT_008e0e99 = 1;
+  FUN_00404bc8(&DAT_008e0ea8,"Denpasar");
+  FUN_00404bc8(&DAT_008e0eac,&DAT_0082cf08);
+  _DAT_008e0eb0 = 0x33333333;
+  _DAT_008e0eb4 = 0xc0213333;
+  _DAT_008e0eb8 = 0xcccccccd;
+  _DAT_008e0ebc = 0x405ccccc;
+  DAT_008e0ec0 = 1;
+  DAT_008e0ec1 = 1;
+  FUN_00404bc8(&DAT_008e0ed0,"Bengkulu");
+  FUN_00404bc8(&DAT_008e0ed4,"Bengkulu");
+  _DAT_008e0ed8 = 0x66666666;
+  _DAT_008e0edc = 0xc00e6666;
+  _DAT_008e0ee0 = 0x33333333;
+  _DAT_008e0ee4 = 0x40599333;
+  DAT_008e0ee8 = 1;
+  DAT_008e0ee9 = 1;
+  FUN_00404bc8(&DAT_008e0ef8,"Jayapura");
+  FUN_00404bc8(&DAT_008e0efc,"Irian Jaya");
+  _DAT_008e0f00 = 0;
+  _DAT_008e0f04 = 0xc0040000;
+  _DAT_008e0f08 = 0x66666666;
+  _DAT_008e0f0c = 0x40617666;
+  DAT_008e0f10 = 1;
+  DAT_008e0f11 = 1;
+  FUN_00404bc8(&DAT_008e0f20,"Jambi");
+  FUN_00404bc8(&DAT_008e0f24,"Jambi");
+  _DAT_008e0f28 = 0x9999999a;
+  _DAT_008e0f2c = 0xbff99999;
+  _DAT_008e0f30 = 0xcccccccd;
+  _DAT_008e0f34 = 0x405eeccc;
+  DAT_008e0f38 = 1;
+  DAT_008e0f39 = 1;
+  FUN_00404bc8(&DAT_008e0f48,"Bandung");
+  FUN_00404bc8(&DAT_008e0f4c,"Jawa Barat");
+  _DAT_008e0f50 = 0x9999999a;
+  _DAT_008e0f54 = 0xc01b9999;
+  _DAT_008e0f58 = 0x66666666;
+  _DAT_008e0f5c = 0x405ae666;
+  DAT_008e0f60 = 0;
+  DAT_008e0f61 = 1;
+  FUN_00404bc8(&DAT_008e0f70,"Semarang");
+  FUN_00404bc8(&DAT_008e0f74,"Jawa Tengah");
+  _DAT_008e0f78 = 0;
+  _DAT_008e0f7c = 0xc01c0000;
+  _DAT_008e0f80 = 0x9999999a;
+  _DAT_008e0f84 = 0x405b9999;
+  DAT_008e0f88 = 1;
+  DAT_008e0f89 = 1;
+  FUN_00404bc8(&DAT_008e0f98,"Surabaya");
+  FUN_00404bc8(&DAT_008e0f9c,"Jawa Timur");
+  _DAT_008e0fa0 = 0x33333333;
+  _DAT_008e0fa4 = 0xc01d3333;
+  _DAT_008e0fa8 = 0xcccccccd;
+  _DAT_008e0fac = 0x405c2ccc;
+  DAT_008e0fb0 = 1;
+  DAT_008e0fb1 = 1;
+  FUN_00404bc8(&DAT_008e0fc0,"Pontianak");
+  FUN_00404bc8(&DAT_008e0fc4,"Kalimantan Barat");
+  _DAT_008e0fc8 = 0x9999999a;
+  _DAT_008e0fcc = 0x3fb99999;
+  _DAT_008e0fd0 = 0x33333333;
+  _DAT_008e0fd4 = 0x405b5333;
+  DAT_008e0fd8 = 1;
+  DAT_008e0fd9 = 1;
+  FUN_00404bc8(&DAT_008e0fe8,"Banjarmasin");
+  FUN_00404bc8(&DAT_008e0fec,"Kalimantan Selatan");
+  _DAT_008e0ff0 = 0x66666666;
+  _DAT_008e0ff4 = 0xc00a6666;
+  _DAT_008e0ff8 = 0x66666666;
+  _DAT_008e0ffc = 0x405ca666;
+  DAT_008e1000 = 1;
+  DAT_008e1001 = 1;
+  FUN_00404bc8(&DAT_008e1010,"Palangkaraya");
+  FUN_00404bc8(&DAT_008e1014,"Kalimantan Tengah");
+  _DAT_008e1018 = 0x66666666;
+  _DAT_008e101c = 0xc0026666;
+  _DAT_008e1020 = 0x9999999a;
+  _DAT_008e1024 = 0x405c7999;
+  DAT_008e1028 = 0;
+  DAT_008e1029 = 1;
+  FUN_00404bc8(&DAT_008e1038,"Samarinda");
+  FUN_00404bc8(&DAT_008e103c,"Kalimantan Timur");
+  _DAT_008e1040 = 0;
+  _DAT_008e1044 = 0xbfe00000;
+  _DAT_008e1048 = 0xcccccccd;
+  _DAT_008e104c = 0x405d4ccc;
+  DAT_008e1050 = 0;
+  DAT_008e1051 = 1;
+  FUN_00404bc8(&DAT_008e1060,"Tanjung Karang");
+  FUN_00404bc8(&DAT_008e1064,"Lampung");
+  _DAT_008e1068 = 0x9999999a;
+  _DAT_008e106c = 0xc0019999;
+  _DAT_008e1070 = 0x9999999a;
+  _DAT_008e1074 = 0x405cd999;
+  DAT_008e1078 = 0;
+  DAT_008e1079 = 1;
+  FUN_00404bc8(&DAT_008e1088,"Ambon");
+  FUN_00404bc8(&DAT_008e108c,"Maluku");
+  _DAT_008e1090 = 0x9999999a;
+  _DAT_008e1094 = 0xc00d9999;
+  _DAT_008e1098 = 0x66666666;
+  _DAT_008e109c = 0x40600666;
+  DAT_008e10a0 = 1;
+  DAT_008e10a1 = 1;
+  FUN_00404bc8(&DAT_008e10b0,"Mataram");
+  FUN_00404bc8(&DAT_008e10b4,"Nusa Tenggara Barat");
+  _DAT_008e10b8 = 0x33333333;
+  _DAT_008e10bc = 0xc0213333;
+  _DAT_008e10c0 = 0x66666666;
+  _DAT_008e10c4 = 0x405d2666;
+  DAT_008e10c8 = 1;
+  DAT_008e10c9 = 1;
+  FUN_00404bc8(&DAT_008e10d8,"Kupang");
+  FUN_00404bc8(&DAT_008e10dc,"Nusa Tenggara Timur");
+  _DAT_008e10e0 = 0x66666666;
+  _DAT_008e10e4 = 0xc0246666;
+  _DAT_008e10e8 = 0x66666666;
+  _DAT_008e10ec = 0x405ee666;
+  DAT_008e10f0 = 1;
+  DAT_008e10f1 = 1;
+  FUN_00404bc8(&DAT_008e1100,"Pakanbaru");
+  FUN_00404bc8(&DAT_008e1104,&DAT_0082d150);
+  _DAT_008e1108 = 0;
+  _DAT_008e110c = 0x3fe00000;
+  _DAT_008e1110 = 0;
+  _DAT_008e1114 = 0x40596000;
+  DAT_008e1118 = 0;
+  DAT_008e1119 = 1;
+  FUN_00404bc8(&DAT_008e1128,"Ujung Pandang");
+  FUN_00404bc8(&DAT_008e112c,"Sulawesi Selatan");
+  _DAT_008e1130 = 0x66666666;
+  _DAT_008e1134 = 0xc0146666;
+  _DAT_008e1138 = 0x9999999a;
+  _DAT_008e113c = 0x405dd999;
+  DAT_008e1140 = 1;
+  DAT_008e1141 = 1;
+  FUN_00404bc8(&DAT_008e1150,&DAT_0082d194);
+  FUN_00404bc8(&DAT_008e1154,"Sulawesi Tengah");
+  _DAT_008e1158 = 0xcccccccd;
+  _DAT_008e115c = 0xbfeccccc;
+  _DAT_008e1160 = 0x9999999a;
+  _DAT_008e1164 = 0x405df999;
+  DAT_008e1168 = 1;
+  DAT_008e1169 = 1;
+  FUN_00404bc8(&DAT_008e1178,"Kendari");
+  FUN_00404bc8(&DAT_008e117c,"Sulawesi Tenggara");
+  _DAT_008e1180 = 0;
+  _DAT_008e1184 = 0xc0100000;
+  _DAT_008e1188 = 0x66666666;
+  _DAT_008e118c = 0x405ea666;
+  DAT_008e1190 = 1;
+  DAT_008e1191 = 1;
+  FUN_00404bc8(&DAT_008e11a0,"Manado");
+  FUN_00404bc8(&DAT_008e11a4,"Sulawesi Utara");
+  _DAT_008e11a8 = 0;
+  _DAT_008e11ac = 0x3ff80000;
+  _DAT_008e11b0 = 0x9999999a;
+  _DAT_008e11b4 = 0x405f3999;
+  DAT_008e11b8 = 1;
+  DAT_008e11b9 = 1;
+  FUN_00404bc8(&DAT_008e11c8,"Padang");
+  FUN_00404bc8(&DAT_008e11cc,"Sumatera Barat");
+  _DAT_008e11d0 = 0;
+  _DAT_008e11d4 = 0xbff00000;
+  _DAT_008e11d8 = 0x9999999a;
+  _DAT_008e11dc = 0x40591999;
+  DAT_008e11e0 = 1;
+  DAT_008e11e1 = 1;
+  FUN_00404bc8(&DAT_008e11f0,"Palembang");
+  FUN_00404bc8(&DAT_008e11f4,"Sumatera Selatan");
+  _DAT_008e11f8 = 0x33333333;
+  _DAT_008e11fc = 0xc0073333;
+  _DAT_008e1200 = 0x33333333;
+  _DAT_008e1204 = 0x405a3333;
+  DAT_008e1208 = 0;
+  DAT_008e1209 = 1;
+  FUN_00404bc8(&DAT_008e1218,"Medan");
+  FUN_00404bc8(&DAT_008e121c,"Sumatera Utara");
+  _DAT_008e1220 = 0xcccccccd;
+  _DAT_008e1224 = 0x400ccccc;
+  _DAT_008e1228 = 0xcccccccd;
+  _DAT_008e122c = 0x4058accc;
+  DAT_008e1230 = 0;
+  DAT_008e1231 = 1;
+  FUN_00404bc8(&DAT_008e1240,&DAT_0082d290);
+  FUN_00404bc8(&DAT_008e1244,"Timor Timur");
+  _DAT_008e1248 = 0x33333333;
+  _DAT_008e124c = 0xc0213333;
+  _DAT_008e1250 = 0x66666666;
+  _DAT_008e1254 = 0x405f6666;
+  DAT_008e1258 = 1;
+  DAT_008e1259 = 1;
+  FUN_00404bc8(&DAT_008e1268,"Banda Aceh");
+  FUN_00404bc8(&DAT_008e126c,&DAT_0082d2c8);
+  _DAT_008e1270 = 0x66666666;
+  _DAT_008e1274 = 0x40166666;
+  _DAT_008e1278 = 0x33333333;
+  _DAT_008e127c = 0x4057d333;
+  DAT_008e1280 = 1;
+  DAT_008e1281 = 1;
+  FUN_00404bc8(&DAT_008e1290,"Yogyakarta");
+  FUN_00404bc8(&DAT_008e1294,"Yogyakarta");
+  _DAT_008e1298 = 0x33333333;
+  _DAT_008e129c = 0xc01f3333;
+  _DAT_008e12a0 = 0x9999999a;
+  _DAT_008e12a4 = 0x405b9999;
+  DAT_008e12a8 = 0;
+  DAT_008e12a9 = 1;
+  FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x708,"Province");
+  DAT_008e3d60 = 0x1b;
+  iVar2 = FUN_00403368(0x1b);
+  iVar3 = iVar2 + 1;
+  if (SCARRY4(iVar2,1)) {
+    iVar3 = thunk_FUN_00402974();
+  }
+  iVar2 = *(int *)PTR_DAT_008de32c + 0x54;
+  uVar4 = iVar3 - 1;
+  DAT_008e3d64 = iVar3;
+  if (299 < uVar4) {
+    iVar2 = thunk_FUN_00402974(iVar2);
+    uVar4 = extraout_EDX;
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar3 = (int)lVar1;
+  if (iVar3 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+    iVar3 = extraout_EDX_00;
+  }
+  FUN_00404bc8(iVar2,*(undefined4 *)(&DAT_008e0e58 + iVar3 * 8));
+  iVar2 = *(int *)PTR_DAT_008de32c + 0x718;
+  uVar4 = DAT_008e3d64 - 1;
+  if (299 < uVar4) {
+    iVar2 = thunk_FUN_00402974(iVar2);
+    uVar4 = extraout_EDX_01;
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar3 = (int)lVar1;
+  if (iVar3 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+    iVar3 = extraout_EDX_02;
+  }
+  FUN_00404bc8(iVar2,(&DAT_008e0e5c)[iVar3 * 2]);
+  iVar2 = *(int *)PTR_DAT_008de32c;
+  uVar4 = DAT_008e3d64 - 1;
+  if (299 < uVar4) {
+    iVar2 = thunk_FUN_00402974();
+    uVar4 = extraout_EDX_03;
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar3 = (int)lVar1;
+  if (iVar3 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+    iVar3 = extraout_EDX_04;
+  }
+  *(undefined4 *)(iVar2 + 0x6a0) = *(undefined4 *)(&DAT_008e0e60 + iVar3 * 8);
+  *(undefined4 *)(iVar2 + 0x6a4) = (&DAT_008e0e64)[iVar3 * 2];
+  iVar2 = *(int *)PTR_DAT_008de32c;
+  uVar4 = DAT_008e3d64 - 1;
+  if (299 < uVar4) {
+    iVar2 = thunk_FUN_00402974();
+    uVar4 = extraout_EDX_05;
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar3 = (int)lVar1;
+  if (iVar3 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+    iVar3 = extraout_EDX_06;
+  }
+  *(undefined4 *)(iVar2 + 0x6b8) = *(undefined4 *)(&DAT_008e0e68 + iVar3 * 8);
+  *(undefined4 *)(iVar2 + 0x6bc) = (&DAT_008e0e6c)[iVar3 * 2];
+  uVar4 = DAT_008e3d64 - 1;
+  if (299 < uVar4) {
+    uVar4 = thunk_FUN_00402974();
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar2 = (int)lVar1;
+  if (iVar2 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+  }
+  *(undefined *)(*(int *)PTR_DAT_008de32c + 0x738) = (&DAT_008e0e70)[iVar2 * 8];
+  uVar4 = DAT_008e3d64 - 1;
+  if (299 < uVar4) {
+    uVar4 = thunk_FUN_00402974();
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar2 = (int)lVar1;
+  if (iVar2 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+  }
+  *(undefined *)(*(int *)PTR_DAT_008de32c + 0xe4) = (&DAT_008e0e71)[iVar2 * 8];
+  FUN_0079bcdc(*(undefined4 *)PTR_DAT_008de32c);
+  FUN_007a0d64(*(undefined4 *)PTR_DAT_008de32c);
+  uVar5 = *(int *)PTR_DAT_008de32c + 0x698 == 0;
+  FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x698,"Indonesian");
+  FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x718),&DAT_0082cf08);
+  if ((bool)uVar5) {
+    FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x698,&DAT_0082cf08);
+    FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x71c,"Hindu");
+    return;
+  }
+  FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x54),"Surabaya");
+  if ((bool)uVar5) {
+    FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x698,"Madura");
+  }
+  else {
+    FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x718),"Jakarta Raya");
+    if (((!(bool)uVar5) &&
+        (FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x718),"Jawa Tengah"), !(bool)uVar5
+        )) && (FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x718),"Jawa Timur"),
+              !(bool)uVar5)) {
+      FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x718),"Jawa Barat");
+      if ((bool)uVar5) {
+        FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x698,"Sunda");
+        return;
+      }
+      FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x54),"Banjarmasin");
+      if ((bool)uVar5) {
+        FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x698,"Banjar");
+        FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x71c,"Muslim");
+        return;
+      }
+      FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x54),"Kupang");
+      if ((bool)uVar5) {
+        FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x698,"Atoni");
+        FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x71c,"Christian");
+        return;
+      }
+      FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x54),"Mataram");
+      if ((bool)uVar5) {
+        FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x698,"Sasak");
+        return;
+      }
+      FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x718),"Sulawesi Selatan");
+      if (((bool)uVar5) && (*(char *)(*(int *)PTR_DAT_008de32c + 0x7d5) == '\0')) {
+        FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x698,"Bugis");
+        return;
+      }
+      bVar6 = false;
+      FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x718),&DAT_0082d2c8);
+      if (bVar6) {
+        FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x698,&DAT_0082d2c8);
+        return;
+      }
+      FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x718),"Sumatera Utara");
+      if ((bVar6) && (*(char *)(*(int *)PTR_DAT_008de32c + 0x7d5) == '\0')) {
+        FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x698,"Batak");
+        FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x71c,"Christian");
+        return;
+      }
+      bVar6 = false;
+      FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x718),"Lampung");
+      if (bVar6) {
+        FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x698,"Lampung");
+        FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x71c,"Lampung");
+        return;
+      }
+      FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x718),&DAT_0082d150);
+      if (bVar6) {
+        FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x698,"Malay");
+        FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x71c,"Sunni Muslim");
+        return;
+      }
+      FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x718),"Sumatera Barat");
+      if (bVar6) {
+        FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x698,"Minangkabau");
+        FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x71c,"Sunni Muslim");
+        return;
+      }
+      FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x54),"Palembang");
+      if (!bVar6) {
+        return;
+      }
+      if (*(char *)(*(int *)PTR_DAT_008de32c + 0x7d5) != '\0') {
+        return;
+      }
+      FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x698,"Palembang");
+      FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x71c,"Sunni Muslim");
+      return;
+    }
+    FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x698,"Javanese");
+  }
+  return;
+}
+

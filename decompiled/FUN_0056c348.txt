@@ -1,0 +1,54 @@
+
+undefined4 FUN_0056c348(char param_1,undefined4 param_2,char param_3)
+
+{
+  byte bVar1;
+  char cVar2;
+  undefined4 uVar3;
+  undefined3 uVar5;
+  int iVar4;
+  uint3 uVar6;
+  char cVar7;
+  
+  uVar3 = 0;
+  cVar7 = (char)param_2;
+  if (((byte)(param_1 - 1U) < 2) || (param_1 == '\t')) {
+    if ((cVar7 == '\x04') || ((param_3 != '\0' && (cVar7 == '\0')))) {
+      return 1;
+    }
+    uVar3 = 0;
+  }
+  else {
+    uVar5 = (undefined3)((uint)param_2 >> 8);
+    if (param_1 == '\x10') {
+      iVar4 = CONCAT31(uVar5,cVar7 + -2);
+      if (((char)(cVar7 + -2) != '\0') &&
+         (iVar4 = CONCAT31(uVar5,cVar7 + -9), 3 < (byte)(cVar7 - 5U))) {
+        bVar1 = (byte)(iVar4 + -1);
+        uVar6 = (uint3)((uint)(iVar4 + -1) >> 8);
+        iVar4 = (uint)uVar6 << 8;
+        if (((2 < bVar1) && (cVar2 = bVar1 - 8, iVar4 = CONCAT31(uVar6,cVar2), cVar2 != '\0')) &&
+           ((param_3 == '\0' || (cVar7 != '\0')))) {
+          return 0;
+        }
+      }
+      uVar3 = CONCAT31((int3)((uint)iVar4 >> 8),1);
+    }
+    else if (param_1 == '\x0f') {
+      iVar4 = CONCAT31(uVar5,cVar7 + -2);
+      if (((char)(cVar7 + -2) != '\0') &&
+         (iVar4 = CONCAT31(uVar5,cVar7 + -9), 3 < (byte)(cVar7 - 5U))) {
+        bVar1 = (byte)(iVar4 + -1);
+        uVar6 = (uint3)((uint)(iVar4 + -1) >> 8);
+        iVar4 = (uint)uVar6 << 8;
+        if (((1 < bVar1) && (cVar2 = bVar1 - 8, iVar4 = CONCAT31(uVar6,cVar2), cVar2 != '\0')) &&
+           ((param_3 == '\0' || (cVar7 != '\0')))) {
+          return 0;
+        }
+      }
+      uVar3 = CONCAT31((int3)((uint)iVar4 >> 8),1);
+    }
+  }
+  return uVar3;
+}
+

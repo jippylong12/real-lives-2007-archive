@@ -1,0 +1,81 @@
+
+undefined4 FUN_0040e7f4(undefined4 *param_1,LPCVOID param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  char cVar1;
+  DWORD DVar2;
+  int iVar3;
+  HINSTANCE hInstance;
+  undefined4 uVar4;
+  UINT uID;
+  CHAR *lpBuffer;
+  undefined1 local_474 [256];
+  undefined1 *local_374;
+  undefined1 local_370;
+  undefined1 *local_36c;
+  undefined1 local_368;
+  int local_364;
+  undefined1 local_360;
+  undefined *local_35c;
+  undefined1 local_358;
+  undefined *local_354;
+  undefined1 local_350;
+  _MEMORY_BASIC_INFORMATION local_34c;
+  CHAR local_32e [256];
+  CHAR local_22e [261];
+  undefined1 local_129 [261];
+  int local_24;
+  int local_20;
+  undefined *local_1c;
+  undefined *local_18;
+  undefined4 local_10;
+  LPCVOID local_c;
+  undefined4 *local_8;
+  
+  local_10 = param_3;
+  local_c = param_2;
+  local_8 = param_1;
+  VirtualQuery(param_2,&local_34c,0x1c);
+  if (local_34c.State == 0x1000) {
+    DVar2 = GetModuleFileNameA(local_34c.AllocationBase,local_22e,0x105);
+    if (DVar2 != 0) {
+      local_24 = (int)local_c - (int)local_34c.AllocationBase;
+      goto LAB_0040e872;
+    }
+  }
+  GetModuleFileNameA(DAT_008df668,local_22e,0x105);
+  local_24 = FUN_0040e7e4(local_c);
+LAB_0040e872:
+  iVar3 = FUN_0040fdfc(local_22e,0x5c);
+  FUN_0040adcc(local_129,iVar3 + 1,0x104);
+  local_18 = &DAT_0040e9a4;
+  local_1c = &DAT_0040e9a4;
+  cVar1 = FUN_00403eec(local_8,PTR_DAT_00408a88);
+  if (cVar1 != '\0') {
+    local_18 = (undefined *)FUN_00405050(local_8[1]);
+    local_20 = FUN_0040ad20(local_18);
+    if ((local_20 != 0) && (local_18[local_20 + -1] != '.')) {
+      local_1c = &DAT_0040e9a8;
+    }
+  }
+  iVar3 = 0x100;
+  lpBuffer = local_32e;
+  uID = *(UINT *)(PTR_PTR_008ded50 + 4);
+  hInstance = (HINSTANCE)FUN_0040641c(DAT_008df668);
+  LoadStringA(hInstance,uID,lpBuffer,iVar3);
+  FUN_00403cb0(*local_8,local_474);
+  local_374 = local_474;
+  local_370 = 4;
+  local_36c = local_129;
+  local_368 = 6;
+  local_364 = local_24;
+  local_360 = 5;
+  local_35c = local_18;
+  local_358 = 6;
+  local_354 = local_1c;
+  local_350 = 6;
+  FUN_0040b520(local_10,param_4,local_32e,4,&local_374);
+  uVar4 = FUN_0040ad20(local_10);
+  return uVar4;
+}
+

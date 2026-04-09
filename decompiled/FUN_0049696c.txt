@@ -1,0 +1,40 @@
+
+void FUN_0049696c(int param_1,int param_2)
+
+{
+  char cVar1;
+  int iVar2;
+  int *piVar3;
+  undefined4 local_14;
+  undefined4 local_10;
+  
+  cVar1 = FUN_004970a0(param_1);
+  if (cVar1 != '\0') {
+    if (*(int *)(param_1 + 0x30) != 0) {
+      FUN_0048fb38(*(undefined4 *)(param_1 + 0x30),0xb034,1,0);
+    }
+    if (*(int *)(param_2 + 4) == 0) {
+      InvalidateRect(*(HWND *)(param_1 + 0x180),(RECT *)0x0,
+                     -(uint)((*(byte *)(param_1 + 0x50) & 0x40) == 0));
+      FUN_00460524();
+      cVar1 = FUN_00460650();
+      if (cVar1 != '\0') {
+        local_14 = FUN_00492814(param_1);
+        if (-1 < local_14 + -1) {
+          local_10 = 0;
+          do {
+            iVar2 = FUN_004927a8(param_1,local_10);
+            if ((*(byte *)(iVar2 + 0x52) & 4) != 0) {
+              piVar3 = (int *)FUN_004927a8(param_1,local_10);
+              (**(code **)(*piVar3 + 0x7c))();
+            }
+            local_10 = local_10 + 1;
+            local_14 = local_14 + -1;
+          } while (local_14 != 0);
+        }
+      }
+    }
+  }
+  return;
+}
+

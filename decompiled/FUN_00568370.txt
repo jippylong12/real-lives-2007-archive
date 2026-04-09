@@ -1,0 +1,46 @@
+
+undefined4 FUN_00568370(void)
+
+{
+  int iVar1;
+  
+  iVar1 = FUN_005683f8();
+  if (iVar1 < 9) {
+    if (iVar1 == 8) {
+      return 0x2b08;
+    }
+    switch(iVar1) {
+    case 2:
+      return 0x2b02;
+    case 3:
+      return 0x2b02;
+    case 4:
+      return 0x2b04;
+    case 5:
+      return 0x2b05;
+    case 6:
+      return 0x2b06;
+    }
+  }
+  else if (iVar1 < 0x12) {
+    if (iVar1 == 0x11) {
+      return 0x2b11;
+    }
+    if (iVar1 == 0xe) {
+      return 0x2b08;
+    }
+    if (iVar1 == 0xf) {
+      return 0x2b0f;
+    }
+  }
+  else {
+    if (iVar1 == 0x20) {
+      return 0x2b05;
+    }
+    if (iVar1 == 0x41) {
+      return 0x2b05;
+    }
+  }
+  return 0x2b27;
+}
+

@@ -1,0 +1,114 @@
+
+void FUN_005ac4b0(int param_1,undefined1 param_2)
+
+{
+  undefined1 *puVar1;
+  char cVar2;
+  undefined3 uVar3;
+  undefined2 extraout_var;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_30;
+  undefined1 *puStack_2c;
+  undefined1 *puStack_28;
+  undefined4 uStack_24;
+  undefined1 *puStack_20;
+  undefined1 *puStack_1c;
+  
+  if (*(char *)(param_1 + 0x21c) != '\0') {
+    puStack_1c = (undefined1 *)0x5ac4d7;
+    cVar2 = FUN_005aad34(param_1);
+    if (cVar2 == '\0') {
+      puStack_1c = (undefined1 *)0x5ac5c7;
+      FUN_005cf430(param_1,1,0);
+      puStack_1c = (undefined1 *)0x5ac5cf;
+      FUN_005ca444(param_1);
+      *(undefined1 *)(param_1 + 0x2920) = 0;
+      puStack_1c = (undefined1 *)0x5ac5e9;
+      FUN_00580ea0(*(undefined4 *)(param_1 + 0x2924),0);
+      puStack_1c = (undefined1 *)0x5ac5f9;
+      FUN_00580ea0(*(undefined4 *)(param_1 + 0x2930),0);
+      puStack_1c = (undefined1 *)0x5ac601;
+      FUN_005ac814(param_1);
+      *(undefined1 *)(param_1 + 0x2914) = 0;
+      puStack_1c = (undefined1 *)0x5ac61f;
+      FUN_00403348(param_1 + 0x900,0x100a,0);
+      puStack_1c = (undefined1 *)0x5ac633;
+      FUN_00403348(param_1 + 0x190a,0x100a,0);
+      puStack_1c = (undefined1 *)0x5ac644;
+      FUN_005acd10(param_1,param_1 + 0x228);
+      puStack_1c = (undefined1 *)0x5ac655;
+      FUN_005acd10(param_1,param_1 + 0x22c);
+      puStack_1c = (undefined1 *)0x5ac666;
+      FUN_005acc78(param_1,param_1 + 0x254);
+      *(undefined4 *)(param_1 + 600) = 0;
+      *(undefined4 *)(param_1 + 0x250) = 0;
+      *(undefined4 *)(param_1 + 0x8f4) = 0;
+      *(undefined4 *)(param_1 + 0x8f8) = 0;
+      *(undefined4 *)(param_1 + 0x8fc) = 0;
+      *(undefined1 *)(param_1 + 0x8f2) = 0;
+      *(undefined1 *)(param_1 + 0x8f1) = 0;
+      puStack_1c = (undefined1 *)0x5ac6b9;
+      FUN_005ac160(param_1);
+    }
+    else {
+      if (*(char *)(param_1 + 0x220) == '\0') {
+        puStack_20 = &LAB_005ac584;
+        uStack_24 = *in_FS_OFFSET;
+        *in_FS_OFFSET = &uStack_24;
+        puStack_28 = (undefined1 *)0x5ac505;
+        puStack_1c = &stack0xfffffffc;
+        FUN_005aaad8(param_1);
+        puStack_2c = &LAB_005ac573;
+        uStack_30 = *in_FS_OFFSET;
+        *in_FS_OFFSET = &uStack_30;
+        puStack_28 = &stack0xfffffffc;
+        FUN_005aad60(param_1);
+        FUN_005aa688(param_1,CONCAT22(extraout_var,0xa0));
+        FUN_005aab00(param_1);
+        FUN_005aab14(param_1,param_1 + 0x10c,4);
+        FUN_005aab28(param_1);
+        FUN_005aa77c(param_1);
+        FUN_005aad74(param_1);
+        puVar1 = puStack_28;
+        *in_FS_OFFSET = uStack_30;
+        puStack_28 = &DAT_005ac57a;
+        puStack_2c = (undefined1 *)0x5ac572;
+        FUN_005aaaec(param_1,uStack_30,puVar1);
+        return;
+      }
+      puStack_1c = (undefined1 *)0x5ac59a;
+      FUN_005cf430(param_1,1,1);
+      puStack_1c = (undefined1 *)0x5ac5a2;
+      FUN_005ca444(param_1);
+      *(undefined1 *)(param_1 + 0x2920) = 0;
+      *(undefined1 *)(param_1 + 0x2914) = 0;
+    }
+    if (*(int *)(param_1 + 0x108) != 0) {
+      uVar3 = (undefined3)((uint)param_1 >> 8);
+      puStack_1c = (undefined1 *)CONCAT31(uVar3,*(undefined1 *)(param_1 + 0x220));
+      puStack_20 = (undefined1 *)CONCAT31(uVar3,*(undefined1 *)(param_1 + 0x221));
+      uStack_24 = 0x5ac6f3;
+      FUN_005a2c8c(*(undefined4 *)(param_1 + 0x104),param_1 + 0x108,param_2);
+    }
+    *(undefined4 *)(param_1 + 0x393c) = 0;
+    puStack_1c = (undefined1 *)0x5ac706;
+    FUN_005ac7b0(param_1);
+    *(undefined2 *)(param_1 + 0x3a40) = 0;
+    *(undefined2 *)(param_1 + 0x3a42) = 0;
+    *(undefined1 *)(param_1 + 0x3a44) = 0;
+    *(undefined1 *)(param_1 + 0x3a45) = 0;
+    *(undefined1 *)(param_1 + 0x3a46) = 0;
+    *(undefined1 *)(param_1 + 0x3a47) = 0;
+    *(undefined4 *)(param_1 + 0x230) = 0;
+    *(undefined4 *)(param_1 + 0x234) = 0;
+    *(undefined4 *)(param_1 + 0x238) = 0;
+    *(undefined4 *)(param_1 + 0x23c) = 0;
+    *(undefined4 *)(param_1 + 0x240) = 0;
+    *(undefined4 *)(param_1 + 0x244) = 0;
+    *(undefined4 *)(param_1 + 0x248) = 0;
+    *(undefined4 *)(param_1 + 0x24c) = 0;
+    *(undefined1 *)(param_1 + 0x21c) = 0;
+  }
+  return;
+}
+

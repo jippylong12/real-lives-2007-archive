@@ -1,0 +1,25 @@
+
+DWORD FUN_0040a820(LPWORD param_1)
+
+{
+  BOOL BVar1;
+  DWORD DVar2;
+  _FILETIME local_14;
+  LPWORD local_8;
+  
+  local_8 = param_1;
+  do {
+    if ((*(uint *)(local_8 + 0xc) & *(uint *)(local_8 + 8)) == 0) {
+      FileTimeToLocalFileTime((FILETIME *)(local_8 + 0x16),&local_14);
+      FileTimeToDosDateTime(&local_14,local_8 + 1,local_8);
+      *(undefined4 *)(local_8 + 2) = *(undefined4 *)(local_8 + 0x1c);
+      *(undefined4 *)(local_8 + 4) = *(undefined4 *)(local_8 + 0xc);
+      FUN_00404de4(local_8 + 6,local_8 + 0x22,0x104);
+      return 0;
+    }
+    BVar1 = FindNextFileA(*(HANDLE *)(local_8 + 10),(LPWIN32_FIND_DATAA)(local_8 + 0xc));
+  } while (BVar1 != 0);
+  DVar2 = GetLastError();
+  return DVar2;
+}
+

@@ -1,0 +1,26 @@
+
+HGLOBAL FUN_004107e8(void)
+
+{
+  undefined4 *puVar1;
+  HRSRC pHVar2;
+  HGLOBAL pvVar3;
+  HGLOBAL local_8;
+  
+  if (*(int *)PTR_DAT_008de5ec == 0) {
+    for (puVar1 = *(undefined4 **)PTR_DAT_008dec18; local_8 = (HGLOBAL)0x0,
+        puVar1 != (undefined4 *)0x0; puVar1 = (undefined4 *)*puVar1) {
+      pHVar2 = FindResourceA((HMODULE)puVar1[1],"DVCLAL",(LPCSTR)0xa);
+      pvVar3 = LoadResource((HMODULE)puVar1[1],pHVar2);
+      if (pvVar3 != (HGLOBAL)0x0) {
+        return pvVar3;
+      }
+    }
+  }
+  else {
+    pHVar2 = FindResourceA(*(HMODULE *)PTR_DAT_008de5ec,"DVCLAL",(LPCSTR)0xa);
+    local_8 = LoadResource(*(HMODULE *)PTR_DAT_008de5ec,pHVar2);
+  }
+  return local_8;
+}
+

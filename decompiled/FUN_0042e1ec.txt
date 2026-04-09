@@ -1,0 +1,42 @@
+
+void FUN_0042e1ec(int param_1)
+
+{
+  undefined1 *puVar1;
+  undefined4 *puVar2;
+  undefined4 *puVar3;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_1c;
+  undefined1 *puStack_18;
+  undefined1 *puStack_14;
+  undefined4 *local_10;
+  undefined4 *local_c;
+  int local_8;
+  
+  puStack_14 = (undefined1 *)0x42e1fd;
+  local_8 = param_1;
+  FUN_0042dee8(param_1);
+  puStack_18 = &LAB_0042e26a;
+  uStack_1c = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_1c;
+  puVar1 = &stack0xfffffffc;
+  puVar3 = *(undefined4 **)(local_8 + 4);
+  puVar2 = local_10;
+  while (local_10 = puVar3, local_c = local_10, local_10 != (undefined4 *)0x0) {
+    puStack_14 = puVar1;
+    if ((local_10[2] != 0) && ((int)local_10[5] < 0)) {
+      DeleteObject((HGDIOBJ)local_10[2]);
+      local_10[2] = 0;
+    }
+    puVar1 = puStack_14;
+    puVar2 = local_10;
+    puVar3 = (undefined4 *)*local_c;
+  }
+  *in_FS_OFFSET = uStack_1c;
+  puStack_14 = &LAB_0042e271;
+  puStack_18 = (undefined1 *)0x42e269;
+  local_10 = puVar2;
+  FUN_0042df00(local_8,uStack_1c,puVar1);
+  return;
+}
+

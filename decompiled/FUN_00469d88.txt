@@ -1,0 +1,23 @@
+
+void FUN_00469d88(int param_1)
+
+{
+  HWND hWnd;
+  UINT Msg;
+  LPARAM lParam;
+  undefined4 local_c;
+  
+  if ((0 < *(int *)(param_1 + 0x22c)) && (0 < *(int *)(param_1 + 0x48))) {
+    FUN_0048da78(param_1);
+    local_c = FUN_00402dc8();
+    if ((int)local_c < 1) {
+      local_c = 1;
+    }
+    lParam = 0;
+    Msg = 0x195;
+    hWnd = (HWND)FUN_00496bd0(param_1);
+    SendMessageA(hWnd,Msg,local_c,lParam);
+  }
+  return;
+}
+

@@ -1,0 +1,154 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_006da650(undefined4 param_1,int param_2)
+
+{
+  float *in_FS_OFFSET;
+  float10 in_ST0;
+  float10 in_ST1;
+  undefined4 uVar1;
+  char *pcVar2;
+  int iVar3;
+  undefined4 uVar4;
+  char *pcVar5;
+  char *pcVar6;
+  undefined *puVar7;
+  undefined *puVar8;
+  char *pcVar9;
+  undefined4 uVar10;
+  char *pcVar11;
+  undefined4 uVar12;
+  char *pcVar13;
+  undefined2 uVar14;
+  char *pcVar15;
+  undefined4 uVar16;
+  float fVar17;
+  undefined4 uVar18;
+  undefined4 local_48;
+  undefined4 local_44;
+  undefined4 local_40;
+  undefined4 local_3c;
+  undefined4 local_38;
+  undefined4 local_34;
+  undefined4 local_30;
+  undefined4 local_2c;
+  undefined4 uStack_28;
+  undefined4 uStack_24;
+  undefined4 uStack_20;
+  float local_1c;
+  undefined1 *local_18;
+  undefined1 *local_14;
+  int local_10;
+  int local_c;
+  undefined4 local_8;
+  
+  local_14 = &stack0xfffffffc;
+  local_10 = 8;
+  do {
+    local_10 = local_10 + -1;
+  } while (local_10 != 0);
+  local_18 = &LAB_006daad7;
+  local_1c = *in_FS_OFFSET;
+  *in_FS_OFFSET = (float)&local_1c;
+  uStack_20 = DAT_008ddd7c;
+  uStack_24 = DAT_008ddd80;
+  uStack_28 = DAT_008ddd84;
+  local_2c = DAT_008ddd88;
+  local_30 = DAT_008ddd8c;
+  local_34 = DAT_008ddd90;
+  local_38 = DAT_008ddd94;
+  local_3c = DAT_008ddd98;
+  local_40 = DAT_008ddd9c;
+  local_44 = DAT_008ddda0;
+  local_48 = DAT_008ddda4;
+  fVar17 = DAT_008ddeb8;
+  uVar18 = DAT_008ddeb0;
+  local_c = param_2;
+  local_8 = param_1;
+  FUN_0065f990(param_1,param_2,0,DAT_008ddeb8,DAT_008ddeb4,DAT_008ddeb0,DAT_008ddeac,DAT_008ddea8,
+               DAT_008ddea4,DAT_008ddea0,DAT_008dde9c,DAT_008dde98,DAT_008dde94,DAT_008dde90,
+               DAT_008dde8c,DAT_008dde88,DAT_008dde84,DAT_008dde80,DAT_008dde7c,DAT_008dde78,
+               DAT_008dde74,DAT_008dde70,DAT_008dde6c,DAT_008dde68,DAT_008dde64,DAT_008dde60,
+               DAT_008dde5c,DAT_008dde58,DAT_008dde54,DAT_008dde50,DAT_008dde4c,DAT_008dde48,
+               DAT_008dde44,DAT_008dde40,DAT_008dde3c,DAT_008dde38,DAT_008dde34,DAT_008dde30,
+               DAT_008dde2c,DAT_008dde28,DAT_008dde24,DAT_008dde20,DAT_008dde1c,DAT_008dde18,
+               DAT_008dde14,DAT_008dde10,DAT_008dde0c,DAT_008dde08,DAT_008dde04,DAT_008dde00,
+               DAT_008dddfc,DAT_008dddf8,DAT_008dddf4,DAT_008dddf0,DAT_008dddec,DAT_008ddde8,
+               DAT_008ddde4,DAT_008ddde0,DAT_008ddddc,DAT_008dddd8,DAT_008dddd4,DAT_008dddd0,
+               DAT_008dddcc,DAT_008dddc8,DAT_008dddc4,DAT_008dddc0,DAT_008dddbc,DAT_008dddb8,
+               DAT_008dddb4,DAT_008dddb0,DAT_008dddac,DAT_008ddda8);
+  local_18 = (undefined1 *)
+             (float)((float10)_DAT_006daaf0 /
+                    SQRT(_DAT_006daae4 + (float10)*(int *)(local_c + 0x72c)));
+  local_1c = (float)in_ST0 * (float)local_18;
+  if (*(int *)PTR_DAT_008de32c == local_c) {
+    FUN_00404c0c(&local_10,"You have ");
+    FUN_00404c0c(&local_14,"I have ");
+  }
+  else {
+    FUN_00404f10(&local_10,3);
+    FUN_00404f10(&local_14,3);
+  }
+  FUN_00403384();
+  if (in_ST1 < (float10)local_1c / (float10)_DAT_006dab44) {
+    *(undefined4 *)(local_c + 0x618) = 0;
+    if (*(char *)(local_c + 0xc) == '\0') {
+      uVar16 = 0;
+      pcVar15 = "About 1 in every ";
+      FUN_0040c0a0("###,###,##0",&local_30);
+      uVar14 = (undefined2)local_30;
+      pcVar13 = " people in your ";
+      uVar12 = *(undefined4 *)(local_c + 0x660);
+      pcVar11 = "\'s age group, sex, and socio-economic class in ";
+      pcVar9 = " dies from an upper respiratory infection each year.";
+      puVar8 = &DAT_006dac14;
+      puVar7 = &DAT_006dac14;
+      pcVar6 = 
+      "Calculated estimate based on sources: Encyclopedia Britannica CD 1999, (c) 1994-1999 Encyclopedia Britannica, Inc. "
+      ;
+      pcVar5 = 
+      "and Global Health Statistics by Christopher J. L. Murray and Alan D. Lopez, (c) 1996 World Health Organization"
+      ;
+      uVar10 = DAT_008e0e0c;
+      FUN_00404f10(&local_2c,0xb);
+      pcVar2 = "died at age ";
+      iVar3 = local_10;
+      uVar4 = local_2c;
+      FUN_0040a09c(*(undefined4 *)(local_c + 8),&local_38);
+      uVar1 = local_38;
+      FUN_00404f10(&local_34,4);
+      FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_34," from an upper respiratory infection.",
+                   uVar1,pcVar2,iVar3,uVar4,pcVar5,pcVar6,puVar7,puVar8,pcVar9,uVar10,pcVar11,uVar12
+                   ,pcVar13,uVar14,pcVar15,uVar16);
+      if (*(int *)PTR_DAT_008de32c == local_c) {
+        FUN_0040a09c(*(undefined4 *)(local_c + 8),&local_40);
+        FUN_00404f10(&local_3c,3);
+        FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_3c);
+      }
+      else {
+        FUN_0040a09c(*(undefined4 *)(local_c + 8),&local_48);
+        FUN_00404f10(&local_44,4);
+        FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_44);
+      }
+    }
+    FUN_00793c54(local_c);
+  }
+  if (100 < *(int *)(local_c + 0x618)) {
+    *(undefined4 *)(local_c + 0x618) = 100;
+  }
+  if (*(int *)(local_c + 0x618) < 0) {
+    *(undefined4 *)(local_c + 0x618) = 0;
+  }
+  if (100 < *(int *)(local_c + 0x72c)) {
+    *(undefined4 *)(local_c + 0x72c) = 100;
+  }
+  if (*(int *)(local_c + 0x72c) < 0) {
+    *(undefined4 *)(local_c + 0x72c) = 0;
+  }
+  *in_FS_OFFSET = fVar17;
+  FUN_00404b98(&local_48,8,uVar18,&LAB_006daade);
+  FUN_00404b98(&local_14,2);
+  return;
+}
+

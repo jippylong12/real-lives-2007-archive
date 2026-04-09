@@ -1,0 +1,68 @@
+
+undefined4 FUN_00418d0c(undefined2 *param_1,undefined2 *param_2,undefined4 param_3)
+
+{
+  byte bVar1;
+  uint uVar2;
+  undefined4 uVar3;
+  uint uVar4;
+  undefined4 uVar5;
+  
+  uVar2 = FUN_00417f64(*param_1);
+  bVar1 = (&DAT_008c5468)[uVar2 & 0xffff];
+  uVar2 = FUN_00417f64(*param_2);
+  uVar5 = CONCAT31((int3)((uVar2 & 0xffff) >> 8),(&DAT_008c5468)[uVar2 & 0xffff]);
+  switch((&DAT_008c5520)[(uint)(byte)(&DAT_008c5468)[uVar2 & 0xffff] + (uint)bVar1 * 0xb]) {
+  case 0:
+    FUN_00412a54();
+    uVar5 = 1;
+    break;
+  case 1:
+    uVar5 = FUN_00418ad8(bVar1,uVar5);
+    break;
+  case 2:
+    uVar5 = FUN_00418aec(bVar1,uVar5,param_3);
+    break;
+  case 3:
+    uVar5 = FUN_00413e20(param_2);
+    uVar3 = FUN_00413e20(param_1);
+    uVar5 = FUN_00418bd4(uVar3,uVar5);
+    break;
+  case 4:
+    FUN_004153f4(param_1);
+    FUN_004153f4(param_2);
+    uVar5 = FUN_00418c24();
+    break;
+  case 5:
+    FUN_004160cc(param_1);
+    FUN_004160cc(param_2);
+    uVar5 = FUN_00418c74();
+    break;
+  case 6:
+    uVar5 = FUN_00418ca0(param_1,param_2);
+    break;
+  case 7:
+    uVar2 = FUN_00414ee0(param_2);
+    uVar4 = FUN_00414ee0(param_1);
+    uVar5 = FUN_00418bd4(uVar4 & 0x7f,uVar2 & 0x7f);
+    break;
+  case 8:
+    FUN_00415b64(param_1);
+    FUN_00415b64(param_2);
+    uVar5 = FUN_00418c4c();
+    break;
+  case 9:
+    FUN_004148e4(param_1);
+    FUN_004148e4(param_2);
+    uVar5 = FUN_00418be8();
+    break;
+  case 10:
+    uVar5 = FUN_00418a04(param_1,param_2,param_3);
+    break;
+  default:
+    FUN_00412a54();
+    uVar5 = 1;
+  }
+  return uVar5;
+}
+

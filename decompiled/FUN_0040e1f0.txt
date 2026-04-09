@@ -1,0 +1,24 @@
+
+CHAR FUN_0040e1f0(LCID param_1,LCTYPE param_2,CHAR param_3)
+
+{
+  int iVar1;
+  CHAR local_10 [2];
+  CHAR local_e;
+  CHAR local_d;
+  LCTYPE local_c;
+  LCID local_8;
+  
+  local_d = param_3;
+  local_c = param_2;
+  local_8 = param_1;
+  iVar1 = GetLocaleInfoA(param_1,param_2,local_10,2);
+  if (iVar1 < 1) {
+    local_e = local_d;
+  }
+  else {
+    local_e = local_10[0];
+  }
+  return local_e;
+}
+

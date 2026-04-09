@@ -1,0 +1,30 @@
+
+void FUN_0044962c(int *param_1,int *param_2)
+
+{
+  undefined1 *puVar1;
+  HANDLE pvVar2;
+  HANDLE pvVar3;
+  undefined2 extraout_var;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_24;
+  undefined1 *puStack_20;
+  undefined1 *puStack_1c;
+  
+  puStack_1c = (undefined1 *)0x449641;
+  (**(code **)(*param_1 + 0x18))();
+  puStack_20 = &LAB_0044968c;
+  uStack_24 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_24;
+  puStack_1c = &stack0xfffffffc;
+  pvVar2 = GetClipboardData(2);
+  pvVar3 = GetClipboardData(9);
+  (**(code **)(*param_2 + 0x5c))(param_2,CONCAT22(extraout_var,2),pvVar2);
+  puVar1 = puStack_20;
+  *in_FS_OFFSET = pvVar3;
+  puStack_20 = &LAB_00449693;
+  uStack_24 = 0x44968b;
+  (**(code **)(*param_1 + 0x14))(param_1,*param_1,puVar1);
+  return;
+}
+

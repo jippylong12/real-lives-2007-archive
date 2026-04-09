@@ -1,0 +1,9 @@
+
+void FUN_004b6e08(int param_1,undefined1 param_2)
+
+{
+  *(undefined1 *)(param_1 + 0x38) = param_2;
+  FUN_004b6cc4(param_1);
+  return;
+}
+

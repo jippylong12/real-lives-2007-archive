@@ -1,0 +1,75 @@
+
+char FUN_005a7574(int param_1,int param_2)
+
+{
+  char cVar1;
+  char cVar2;
+  undefined2 extraout_var;
+  undefined2 extraout_var_00;
+  undefined *puVar3;
+  char cVar4;
+  uint uVar5;
+  undefined *local_12c;
+  undefined *puStack_128;
+  undefined *puStack_124;
+  undefined *puStack_120;
+  int iStack_11c;
+  undefined1 *puStack_118;
+  undefined *puStack_114;
+  undefined1 local_10c [256];
+  
+  cVar2 = '\0';
+  if (*(char *)(param_1 + 0x120) != '\0') {
+    return '\0';
+  }
+  if (*(char *)(param_1 + 0x121) != '\0') {
+    return '\0';
+  }
+  if (param_2 != 0) {
+    puStack_114 = (undefined *)0x5a75aa;
+    cVar1 = FUN_005a751c(param_1,param_2);
+    if (cVar1 == '\0') goto LAB_005a75f3;
+  }
+  puStack_114 = &DAT_005a76f4;
+  puStack_118 = (undefined1 *)0x5a75be;
+  FUN_005a6170(param_1,local_10c);
+  puStack_118 = local_10c;
+  iStack_11c = param_1 + 0xc;
+  puStack_120 = &DAT_005a76f4;
+  puStack_124 = &DAT_005a76f4;
+  puStack_128 = &DAT_005a76f4;
+  local_12c = &DAT_005a76f4;
+  FUN_00594f8c(DAT_008cc4d4,CONCAT22(extraout_var,0x2812),&DAT_005a76f4,&DAT_005a76f4);
+LAB_005a75f3:
+  cVar1 = FUN_005a7548(param_1,param_2);
+  if ((cVar1 == '\0') && (cVar1 = FUN_005a6160(param_1), cVar1 == '\0')) {
+    if (*(char *)(*(int *)(*(int *)(param_1 + 4) + 0x104) + 0x115) == '\0') {
+      cVar2 = FUN_005a7bfc(param_1);
+    }
+    uVar5 = 0;
+    while( true ) {
+      cVar4 = (char)uVar5;
+      cVar1 = FUN_005d1cf0(*(undefined4 *)(param_1 + 0x128),param_2);
+      if (cVar1 != '\0') break;
+      FUN_005a7c30(param_1);
+      uVar5 = (uint)(byte)(cVar4 + 1U);
+      if (*(byte *)(*(int *)(*(int *)(param_1 + 4) + 0x104) + 0x116) < (byte)(cVar4 + 1U)) {
+        puVar3 = &DAT_005a76f4;
+        FUN_005a6170(param_1,&local_12c);
+        FUN_00594f8c(DAT_008cc4d4,CONCAT22(extraout_var_00,0x2812),&DAT_005a76f4,&DAT_005a76f4,
+                     &DAT_005a76f4,&DAT_005a76f4,&DAT_005a76f4,&DAT_005a76f4,param_1 + 0xc,
+                     &local_12c,puVar3);
+      }
+      Sleep((uint)*(ushort *)(*(int *)(*(int *)(param_1 + 4) + 0x104) + 0x118));
+      if ((cVar2 == '\0') && (cVar2 = FUN_005a7bfc(param_1), cVar2 == '\0')) {
+        cVar2 = '\0';
+      }
+      else {
+        cVar2 = '\x01';
+      }
+    }
+  }
+  FUN_005a74d0(param_1,param_2);
+  return cVar2;
+}
+

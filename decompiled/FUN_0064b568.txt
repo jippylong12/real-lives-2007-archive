@@ -1,0 +1,26 @@
+
+void FUN_0064b568(int param_1)
+
+{
+  char cVar1;
+  HWND hWnd;
+  RECT *lpRect;
+  BOOL bErase;
+  undefined1 local_7c [52];
+  undefined4 local_48;
+  RECT local_18;
+  int local_8;
+  
+  local_8 = param_1;
+  cVar1 = FUN_004970a0(param_1);
+  if ((cVar1 != '\0') && ((*(byte *)(local_8 + 0x2ac) & 4) != 0)) {
+    FUN_004d8f38(local_8,local_7c);
+    FUN_0041f038(0,0,*(undefined4 *)(local_8 + 0x48),&local_18,local_48);
+    bErase = 0;
+    lpRect = &local_18;
+    hWnd = (HWND)FUN_00496bd0(local_8);
+    InvalidateRect(hWnd,lpRect,bErase);
+  }
+  return;
+}
+

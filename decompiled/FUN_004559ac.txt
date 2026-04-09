@@ -1,0 +1,28 @@
+
+void FUN_004559ac(undefined4 param_1,int param_2)
+
+{
+  char cVar1;
+  SHORT SVar2;
+  HWND hWnd;
+  HWND hWndParent;
+  BOOL BVar3;
+  
+  cVar1 = FUN_00403f5c(param_1);
+  if (cVar1 == '\0') {
+    hWnd = GetFocus();
+    hWndParent = (HWND)FUN_00496bd0(param_1);
+    BVar3 = IsChild(hWndParent,hWnd);
+    if (BVar3 == 0) goto LAB_00455a1a;
+  }
+  if ((*(short *)(param_2 + 4) == 9) && (SVar2 = GetKeyState(0x11), SVar2 < 0)) {
+    SVar2 = GetKeyState(0x10);
+    FUN_00455720(param_1,-1 < SVar2,1);
+    *(undefined4 *)(param_2 + 0xc) = 1;
+    return;
+  }
+LAB_00455a1a:
+  FUN_00495b54(param_1,param_2);
+  return;
+}
+

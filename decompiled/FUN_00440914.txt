@@ -1,0 +1,20 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_00440914(void)
+
+{
+  bool bVar1;
+  
+  bVar1 = _DAT_008dfa78 == 0;
+  _DAT_008dfa78 = _DAT_008dfa78 + -1;
+  if (bVar1) {
+    FUN_004048c4(&DAT_00440800);
+    FUN_00440768();
+    FUN_0041ffa0(PTR_PTR_00488a84);
+    FUN_00420048(PTR_PTR_00488a84);
+    FUN_0041fff0(PTR_PTR_0043dcb0,PTR_PTR_00488a84);
+  }
+  return;
+}
+

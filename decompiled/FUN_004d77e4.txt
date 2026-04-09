@@ -1,0 +1,30 @@
+
+char FUN_004d77e4(int param_1)
+
+{
+  int iVar1;
+  BOOL BVar2;
+  undefined4 local_10;
+  undefined1 local_9;
+  
+  local_9 = '\0';
+  iVar1 = FUN_00471410(param_1);
+  if (iVar1 == 0) {
+    local_10 = GetFocus();
+    while( true ) {
+      BVar2 = IsWindow(local_10);
+      if ((BVar2 == 0) || (local_9 != '\0')) break;
+      if (local_10 == *(HWND *)(param_1 + 0x180)) {
+        local_9 = '\x01';
+      }
+      else {
+        local_10 = GetParent(local_10);
+      }
+    }
+  }
+  else if (*(int *)(iVar1 + 0x220) == param_1) {
+    local_9 = '\x01';
+  }
+  return local_9;
+}
+

@@ -1,0 +1,137 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_00524ad4(undefined4 param_1,undefined1 param_2,char *param_3)
+
+{
+  switch(param_2) {
+  default:
+    *(undefined4 *)param_3 = DAT_00524db4;
+    *(undefined4 *)(param_3 + 4) = DAT_00524db8;
+    break;
+  case 1:
+    *(undefined4 *)param_3 = _DAT_00524c9c;
+    *(undefined2 *)(param_3 + 4) = s_SELECT_00524c9d._3_2_;
+    param_3[6] = s_SELECT_00524c9d[5];
+    break;
+  case 2:
+    *(undefined4 *)param_3 = _DAT_00524ca4;
+    *(undefined2 *)(param_3 + 4) = s_INSERT_00524ca5._3_2_;
+    param_3[6] = s_INSERT_00524ca5[5];
+    break;
+  case 3:
+    *(undefined4 *)param_3 = _DAT_00524cac;
+    *(undefined2 *)(param_3 + 4) = s_UPDATE_00524cad._3_2_;
+    param_3[6] = s_UPDATE_00524cad[5];
+    break;
+  case 4:
+    *(undefined4 *)param_3 = _DAT_00524cb4;
+    *(undefined2 *)(param_3 + 4) = s_DELETE_00524cb5._3_2_;
+    param_3[6] = s_DELETE_00524cb5[5];
+    break;
+  case 5:
+    *(undefined4 *)param_3 = _DAT_00524cbc;
+    *(undefined4 *)(param_3 + 4) = s_CREATE_TABLE_00524cbd._3_4_;
+    *(undefined4 *)(param_3 + 8) = s_CREATE_TABLE_00524cbd._7_4_;
+    param_3[0xc] = s_CREATE_TABLE_00524cbd[0xb];
+    break;
+  case 6:
+    *(undefined4 *)param_3 = DAT_00524ccc;
+    *(undefined4 *)(param_3 + 4) = DAT_00524cd0;
+    *(undefined4 *)(param_3 + 8) = DAT_00524cd4;
+    break;
+  case 7:
+    *(undefined4 *)param_3 = DAT_00524cd8;
+    *(undefined4 *)(param_3 + 4) = DAT_00524cdc;
+    *(undefined4 *)(param_3 + 8) = DAT_00524ce0;
+    break;
+  case 8:
+    *(undefined4 *)param_3 = _DAT_00524ce4;
+    *(undefined4 *)(param_3 + 4) = s_OPTIMIZE_TABLE_00524ce5._3_4_;
+    *(undefined4 *)(param_3 + 8) = s_OPTIMIZE_TABLE_00524ce5._7_4_;
+    *(undefined2 *)(param_3 + 0xc) = s_OPTIMIZE_TABLE_00524ce5._11_2_;
+    param_3[0xe] = s_OPTIMIZE_TABLE_00524ce5[0xd];
+    break;
+  case 9:
+    *(undefined4 *)param_3 = _DAT_00524cf4;
+    *(undefined4 *)(param_3 + 4) = s_EXPORT_TABLE_00524cf5._3_4_;
+    *(undefined4 *)(param_3 + 8) = s_EXPORT_TABLE_00524cf5._7_4_;
+    param_3[0xc] = s_EXPORT_TABLE_00524cf5[0xb];
+    break;
+  case 10:
+    *(undefined4 *)param_3 = _DAT_00524d04;
+    *(undefined4 *)(param_3 + 4) = s_IMPORT_TABLE_00524d05._3_4_;
+    *(undefined4 *)(param_3 + 8) = s_IMPORT_TABLE_00524d05._7_4_;
+    param_3[0xc] = s_IMPORT_TABLE_00524d05[0xb];
+    break;
+  case 0xb:
+    *(undefined4 *)param_3 = _DAT_00524d14;
+    *(undefined4 *)(param_3 + 4) = s_VERIFY_TABLE_00524d15._3_4_;
+    *(undefined4 *)(param_3 + 8) = s_VERIFY_TABLE_00524d15._7_4_;
+    param_3[0xc] = s_VERIFY_TABLE_00524d15[0xb];
+    break;
+  case 0xc:
+    *(undefined4 *)param_3 = _DAT_00524d24;
+    *(undefined4 *)(param_3 + 4) = s_REPAIR_TABLE_00524d25._3_4_;
+    *(undefined4 *)(param_3 + 8) = s_REPAIR_TABLE_00524d25._7_4_;
+    param_3[0xc] = s_REPAIR_TABLE_00524d25[0xb];
+    break;
+  case 0xd:
+    *(undefined4 *)param_3 = s_UPGRADE_TABLE_00524d34._0_4_;
+    *(undefined4 *)(param_3 + 4) = s_UPGRADE_TABLE_00524d34._4_4_;
+    *(undefined4 *)(param_3 + 8) = s_UPGRADE_TABLE_00524d34._8_4_;
+    *(undefined2 *)(param_3 + 0xc) = s_UPGRADE_TABLE_00524d34._12_2_;
+    break;
+  case 0xe:
+    *(undefined4 *)param_3 = s_DROP_TABLE_00524d44._0_4_;
+    *(undefined4 *)(param_3 + 4) = s_DROP_TABLE_00524d44._4_4_;
+    *(undefined2 *)(param_3 + 8) = s_DROP_TABLE_00524d44._8_2_;
+    param_3[10] = s_DROP_TABLE_00524d44[10];
+    break;
+  case 0xf:
+    *(undefined4 *)param_3 = _DAT_00524d50;
+    *(undefined4 *)(param_3 + 4) = s_RENAME_TABLE_00524d51._3_4_;
+    *(undefined4 *)(param_3 + 8) = s_RENAME_TABLE_00524d51._7_4_;
+    param_3[0xc] = s_RENAME_TABLE_00524d51[0xb];
+    break;
+  case 0x10:
+    *(undefined4 *)param_3 = _DAT_00524d60;
+    *(undefined4 *)(param_3 + 4) = s_CREATE_INDEX_00524d61._3_4_;
+    *(undefined4 *)(param_3 + 8) = s_CREATE_INDEX_00524d61._7_4_;
+    param_3[0xc] = s_CREATE_INDEX_00524d61[0xb];
+    break;
+  case 0x11:
+    *(undefined4 *)param_3 = s_DROP_INDEX_00524d70._0_4_;
+    *(undefined4 *)(param_3 + 4) = s_DROP_INDEX_00524d70._4_4_;
+    *(undefined2 *)(param_3 + 8) = s_DROP_INDEX_00524d70._8_2_;
+    param_3[10] = s_DROP_INDEX_00524d70[10];
+    break;
+  case 0x12:
+    *(undefined4 *)param_3 = _DAT_00524d7c;
+    *(undefined4 *)(param_3 + 4) = s_START_TRANSACTION_00524d7d._3_4_;
+    *(undefined4 *)(param_3 + 8) = s_START_TRANSACTION_00524d7d._7_4_;
+    *(undefined4 *)(param_3 + 0xc) = s_START_TRANSACTION_00524d7d._11_4_;
+    *(undefined2 *)(param_3 + 0x10) = s_START_TRANSACTION_00524d7d._15_2_;
+    break;
+  case 0x13:
+    *(undefined4 *)param_3 = _DAT_00524d90;
+    *(undefined4 *)(param_3 + 4) = s_ROLLBACK_00524d91._3_4_;
+    param_3[8] = s_ROLLBACK_00524d91[7];
+    break;
+  case 0x14:
+    *(undefined4 *)param_3 = _DAT_00524d9c;
+    *(undefined2 *)(param_3 + 4) = s_COMMIT_00524d9d._3_2_;
+    param_3[6] = s_COMMIT_00524d9d[5];
+    break;
+  case 0x15:
+    *(undefined4 *)param_3 = _DAT_00524da4;
+    *(undefined2 *)(param_3 + 4) = s_BACKUP_00524da5._3_2_;
+    param_3[6] = s_BACKUP_00524da5[5];
+    break;
+  case 0x16:
+    *(undefined4 *)param_3 = DAT_00524dac;
+    *(undefined4 *)(param_3 + 4) = DAT_00524db0;
+  }
+  return;
+}
+

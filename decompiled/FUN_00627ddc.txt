@@ -1,0 +1,232 @@
+
+void FUN_00627ddc(undefined4 param_1,char param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  uint uVar3;
+  
+  DAT_008e0d90 = 0x4c;
+  DAT_008e0d94 = 0x36;
+  DAT_008e0d8c = 0x36;
+  FUN_00404bc8(&DAT_008e042c,"Akihiro");
+  FUN_00404bc8(&DAT_008e0430,"Akinori");
+  FUN_00404bc8(&DAT_008e0434,"Akira");
+  FUN_00404bc8(&DAT_008e0438,"Daichi");
+  FUN_00404bc8(&DAT_008e043c,"Eikichi");
+  FUN_00404bc8(&DAT_008e0440,"Fuyuki");
+  FUN_00404bc8(&DAT_008e0444,&DAT_006289dc);
+  FUN_00404bc8(&DAT_008e0448,"Hajime");
+  FUN_00404bc8(&DAT_008e044c,"Haruhiro");
+  FUN_00404bc8(&DAT_008e0450,"Hayato");
+  FUN_00404bc8(&DAT_008e0454,"Kenji");
+  FUN_00404bc8(&DAT_008e0458,"Hideki");
+  FUN_00404bc8(&DAT_008e045c,"Hideo");
+  FUN_00404bc8(&DAT_008e0460,"Hidetaka");
+  FUN_00404bc8(&DAT_008e0464,"Hikaru");
+  FUN_00404bc8(&DAT_008e0468,"Hiroaki");
+  FUN_00404bc8(&DAT_008e046c,"Hiromi");
+  FUN_00404bc8(&DAT_008e0470,"Hiromitsu");
+  FUN_00404bc8(&DAT_008e0474,"Hiroshi");
+  FUN_00404bc8(&DAT_008e0478,"Hisashi");
+  FUN_00404bc8(&DAT_008e047c,"Hitoshi");
+  FUN_00404bc8(&DAT_008e0480,"Ichiro");
+  FUN_00404bc8(&DAT_008e0484,&DAT_00628ae8);
+  FUN_00404bc8(&DAT_008e0488,&DAT_00628af8);
+  FUN_00404bc8(&DAT_008e048c,"Junichi");
+  FUN_00404bc8(&DAT_008e0490,&DAT_00628b18);
+  FUN_00404bc8(&DAT_008e0494,"Katsuo");
+  FUN_00404bc8(&DAT_008e0498,&DAT_00628b38);
+  FUN_00404bc8(&DAT_008e049c,"Kazumi");
+  FUN_00404bc8(&DAT_008e04a0,"Kazuo");
+  FUN_00404bc8(&DAT_008e04a4,"Kenji");
+  FUN_00404bc8(&DAT_008e04a8,"Kensuke");
+  FUN_00404bc8(&DAT_008e04ac,"Kentaro");
+  FUN_00404bc8(&DAT_008e04b0,"Kiichi");
+  FUN_00404bc8(&DAT_008e04b4,"Kingo");
+  FUN_00404bc8(&DAT_008e04b8,&DAT_00628ba8);
+  FUN_00404bc8(&DAT_008e04bc,"Kotaro");
+  FUN_00404bc8(&DAT_008e04c0,"Kuniyuki");
+  FUN_00404bc8(&DAT_008e04c4,"Kusuo");
+  FUN_00404bc8(&DAT_008e04c8,"Kyoichi");
+  FUN_00404bc8(&DAT_008e04cc,"Makoto");
+  FUN_00404bc8(&DAT_008e04d0,"Mamoru");
+  FUN_00404bc8(&DAT_008e04d4,"Masaichi");
+  FUN_00404bc8(&DAT_008e04d8,"Masaki");
+  FUN_00404bc8(&DAT_008e04dc,"Masao");
+  FUN_00404bc8(&DAT_008e04e0,"Masaru");
+  FUN_00404bc8(&DAT_008e04e4,"Mikio");
+  FUN_00404bc8(&DAT_008e04e8,"Minoru");
+  FUN_00404bc8(&DAT_008e04ec,"Mitsuo");
+  FUN_00404bc8(&DAT_008e04f0,"Noboru");
+  FUN_00404bc8(&DAT_008e04f4,&DAT_00628ca0);
+  FUN_00404bc8(&DAT_008e04f8,"Noboyuki");
+  FUN_00404bc8(&DAT_008e04fc,&DAT_00628cc4);
+  FUN_00404bc8(&DAT_008e0500,&DAT_00628cd4);
+  FUN_00404bc8(&DAT_008e0504,"Satoru");
+  FUN_00404bc8(&DAT_008e0508,"Seiji");
+  FUN_00404bc8(&DAT_008e050c,"Shigeki");
+  FUN_00404bc8(&DAT_008e0510,"Shinji");
+  FUN_00404bc8(&DAT_008e0514,"Shuji");
+  FUN_00404bc8(&DAT_008e0518,"Soichiro");
+  FUN_00404bc8(&DAT_008e051c,"Tadashi");
+  FUN_00404bc8(&DAT_008e0520,"Takafumi");
+  FUN_00404bc8(&DAT_008e0524,"Takao");
+  FUN_00404bc8(&DAT_008e0528,&DAT_00628d78);
+  FUN_00404bc8(&DAT_008e052c,"Tatsuo");
+  FUN_00404bc8(&DAT_008e0530,"Tomio");
+  FUN_00404bc8(&DAT_008e0534,"Toshihiko");
+  FUN_00404bc8(&DAT_008e0538,"Tsutomu");
+  FUN_00404bc8(&DAT_008e053c,"Yasuhiko");
+  FUN_00404bc8(&DAT_008e0540,"Yasuji");
+  FUN_00404bc8(&DAT_008e0544,"Yoshiaki");
+  FUN_00404bc8(&DAT_008e0548,"Yoshinobu");
+  FUN_00404bc8(&DAT_008e054c,"Yusuke");
+  FUN_00404bc8(&DAT_008e0550,"Yukio");
+  FUN_00404bc8(&DAT_008e0554,"Yutaka");
+  FUN_00404bc8(&DAT_008e0558,&DAT_00628e48);
+  FUN_00404bc8(&DAT_008dff7c,&DAT_00628e58);
+  FUN_00404bc8(&DAT_008dff80,"Akemi");
+  FUN_00404bc8(&DAT_008dff84,"Akiko");
+  FUN_00404bc8(&DAT_008dff88,"Asako");
+  FUN_00404bc8(&DAT_008dff8c,"Asayo");
+  FUN_00404bc8(&DAT_008dff90,"Atsuko");
+  FUN_00404bc8(&DAT_008dff94,"Ayako");
+  FUN_00404bc8(&DAT_008dff98,"Chieko");
+  FUN_00404bc8(&DAT_008dff9c,"Emiko");
+  FUN_00404bc8(&DAT_008dffa0,"Fumiko");
+  FUN_00404bc8(&DAT_008dffa4,&DAT_00628ef8);
+  FUN_00404bc8(&DAT_008dffa8,"Hideko");
+  FUN_00404bc8(&DAT_008dffac,"Hiroko");
+  FUN_00404bc8(&DAT_008dffb0,"Hiromi");
+  FUN_00404bc8(&DAT_008dffb4,"Hisako");
+  FUN_00404bc8(&DAT_008dffb8,&DAT_00628f38);
+  FUN_00404bc8(&DAT_008dffbc,"Junko");
+  FUN_00404bc8(&DAT_008dffc0,"Kazuko");
+  FUN_00404bc8(&DAT_008dffc4,"Keiko");
+  FUN_00404bc8(&DAT_008dffc8,"Kimiko");
+  FUN_00404bc8(&DAT_008dffcc,"Kiyoko");
+  FUN_00404bc8(&DAT_008dffd0,"Makiko");
+  FUN_00404bc8(&DAT_008dffd4,&DAT_00628fa8);
+  FUN_00404bc8(&DAT_008dffd8,"Masako");
+  FUN_00404bc8(&DAT_008dffdc,"Masumi");
+  FUN_00404bc8(&DAT_008dffe0,"Megumi");
+  FUN_00404bc8(&DAT_008dffe4,"Michiko");
+  FUN_00404bc8(&DAT_008dffe8,"Midori");
+  FUN_00404bc8(&DAT_008dffec,"Mieko");
+  FUN_00404bc8(&DAT_008dfff0,&DAT_00629018);
+  FUN_00404bc8(&DAT_008dfff4,"Mitsue");
+  FUN_00404bc8(&DAT_008dfff8,"Miyoko");
+  FUN_00404bc8(&DAT_008dfffc,"Naoko");
+  FUN_00404bc8(&DAT_008e0000,"Nobuko");
+  FUN_00404bc8(&DAT_008e0004,"Noriko");
+  FUN_00404bc8(&DAT_008e0008,"Rieko");
+  FUN_00404bc8(&DAT_008e000c,"Sachiko");
+  FUN_00404bc8(&DAT_008e0010,"Seiko");
+  FUN_00404bc8(&DAT_008e0014,"Shizuka");
+  FUN_00404bc8(&DAT_008e0018,"Sumiko");
+  FUN_00404bc8(&DAT_008e001c,"Takako");
+  FUN_00404bc8(&DAT_008e0020,"Tamiko");
+  FUN_00404bc8(&DAT_008e0024,&DAT_006290e8);
+  FUN_00404bc8(&DAT_008e0028,"Tomiko");
+  FUN_00404bc8(&DAT_008e002c,&DAT_00629108);
+  FUN_00404bc8(&DAT_008e0030,"Toshiko");
+  FUN_00404bc8(&DAT_008e0034,"Umeko");
+  FUN_00404bc8(&DAT_008e0038,&DAT_00629138);
+  FUN_00404bc8(&DAT_008e003c,"Yasuko");
+  FUN_00404bc8(&DAT_008e0040,&DAT_00629154);
+  FUN_00404bc8(&DAT_008e0044,"Yoneko");
+  FUN_00404bc8(&DAT_008e0048,&DAT_00629174);
+  FUN_00404bc8(&DAT_008e004c,&DAT_00629184);
+  FUN_00404bc8(&DAT_008e0050,"Yumiko");
+  FUN_00404bc8(&DAT_008e08dc,&DAT_006291a4);
+  FUN_00404bc8(&DAT_008e08e0,"Aihara");
+  FUN_00404bc8(&DAT_008e08e4,"Akatsuka");
+  FUN_00404bc8(&DAT_008e08e8,&DAT_006291d4);
+  FUN_00404bc8(&DAT_008e08ec,"Asahara");
+  FUN_00404bc8(&DAT_008e08f0,"Asahi");
+  FUN_00404bc8(&DAT_008e08f4,&DAT_00629204);
+  FUN_00404bc8(&DAT_008e08f8,"Eguchi");
+  FUN_00404bc8(&DAT_008e08fc,"Enoki");
+  FUN_00404bc8(&DAT_008e0900,"Fuchida");
+  FUN_00404bc8(&DAT_008e0904,"Fujimoto");
+  FUN_00404bc8(&DAT_008e0908,"Fujita");
+  FUN_00404bc8(&DAT_008e090c,"Gensai");
+  FUN_00404bc8(&DAT_008e0910,&DAT_00629278);
+  FUN_00404bc8(&DAT_008e0914,&DAT_00629288);
+  FUN_00404bc8(&DAT_008e0918,"Hamada");
+  FUN_00404bc8(&DAT_008e091c,"Hamamoto");
+  FUN_00404bc8(&DAT_008e0920,"Harada");
+  FUN_00404bc8(&DAT_008e0924,"Hasegawa");
+  FUN_00404bc8(&DAT_008e0928,"Hashimoto");
+  FUN_00404bc8(&DAT_008e092c,"Hayashi");
+  FUN_00404bc8(&DAT_008e0930,"Hideki");
+  FUN_00404bc8(&DAT_008e0934,"Higuchi");
+  FUN_00404bc8(&DAT_008e0938,"Hirayama");
+  FUN_00404bc8(&DAT_008e093c,"Hirota");
+  FUN_00404bc8(&DAT_008e0940,"Honda");
+  FUN_00404bc8(&DAT_008e0944,"Hotta");
+  FUN_00404bc8(&DAT_008e0948,&DAT_00629358);
+  FUN_00404bc8(&DAT_008e094c,"Ichihara");
+  FUN_00404bc8(&DAT_008e0950,"Ichikawa");
+  FUN_00404bc8(&DAT_008e0954,"Ikeda");
+  FUN_00404bc8(&DAT_008e0958,"Imada");
+  FUN_00404bc8(&DAT_008e095c,"Inouye");
+  FUN_00404bc8(&DAT_008e0960,"Ishida");
+  FUN_00404bc8(&DAT_008e0964,"Itagaki");
+  FUN_00404bc8(&DAT_008e0968,&DAT_006293dc);
+  FUN_00404bc8(&DAT_008e096c,"Izumi");
+  FUN_00404bc8(&DAT_008e0970,"Kanegawa");
+  FUN_00404bc8(&DAT_008e0974,"Kasamatsu");
+  FUN_00404bc8(&DAT_008e0978,"Kawai");
+  FUN_00404bc8(&DAT_008e097c,"Kimura");
+  FUN_00404bc8(&DAT_008e0980,"Kobayashi");
+  FUN_00404bc8(&DAT_008e0984,&DAT_006290e8);
+  FUN_00404bc8(&DAT_008e0988,"Tomiko");
+  FUN_00404bc8(&DAT_008e098c,&DAT_00629108);
+  FUN_00404bc8(&DAT_008e0990,"Toshiko");
+  FUN_00404bc8(&DAT_008e0994,"Umeko");
+  FUN_00404bc8(&DAT_008e0998,&DAT_00629138);
+  FUN_00404bc8(&DAT_008e099c,"Yasuko");
+  FUN_00404bc8(&DAT_008e09a0,&DAT_00629154);
+  FUN_00404bc8(&DAT_008e09a4,"Yoneko");
+  FUN_00404bc8(&DAT_008e09a8,&DAT_00629174);
+  FUN_00404bc8(&DAT_008e09ac,&DAT_00629184);
+  FUN_00404bc8(&DAT_008e09b0,"Yumiko");
+  if (param_2 == '\0') {
+    iVar1 = FUN_00403368(DAT_008e0d94);
+    iVar2 = iVar1 + 1;
+    if (SCARRY4(iVar1,1)) {
+      iVar2 = thunk_FUN_00402974();
+    }
+    uVar3 = iVar2 - 1;
+    if (299 < uVar3) {
+      uVar3 = thunk_FUN_00402974();
+    }
+    FUN_00404bc8(&DAT_008e0d98,(&DAT_008dff78)[uVar3 + 1]);
+  }
+  else {
+    iVar1 = FUN_00403368(DAT_008e0d90);
+    iVar2 = iVar1 + 1;
+    if (SCARRY4(iVar1,1)) {
+      iVar2 = thunk_FUN_00402974();
+    }
+    uVar3 = iVar2 - 1;
+    if (299 < uVar3) {
+      uVar3 = thunk_FUN_00402974();
+    }
+    FUN_00404bc8(&DAT_008e0d98,*(undefined4 *)(&DAT_008e0428 + (uVar3 + 1) * 4));
+  }
+  iVar1 = FUN_00403368(DAT_008e0d8c);
+  iVar2 = iVar1 + 1;
+  if (SCARRY4(iVar1,1)) {
+    iVar2 = thunk_FUN_00402974();
+  }
+  uVar3 = iVar2 - 1;
+  if (299 < uVar3) {
+    uVar3 = thunk_FUN_00402974();
+  }
+  FUN_00404bc8(&DAT_008e0d9c,*(undefined4 *)(&DAT_008e08d8 + (uVar3 + 1) * 4));
+  return;
+}
+

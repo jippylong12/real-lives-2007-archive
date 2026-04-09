@@ -1,0 +1,43 @@
+
+undefined1 FUN_004ff4a0(int *param_1,undefined4 param_2,int *param_3)
+
+{
+  char cVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  undefined1 local_28;
+  int iStack_24;
+  undefined1 auStack_20 [16];
+  
+  local_28 = 0;
+  iVar2 = (**(code **)(*param_1 + 0xe4))(param_1,param_2);
+  if ((iVar2 <= *param_3) && (*param_3 <= param_1[0x53] + iVar2)) {
+    iVar3 = (**(code **)(*param_1 + 0xe8))(param_1,param_2);
+    iStack_24 = FUN_004ff490(param_1,param_2);
+    iVar4 = iVar3;
+    if (iStack_24 < iVar3) {
+      iVar4 = iStack_24;
+      iStack_24 = iVar3;
+    }
+    cVar1 = (char)param_1[0x45];
+    if (cVar1 == '\x01') {
+      local_28 = FUN_004e7d74(param_3,iVar2,param_1[0x53] + iVar2,iVar4,iStack_24);
+    }
+    else if (cVar1 == '\x02') {
+      local_28 = FUN_004e7d74(param_3,iVar2,param_1[0x53] + iVar2,iStack_24,iVar4);
+    }
+    else if (cVar1 == '\x04') {
+      FUN_0041f038(iVar2,iVar4,param_1[0x53] + iVar2,auStack_20,iStack_24);
+      local_28 = FUN_004e7e74(param_3,auStack_20);
+    }
+    else if ((param_3[1] < iVar4) || (iStack_24 < param_3[1])) {
+      local_28 = 0;
+    }
+    else {
+      local_28 = 1;
+    }
+  }
+  return local_28;
+}
+

@@ -1,0 +1,16 @@
+
+void FUN_00404838(undefined4 param_1,int param_2)
+
+{
+  DAT_008df014 = &DAT_00401308;
+  DAT_008df018 = &DAT_00401318;
+  DAT_008df644 = 0;
+  DAT_008df030 = *(undefined4 *)(param_2 + 4);
+  DAT_008df640 = param_1;
+  DAT_008df648 = param_2;
+  FUN_00404730();
+  DAT_008df038 = 0;
+  FUN_004047d8();
+  return;
+}
+

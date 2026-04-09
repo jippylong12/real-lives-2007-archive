@@ -1,0 +1,18 @@
+
+void FUN_0049c974(undefined4 param_1,HWND param_2)
+
+{
+  HWND pHVar1;
+  
+  pHVar1 = (HWND)FUN_0049c894(param_1);
+  if (pHVar1 != param_2) {
+    if (param_2 == (HWND)0x0) {
+      ReleaseCapture();
+    }
+    else {
+      SetCapture(param_2);
+    }
+  }
+  return;
+}
+

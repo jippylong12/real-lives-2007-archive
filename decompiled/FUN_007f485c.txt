@@ -1,0 +1,642 @@
+
+void FUN_007f485c(int param_1)
+
+{
+  undefined1 in_ZF;
+  
+  FUN_00404f9c(*(undefined4 *)(param_1 + 0x61c),"deceased");
+  if (!(bool)in_ZF) {
+    FUN_00404b74(param_1 + 0x61c);
+    if (*(char *)(param_1 + 0xd) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"alcoholism");
+    }
+    if (*(char *)(param_1 + 0xba) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"drug addiction");
+    }
+    if (*(char *)(param_1 + 0x770) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"smoker");
+    }
+    if (*(char *)(param_1 + 0xe7) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"former smoker");
+    }
+    if (*(char *)(param_1 + 0x616) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"wasting");
+      *(undefined1 *)(param_1 + 0x5af) = 1;
+    }
+    if (*(char *)(param_1 + 0x60e) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"stunting");
+      *(undefined1 *)(param_1 + 0x5ae) = 1;
+    }
+    if (*(char *)(param_1 + 0x5e9) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"goiter");
+    }
+    if (*(char *)(param_1 + 0x1d) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"blind");
+    }
+    if (*(char *)(param_1 + 0xa3) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,&DAT_007f61f0);
+    }
+    if (*(char *)(param_1 + 0x5b2) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"hookworm");
+    }
+    if (*(char *)(param_1 + 0x5b3) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"appendicitis");
+    }
+    if (*(char *)(param_1 + 0x5b4) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"roundworms");
+    }
+    if (*(char *)(param_1 + 0x5b5) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"asthma");
+    }
+    if (*(char *)(param_1 + 0x5b6) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"bacterial meningitis");
+    }
+    if (*(char *)(param_1 + 0x5b7) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"bladder cancer");
+    }
+    if (*(char *)(param_1 + 0x5b8) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"breast cancer");
+    }
+    if (*(char *)(param_1 + 0x5b9) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"cervix cancer");
+    }
+    if (*(char *)(param_1 + 0x5ba) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"colon cancer");
+    }
+    if (*(char *)(param_1 + 0x5bb) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"esophagus cancer");
+    }
+    if (*(char *)(param_1 + 0x5bc) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"leukemia");
+    }
+    if (*(char *)(param_1 + 0x5bd) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"liver cancer");
+    }
+    if (*(char *)(param_1 + 0x5be) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"lung cancer");
+    }
+    if (*(char *)(param_1 + 0x5bf) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"Hodgkin\'s disease");
+    }
+    if (*(char *)(param_1 + 0x5c0) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"melanoma");
+    }
+    if (*(char *)(param_1 + 0x5c1) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"mouth cancer");
+    }
+    if (*(char *)(param_1 + 0x5c2) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"ovarian cancer");
+    }
+    if (*(char *)(param_1 + 0x5c3) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"pancreas cancer");
+    }
+    if (*(char *)(param_1 + 0x5c4) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"prostate cancer");
+    }
+    if (*(char *)(param_1 + 0x5c5) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"stomach cancer");
+    }
+    if (*(char *)(param_1 + 0x5c6) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"uterine cancer");
+    }
+    if (*(char *)(param_1 + 0x5c7) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"cataracts");
+    }
+    if (*(char *)(param_1 + 0x5c8) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"Chagas\' disease");
+    }
+    if (*(char *)(param_1 + 0x5c9) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"cervicitis");
+    }
+    if (*(char *)(param_1 + 0x5ca) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"chronic pelvic pain");
+    }
+    if (*(char *)(param_1 + 0x5cb) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"blind - corneal scarring");
+    }
+    if (*(char *)(param_1 + 0x5cc) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"low vision - corneal scar due");
+    }
+    if (((*(char *)(param_1 + 0x5cd) != '\0') && (0xe < *(int *)(param_1 + 8))) &&
+       (*(int *)(param_1 + 8) < 0x32)) {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"infertility");
+    }
+    if (*(char *)(param_1 + 0x5ce) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"low birth weight");
+    }
+    if (*(char *)(param_1 + 0x5cf) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"neonatal pneumonia");
+    }
+    if (*(char *)(param_1 + 0x5d0) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"ophthalmia neonatorum");
+    }
+    if (*(char *)(param_1 + 0x5d1) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"pelvic inflammatory disease");
+    }
+    if (*(char *)(param_1 + 0x5d2) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"tubo-ovarian abscess");
+    }
+    if (*(char *)(param_1 + 0x5d3) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"urethritis");
+    }
+    if (*(char *)(param_1 + 0x5d4) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"chronic obstructive pulmonary disease");
+    }
+    if (*(char *)(param_1 + 0x5d5) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"cirrhosis");
+    }
+    if (*(char *)(param_1 + 0x5d6) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"congenital heart anomaly");
+    }
+    if (*(char *)(param_1 + 0x5d7) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"congenital syphilis");
+    }
+    if (*(char *)(param_1 + 0x5d8) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"dementia");
+    }
+    if (*(char *)(param_1 + 0x5d9) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"dengue hemorrhagic fever");
+    }
+    if (*(char *)(param_1 + 0x5da) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"diabetes mellitus");
+    }
+    if (*(char *)(param_1 + 0x5db) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"diphtheria");
+    }
+    if (*(char *)(param_1 + 0x5dc) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"Down syndrome");
+    }
+    if (*(char *)(param_1 + 0x5dd) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"epilepsy");
+    }
+    if (*(char *)(param_1 + 0x5df) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"cervicitis");
+    }
+    if (*(char *)(param_1 + 0x5e0) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"chronic pelvic pain");
+    }
+    if (*(char *)(param_1 + 0x5e1) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"blind");
+    }
+    if (*(char *)(param_1 + 0x5e2) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"low vision");
+    }
+    if (((*(char *)(param_1 + 0x5e3) != '\0') && (0xe < *(int *)(param_1 + 8))) &&
+       (*(int *)(param_1 + 8) < 0x32)) {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"infertility");
+    }
+    if (*(char *)(param_1 + 0x5e4) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"low birth weight");
+    }
+    if (*(char *)(param_1 + 0x5e5) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"ophthalmia neonatorum");
+    }
+    if (*(char *)(param_1 + 0x5e6) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"pelvic inflammatory disease");
+    }
+    if (*(char *)(param_1 + 0x5e7) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"tubo-ovarian abscess");
+    }
+    if (*(char *)(param_1 + 0x5e8) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"urethritis");
+    }
+    if (*(char *)(param_1 + 0x5ea) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"hepatitis");
+    }
+    if (*(char *)(param_1 + 0x5eb) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"hepatoma");
+    }
+    if (*(char *)(param_1 + 0x5ec) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"HIV-positive");
+    }
+    if (*(char *)(param_1 + 0x5ee) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"ischemic heart disease");
+    }
+    if (*(char *)(param_1 + 0x5ef) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"Japanese encephalitis");
+    }
+    if (*(char *)(param_1 + 0x5f2) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"kidney disease");
+    }
+    if (*(char *)(param_1 + 0x5f3) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"leishmaniasis");
+    }
+    if (*(char *)(param_1 + 0x5f4) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"leprosy");
+    }
+    if (*(char *)(param_1 + 0x6c4) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"low vision");
+    }
+    if (*(char *)(param_1 + 0x5f5) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"lymphatic filariasis");
+    }
+    if (*(char *)(param_1 + 0x5f7) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"malaria");
+    }
+    if (*(char *)(param_1 + 0x5f8) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"measles");
+    }
+    if (*(char *)(param_1 + 0x5f9) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"multiple sclerosis");
+    }
+    if (*(char *)(param_1 + 0x5fa) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"onchocerciasis");
+    }
+    if (*(char *)(param_1 + 0x5fb) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"osteoarthritis of the hip");
+    }
+    if (*(char *)(param_1 + 0x5fc) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"osteoarthritis of the knee");
+    }
+    if (*(char *)(param_1 + 0x5fd) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"middle ear infection");
+    }
+    if (*(char *)(param_1 + 0x5fe) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"Parkinson\'s disease");
+    }
+    if (*(char *)(param_1 + 0x5ff) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"peptic ulcer");
+    }
+    if (*(char *)(param_1 + 0x600) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"pertussis");
+    }
+    if (*(char *)(param_1 + 0x601) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"mentally retarded");
+    }
+    if (*(char *)(param_1 + 0x602) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"poliomyelitis");
+    }
+    if (*(char *)(param_1 + 0x603) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"primary stage syphilis");
+    }
+    if (*(char *)(param_1 + 0x604) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"bipolar disorder");
+    }
+    if (*(char *)(param_1 + 0x605) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"clinical depression");
+    }
+    if (*(char *)(param_1 + 0x606) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"obsessive-compulsive disorder");
+    }
+    if (*(char *)(param_1 + 0x607) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"schizophrenia");
+    }
+    if (*(char *)(param_1 + 0x608) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"rheumatic heart disease");
+    }
+    if (*(char *)(param_1 + 0x609) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"rheumatoid arthritis");
+    }
+    if (*(char *)(param_1 + 0x60a) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"schistosomiasis");
+    }
+    if (*(char *)(param_1 + 0x60b) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"secondary stage syphilis");
+    }
+    if (*(char *)(param_1 + 0x60c) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"spina bifida");
+    }
+    if (*(char *)(param_1 + 0x60d) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"recovering from stroke");
+    }
+    if (*(char *)(param_1 + 0x60f) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"cardiovascular problems");
+    }
+    if (*(char *)(param_1 + 0x610) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"gummas");
+    }
+    if (*(char *)(param_1 + 0x611) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"neurological problems");
+    }
+    if (*(char *)(param_1 + 0x612) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"tetanus");
+    }
+    if (*(char *)(param_1 + 0x613) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"whip worm");
+    }
+    if (*(char *)(param_1 + 0x614) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"tripanosomiasis");
+    }
+    if (*(char *)(param_1 + 0x615) != '\0') {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"tuberculosis");
+    }
+    if (((*(char *)(param_1 + 0x688) != '\0') && (0xe < *(int *)(param_1 + 8))) &&
+       (*(int *)(param_1 + 8) < 0x32)) {
+      if (*(int *)(param_1 + 0x61c) != 0) {
+        FUN_00404e58(param_1 + 0x61c,&DAT_007f614c);
+      }
+      FUN_00404e58(param_1 + 0x61c,"infertility");
+    }
+  }
+  return;
+}
+

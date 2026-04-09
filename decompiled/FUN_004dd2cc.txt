@@ -1,0 +1,14 @@
+
+void FUN_004dd2cc(int param_1,undefined4 param_2)
+
+{
+  LONG LVar1;
+  
+  FUN_004901ac(param_1,param_2);
+  if (*(int *)(param_1 + 0x27c) != 0) {
+    LVar1 = GetMessageTime();
+    *(LONG *)(*(int *)(param_1 + 0x27c) + 0x244) = LVar1;
+  }
+  return;
+}
+

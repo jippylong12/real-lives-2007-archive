@@ -1,0 +1,31 @@
+
+undefined4 FUN_004d6900(void)
+
+{
+  undefined1 uVar1;
+  int iVar2;
+  int iVar3;
+  undefined3 uVar4;
+  undefined4 extraout_EDX;
+  undefined4 extraout_EDX_00;
+  int in_stack_00000004;
+  int local_10;
+  int local_c;
+  
+  FUN_004d6894(&local_10);
+  iVar2 = FUN_004d2640(*(undefined4 *)(in_stack_00000004 + -4),extraout_EDX,in_stack_00000004);
+  iVar3 = FUN_004d68c0();
+  if ((iVar2 == iVar3) && ((local_10 == 0 || (local_c == local_10)))) {
+    iVar2 = FUN_004d2640(*(undefined4 *)(in_stack_00000004 + -4),extraout_EDX_00,in_stack_00000004);
+    if (iVar2 == local_c) {
+      uVar4 = (undefined3)((uint)iVar2 >> 8);
+      uVar1 = 1;
+      goto LAB_004d6953;
+    }
+  }
+  uVar1 = 0;
+  uVar4 = 0;
+LAB_004d6953:
+  return CONCAT31(uVar4,uVar1);
+}
+

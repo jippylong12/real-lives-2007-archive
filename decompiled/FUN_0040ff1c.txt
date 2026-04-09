@@ -1,0 +1,35 @@
+
+void FUN_0040ff1c(void)
+
+{
+  byte bVar1;
+  byte *pbVar2;
+  LPCPINFO lpCPInfo;
+  UINT CodePage;
+  int in_stack_00000004;
+  char local_a;
+  byte local_9;
+  int local_8;
+  
+  lpCPInfo = (LPCPINFO)(in_stack_00000004 + -0x14);
+  CodePage = FUN_0040fea4(DAT_008df744);
+  GetCPInfo(CodePage,lpCPInfo);
+  for (local_8 = 0;
+      (local_8 < 0xc &&
+      (*(char *)(in_stack_00000004 + -0xe + local_8) != '\0' ||
+       *(char *)(in_stack_00000004 + -0xd + local_8) != '\0')); local_8 = local_8 + 2) {
+    local_9 = *(byte *)(in_stack_00000004 + -0xe + local_8);
+    bVar1 = *(byte *)(in_stack_00000004 + -0xd + local_8);
+    if (local_9 <= bVar1) {
+      local_a = (bVar1 - local_9) + '\x01';
+      do {
+        pbVar2 = (byte *)((int)&DAT_008c511c + ((int)(uint)local_9 >> 3));
+        *pbVar2 = *pbVar2 | '\x01' << (local_9 & 7);
+        local_9 = local_9 + 1;
+        local_a = local_a + -1;
+      } while (local_a != '\0');
+    }
+  }
+  return;
+}
+

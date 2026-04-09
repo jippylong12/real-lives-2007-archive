@@ -1,0 +1,18 @@
+
+void FUN_00647e10(undefined1 param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  char cVar1;
+  int *piVar2;
+  
+  piVar2 = (int *)FUN_004b62ac(*(undefined4 *)(*(int *)(param_4 + -4) + 700));
+  if ((((*(char *)((int)piVar2 + 0x9d) == '\x03') && (*(char *)((int)piVar2 + 0xa2) == '\0')) &&
+      (cVar1 = (**(code **)(**(int **)(*(int *)(param_4 + -4) + 700) + 0x34))(), cVar1 != '\0')) &&
+     (*(char *)(*(int *)(*(int *)(param_4 + -4) + 700) + 0x28) == '\0')) {
+    (**(code **)(*piVar2 + 0x20c))();
+    return;
+  }
+  FUN_00647b9c(param_1,0xffffffff);
+  return;
+}
+

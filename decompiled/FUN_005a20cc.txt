@@ -1,0 +1,11 @@
+
+void FUN_005a20cc(int param_1)
+
+{
+  while (0 < *(int *)(*(int *)(param_1 + 0x318) + 8)) {
+    FUN_00420bf8(*(int *)(param_1 + 0x318),0);
+    FUN_00403d60();
+  }
+  return;
+}
+

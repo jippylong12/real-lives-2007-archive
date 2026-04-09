@@ -1,0 +1,12 @@
+
+BOOL __stdcall GetComputerNameA(LPSTR lpBuffer,LPDWORD nSize)
+
+{
+  BOOL BVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x0040761c. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  BVar1 = GetComputerNameA(lpBuffer,nSize);
+  return BVar1;
+}
+

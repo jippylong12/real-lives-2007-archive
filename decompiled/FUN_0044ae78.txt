@@ -1,0 +1,12 @@
+
+void FUN_0044ae78(int param_1,char param_2)
+
+{
+  if ((param_2 != *(char *)(param_1 + 0x20)) && (param_2 != '\0')) {
+    FUN_0044ad2c(param_1);
+    *(char *)(param_1 + 0x20) = param_2;
+    FUN_0044ad94(param_1,*(undefined4 *)(param_1 + 4));
+  }
+  return;
+}
+

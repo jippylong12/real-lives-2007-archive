@@ -1,0 +1,18 @@
+
+void FUN_005668b8(undefined4 param_1,int param_2)
+
+{
+  undefined1 *puVar1;
+  byte bVar2;
+  undefined1 local_6 [2];
+  
+  bVar2 = 0;
+  puVar1 = local_6;
+  do {
+    *(undefined1 *)((1 - (uint)bVar2) + param_2) = *puVar1;
+    bVar2 = bVar2 + 1;
+    puVar1 = puVar1 + 1;
+  } while (bVar2 != 2);
+  return;
+}
+

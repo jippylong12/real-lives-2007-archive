@@ -1,0 +1,18 @@
+
+void FUN_0048edb8(undefined4 param_1,undefined1 param_2)
+
+{
+  char cVar1;
+  
+  cVar1 = FUN_0048ee00(param_1);
+  if (cVar1 == '\0') {
+    if (DAT_008dfbcc == 0) {
+      DAT_008dfbcc = -1;
+    }
+  }
+  else {
+    FUN_0048bf18(param_2);
+  }
+  return;
+}
+

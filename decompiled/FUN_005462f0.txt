@@ -1,0 +1,16 @@
+
+void FUN_005462f0(undefined4 param_1,undefined4 param_2,int param_3)
+
+{
+  char cVar1;
+  undefined2 extraout_var;
+  
+  cVar1 = FUN_0056527c(*(undefined4 *)(param_3 + 0x324),2);
+  if (cVar1 == '\0') {
+    FUN_00594f8c(*(undefined4 *)PTR_DAT_008de2c4,CONCAT22(extraout_var,0x2c18),&DAT_00546348,
+                 &DAT_00546348,&DAT_00546348,&DAT_00546348,&DAT_00546348,&DAT_00546348,&DAT_00546348
+                 ,param_3 + 0x10c,param_2);
+  }
+  return;
+}
+

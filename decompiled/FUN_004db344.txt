@@ -1,0 +1,16 @@
+
+char FUN_004db344(void)
+
+{
+  char cVar1;
+  int in_stack_00000004;
+  
+  cVar1 = *(char *)(in_stack_00000004 + -0x79) + -4;
+  if ((byte)(*(char *)(in_stack_00000004 + -0x79) - 2U) < 2) {
+    cVar1 = FUN_004db21c(in_stack_00000004 + -0x6c,in_stack_00000004 + -0x74,
+                         *(int *)(in_stack_00000004 + -8) + 0x25c,
+                         *(undefined4 *)(*(int *)(in_stack_00000004 + -8) + 0x23c),1);
+  }
+  return cVar1;
+}
+

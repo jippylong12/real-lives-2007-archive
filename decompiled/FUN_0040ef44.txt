@@ -1,0 +1,82 @@
+
+undefined4 FUN_0040ef44(int *param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined1 local_9;
+  
+  iVar1 = *param_1;
+  iVar2 = iVar1;
+  if (iVar1 < -0x3fffff6d) {
+    if (iVar1 == -0x3fffff6e) {
+LAB_0040efbd:
+      local_9 = 6;
+      goto LAB_0040eff1;
+    }
+    if (iVar1 < -0x3fffff71) {
+      if (iVar1 == -0x3fffff72) {
+        local_9 = 7;
+        goto LAB_0040eff1;
+      }
+      if (iVar1 == -0x3ffffffb) {
+        local_9 = 0xb;
+        iVar2 = 0;
+        goto LAB_0040eff1;
+      }
+      if (iVar1 == -0x3fffff74) {
+        local_9 = 4;
+        iVar2 = 0;
+        goto LAB_0040eff1;
+      }
+      iVar2 = iVar1 + 0x3fffff73;
+      if (iVar2 == 0) goto LAB_0040efcf;
+    }
+    else {
+      iVar2 = iVar1 + 0x3fffff6f;
+      if (iVar1 + 0x3fffff71U < 2) goto LAB_0040efbd;
+      if (iVar2 == 0) {
+        local_9 = 8;
+        goto LAB_0040eff1;
+      }
+    }
+  }
+  else if (iVar1 < -0x3fffff69) {
+    if (iVar1 == -0x3fffff6a) {
+      local_9 = 0xc;
+      goto LAB_0040eff1;
+    }
+    iVar2 = 0;
+    if (iVar1 == -0x3fffff6d) {
+LAB_0040efcf:
+      local_9 = 9;
+      goto LAB_0040eff1;
+    }
+    if (iVar1 == -0x3fffff6c) {
+      local_9 = 3;
+      iVar2 = 0;
+      goto LAB_0040eff1;
+    }
+    iVar2 = iVar1 + 0x3fffff6b;
+    if (iVar2 == 0) {
+      local_9 = 5;
+      goto LAB_0040eff1;
+    }
+  }
+  else {
+    if (iVar1 == -0x3fffff03) {
+      local_9 = 0xe;
+      iVar2 = 0;
+      goto LAB_0040eff1;
+    }
+    iVar2 = iVar1 + 0x3ffffec6;
+    if (iVar2 == 0) {
+      local_9 = 0xd;
+      goto LAB_0040eff1;
+    }
+  }
+  local_9 = 0x16;
+LAB_0040eff1:
+  return CONCAT31((int3)((uint)iVar2 >> 8),local_9);
+}
+

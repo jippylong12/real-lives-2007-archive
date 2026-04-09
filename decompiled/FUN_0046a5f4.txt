@@ -1,0 +1,33 @@
+
+void FUN_0046a5f4(int param_1,int param_2)
+
+{
+  uint uVar1;
+  undefined *local_10;
+  
+  FUN_00492a10(param_1,param_2);
+  FUN_004928e8(param_1,param_2,"LISTBOX");
+  local_10 = &DAT_008c5f5c;
+  if (*(char *)(param_1 + 0x23b) != '\0') {
+    local_10 = &DAT_008c5f64;
+  }
+  *(uint *)(param_2 + 4) =
+       *(uint *)(&DAT_008c5f8c + (uint)((byte)(*(char *)(param_1 + 0x238) - 3U) < 2) * 4) | 0x300001
+       | *(uint *)(param_2 + 4) | *(uint *)(&DAT_008c5f40 + (uint)*(byte *)(param_1 + 0x238) * 4) |
+       *(uint *)(&DAT_008c5f54 + (uint)*(byte *)(param_1 + 0x23a) * 4) |
+       *(uint *)(local_10 + (uint)*(byte *)(param_1 + 0x208) * 4) |
+       *(uint *)(&DAT_008c5f6c + (uint)*(byte *)(param_1 + 0x239) * 4) |
+       *(uint *)(&DAT_008c5f74 + (uint)(*(int *)(param_1 + 0x22c) != 0) * 4) |
+       *(uint *)(&DAT_008c5ea0 + (uint)*(byte *)(param_1 + 0x224) * 4) |
+       *(uint *)(&DAT_008c5f7c + (uint)(*(int *)(param_1 + 0x23c) != 0) * 4);
+  if (((*PTR_DAT_008de778 != '\0') && (*(char *)(param_1 + 0x1a5) != '\0')) &&
+     (*(char *)(param_1 + 0x224) == '\x01')) {
+    *(uint *)(param_2 + 4) = *(uint *)(param_2 + 4) & 0xff7fffff;
+    *(uint *)(param_2 + 8) = *(uint *)(param_2 + 8) | 0x200;
+  }
+  uVar1 = FUN_00403f5c(param_1);
+  *(uint *)(param_2 + 0x24) =
+       *(uint *)(param_2 + 0x24) & ~(*(uint *)(&DAT_008c5f84 + (uVar1 & 0x7f) * 4) | 1);
+  return;
+}
+

@@ -1,0 +1,23 @@
+
+void FUN_0044e47c(int param_1)
+
+{
+  LPCSTR lpFile;
+  LPCSTR lpParameters;
+  LPCSTR lpDirectory;
+  INT nShowCmd;
+  
+  if (*(short *)(param_1 + 0xb2) != 0) {
+    (**(code **)(param_1 + 0xb0))(*(undefined4 *)(param_1 + 0xb4),param_1);
+  }
+  nShowCmd = 1;
+  lpDirectory = "";
+  lpParameters = "";
+  lpFile = (LPCSTR)FUN_00405050(*(undefined4 *)(param_1 + 0xa0));
+  ShellExecuteA((HWND)0x0,(LPCSTR)0x0,lpFile,lpParameters,lpDirectory,nShowCmd);
+  if (*(short *)(param_1 + 0xaa) != 0) {
+    (**(code **)(param_1 + 0xa8))(*(undefined4 *)(param_1 + 0xac),param_1);
+  }
+  return;
+}
+

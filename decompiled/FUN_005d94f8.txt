@@ -1,0 +1,11 @@
+
+void FUN_005d94f8(int param_1,int param_2)
+
+{
+  if (param_2 != *(int *)(param_1 + 0x24)) {
+    *(undefined1 *)(param_1 + 8) = 1;
+    *(int *)(param_1 + 0x24) = param_2;
+  }
+  return;
+}
+

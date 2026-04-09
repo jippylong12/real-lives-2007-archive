@@ -1,0 +1,11 @@
+
+void FUN_00645910(void)
+
+{
+  DAT_008e0db8 = DAT_008e0db8 + -1;
+  if (DAT_008e0db8 == 0) {
+    FUN_00403d60(DAT_008e0db4);
+  }
+  return;
+}
+

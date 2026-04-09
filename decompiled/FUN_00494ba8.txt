@@ -1,0 +1,49 @@
+
+void FUN_00494ba8(int param_1)
+
+{
+  undefined1 *puVar1;
+  int iVar2;
+  undefined4 uVar3;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_18;
+  undefined1 *puStack_14;
+  undefined1 *puStack_10;
+  undefined4 local_c;
+  int local_8;
+  
+  puStack_10 = &stack0xfffffffc;
+  local_c = 0;
+  puStack_14 = &LAB_00494c42;
+  uStack_18 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_18;
+  puVar1 = &stack0xfffffffc;
+  local_8 = param_1;
+  if (PTR_DAT_008dedd8[0xc] != '\0') {
+    puVar1 = &stack0xfffffffc;
+    if (*(int *)(param_1 + 0x188) != 0) {
+      FUN_00479e2c(*(undefined4 *)PTR_DAT_008ded74,&local_c);
+      iVar2 = FUN_00409ab4(*(undefined4 *)(local_8 + 0x188),local_c);
+      puVar1 = puStack_10;
+      if (iVar2 != 0) {
+        ActivateKeyboardLayout(*(HKL *)(*(int *)PTR_DAT_008ded74 + 0x3c),1);
+        puVar1 = puStack_10;
+      }
+    }
+    puStack_10 = puVar1;
+    puVar1 = puStack_10;
+    if (*(char *)(local_8 + 0x184) == '\0') {
+      uVar3 = FUN_00496bd0(local_8);
+      FUN_0049cc9c(uVar3,1);
+      puVar1 = puStack_10;
+    }
+  }
+  puStack_10 = puVar1;
+  puVar1 = puStack_10;
+  *in_FS_OFFSET = uStack_18;
+  puStack_10 = &LAB_00494c49;
+  puStack_14 = (undefined1 *)0x494c41;
+  FUN_00404b74(&local_c,uStack_18,puVar1);
+  return;
+}
+

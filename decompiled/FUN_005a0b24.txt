@@ -1,0 +1,40 @@
+
+undefined4 FUN_005a0b24(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  char cVar1;
+  undefined4 uVar2;
+  uint uVar3;
+  undefined2 extraout_var;
+  int extraout_EDX;
+  undefined2 extraout_var_00;
+  uint uVar4;
+  int iVar5;
+  undefined *puVar6;
+  undefined1 local_104 [256];
+  
+  uVar2 = 0;
+  if ((((*(byte *)(param_1 + 0x10c) & 1) == 0) && ((*(byte *)(param_1 + 0x10c) & 2) == 0)) &&
+     ((*(byte *)(param_1 + 0x10c) & 4) == 0)) {
+    iVar5 = *(int *)(DAT_008cc4d4 + 0x994);
+    uVar4 = *(uint *)(DAT_008cc4d4 + 0x990);
+    uVar3 = FUN_00405b94(*(int *)(param_1 + 8),*(int *)(param_1 + 8) >> 0x1f,param_3,
+                         *(undefined4 *)(DAT_008cc4d4 + 0x968),*(undefined4 *)(DAT_008cc4d4 + 0x96c)
+                        );
+    cVar1 = FUN_005a1a34(*(undefined4 *)(param_1 + 4),param_1 + 0x10e,
+                         CONCAT22(extraout_var,*(undefined2 *)(DAT_008cc4d4 + 0x13f0)),
+                         *(undefined2 *)(DAT_008cc4d4 + 0x13ee),uVar4 - uVar3,
+                         (iVar5 - extraout_EDX) - (uint)(uVar4 < uVar3));
+    if (cVar1 == '\0') {
+      puVar6 = &DAT_005a0c10;
+      FUN_005a0ae8(param_1,local_104);
+      FUN_00594f8c(DAT_008cc4d4,CONCAT22(extraout_var_00,0x27f1),&DAT_005a0c10,&DAT_005a0c10,
+                   &DAT_005a0c10,&DAT_005a0c10,&DAT_005a0c10,&DAT_005a0c10,param_1 + 0xc,local_104,
+                   puVar6);
+    }
+    *(byte *)(param_1 + 0x10c) = *(byte *)(param_1 + 0x10c) | 1;
+    uVar2 = 1;
+  }
+  return uVar2;
+}
+

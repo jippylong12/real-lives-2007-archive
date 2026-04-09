@@ -1,0 +1,14 @@
+
+void FUN_0040c908(void)
+
+{
+  undefined2 extraout_var;
+  _SYSTEMTIME local_1c;
+  
+  GetLocalTime(&local_1c);
+  FUN_0040c600(local_1c.wYear,local_1c.wMonth,local_1c.wDay);
+  FUN_0040c414(CONCAT22(extraout_var,local_1c.wHour),local_1c.wMinute,local_1c.wSecond,
+               CONCAT22(extraout_var,local_1c.wMilliseconds));
+  return;
+}
+

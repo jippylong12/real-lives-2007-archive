@@ -1,0 +1,21 @@
+
+void FUN_0049cf7c(void)
+
+{
+  FUN_00403d60(*(undefined4 *)PTR_DAT_008de9dc);
+  *(undefined4 *)PTR_DAT_008de9dc = 0;
+  FUN_00403d60(*(undefined4 *)PTR_DAT_008ded74);
+  *(undefined4 *)PTR_DAT_008ded74 = 0;
+  FUN_00403d60(DAT_008dfbb0);
+  DAT_008dfbb0 = 0;
+  FUN_00403d60(DAT_008dfc00);
+  GlobalDeleteAtom(DAT_008dfbbe);
+  FUN_00404b74(&DAT_008dfbc4);
+  GlobalDeleteAtom(DAT_008dfbbc);
+  FUN_00404b74(&DAT_008dfbc0);
+  if (DAT_008c6300 != (HMODULE)0x0) {
+    FreeLibrary(DAT_008c6300);
+  }
+  return;
+}
+

@@ -1,0 +1,16 @@
+
+void FUN_00501968(int param_1)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  
+  uVar1 = *(undefined4 *)(param_1 + 0x8c);
+  FUN_004ee980(uVar1);
+  iVar2 = FUN_004ee910(uVar1);
+  if (iVar2 != -1) {
+    FUN_00500aa4(*(undefined4 *)(param_1 + 0x154),iVar2,*(undefined4 *)(param_1 + 0x158));
+  }
+  return;
+}
+

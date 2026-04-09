@@ -1,0 +1,39 @@
+
+void FUN_004d6dd8(int param_1)
+
+{
+  HWND pHVar1;
+  HWND hWndFrom;
+  tagRECT *ptVar2;
+  RECT *pRVar3;
+  BOOL BVar4;
+  UINT cPoints;
+  tagRECT local_18;
+  int local_8;
+  
+  pRVar3 = (RECT *)0x0;
+  local_8 = param_1;
+  pHVar1 = (HWND)FUN_00496bd0(param_1);
+  ValidateRect(pHVar1,pRVar3);
+  BVar4 = -1;
+  pRVar3 = (RECT *)0x0;
+  pHVar1 = (HWND)FUN_00496bd0(local_8);
+  InvalidateRect(pHVar1,pRVar3,BVar4);
+  ptVar2 = &local_18;
+  pHVar1 = (HWND)FUN_00496bd0(local_8);
+  GetClientRect(pHVar1,ptVar2);
+  cPoints = 2;
+  ptVar2 = &local_18;
+  pHVar1 = (HWND)FUN_00496bd0(*(undefined4 *)(local_8 + 0x240));
+  hWndFrom = (HWND)FUN_00496bd0(local_8);
+  MapWindowPoints(hWndFrom,pHVar1,(LPPOINT)ptVar2,cPoints);
+  ptVar2 = &local_18;
+  pHVar1 = (HWND)FUN_00496bd0(*(undefined4 *)(local_8 + 0x240));
+  ValidateRect(pHVar1,ptVar2);
+  BVar4 = 0;
+  ptVar2 = &local_18;
+  pHVar1 = (HWND)FUN_00496bd0(*(undefined4 *)(local_8 + 0x240));
+  InvalidateRect(pHVar1,ptVar2,BVar4);
+  return;
+}
+

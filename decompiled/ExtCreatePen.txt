@@ -1,0 +1,13 @@
+
+HPEN __stdcall
+ExtCreatePen(DWORD iPenStyle,DWORD cWidth,LOGBRUSH *plbrush,DWORD cStyle,DWORD *pstyle)
+
+{
+  HPEN pHVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x0040797c. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  pHVar1 = ExtCreatePen(iPenStyle,cWidth,plbrush,cStyle,pstyle);
+  return pHVar1;
+}
+

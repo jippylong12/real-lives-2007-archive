@@ -1,0 +1,40 @@
+
+void FUN_00485f80(HMENU param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  int iVar1;
+  UINT UVar2;
+  UINT local_14;
+  undefined1 *local_c;
+  
+  iVar1 = GetMenuItemCount(param_1);
+  local_c = (undefined1 *)(param_4 + -0x200);
+  local_14 = 0;
+  while (((int)local_14 < iVar1 && (local_c < (undefined1 *)(param_4 + -5)))) {
+    FUN_00486720(*(undefined4 *)(param_4 + -0x204),param_1,local_14,0x400,
+                 (param_4 + -5) - (int)local_c,local_c);
+    local_c = (undefined1 *)FUN_0040ad38(local_c);
+    UVar2 = GetMenuState(param_1,local_14,0x400);
+    if ((UVar2 & 2) != 0) {
+      *local_c = 0x24;
+      local_c = local_c + 1;
+      *local_c = 0;
+    }
+    if ((UVar2 & 0x40) != 0) {
+      *local_c = 0x40;
+      local_c = local_c + 1;
+      *local_c = 0;
+    }
+    if ((UVar2 & 1) != 0) {
+      *local_c = 0x23;
+      local_c = local_c + 1;
+      *local_c = 0;
+    }
+    *local_c = 0x3b;
+    local_c = local_c + 1;
+    *local_c = 0;
+    local_14 = local_14 + 1;
+  }
+  return;
+}
+

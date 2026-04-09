@@ -1,0 +1,10 @@
+
+bool FUN_00568234(HANDLE param_1)
+
+{
+  BOOL BVar1;
+  
+  BVar1 = FlushFileBuffers(param_1);
+  return BVar1 != 0;
+}
+

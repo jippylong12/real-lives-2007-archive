@@ -1,0 +1,13 @@
+
+void FUN_0049e534(int param_1,byte param_2)
+
+{
+  while ((*(short *)(param_1 + 6) == 0 || (0xc < *(ushort *)(param_1 + 6)))) {
+    *(short *)(param_1 + 4) =
+         *(short *)(param_1 + 4) + *(short *)(&DAT_008c6328 + (uint)param_2 * 4);
+    *(short *)(param_1 + 6) =
+         *(short *)(param_1 + 6) + *(short *)(&DAT_008c6334 + (uint)param_2 * 4);
+  }
+  return;
+}
+

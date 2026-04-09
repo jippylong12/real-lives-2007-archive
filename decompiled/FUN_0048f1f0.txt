@@ -1,0 +1,22 @@
+
+undefined1 FUN_0048f1f0(int param_1,undefined1 param_2,undefined4 *param_3)
+
+{
+  undefined1 local_12;
+  undefined4 local_11;
+  undefined4 uStack_d;
+  undefined1 local_9;
+  int local_8;
+  
+  local_11 = *param_3;
+  uStack_d = param_3[1];
+  local_12 = 0;
+  if (*(short *)(param_1 + 0x142) != 0) {
+    local_9 = param_2;
+    local_8 = param_1;
+    (**(code **)(param_1 + 0x140))
+              (*(undefined4 *)(param_1 + 0x144),param_1,param_2,&local_12,&local_11);
+  }
+  return local_12;
+}
+

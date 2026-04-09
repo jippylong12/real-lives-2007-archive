@@ -1,0 +1,25 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_004f7958(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  
+  iVar2 = *(int *)(*(int *)(param_1 + 0x348) + 8);
+  if (-1 < iVar2 + -1) {
+    iVar3 = 0;
+    do {
+      iVar1 = FUN_00420bf8(*(undefined4 *)(param_1 + 0x348),iVar3);
+      if (*(char *)(iVar1 + 0x8e) == '\0') {
+        FUN_004ec41c(iVar1,0);
+      }
+      iVar3 = iVar3 + 1;
+      iVar2 = iVar2 + -1;
+    } while (iVar2 != 0);
+  }
+  return;
+}
+

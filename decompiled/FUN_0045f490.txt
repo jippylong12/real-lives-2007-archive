@@ -1,0 +1,15 @@
+
+void FUN_0045f490(void)
+
+{
+  DWORD dwThreadId;
+  
+  DAT_008dfb44 = 0;
+  GetCursorPos((LPPOINT)&DAT_008dfb3c);
+  if (DAT_008dfb28 == (HHOOK)0x0) {
+    dwThreadId = GetCurrentThreadId();
+    DAT_008dfb28 = SetWindowsHookExA(-1,FUN_0045f164,(HINSTANCE)0x0,dwThreadId);
+  }
+  return;
+}
+

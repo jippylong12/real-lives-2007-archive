@@ -1,0 +1,69 @@
+
+void FUN_00492a10(int *param_1,int *param_2)
+
+{
+  undefined1 *puVar1;
+  char cVar2;
+  int iVar3;
+  HCURSOR pHVar4;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_11c;
+  undefined1 *puStack_118;
+  undefined1 *puStack_114;
+  undefined1 local_110 [256];
+  undefined4 local_10;
+  int *local_c;
+  int *local_8;
+  
+  puStack_114 = &stack0xfffffffc;
+  local_10 = 0;
+  puStack_118 = &LAB_00492b8e;
+  uStack_11c = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_11c;
+  local_c = param_2;
+  local_8 = param_1;
+  FUN_00403348(param_2,0x8c,0);
+  *local_c = local_8[0x19];
+  local_c[1] = 0x44000000;
+  FUN_00492990(local_8,local_c + 2);
+  if ((*(byte *)(local_8 + 0x14) & 1) != 0) {
+    local_c[1] = local_c[1] | 0x2000000;
+    local_c[2] = local_c[2] | 0x10000;
+  }
+  if ((*(byte *)(local_8 + 7) & 0x10) == 0) {
+    cVar2 = (**(code **)(*local_8 + 0x50))();
+    if (cVar2 == '\0') {
+      local_c[1] = local_c[1] | 0x8000000;
+    }
+  }
+  if ((char)local_8[0x69] != '\0') {
+    local_c[1] = local_c[1] | 0x10000;
+  }
+  local_c[3] = local_8[0x10];
+  local_c[4] = local_8[0x11];
+  local_c[5] = local_8[0x12];
+  local_c[6] = local_8[0x13];
+  if (local_8[0xc] == 0) {
+    local_c[7] = local_8[100];
+  }
+  else {
+    iVar3 = FUN_00496bd0(local_8[0xc]);
+    local_c[7] = iVar3;
+  }
+  local_c[9] = 0xb;
+  local_c[10] = (int)DefWindowProcA;
+  pHVar4 = LoadCursorA((HINSTANCE)0x0,&DAT_00007f00);
+  local_c[0xf] = (int)pHVar4;
+  local_c[0x10] = 0;
+  local_c[0xd] = DAT_008df668;
+  FUN_00403cb0(*local_8,local_110);
+  FUN_00404dd8(&local_10,local_110);
+  FUN_0040ae00(local_c + 0x13,local_10);
+  puVar1 = puStack_114;
+  *in_FS_OFFSET = uStack_11c;
+  puStack_114 = &LAB_00492b95;
+  puStack_118 = (undefined1 *)0x492b8d;
+  FUN_00404b74(&local_10,uStack_11c,puVar1);
+  return;
+}
+

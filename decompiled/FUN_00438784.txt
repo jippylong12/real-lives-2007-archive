@@ -1,0 +1,58 @@
+
+void FUN_00438784(byte param_1,FARPROC param_2,undefined4 param_3)
+
+{
+  undefined1 *puVar1;
+  LPCSTR lpProcName;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_20;
+  undefined1 *puStack_1c;
+  undefined1 *puStack_18;
+  FARPROC local_14;
+  undefined4 local_10;
+  FARPROC local_c;
+  byte local_5;
+  
+  puStack_18 = (undefined1 *)0x43879b;
+  local_10 = param_3;
+  local_c = param_2;
+  local_5 = param_1;
+  FUN_00405040(param_3);
+  puStack_1c = &LAB_0043885b;
+  uStack_20 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_20;
+  local_14 = (FARPROC)0x0;
+  puStack_18 = &stack0xfffffffc;
+  if ((&DAT_008df91c)[local_5] == '\0') {
+    if (DAT_008df918 == (HMODULE)0x0) {
+      local_14 = (FARPROC)0x0;
+      puStack_18 = &stack0xfffffffc;
+    }
+    else {
+      puStack_18 = &stack0xfffffffc;
+      if ((local_5 == 0) && (puStack_18 = &stack0xfffffffc, DAT_008df924 == '\0')) {
+        puStack_18 = &stack0xfffffffc;
+        DAT_008df904 = FUN_00438784(4,DAT_008df904,"GetMonitorInfoA");
+        if (DAT_008df924 == '\0') {
+          FUN_00404b74(&local_10);
+        }
+      }
+      lpProcName = (LPCSTR)FUN_00405050(local_10);
+      local_14 = GetProcAddress(DAT_008df918,lpProcName);
+    }
+    if (local_14 == (FARPROC)0x0) {
+      local_14 = local_c;
+    }
+    else if (local_5 != 0) {
+      DAT_008df924 = '\x01';
+    }
+    (&DAT_008df91c)[local_5] = 1;
+  }
+  puVar1 = puStack_18;
+  *in_FS_OFFSET = uStack_20;
+  puStack_18 = &LAB_00438862;
+  puStack_1c = (undefined1 *)0x43885a;
+  FUN_00404b74(&local_10,uStack_20,puVar1);
+  return;
+}
+

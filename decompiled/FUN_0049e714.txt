@@ -1,0 +1,21 @@
+
+void FUN_0049e714(undefined4 param_1,char param_2)
+
+{
+  if (param_2 == '\0') {
+    FUN_0049e534(param_1,0);
+    FUN_0049e584(param_1,0);
+    FUN_0049e600(param_1,0);
+    FUN_0049e65c(param_1,0);
+    FUN_0049e6b8(param_1,0);
+  }
+  else {
+    FUN_0049e6b8(param_1,param_2);
+    FUN_0049e65c(param_1,param_2);
+    FUN_0049e600(param_1,param_2);
+    FUN_0049e584(param_1,param_2);
+    FUN_0049e534(param_1,param_2);
+  }
+  return;
+}
+

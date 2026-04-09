@@ -1,0 +1,10 @@
+
+void __stdcall CoTaskMemFree(LPVOID pv)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0041d5cc. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  CoTaskMemFree(pv);
+  return;
+}
+

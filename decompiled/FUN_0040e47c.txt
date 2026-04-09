@@ -1,0 +1,49 @@
+
+void FUN_0040e47c(void)
+
+{
+  undefined1 *puVar1;
+  LCID LVar2;
+  CALID CVar3;
+  undefined4 *in_FS_OFFSET;
+  undefined4 *puVar4;
+  CALTYPE CVar5;
+  undefined4 uStack_1c;
+  undefined1 *puStack_18;
+  undefined1 *puStack_14;
+  undefined4 local_10;
+  CALID local_c;
+  int local_8;
+  
+  puStack_14 = &stack0xfffffffc;
+  local_10 = 0;
+  puStack_18 = &LAB_0040e528;
+  uStack_1c = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_1c;
+  puVar4 = &local_10;
+  LVar2 = GetThreadLocale();
+  FUN_0040e194(LVar2,0x100b,&DAT_0040e53c,puVar4);
+  CVar3 = FUN_0040a218(local_10,1);
+  local_c = CVar3;
+  if (CVar3 - 3 < 3) {
+    CVar5 = 4;
+    LVar2 = GetThreadLocale();
+    EnumCalendarInfoA(FUN_0040e3a4,LVar2,CVar3,CVar5);
+    local_8 = 1;
+    do {
+      *(undefined4 *)(local_8 * 4 + 0x8df76c) = 0xffffffff;
+      local_8 = local_8 + 1;
+    } while (local_8 != 8);
+    CVar5 = 3;
+    CVar3 = local_c;
+    LVar2 = GetThreadLocale();
+    EnumCalendarInfoA(FUN_0040e3f0,LVar2,CVar3,CVar5);
+  }
+  puVar1 = puStack_14;
+  *in_FS_OFFSET = uStack_1c;
+  puStack_14 = &LAB_0040e52f;
+  puStack_18 = (undefined1 *)0x40e527;
+  FUN_00404b74(&local_10,uStack_1c,puVar1);
+  return;
+}
+

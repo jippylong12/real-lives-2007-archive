@@ -1,0 +1,52 @@
+
+void FUN_0058f200(int param_1,undefined4 *param_2,int param_3,undefined4 param_4,char param_5)
+
+{
+  byte bVar1;
+  byte bVar2;
+  
+  bVar1 = *(byte *)(param_1 + 0xa4);
+  if (bVar1 < 0x13) {
+    bVar2 = (&switchD_0058f220::switchdataD_0058f227)[bVar1];
+    switch(bVar1) {
+    default:
+      goto switchD_0058f220_caseD_0;
+    case 1:
+      if (param_5 != '\0') {
+        FUN_005686ac(param_4,param_2);
+      }
+      FUN_0040ad78(param_3 + 1,param_2);
+      break;
+    case 2:
+    case 6:
+    case 10:
+      FUN_005667bc(*param_2,param_3 + 1);
+      break;
+    case 4:
+    case 0xc:
+      FUN_005668b8(*(undefined2 *)param_2,param_3 + 1);
+      break;
+    case 5:
+      FUN_00566878(*(undefined2 *)param_2,param_3 + 1);
+      break;
+    case 7:
+      FUN_00566758(param_3 + 1,bVar2,param_3,*param_2,param_2[1]);
+      break;
+    case 8:
+      FUN_00567004(param_2);
+      FUN_0056683c(param_3 + 1);
+      break;
+    case 0xb:
+      FUN_00566758(param_3 + 1,bVar2,param_3,*param_2,param_2[1]);
+      break;
+    case 0x12:
+      FUN_005667f8(param_3 + 1,bVar2,param_3,*param_2,param_2[1]);
+    }
+  }
+  else {
+switchD_0058f220_caseD_0:
+    FUN_00402b24(param_2,param_3 + 1,*(undefined2 *)(param_1 + 0xa9));
+  }
+  return;
+}
+

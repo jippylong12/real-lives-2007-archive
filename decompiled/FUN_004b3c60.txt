@@ -1,0 +1,23 @@
+
+void FUN_004b3c60(int param_1,int param_2)
+
+{
+  undefined4 local_c;
+  
+  if (*(int *)(param_1 + 0x34) != 0) {
+    (**(code **)(**(int **)(param_1 + 0x34) + 0x8c))();
+  }
+  local_c = param_2;
+  if (param_2 < 0) {
+    local_c = 0;
+  }
+  if (0x40 < local_c) {
+    local_c = 0x40;
+  }
+  if (*(int *)(param_1 + 0xf4) != local_c) {
+    *(int *)(param_1 + 0xf4) = local_c;
+    FUN_004aeb40(param_1,0);
+  }
+  return;
+}
+

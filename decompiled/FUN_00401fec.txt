@@ -1,0 +1,18 @@
+
+void FUN_00401fec(void)
+
+{
+  if (0 < (int)DAT_008df61c) {
+    if ((int)DAT_008df61c < 0xc) {
+      DAT_008df5c8 = 7;
+    }
+    else {
+      *DAT_008df620 = DAT_008df61c | 2;
+      FUN_00401dc0(DAT_008df620 + 1);
+      DAT_008df620 = (uint *)0x0;
+      DAT_008df61c = 0;
+    }
+  }
+  return;
+}
+

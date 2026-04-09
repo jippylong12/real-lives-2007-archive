@@ -1,0 +1,24 @@
+
+void FUN_0049bb44(int param_1,undefined4 param_2,undefined4 *param_3)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  HDC pHVar4;
+  
+  uVar1 = *param_3;
+  uVar2 = param_3[1];
+  *(undefined4 *)(param_1 + 0x60) = param_2;
+  uVar3 = FUN_00496bd0(*(undefined4 *)(param_1 + 0x14));
+  FUN_0049c974(DAT_008dfbb0,uVar3);
+  uVar3 = FUN_00496bd0(*(undefined4 *)(param_1 + 0x14));
+  *(undefined4 *)(param_1 + 0x5c) = uVar3;
+  pHVar4 = GetDCEx(*(HWND *)(param_1 + 0x5c),(HRGN)0x0,0x412);
+  *(HDC *)(param_1 + 0x58) = pHVar4;
+  *(undefined4 *)(param_1 + 0x50) = uVar1;
+  *(undefined4 *)(param_1 + 0x54) = uVar2;
+  FUN_0049bcd0(param_1);
+  return;
+}
+

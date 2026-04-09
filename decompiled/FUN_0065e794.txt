@@ -1,0 +1,78 @@
+
+/* WARNING: Removing unreachable block (ram,0x0065e7e4) */
+
+int FUN_0065e794(void)
+
+{
+  uint uVar1;
+  bool bVar2;
+  undefined4 local_14;
+  undefined4 local_10;
+  undefined4 local_c;
+  
+  local_c = 3;
+  if (*(char *)(*(int *)PTR_DAT_008de32c + 0x6a8) != '\0') {
+    if ((*(int *)(*(int *)PTR_DAT_008de32c + 0xd4) != 0) &&
+       (*(char *)(*(int *)(*(int *)PTR_DAT_008de32c + 0xd4) + 0x6a8) != '\0')) {
+      local_c = 4;
+    }
+    if (((*(int *)(*(int *)PTR_DAT_008de32c + 0x6c8) != 0) &&
+        (*(char *)(*(int *)(*(int *)PTR_DAT_008de32c + 0x6c8) + 0x6a8) != '\0')) &&
+       (bVar2 = SCARRY4(local_c,1), local_c = local_c + 1, bVar2)) {
+      thunk_FUN_00402974();
+    }
+    local_14 = *(int *)(*(int *)PTR_DAT_008de32c + 0x6d8);
+    if (0 < local_14) {
+      local_10 = 1;
+      do {
+        uVar1 = local_10 - 1;
+        if (0xb < uVar1) {
+          uVar1 = thunk_FUN_00402974();
+        }
+        if (*(int *)(*(int *)PTR_DAT_008de32c + 0x73c + (uVar1 + 1) * 4) != 0) {
+          uVar1 = local_10 - 1;
+          if (0xb < uVar1) {
+            uVar1 = thunk_FUN_00402974();
+          }
+          if ((*(char *)(*(int *)(*(int *)PTR_DAT_008de32c + 0x73c + (uVar1 + 1) * 4) + 0x6a8) !=
+               '\0') && (bVar2 = SCARRY4(local_c,1), local_c = local_c + 1, bVar2)) {
+            thunk_FUN_00402974();
+          }
+        }
+        local_10 = local_10 + 1;
+        local_14 = local_14 + -1;
+      } while (local_14 != 0);
+    }
+  }
+  local_14 = *(int *)(*(int *)PTR_DAT_008de32c + 0x6dc);
+  if (0 < local_14) {
+    local_10 = 1;
+    do {
+      uVar1 = local_10 - 1;
+      if (0xb < uVar1) {
+        uVar1 = thunk_FUN_00402974();
+      }
+      if (*(int *)(*(int *)PTR_DAT_008de32c + 0x20 + (uVar1 + 1) * 4) != 0) {
+        uVar1 = local_10 - 1;
+        if (0xb < uVar1) {
+          uVar1 = thunk_FUN_00402974();
+        }
+        if ((*(char *)(*(int *)(*(int *)PTR_DAT_008de32c + 0x20 + (uVar1 + 1) * 4) + 0x6a8) != '\0')
+           && (bVar2 = SCARRY4(local_c,1), local_c = local_c + 1, bVar2)) {
+          thunk_FUN_00402974();
+        }
+      }
+      local_10 = local_10 + 1;
+      local_14 = local_14 + -1;
+    } while (local_14 != 0);
+  }
+  if ((((*(int *)(*(int *)PTR_DAT_008de32c + 0x7f0) != 0) &&
+       (*(char *)(*(int *)(*(int *)PTR_DAT_008de32c + 0x7f0) + 0x6a8) != '\0')) ||
+      ((*(int *)(*(int *)PTR_DAT_008de32c + 0x65c) != 0 &&
+       (*(char *)(*(int *)(*(int *)PTR_DAT_008de32c + 0x65c) + 0x6a8) != '\0')))) &&
+     (bVar2 = SCARRY4(local_c,1), local_c = local_c + 1, bVar2)) {
+    thunk_FUN_00402974();
+  }
+  return local_c;
+}
+

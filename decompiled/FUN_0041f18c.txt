@@ -1,0 +1,32 @@
+
+int FUN_0041f18c(int param_1,undefined4 param_2)
+
+{
+  char cVar1;
+  int iVar2;
+  undefined4 local_1c;
+  undefined4 local_14;
+  undefined4 local_10;
+  
+  local_10 = 0;
+  local_1c = *(int *)(*(int *)(param_1 + 0xc) + 8);
+  if (-1 < local_1c + -1) {
+    local_14 = 0;
+    do {
+      iVar2 = FUN_00420bf8(*(undefined4 *)(param_1 + 0xc),local_14);
+      cVar1 = thunk_FUN_00403f90(param_2,iVar2);
+      if (cVar1 != '\0') {
+        if (local_10 != 0) {
+          cVar1 = thunk_FUN_00403f90(iVar2,local_10);
+          if (cVar1 == '\0') goto LAB_0041f1f1;
+        }
+        local_10 = iVar2;
+      }
+LAB_0041f1f1:
+      local_14 = local_14 + 1;
+      local_1c = local_1c + -1;
+    } while (local_1c != 0);
+  }
+  return local_10;
+}
+

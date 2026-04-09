@@ -1,0 +1,85 @@
+
+void FUN_005cd23c(int param_1,int param_2,uint param_3)
+
+{
+  char *pcVar1;
+  char cVar2;
+  undefined1 uVar3;
+  short sVar4;
+  uint uVar5;
+  
+  uVar5 = param_3 - 1;
+  sVar4 = (short)uVar5;
+  while (sVar4 != 0) {
+    cVar2 = FUN_005cd5cc(param_1,uVar5);
+    if (cVar2 == '\0') {
+      cVar2 = FUN_005cd514(param_1,uVar5);
+      if (cVar2 == '\x01') {
+        cVar2 = FUN_005cd674(param_1,*(undefined1 *)(param_2 + (uVar5 & 0xffff)));
+        if (cVar2 == '\0') break;
+        *(undefined1 *)(param_2 + (uVar5 & 0xffff)) = *(undefined1 *)(param_1 + 0x3940);
+      }
+      else {
+        if (*(char *)(param_2 + (uVar5 & 0xffff)) != -1) break;
+        *(undefined1 *)(param_2 + (uVar5 & 0xffff)) = 0;
+      }
+    }
+    else {
+      cVar2 = FUN_005cd514(param_1,uVar5);
+      if (cVar2 == '\x01') {
+        cVar2 = FUN_005cd64c(param_1,*(undefined1 *)(param_2 + (uVar5 & 0xffff)));
+        if (cVar2 == '\0') break;
+        *(undefined1 *)(param_2 + (uVar5 & 0xffff)) = *(undefined1 *)(param_1 + 0x3a3f);
+      }
+      else {
+        if (*(char *)(param_2 + (uVar5 & 0xffff)) != '\0') break;
+        *(undefined1 *)(param_2 + (uVar5 & 0xffff)) = 0xff;
+      }
+    }
+    uVar5 = uVar5 - 1;
+    sVar4 = (short)uVar5;
+  }
+  cVar2 = FUN_005cd5cc(param_1,uVar5);
+  if (cVar2 == '\0') {
+    cVar2 = FUN_005cd514(param_1,uVar5);
+    if (cVar2 == '\x01') {
+      cVar2 = FUN_005cd674(param_1,*(undefined1 *)(param_2 + (uVar5 & 0xffff)));
+      if (cVar2 == '\0') {
+        uVar3 = FUN_005cd6f4(param_1,*(undefined1 *)(param_2 + (uVar5 & 0xffff)));
+        *(undefined1 *)(param_2 + (uVar5 & 0xffff)) = uVar3;
+      }
+      else {
+        FUN_005ccd64(param_1,param_2,param_3);
+      }
+    }
+    else if (*(char *)(param_2 + (uVar5 & 0xffff)) == -1) {
+      FUN_00403348(param_2,param_3 & 0xffff,0xff);
+    }
+    else {
+      pcVar1 = (char *)(param_2 + (uVar5 & 0xffff));
+      *pcVar1 = *pcVar1 + '\x01';
+    }
+  }
+  else {
+    cVar2 = FUN_005cd514(param_1,uVar5);
+    if (cVar2 == '\x01') {
+      cVar2 = FUN_005cd64c(param_1,*(undefined1 *)(param_2 + (uVar5 & 0xffff)));
+      if (cVar2 == '\0') {
+        uVar3 = FUN_005cd69c(param_1,*(undefined1 *)(param_2 + (uVar5 & 0xffff)));
+        *(undefined1 *)(param_2 + (uVar5 & 0xffff)) = uVar3;
+      }
+      else {
+        FUN_005ccb64(param_1,param_2,param_3);
+      }
+    }
+    else if (*(char *)(param_2 + (uVar5 & 0xffff)) == '\0') {
+      FUN_00403348(param_2,param_3 & 0xffff,0);
+    }
+    else {
+      pcVar1 = (char *)(param_2 + (uVar5 & 0xffff));
+      *pcVar1 = *pcVar1 + -1;
+    }
+  }
+  return;
+}
+

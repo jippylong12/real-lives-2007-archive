@@ -1,0 +1,12 @@
+
+BOOL __stdcall DeleteDC(HDC hdc)
+
+{
+  BOOL BVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x00407944. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  BVar1 = DeleteDC(hdc);
+  return BVar1;
+}
+

@@ -1,0 +1,196 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_007fff90(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  longlong lVar1;
+  int iVar2;
+  int iVar3;
+  uint uVar4;
+  uint extraout_EDX;
+  int extraout_EDX_00;
+  uint extraout_EDX_01;
+  int extraout_EDX_02;
+  uint extraout_EDX_03;
+  int extraout_EDX_04;
+  uint extraout_EDX_05;
+  int extraout_EDX_06;
+  undefined1 uVar5;
+  float10 in_ST0;
+  
+  FUN_00404bc8(&DAT_008e0e80,"Natitingou",param_3,param_1);
+  FUN_00404bc8(&DAT_008e0e84,"Atacora");
+  DAT_008e0e88 = 0x9999999a;
+  DAT_008e0e8c = 0x40249999;
+  DAT_008e0e90 = 0x66666666;
+  DAT_008e0e94 = 0x3ff66666;
+  DAT_008e0e98 = 0;
+  DAT_008e0e99 = 1;
+  FUN_00404bc8(&DAT_008e0ea8,"Cotonou");
+  FUN_00404bc8(&DAT_008e0eac,"Atlantique");
+  _DAT_008e0eb0 = 0x9999999a;
+  _DAT_008e0eb4 = 0x40199999;
+  _DAT_008e0eb8 = 0x33333333;
+  _DAT_008e0ebc = 0x40033333;
+  DAT_008e0ec0 = 1;
+  DAT_008e0ec1 = 1;
+  FUN_00404bc8(&DAT_008e0ed0,"Parakou");
+  FUN_00404bc8(&DAT_008e0ed4,"Borgou");
+  _DAT_008e0ed8 = 0xcccccccd;
+  _DAT_008e0edc = 0x4022cccc;
+  _DAT_008e0ee0 = 0xcccccccd;
+  _DAT_008e0ee4 = 0x4004cccc;
+  DAT_008e0ee8 = 0;
+  DAT_008e0ee9 = 1;
+  FUN_00404bc8(&DAT_008e0ef8,"Lokossa");
+  FUN_00404bc8(&DAT_008e0efc,&DAT_00800594);
+  _DAT_008e0f00 = 0x66666666;
+  _DAT_008e0f04 = 0x401a6666;
+  _DAT_008e0f08 = 0x33333333;
+  _DAT_008e0f0c = 0x3ffb3333;
+  DAT_008e0f10 = 0;
+  DAT_008e0f11 = 1;
+  FUN_00404bc8(&DAT_008e0f20,"Porto-Novo");
+  FUN_00404bc8(&DAT_008e0f24,"Oueme");
+  _DAT_008e0f28 = 0;
+  _DAT_008e0f2c = 0x401a0000;
+  _DAT_008e0f30 = 0xcccccccd;
+  _DAT_008e0f34 = 0x4004cccc;
+  DAT_008e0f38 = 0;
+  DAT_008e0f39 = 1;
+  FUN_00404bc8(&DAT_008e0f48,"Abomey");
+  FUN_00404bc8(&DAT_008e0f4c,&DAT_008005d8);
+  _DAT_008e0f50 = 0xcccccccd;
+  _DAT_008e0f54 = 0x401ccccc;
+  _DAT_008e0f58 = 0;
+  _DAT_008e0f5c = 0x40000000;
+  DAT_008e0f60 = 0;
+  DAT_008e0f61 = 1;
+  FUN_00404bc8(&DAT_008e0f70,"Djougou");
+  FUN_00404bc8(&DAT_008e0f74,"Atacora");
+  _DAT_008e0f78 = 0x66666666;
+  _DAT_008e0f7c = 0x40236666;
+  _DAT_008e0f80 = 0x33333333;
+  _DAT_008e0f84 = 0x3ffb3333;
+  DAT_008e0f88 = 0;
+  DAT_008e0f89 = 1;
+  FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x708,"Province");
+  DAT_008e3d60 = 7;
+  iVar2 = FUN_00403368(7);
+  iVar3 = iVar2 + 1;
+  if (SCARRY4(iVar2,1)) {
+    iVar3 = thunk_FUN_00402974();
+  }
+  iVar2 = *(int *)PTR_DAT_008de32c + 0x54;
+  uVar4 = iVar3 - 1;
+  DAT_008e3d64 = iVar3;
+  if (299 < uVar4) {
+    iVar2 = thunk_FUN_00402974(iVar2);
+    uVar4 = extraout_EDX;
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar3 = (int)lVar1;
+  if (iVar3 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+    iVar3 = extraout_EDX_00;
+  }
+  FUN_00404bc8(iVar2,*(undefined4 *)(&DAT_008e0e58 + iVar3 * 8));
+  iVar2 = *(int *)PTR_DAT_008de32c + 0x718;
+  uVar4 = DAT_008e3d64 - 1;
+  if (299 < uVar4) {
+    iVar2 = thunk_FUN_00402974(iVar2);
+    uVar4 = extraout_EDX_01;
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar3 = (int)lVar1;
+  if (iVar3 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+    iVar3 = extraout_EDX_02;
+  }
+  FUN_00404bc8(iVar2,(&DAT_008e0e5c)[iVar3 * 2]);
+  iVar2 = *(int *)PTR_DAT_008de32c;
+  uVar4 = DAT_008e3d64 - 1;
+  if (299 < uVar4) {
+    iVar2 = thunk_FUN_00402974();
+    uVar4 = extraout_EDX_03;
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar3 = (int)lVar1;
+  if (iVar3 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+    iVar3 = extraout_EDX_04;
+  }
+  *(undefined4 *)(iVar2 + 0x6a0) = *(undefined4 *)(&DAT_008e0e60 + iVar3 * 8);
+  *(undefined4 *)(iVar2 + 0x6a4) = (&DAT_008e0e64)[iVar3 * 2];
+  iVar2 = *(int *)PTR_DAT_008de32c;
+  uVar4 = DAT_008e3d64 - 1;
+  if (299 < uVar4) {
+    iVar2 = thunk_FUN_00402974();
+    uVar4 = extraout_EDX_05;
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar3 = (int)lVar1;
+  if (iVar3 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+    iVar3 = extraout_EDX_06;
+  }
+  *(undefined4 *)(iVar2 + 0x6b8) = *(undefined4 *)(&DAT_008e0e68 + iVar3 * 8);
+  *(undefined4 *)(iVar2 + 0x6bc) = (&DAT_008e0e6c)[iVar3 * 2];
+  uVar4 = DAT_008e3d64 - 1;
+  if (299 < uVar4) {
+    uVar4 = thunk_FUN_00402974();
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar2 = (int)lVar1;
+  if (iVar2 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+  }
+  *(undefined *)(*(int *)PTR_DAT_008de32c + 0x738) = (&DAT_008e0e70)[iVar2 * 8];
+  uVar4 = DAT_008e3d64 - 1;
+  if (299 < uVar4) {
+    uVar4 = thunk_FUN_00402974();
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar2 = (int)lVar1;
+  if (iVar2 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+  }
+  *(undefined *)(*(int *)PTR_DAT_008de32c + 0xe4) = (&DAT_008e0e71)[iVar2 * 8];
+  FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x698,&DAT_00800608);
+  uVar5 = *(int *)PTR_DAT_008de32c + 0x71c == 0;
+  FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x71c,"animist");
+  FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x718),&DAT_00800594);
+  if (((bool)uVar5) ||
+     (FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x718),"Atlantique"), (bool)uVar5)) {
+    FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x698,&DAT_00800624);
+    FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x71c,"animist");
+    FUN_00403384();
+    if ((float10)_DAT_00800628 <= in_ST0) {
+      return;
+    }
+    FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x71c,"Christian");
+    return;
+  }
+  FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x718),"Borgou");
+  if ((bool)uVar5) {
+    FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x698,"Bariba");
+    FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x71c,"Muslim");
+    return;
+  }
+  FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x718),"Atacora");
+  if ((bool)uVar5) {
+    FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x698,"Ditammari");
+    FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x71c,"Muslim");
+    return;
+  }
+  FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x718),&DAT_008005d8);
+  if ((!(bool)uVar5) &&
+     (FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x718),"Oueme"), !(bool)uVar5)) {
+    return;
+  }
+  FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x698,"Yoruba");
+  FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x71c,"animist");
+  return;
+}
+

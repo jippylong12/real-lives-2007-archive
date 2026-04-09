@@ -1,0 +1,17 @@
+
+int FUN_00565610(int param_1,char param_2)
+
+{
+  int iVar1;
+  char *pcVar2;
+  
+  iVar1 = FUN_0040ad20(param_1);
+  iVar1 = iVar1 + -1;
+  for (pcVar2 = (char *)(iVar1 + param_1); (-1 < iVar1 && (param_2 == *pcVar2));
+      pcVar2 = pcVar2 + -1) {
+    iVar1 = iVar1 + -1;
+  }
+  pcVar2[1] = '\0';
+  return param_1;
+}
+

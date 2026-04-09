@@ -1,0 +1,140 @@
+
+void FUN_00639d34(undefined4 param_1,char param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  uint uVar3;
+  
+  DAT_008e0d90 = 0x16;
+  DAT_008e0d94 = 0xf;
+  DAT_008e0d8c = 0x37;
+  FUN_00404bc8(&DAT_008e042c,"Akakide");
+  FUN_00404bc8(&DAT_008e0430,"Ameirin");
+  FUN_00404bc8(&DAT_008e0434,"Avtandil");
+  FUN_00404bc8(&DAT_008e0438,"Badry");
+  FUN_00404bc8(&DAT_008e043c,"Bagrat");
+  FUN_00404bc8(&DAT_008e0440,"Demna");
+  FUN_00404bc8(&DAT_008e0444,"Giorgi");
+  FUN_00404bc8(&DAT_008e0448,"Kakhi");
+  FUN_00404bc8(&DAT_008e044c,"Ketevan");
+  FUN_00404bc8(&DAT_008e0450,"Murman");
+  FUN_00404bc8(&DAT_008e0454,&DAT_0063a414);
+  FUN_00404bc8(&DAT_008e0458,"Ramaz");
+  FUN_00404bc8(&DAT_008e045c,"Ruslan");
+  FUN_00404bc8(&DAT_008e0460,"Shota");
+  FUN_00404bc8(&DAT_008e0464,"Tariel");
+  FUN_00404bc8(&DAT_008e0468,"Teimuraz");
+  FUN_00404bc8(&DAT_008e046c,"Tengiz");
+  FUN_00404bc8(&DAT_008e0470,"Varlam");
+  FUN_00404bc8(&DAT_008e0474,"Vakhtang");
+  FUN_00404bc8(&DAT_008e0478,"Zeynab");
+  FUN_00404bc8(&DAT_008e047c,"Zourab");
+  FUN_00404bc8(&DAT_008e0480,"Zviad");
+  FUN_00404bc8(&DAT_008dff7c,"Asmat");
+  FUN_00404bc8(&DAT_008dff80,"Dularkukht");
+  FUN_00404bc8(&DAT_008dff84,"Guliko");
+  FUN_00404bc8(&DAT_008dff88,&DAT_0063a510);
+  FUN_00404bc8(&DAT_008dff8c,"Mariam");
+  FUN_00404bc8(&DAT_008dff90,"Merab");
+  FUN_00404bc8(&DAT_008dff94,&DAT_0063a53c);
+  FUN_00404bc8(&DAT_008dff98,"Rusudani");
+  FUN_00404bc8(&DAT_008dff9c,"Tamara");
+  FUN_00404bc8(&DAT_008dffa0,"Tinatin");
+  FUN_00404bc8(&DAT_008dffa4,"Tornike");
+  FUN_00404bc8(&DAT_008dffa8,"Venera");
+  FUN_00404bc8(&DAT_008dffac,"Zemphyra");
+  FUN_00404bc8(&DAT_008dffb0,&DAT_0063a5b4);
+  FUN_00404bc8(&DAT_008dffb4,&DAT_0063a5c4);
+  FUN_00404bc8(&DAT_008e08dc,"Abamelek");
+  FUN_00404bc8(&DAT_008e08e0,"Amirajibi");
+  FUN_00404bc8(&DAT_008e08e4,"Alavidze");
+  FUN_00404bc8(&DAT_008e08e8,"Aravidze");
+  FUN_00404bc8(&DAT_008e08ec,"Baratashvili");
+  FUN_00404bc8(&DAT_008e08f0,"Chanishvili");
+  FUN_00404bc8(&DAT_008e08f4,"Cherkezi");
+  FUN_00404bc8(&DAT_008e08f8,"Dadeshkeliani");
+  FUN_00404bc8(&DAT_008e08fc,"Davitishvili");
+  FUN_00404bc8(&DAT_008e0900,"Dzhugashvili");
+  FUN_00404bc8(&DAT_008e0904,"Eristavi");
+  FUN_00404bc8(&DAT_008e0908,"Gedevanishvili");
+  FUN_00404bc8(&DAT_008e090c,"Gurgenidze");
+  FUN_00404bc8(&DAT_008e0910,"Guriis");
+  FUN_00404bc8(&DAT_008e0914,"Jandieri");
+  FUN_00404bc8(&DAT_008e0918,"Javakhishvili");
+  FUN_00404bc8(&DAT_008e091c,"Kavkasidze");
+  FUN_00404bc8(&DAT_008e0920,"Khidirbegishvili");
+  FUN_00404bc8(&DAT_008e0924,"Kinkladze");
+  FUN_00404bc8(&DAT_008e0928,"Kobiashvili");
+  FUN_00404bc8(&DAT_008e092c,"Korgay");
+  FUN_00404bc8(&DAT_008e0930,"Kurdanidze");
+  FUN_00404bc8(&DAT_008e0934,"Lortkipanidze");
+  FUN_00404bc8(&DAT_008e0938,"Machabeli");
+  FUN_00404bc8(&DAT_008e093c,"Maghalashvili");
+  FUN_00404bc8(&DAT_008e0940,"Makharadze");
+  FUN_00404bc8(&DAT_008e0944,"Mamarashvili");
+  FUN_00404bc8(&DAT_008e0948,"Meipariani");
+  FUN_00404bc8(&DAT_008e094c,"Nemsadze");
+  FUN_00404bc8(&DAT_008e0950,"Ninidze");
+  FUN_00404bc8(&DAT_008e0954,"Orbeliani");
+  FUN_00404bc8(&DAT_008e0958,"Palavandishvili");
+  FUN_00404bc8(&DAT_008e095c,"Qaralashvili");
+  FUN_00404bc8(&DAT_008e0960,"Rachis");
+  FUN_00404bc8(&DAT_008e0964,"Ratishvili");
+  FUN_00404bc8(&DAT_008e0968,"Rusidze");
+  FUN_00404bc8(&DAT_008e096c,"Rustaveli");
+  FUN_00404bc8(&DAT_008e0970,"Saginov");
+  FUN_00404bc8(&DAT_008e0974,"Shanidze");
+  FUN_00404bc8(&DAT_008e0978,"Shervashidze");
+  FUN_00404bc8(&DAT_008e097c,"Sulakvidze");
+  FUN_00404bc8(&DAT_008e0980,"Svarudze");
+  FUN_00404bc8(&DAT_008e0984,"Taktakishvili");
+  FUN_00404bc8(&DAT_008e0988,"Tanishvili");
+  FUN_00404bc8(&DAT_008e098c,"Tavdgiridze");
+  FUN_00404bc8(&DAT_008e0990,"Tetradze");
+  FUN_00404bc8(&DAT_008e0994,"Tsitsishvili");
+  FUN_00404bc8(&DAT_008e0998,"Tumanishvili");
+  FUN_00404bc8(&DAT_008e099c,"Tumanov");
+  FUN_00404bc8(&DAT_008e09a0,"Tusiev");
+  FUN_00404bc8(&DAT_008e09a4,"Urushadze");
+  FUN_00404bc8(&DAT_008e09a8,"Vakhvakhishvili");
+  FUN_00404bc8(&DAT_008e09ac,"Vezirishvili");
+  FUN_00404bc8(&DAT_008e09b0,"Yagorashvili");
+  FUN_00404bc8(&DAT_008e09b4,"Yashvili");
+  if (param_2 == '\0') {
+    iVar1 = FUN_00403368(DAT_008e0d94);
+    iVar2 = iVar1 + 1;
+    if (SCARRY4(iVar1,1)) {
+      iVar2 = thunk_FUN_00402974();
+    }
+    uVar3 = iVar2 - 1;
+    if (299 < uVar3) {
+      uVar3 = thunk_FUN_00402974();
+    }
+    FUN_00404bc8(&DAT_008e0d98,(&DAT_008dff78)[uVar3 + 1]);
+  }
+  else {
+    iVar1 = FUN_00403368(DAT_008e0d90);
+    iVar2 = iVar1 + 1;
+    if (SCARRY4(iVar1,1)) {
+      iVar2 = thunk_FUN_00402974();
+    }
+    uVar3 = iVar2 - 1;
+    if (299 < uVar3) {
+      uVar3 = thunk_FUN_00402974();
+    }
+    FUN_00404bc8(&DAT_008e0d98,*(undefined4 *)(&DAT_008e0428 + (uVar3 + 1) * 4));
+  }
+  iVar1 = FUN_00403368(DAT_008e0d8c);
+  iVar2 = iVar1 + 1;
+  if (SCARRY4(iVar1,1)) {
+    iVar2 = thunk_FUN_00402974();
+  }
+  uVar3 = iVar2 - 1;
+  if (299 < uVar3) {
+    uVar3 = thunk_FUN_00402974();
+  }
+  FUN_00404bc8(&DAT_008e0d9c,*(undefined4 *)(&DAT_008e08d8 + (uVar3 + 1) * 4));
+  return;
+}
+

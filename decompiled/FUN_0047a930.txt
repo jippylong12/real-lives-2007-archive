@@ -1,0 +1,16 @@
+
+LRESULT FUN_0047a930(void)
+
+{
+  LRESULT LVar1;
+  int in_stack_00000004;
+  WPARAM in_stack_00000008;
+  LPARAM in_stack_0000000c;
+  
+  LVar1 = CallNextHookEx(DAT_008dfb8c,in_stack_00000004,in_stack_00000008,in_stack_0000000c);
+  if ((-1 < in_stack_00000004) && (DAT_008dfb74 != 0)) {
+    FUN_0047c29c(DAT_008dfb74,in_stack_0000000c);
+  }
+  return LVar1;
+}
+

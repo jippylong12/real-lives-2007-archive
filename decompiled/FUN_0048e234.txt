@@ -1,0 +1,12 @@
+
+void FUN_0048e234(int param_1,int param_2)
+
+{
+  *(int *)(param_1 + 0x7c) = param_2;
+  if (param_2 != 0) {
+    FUN_004868a0(param_2,param_1);
+    FUN_0042afd0(param_2,param_1);
+  }
+  return;
+}
+

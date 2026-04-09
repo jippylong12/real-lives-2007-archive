@@ -1,0 +1,251 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_0084b134(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  longlong lVar1;
+  int iVar2;
+  int iVar3;
+  uint uVar4;
+  uint extraout_EDX;
+  int extraout_EDX_00;
+  uint extraout_EDX_01;
+  int extraout_EDX_02;
+  uint extraout_EDX_03;
+  int extraout_EDX_04;
+  uint extraout_EDX_05;
+  int extraout_EDX_06;
+  
+  FUN_00404bc8(&DAT_008e0e80,"Arendal",param_3,param_1);
+  FUN_00404bc8(&DAT_008e0e84,"Aust-Agder");
+  DAT_008e0e88 = 0;
+  DAT_008e0e8c = 0x404d4000;
+  DAT_008e0e90 = 0x9999999a;
+  DAT_008e0e94 = 0x40219999;
+  DAT_008e0e98 = 1;
+  DAT_008e0e99 = 1;
+  FUN_00404bc8(&DAT_008e0ea8,"Drammen");
+  FUN_00404bc8(&DAT_008e0eac,"Buskerud");
+  _DAT_008e0eb0 = 0x9999999a;
+  _DAT_008e0eb4 = 0x404dd999;
+  _DAT_008e0eb8 = 0x9999999a;
+  _DAT_008e0ebc = 0x40249999;
+  DAT_008e0ec0 = 1;
+  DAT_008e0ec1 = 1;
+  FUN_00404bc8(&DAT_008e0ed0,"Vadso");
+  FUN_00404bc8(&DAT_008e0ed4,"Finnmark");
+  _DAT_008e0ed8 = 0x66666666;
+  _DAT_008e0edc = 0x40518666;
+  _DAT_008e0ee0 = 0xcccccccd;
+  _DAT_008e0ee4 = 0x403dcccc;
+  DAT_008e0ee8 = 1;
+  DAT_008e0ee9 = 1;
+  FUN_00404bc8(&DAT_008e0ef8,"Hamar");
+  FUN_00404bc8(&DAT_008e0efc,"Hedmark");
+  _DAT_008e0f00 = 0x66666666;
+  _DAT_008e0f04 = 0x404e6666;
+  _DAT_008e0f08 = 0x33333333;
+  _DAT_008e0f0c = 0x40263333;
+  DAT_008e0f10 = 1;
+  DAT_008e0f11 = 1;
+  FUN_00404bc8(&DAT_008e0f20,"Bergen");
+  FUN_00404bc8(&DAT_008e0f24,"Hordaland");
+  _DAT_008e0f28 = 0x33333333;
+  _DAT_008e0f2c = 0x404e3333;
+  _DAT_008e0f30 = 0x33333333;
+  _DAT_008e0f34 = 0x40153333;
+  DAT_008e0f38 = 1;
+  DAT_008e0f39 = 1;
+  FUN_00404bc8(&DAT_008e0f48,"Molde");
+  FUN_00404bc8(&DAT_008e0f4c,"More og Romsdal");
+  _DAT_008e0f50 = 0x9999999a;
+  _DAT_008e0f54 = 0x404f5999;
+  _DAT_008e0f58 = 0xcccccccd;
+  _DAT_008e0f5c = 0x401ccccc;
+  DAT_008e0f60 = 1;
+  DAT_008e0f61 = 1;
+  FUN_00404bc8(&DAT_008e0f70,&DAT_0084b9b4);
+  FUN_00404bc8(&DAT_008e0f74,"Nordland");
+  _DAT_008e0f78 = 0x33333333;
+  _DAT_008e0f7c = 0x4050d333;
+  _DAT_008e0f80 = 0xcccccccd;
+  _DAT_008e0f84 = 0x402ccccc;
+  DAT_008e0f88 = 1;
+  DAT_008e0f89 = 1;
+  FUN_00404bc8(&DAT_008e0f98,"Steinkjer");
+  FUN_00404bc8(&DAT_008e0f9c,"Nord-Trondelag");
+  _DAT_008e0fa0 = 0;
+  _DAT_008e0fa4 = 0x40500000;
+  _DAT_008e0fa8 = 0;
+  _DAT_008e0fac = 0x40270000;
+  DAT_008e0fb0 = 1;
+  DAT_008e0fb1 = 1;
+  FUN_00404bc8(&DAT_008e0fc0,"Lillehammer");
+  FUN_00404bc8(&DAT_008e0fc4,"Oppland");
+  _DAT_008e0fc8 = 0xcccccccd;
+  _DAT_008e0fcc = 0x404e8ccc;
+  _DAT_008e0fd0 = 0;
+  _DAT_008e0fd4 = 0x40250000;
+  DAT_008e0fd8 = 1;
+  DAT_008e0fd9 = 1;
+  FUN_00404bc8(&DAT_008e0fe8,&DAT_0084ba28);
+  FUN_00404bc8(&DAT_008e0fec,&DAT_0084ba28);
+  _DAT_008e0ff0 = 0x33333333;
+  _DAT_008e0ff4 = 0x404df333;
+  _DAT_008e0ff8 = 0x66666666;
+  _DAT_008e0ffc = 0x40256666;
+  DAT_008e1000 = 1;
+  DAT_008e1001 = 1;
+  FUN_00404bc8(&DAT_008e1010,&DAT_0084ba38);
+  FUN_00404bc8(&DAT_008e1014,"Ostfold");
+  _DAT_008e1018 = 0x33333333;
+  _DAT_008e101c = 0x404db333;
+  _DAT_008e1020 = 0x66666666;
+  _DAT_008e1024 = 0x40256666;
+  DAT_008e1028 = 1;
+  DAT_008e1029 = 1;
+  FUN_00404bc8(&DAT_008e1038,"Stavanger");
+  FUN_00404bc8(&DAT_008e103c,"Rogaland");
+  _DAT_008e1040 = 0;
+  _DAT_008e1044 = 0x404d8000;
+  _DAT_008e1048 = 0xcccccccd;
+  _DAT_008e104c = 0x4016cccc;
+  DAT_008e1050 = 1;
+  DAT_008e1051 = 1;
+  FUN_00404bc8(&DAT_008e1060,"Leikanger");
+  FUN_00404bc8(&DAT_008e1064,"Sogn og Fjordane");
+  _DAT_008e1068 = 0xcccccccd;
+  _DAT_008e106c = 0x404f0ccc;
+  _DAT_008e1070 = 0x33333333;
+  _DAT_008e1074 = 0x40153333;
+  DAT_008e1078 = 1;
+  DAT_008e1079 = 1;
+  FUN_00404bc8(&DAT_008e1088,"Trondheim");
+  FUN_00404bc8(&DAT_008e108c,"Sor-Trondelag");
+  _DAT_008e1090 = 0x33333333;
+  _DAT_008e1094 = 0x404fb333;
+  _DAT_008e1098 = 0xcccccccd;
+  _DAT_008e109c = 0x4024cccc;
+  DAT_008e10a0 = 1;
+  DAT_008e10a1 = 1;
+  FUN_00404bc8(&DAT_008e10b0,"Skien");
+  FUN_00404bc8(&DAT_008e10b4,"Telemark");
+  _DAT_008e10b8 = 0x9999999a;
+  _DAT_008e10bc = 0x404d9999;
+  _DAT_008e10c0 = 0x33333333;
+  _DAT_008e10c4 = 0x40233333;
+  DAT_008e10c8 = 1;
+  DAT_008e10c9 = 1;
+  FUN_00404bc8(&DAT_008e10d8,"Tromso");
+  FUN_00404bc8(&DAT_008e10dc,"Troms");
+  _DAT_008e10e0 = 0xcccccccd;
+  _DAT_008e10e4 = 0x40516ccc;
+  _DAT_008e10e8 = 0;
+  _DAT_008e10ec = 0x40330000;
+  DAT_008e10f0 = 1;
+  DAT_008e10f1 = 1;
+  FUN_00404bc8(&DAT_008e1100,"Kristiansund");
+  FUN_00404bc8(&DAT_008e1104,"Vest-Agder");
+  _DAT_008e1108 = 0xcccccccd;
+  _DAT_008e110c = 0x404f8ccc;
+  _DAT_008e1110 = 0xcccccccd;
+  _DAT_008e1114 = 0x401ecccc;
+  DAT_008e1118 = 1;
+  DAT_008e1119 = 1;
+  FUN_00404bc8(&DAT_008e1128,"Tonsberg");
+  FUN_00404bc8(&DAT_008e112c,"Vestfold");
+  _DAT_008e1130 = 0x66666666;
+  _DAT_008e1134 = 0x404da666;
+  _DAT_008e1138 = 0xcccccccd;
+  _DAT_008e113c = 0x4024cccc;
+  DAT_008e1140 = 1;
+  DAT_008e1141 = 1;
+  FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x708,"County");
+  DAT_008e3d60 = 0x12;
+  iVar2 = FUN_00403368(0x12);
+  iVar3 = iVar2 + 1;
+  if (SCARRY4(iVar2,1)) {
+    iVar3 = thunk_FUN_00402974();
+  }
+  iVar2 = *(int *)PTR_DAT_008de32c + 0x54;
+  uVar4 = iVar3 - 1;
+  DAT_008e3d64 = iVar3;
+  if (299 < uVar4) {
+    iVar2 = thunk_FUN_00402974(iVar2);
+    uVar4 = extraout_EDX;
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar3 = (int)lVar1;
+  if (iVar3 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+    iVar3 = extraout_EDX_00;
+  }
+  FUN_00404bc8(iVar2,*(undefined4 *)(&DAT_008e0e58 + iVar3 * 8));
+  iVar2 = *(int *)PTR_DAT_008de32c + 0x718;
+  uVar4 = DAT_008e3d64 - 1;
+  if (299 < uVar4) {
+    iVar2 = thunk_FUN_00402974(iVar2);
+    uVar4 = extraout_EDX_01;
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar3 = (int)lVar1;
+  if (iVar3 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+    iVar3 = extraout_EDX_02;
+  }
+  FUN_00404bc8(iVar2,(&DAT_008e0e5c)[iVar3 * 2]);
+  iVar2 = *(int *)PTR_DAT_008de32c;
+  uVar4 = DAT_008e3d64 - 1;
+  if (299 < uVar4) {
+    iVar2 = thunk_FUN_00402974();
+    uVar4 = extraout_EDX_03;
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar3 = (int)lVar1;
+  if (iVar3 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+    iVar3 = extraout_EDX_04;
+  }
+  *(undefined4 *)(iVar2 + 0x6a0) = *(undefined4 *)(&DAT_008e0e60 + iVar3 * 8);
+  *(undefined4 *)(iVar2 + 0x6a4) = (&DAT_008e0e64)[iVar3 * 2];
+  iVar2 = *(int *)PTR_DAT_008de32c;
+  uVar4 = DAT_008e3d64 - 1;
+  if (299 < uVar4) {
+    iVar2 = thunk_FUN_00402974();
+    uVar4 = extraout_EDX_05;
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar3 = (int)lVar1;
+  if (iVar3 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+    iVar3 = extraout_EDX_06;
+  }
+  *(undefined4 *)(iVar2 + 0x6b8) = *(undefined4 *)(&DAT_008e0e68 + iVar3 * 8);
+  *(undefined4 *)(iVar2 + 0x6bc) = (&DAT_008e0e6c)[iVar3 * 2];
+  uVar4 = DAT_008e3d64 - 1;
+  if (299 < uVar4) {
+    uVar4 = thunk_FUN_00402974();
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar2 = (int)lVar1;
+  if (iVar2 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+  }
+  *(undefined *)(*(int *)PTR_DAT_008de32c + 0x738) = (&DAT_008e0e70)[iVar2 * 8];
+  uVar4 = DAT_008e3d64 - 1;
+  if (299 < uVar4) {
+    uVar4 = thunk_FUN_00402974();
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar2 = (int)lVar1;
+  if (iVar2 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+  }
+  *(undefined *)(*(int *)PTR_DAT_008de32c + 0xe4) = (&DAT_008e0e71)[iVar2 * 8];
+  FUN_0079bcdc(*(undefined4 *)PTR_DAT_008de32c);
+  FUN_007a0d64(*(undefined4 *)PTR_DAT_008de32c);
+  FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x698,"Norwegian");
+  return;
+}
+

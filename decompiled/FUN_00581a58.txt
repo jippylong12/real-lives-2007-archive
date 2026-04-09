@@ -1,0 +1,12 @@
+
+void FUN_00581a58(int param_1,int *param_2,undefined4 param_3,int param_4,undefined4 param_5)
+
+{
+  FUN_005689c4(*(int *)(param_1 + 0x264) + 4 + param_4,1,param_2,param_3);
+  FUN_00402b24(&param_4,*param_2 + *(int *)(param_1 + 0x264),4);
+  *(int *)(param_1 + 0x264) = *(int *)(param_1 + 0x264) + 4;
+  FUN_00402b24(param_5,*param_2 + *(int *)(param_1 + 0x264),param_4);
+  *(int *)(param_1 + 0x264) = *(int *)(param_1 + 0x264) + param_4;
+  return;
+}
+

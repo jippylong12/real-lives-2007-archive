@@ -1,0 +1,14 @@
+
+int FUN_0048a644(void)
+
+{
+  undefined4 local_8;
+  
+  GetCapture();
+  local_8 = FUN_0048a28c();
+  if (((local_8 != 0) && (DAT_008c6294 != 0)) && (*(int *)(DAT_008c6294 + 0x30) == local_8)) {
+    local_8 = DAT_008c6294;
+  }
+  return local_8;
+}
+

@@ -1,0 +1,132 @@
+
+void FUN_00540fb8(int param_1,int param_2)
+
+{
+  int iVar1;
+  char cVar2;
+  undefined4 uVar3;
+  int iVar4;
+  undefined2 extraout_var;
+  undefined2 extraout_var_00;
+  undefined2 extraout_var_01;
+  undefined4 *puVar5;
+  undefined4 *puVar6;
+  undefined4 *in_FS_OFFSET;
+  byte bVar7;
+  undefined *in_stack_ffffffb8;
+  char *in_stack_ffffffc0;
+  undefined4 uStack_28;
+  undefined1 *puStack_24;
+  undefined1 *puStack_20;
+  undefined4 local_10;
+  undefined4 local_c;
+  undefined4 local_8;
+  
+  bVar7 = 0;
+  puStack_20 = &stack0xfffffffc;
+  local_8 = 0;
+  local_c = 0;
+  local_10 = 0;
+  puStack_24 = &LAB_005412cf;
+  uStack_28 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_28;
+  iVar1 = *(int *)(*(int *)(param_1 + 4) + 0x10c);
+  puVar6 = (undefined4 *)&DAT_005412e0;
+  puVar5 = (undefined4 *)(iVar1 + 0x20a);
+  for (iVar4 = 6; iVar4 != 0; iVar4 = iVar4 + -1) {
+    *puVar5 = *puVar6;
+    puVar6 = puVar6 + 1;
+    puVar5 = puVar5 + 1;
+  }
+  *(undefined1 *)puVar5 = *(undefined1 *)puVar6;
+  FUN_00582440(iVar1);
+  uVar3 = FUN_0058c578(iVar1,DAT_005412fc);
+  *(undefined4 *)(param_2 + 0x424) = uVar3;
+  if (*(int *)(param_2 + 0x424) == 0) {
+    in_stack_ffffffc0 = "!Source column expression is empty";
+    in_stack_ffffffb8 = &DAT_00541300;
+    FUN_00594f8c(*(undefined4 *)PTR_DAT_008de2c4,CONCAT22(extraout_var,0x2ead),&DAT_00541300,
+                 &DAT_00541300,&DAT_00541300,"!Source column expression is empty",&DAT_00541300,
+                 &DAT_00541300,&DAT_00541300,&DAT_00541300,&DAT_00541300);
+  }
+  if (*(char *)(*(int *)(param_2 + 0x424) + 0xc) == '\x04') {
+    *(undefined1 *)(param_2 + 0x31b) = 0;
+    FUN_00582c8c(iVar1,&local_8);
+    FUN_00404e2c(param_2 + 0x321,local_8,0xff);
+    FUN_0040322c(param_2 + 0x10e,*(int *)(param_2 + 0x424) + 0x11e);
+    FUN_00520ba8(param_2,*(int *)(param_2 + 0x424) + 0x1c);
+  }
+  else if ((*(char *)(*(int *)(param_2 + 0x424) + 0xc) == '\n') &&
+          ((byte)(*(char *)(*(int *)(param_2 + 0x424) + 0xd) - 0x15U) < 6)) {
+    switch(*(undefined1 *)(*(int *)(param_2 + 0x424) + 0xd)) {
+    case 0x15:
+      *(undefined1 *)(param_2 + 0x31c) = 1;
+      break;
+    case 0x16:
+      *(undefined1 *)(param_1 + 0x36) = 1;
+      *(undefined1 *)(param_2 + 0x31c) = 2;
+      break;
+    case 0x17:
+      *(undefined1 *)(param_2 + 0x31c) = 6;
+      break;
+    case 0x18:
+      *(undefined1 *)(param_2 + 0x31c) = 3;
+      break;
+    case 0x19:
+      *(undefined1 *)(param_2 + 0x31c) = 4;
+      break;
+    case 0x1a:
+      *(undefined1 *)(param_1 + 0x35) = 1;
+      *(undefined1 *)(param_2 + 0x31c) = 5;
+    }
+    if (0 < *(int *)(*(int *)(*(int *)(param_2 + 0x424) + 0x250) + 8)) {
+      FUN_005820b4(*(undefined4 *)(param_2 + 0x424),0);
+      cVar2 = FUN_0057d3e4();
+      if (cVar2 != '\0') {
+        FUN_00594f8c(*(undefined4 *)PTR_DAT_008de2c4,CONCAT22(extraout_var_00,0x2ead),&DAT_00541300,
+                     &DAT_00541300,&DAT_00541300,"$Aggregate functions cannot be nested",
+                     &DAT_00541300,&DAT_00541300,&DAT_00541300,&DAT_00541300,&DAT_00541300);
+      }
+      iVar4 = FUN_005820b4(*(undefined4 *)(param_2 + 0x424),0);
+      if (*(char *)(iVar4 + 0xc) == '\x04') {
+        *(undefined1 *)(param_2 + 0x31b) = 0;
+        iVar4 = FUN_005820b4(*(undefined4 *)(param_2 + 0x424),0);
+        FUN_0040322c(param_2 + 0x10e,iVar4 + 0x11e);
+        iVar4 = FUN_005820b4(*(undefined4 *)(param_2 + 0x424),0);
+        FUN_00520ba8(param_2,iVar4 + 0x1c);
+        *(undefined1 *)(param_2 + 0x213) = 0;
+      }
+      else {
+        *(undefined1 *)(param_2 + 0x31b) = 1;
+        FUN_00582c8c(iVar1,&local_c);
+        FUN_00404e2c(param_2 + 0x321,local_c,0xff);
+        *(undefined1 *)(param_1 + 0x37) = 1;
+      }
+    }
+  }
+  else {
+    cVar2 = FUN_0057d3e4(*(undefined4 *)(param_2 + 0x424));
+    if (cVar2 != '\0') {
+      FUN_00594f8c(*(undefined4 *)PTR_DAT_008de2c4,CONCAT22(extraout_var_01,0x2ead),&DAT_00541300,
+                   &DAT_00541300,&DAT_00541300,
+                   "5Aggregate functions cannot be used within expressions",&DAT_00541300,
+                   &DAT_00541300,&DAT_00541300,&DAT_00541300,&DAT_00541300);
+    }
+    *(undefined1 *)(param_2 + 0x31b) = 1;
+    FUN_00582c8c(iVar1,&local_10);
+    FUN_00404e2c(param_2 + 0x321,local_10,0xff);
+    *(undefined1 *)(param_1 + 0x37) = 1;
+  }
+  puVar6 = (undefined4 *)(iVar1 + 0x20e + (uint)bVar7 * -8);
+  *(undefined4 *)(iVar1 + 0x20a) = s_SQL_statement_00541388._0_4_;
+  puVar5 = puVar6 + (uint)bVar7 * -2 + 1;
+  *puVar6 = *(undefined4 *)("\rSQL statement" + (uint)bVar7 * -8 + 4);
+  *puVar5 = *(undefined4 *)("\rSQL statement" + (uint)bVar7 * -8 + (uint)bVar7 * -8 + 8);
+  *(undefined2 *)(puVar5 + (uint)bVar7 * -2 + 1) =
+       *(undefined2 *)
+        ("\rSQL statement" + (uint)bVar7 * -8 + (uint)bVar7 * -8 + 8 + ((uint)bVar7 * -2 + 1) * 4);
+  *in_FS_OFFSET = in_stack_ffffffb8;
+  FUN_00404b98(&local_10,3,in_stack_ffffffc0,&LAB_005412d6);
+  return;
+}
+

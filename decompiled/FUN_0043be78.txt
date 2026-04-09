@@ -1,0 +1,50 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_0043be78(void)
+
+{
+  HMODULE hModule;
+  
+  hModule = GetModuleHandleA("comctl32.dll");
+  if (hModule != (HMODULE)0x0) {
+    DAT_008df97c = GetProcAddress(hModule,"InitializeFlatSB");
+    _DAT_008df980 = GetProcAddress(hModule,"UninitializeFlatSB");
+    _DAT_008df974 = GetProcAddress(hModule,"FlatSB_GetScrollProp");
+    DAT_008df978 = GetProcAddress(hModule,"FlatSB_SetScrollProp");
+    DAT_008df950 = GetProcAddress(hModule,"FlatSB_EnableScrollBar");
+    if (DAT_008df950 == (FARPROC)0x0) {
+      DAT_008df950 = (FARPROC)&DAT_00407d0c;
+    }
+    DAT_008df954 = GetProcAddress(hModule,"FlatSB_ShowScrollBar");
+    if (DAT_008df954 == (FARPROC)0x0) {
+      DAT_008df954 = (FARPROC)&DAT_00408134;
+    }
+    DAT_008df958 = GetProcAddress(hModule,"FlatSB_GetScrollRange");
+    if (DAT_008df958 == (FARPROC)0x0) {
+      DAT_008df958 = GetScrollRange;
+    }
+    DAT_008df95c = GetProcAddress(hModule,"FlatSB_GetScrollInfo");
+    if (DAT_008df95c == (FARPROC)0x0) {
+      DAT_008df95c = GetScrollInfo;
+    }
+    DAT_008df960 = GetProcAddress(hModule,"FlatSB_GetScrollPos");
+    if (DAT_008df960 == (FARPROC)0x0) {
+      DAT_008df960 = GetScrollPos;
+    }
+    DAT_008df964 = GetProcAddress(hModule,"FlatSB_SetScrollPos");
+    if (DAT_008df964 == (FARPROC)0x0) {
+      DAT_008df964 = SetScrollPos;
+    }
+    DAT_008df968 = GetProcAddress(hModule,"FlatSB_SetScrollInfo");
+    if (DAT_008df968 == (FARPROC)0x0) {
+      DAT_008df968 = SetScrollInfo;
+    }
+    DAT_008df96c = GetProcAddress(hModule,"FlatSB_SetScrollRange");
+    if (DAT_008df96c == (FARPROC)0x0) {
+      DAT_008df96c = SetScrollRange;
+    }
+  }
+  return;
+}
+

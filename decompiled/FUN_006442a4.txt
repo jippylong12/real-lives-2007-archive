@@ -1,0 +1,13 @@
+
+undefined4 FUN_006442a4(int param_1)
+
+{
+  char cVar1;
+  
+  if ((*(int *)(param_1 + 4) != 0) &&
+     (cVar1 = FUN_00403eec(*(undefined4 *)(param_1 + 4),PTR_PTR_00641554), cVar1 != '\0')) {
+    return *(undefined4 *)(*(int *)(param_1 + 4) + 0x18);
+  }
+  return 0;
+}
+

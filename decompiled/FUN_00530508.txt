@@ -1,0 +1,22 @@
+
+void FUN_00530508(int param_1)
+
+{
+  undefined4 uVar1;
+  char cVar2;
+  undefined1 auStack_108 [256];
+  
+  uVar1 = *(undefined4 *)(*(int *)(param_1 + 4) + 0x10c);
+  FUN_0058261c(uVar1);
+  FUN_0052c9e0(param_1);
+  FUN_0052cdf8(param_1,auStack_108);
+  FUN_0040322c(param_1 + 0x59,auStack_108);
+  cVar2 = FUN_00582c18(uVar1,"FORCEINDEXREBUILD");
+  if (cVar2 != '\0') {
+    FUN_0058261c(uVar1);
+    *(undefined1 *)(param_1 + 0x661) = 1;
+  }
+  FUN_00524e9c(param_1);
+  return;
+}
+

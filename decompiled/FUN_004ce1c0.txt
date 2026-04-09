@@ -1,0 +1,19 @@
+
+int FUN_004ce1c0(int param_1,int param_2,int param_3,char param_4)
+
+{
+  int iVar1;
+  
+  iVar1 = FUN_0040ad20(param_2);
+  if (param_4 == '\0') {
+    FUN_004c7c80(*(undefined4 *)(param_1 + 400),param_2,param_3,iVar1);
+  }
+  else {
+    FUN_004c7bfc(*(undefined4 *)(param_1 + 400),param_2,param_3,iVar1);
+  }
+  if (param_2 != param_3) {
+    *(undefined1 *)(param_3 + iVar1) = 0;
+  }
+  return iVar1;
+}
+

@@ -1,0 +1,44 @@
+
+char FUN_0048f0f8(int param_1,undefined1 param_2,int param_3,undefined4 *param_4)
+
+{
+  int iVar1;
+  uint uVar2;
+  char local_19;
+  undefined4 local_18;
+  undefined4 uStack_14;
+  int local_10;
+  undefined1 local_9;
+  int local_8;
+  
+  local_18 = *param_4;
+  uStack_14 = param_4[1];
+  local_19 = '\0';
+  local_10 = param_3;
+  local_9 = param_2;
+  local_8 = param_1;
+  if (*(short *)(param_1 + 0x13a) != 0) {
+    (**(code **)(param_1 + 0x138))
+              (*(undefined4 *)(param_1 + 0x13c),param_1,param_2,&local_19,&local_18,param_3);
+  }
+  if (local_19 == '\0') {
+    *(int *)(local_8 + 0xa4) = *(int *)(local_8 + 0xa4) + local_10;
+    while (uVar2 = (int)*(uint *)(local_8 + 0xa4) >> 0x1f,
+          0x77 < (int)((*(uint *)(local_8 + 0xa4) ^ uVar2) - uVar2)) {
+      iVar1 = *(int *)(local_8 + 0xa4);
+      uVar2 = (int)*(uint *)(local_8 + 0xa4) >> 0x1f;
+      *(uint *)(local_8 + 0xa4) = ((*(uint *)(local_8 + 0xa4) ^ uVar2) - uVar2) + -0x78;
+      if (iVar1 < 0) {
+        if (*(int *)(local_8 + 0xa4) != 0) {
+          *(int *)(local_8 + 0xa4) = -*(int *)(local_8 + 0xa4);
+        }
+        local_19 = FUN_00403f5c(local_8,local_9,&local_18);
+      }
+      else {
+        local_19 = FUN_00403f5c(local_8,local_9,&local_18);
+      }
+    }
+  }
+  return local_19;
+}
+

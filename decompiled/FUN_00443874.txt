@@ -1,0 +1,41 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+int FUN_00443874(int param_1,char param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  undefined4 extraout_ECX;
+  char extraout_DL;
+  char cVar3;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_20;
+  
+  cVar3 = '\0';
+  if (param_2 != '\0') {
+    param_1 = FUN_004040c4();
+    param_3 = extraout_ECX;
+    cVar3 = extraout_DL;
+  }
+  FUN_00498330(param_1,0,param_3);
+  *(uint *)(param_1 + 0x50) = *(uint *)(param_1 + 0x50) | _DAT_00443940;
+  FUN_0048d6f0(param_1,0x41);
+  FUN_0048d730(param_1,0x41);
+  uVar2 = FUN_0042f170(PTR_LAB_0042d2f0,1);
+  *(undefined4 *)(param_1 + 0x168) = uVar2;
+  iVar1 = *(int *)(param_1 + 0x168);
+  *(int *)(iVar1 + 0xc) = param_1;
+  *(code **)(iVar1 + 8) = FUN_00443b10;
+  uVar2 = FUN_0042f520(PTR_PTR_0042d3f0,1);
+  *(undefined4 *)(param_1 + 0x16c) = uVar2;
+  iVar1 = *(int *)(param_1 + 0x16c);
+  *(int *)(iVar1 + 0xc) = param_1;
+  *(code **)(iVar1 + 8) = FUN_00443b10;
+  if (cVar3 != '\0') {
+    FUN_0040411c(param_1);
+    *in_FS_OFFSET = uStack_20;
+  }
+  return param_1;
+}
+

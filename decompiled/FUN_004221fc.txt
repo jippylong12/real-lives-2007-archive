@@ -1,0 +1,20 @@
+
+void FUN_004221fc(int *param_1,int param_2)
+
+{
+  int iVar1;
+  
+  (**(code **)(*param_1 + 0x14))(param_1,param_2,1);
+  iVar1 = FUN_00420d94(param_1[2]);
+  if (iVar1 == param_2) {
+    FUN_004209dc(param_1[2],*(int *)(param_1[2] + 8) + -1);
+  }
+  else {
+    FUN_00420ecc(param_1[2],param_2);
+  }
+  *(undefined4 *)(param_2 + 4) = 0;
+  FUN_00421958(param_1,param_2,1);
+  FUN_00421e28(param_1);
+  return;
+}
+

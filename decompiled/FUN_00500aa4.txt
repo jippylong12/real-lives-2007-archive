@@ -1,0 +1,17 @@
+
+void FUN_00500aa4(int param_1,int param_2,int param_3)
+
+{
+  int iVar1;
+  
+  while (*(int *)(param_1 + 8) <= param_2) {
+    FUN_00420964(param_1,0);
+  }
+  iVar1 = FUN_00500a78(param_1,param_2);
+  if (param_3 != iVar1) {
+    FUN_00420e3c(param_1,param_2,param_3);
+    FUN_004f0b64(*(undefined4 *)(param_1 + 0x10));
+  }
+  return;
+}
+

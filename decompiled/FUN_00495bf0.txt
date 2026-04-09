@@ -1,0 +1,9 @@
+
+void FUN_00495bf0(int param_1)
+
+{
+  SetWindowPos(*(HWND *)(param_1 + 0x180),(HWND)0x0,0,0,0,0,
+               (uint)*(ushort *)(&DAT_008c6298 + (uint)*(byte *)(param_1 + 0x1a6) * 2));
+  return;
+}
+

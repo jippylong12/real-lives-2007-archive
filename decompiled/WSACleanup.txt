@@ -1,0 +1,12 @@
+
+int __stdcall WSACleanup(void)
+
+{
+  int iVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x0051e328. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  iVar1 = WSACleanup();
+  return iVar1;
+}
+

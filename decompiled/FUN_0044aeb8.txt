@@ -1,0 +1,265 @@
+
+int FUN_0044aeb8(int param_1,byte param_2)
+
+{
+  char cVar1;
+  int iVar2;
+  int iVar3;
+  undefined4 uVar4;
+  undefined4 uVar5;
+  HDC pHVar6;
+  HDC pHVar7;
+  undefined4 *in_FS_OFFSET;
+  int iVar8;
+  int iVar9;
+  int iVar10;
+  int iVar11;
+  undefined1 *puVar12;
+  DWORD DVar13;
+  COLORREF CVar14;
+  undefined4 uStack_70;
+  undefined1 *puStack_6c;
+  undefined1 *puStack_68;
+  undefined4 uStack_64;
+  undefined1 *puStack_60;
+  undefined1 *puStack_5c;
+  undefined1 local_54 [16];
+  undefined1 local_44 [16];
+  int local_34;
+  int local_30;
+  HDC local_2c;
+  byte local_25;
+  int local_24;
+  int local_20;
+  int *local_1c;
+  int *local_18;
+  int *local_14;
+  int local_10;
+  byte local_9;
+  int local_8;
+  
+  local_9 = param_2;
+  if ((param_2 == 2) && (*(byte *)(param_1 + 0x20) < 3)) {
+    local_9 = 0;
+  }
+  local_10 = *(int *)(param_1 + 0xc + (uint)local_9 * 4);
+  if (local_10 != -1) {
+    return local_10;
+  }
+  puStack_5c = (undefined1 *)0x44aefc;
+  local_8 = param_1;
+  iVar2 = (**(code **)(**(int **)(param_1 + 4) + 0x2c))();
+  puStack_5c = (undefined1 *)0x44af09;
+  iVar3 = (**(code **)(**(int **)(local_8 + 4) + 0x20))();
+  if (iVar2 == 0 && iVar3 == 0) {
+    return local_10;
+  }
+  puStack_5c = (undefined1 *)0x44af1c;
+  local_20 = (**(code **)(**(int **)(local_8 + 4) + 0x2c))();
+  local_20 = local_20 / (int)(uint)*(byte *)(local_8 + 0x20);
+  puStack_5c = (undefined1 *)0x44af36;
+  local_24 = (**(code **)(**(int **)(local_8 + 4) + 0x20))();
+  if (*(int *)(local_8 + 8) == 0) {
+    if (DAT_008c5d08 == 0) {
+      puStack_5c = (undefined1 *)0x44af57;
+      DAT_008c5d08 = FUN_0044aaac(PTR_DAT_0044a86c,1);
+    }
+    puStack_5c = (undefined1 *)0x44af6c;
+    uVar4 = FUN_0044ab3c(DAT_008c5d08,local_20,local_24);
+    *(undefined4 *)(local_8 + 8) = uVar4;
+  }
+  puStack_5c = (undefined1 *)0x44af7e;
+  local_14 = (int *)FUN_004357e8(PTR_PTR_0042dbb0,1);
+  puStack_60 = &LAB_0044b4d2;
+  uStack_64 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_64;
+  puStack_68 = (undefined1 *)0x44af9a;
+  puStack_5c = &stack0xfffffffc;
+  (**(code **)(*local_14 + 0x40))(local_14,local_20);
+  puStack_68 = (undefined1 *)0x44afa5;
+  (**(code **)(*local_14 + 0x34))(local_14,local_24);
+  puStack_68 = (undefined1 *)local_24;
+  puStack_6c = local_44;
+  uStack_70 = 0x44afb9;
+  FUN_0041f038(0,0,local_20);
+  puStack_68 = (undefined1 *)0x44afc1;
+  iVar2 = FUN_00435ef4(local_14);
+  puStack_68 = (undefined1 *)0x44afce;
+  FUN_0042f740(*(undefined4 *)(iVar2 + 0x14),0xff00000f);
+  puStack_68 = (undefined1 *)0x44afd9;
+  (**(code **)(**(int **)(local_8 + 4) + 0x24))();
+  puStack_68 = (undefined1 *)0x44afde;
+  uVar4 = FUN_00435544();
+  puStack_68 = (undefined1 *)0x44afe8;
+  (**(code **)(*local_14 + 0x38))(local_14,uVar4);
+  local_25 = local_9;
+  if (*(char *)(local_8 + 0x20) <= (char)local_9) {
+    local_25 = 0;
+  }
+  puStack_68 = (undefined1 *)local_24;
+  puStack_6c = local_54;
+  uStack_70 = 0x44b01e;
+  FUN_0041f038((uint)local_25 * local_20,0,(local_25 + 1) * local_20);
+  if (local_9 != 0) {
+    if (local_9 == 1) {
+      local_1c = (int *)0x0;
+      local_18 = (int *)0x0;
+      puStack_6c = &LAB_0044b496;
+      uStack_70 = *in_FS_OFFSET;
+      *in_FS_OFFSET = &uStack_70;
+      puStack_68 = &stack0xfffffffc;
+      local_1c = (int *)FUN_004357e8(PTR_PTR_0042dbb0,1);
+      local_18 = (int *)FUN_004357e8(PTR_PTR_0042dbb0,1);
+      (**(code **)(*local_18 + 8))(local_18,*(undefined4 *)(local_8 + 4));
+      (**(code **)(*local_18 + 0x6c))(local_18,1);
+      if (*(byte *)(local_8 + 0x20) < 2) {
+        (**(code **)(*local_1c + 8))(local_1c,*(undefined4 *)(local_8 + 4));
+        (**(code **)(*local_1c + 0x6c))(local_1c,1);
+        iVar2 = FUN_00435ef4(local_1c);
+        FUN_0042f740(*(undefined4 *)(iVar2 + 0x14),0);
+        (**(code **)(*local_1c + 0x40))(local_1c,local_20);
+        cVar1 = FUN_0043603c(local_1c);
+        if (cVar1 != '\0') {
+          iVar2 = FUN_00435ef4(local_1c);
+          FUN_0042ed60(*(undefined4 *)(iVar2 + 0xc),0xffffff);
+          FUN_004371b0(local_1c,0);
+          iVar2 = FUN_00435ef4(local_1c);
+          FUN_0042f740(*(undefined4 *)(iVar2 + 0x14),0xffffff);
+        }
+        FUN_004371b0(local_1c,1);
+        local_34 = FUN_00435ef4(local_14);
+        FUN_0042f740(*(undefined4 *)(local_34 + 0x14),0xff00000f);
+        FUN_0042fc58(local_34,local_44);
+        FUN_0042f740(*(undefined4 *)(local_34 + 0x14),0xff000014);
+        CVar14 = 0;
+        pHVar6 = (HDC)FUN_00430358(local_34);
+        SetTextColor(pHVar6,CVar14);
+        CVar14 = 0xffffff;
+        pHVar6 = (HDC)FUN_00430358(local_34);
+        SetBkColor(pHVar6,CVar14);
+        DVar13 = 0xe20746;
+        iVar11 = 0;
+        iVar10 = 0;
+        FUN_00435ef4(local_1c);
+        pHVar6 = (HDC)FUN_00430358();
+        iVar9 = 1;
+        iVar8 = 1;
+        iVar2 = local_20;
+        iVar3 = local_24;
+        pHVar7 = (HDC)FUN_00430358(local_34);
+        BitBlt(pHVar7,iVar8,iVar9,iVar2,iVar3,pHVar6,iVar10,iVar11,DVar13);
+        FUN_0042f740(*(undefined4 *)(local_34 + 0x14),0xff000010);
+        CVar14 = 0;
+        pHVar6 = (HDC)FUN_00430358(local_34);
+        SetTextColor(pHVar6,CVar14);
+        CVar14 = 0xffffff;
+        pHVar6 = (HDC)FUN_00430358(local_34);
+        SetBkColor(pHVar6,CVar14);
+        DVar13 = 0xe20746;
+        iVar11 = 0;
+        iVar10 = 0;
+        FUN_00435ef4(local_1c);
+        pHVar6 = (HDC)FUN_00430358();
+        iVar9 = 0;
+        iVar8 = 0;
+        iVar2 = local_20;
+        iVar3 = local_24;
+        pHVar7 = (HDC)FUN_00430358(local_34);
+        BitBlt(pHVar7,iVar8,iVar9,iVar2,iVar3,pHVar6,iVar10,iVar11,DVar13);
+      }
+      else {
+        local_30 = FUN_00435ef4(local_14);
+        puVar12 = local_54;
+        uVar4 = FUN_00435ef4(local_18);
+        FUN_0042fa4c(local_30,local_44,uVar4,puVar12);
+        FUN_004371b0(local_1c,1);
+        (**(code **)(*local_1c + 0x40))(local_1c,local_20);
+        (**(code **)(*local_1c + 0x34))(local_1c,local_24);
+        iVar2 = FUN_00435ef4(local_18);
+        FUN_0042f740(*(undefined4 *)(iVar2 + 0x14),0xffffff);
+        puVar12 = local_54;
+        uVar4 = FUN_00435ef4(local_18);
+        uVar5 = FUN_00435ef4(local_1c);
+        FUN_0042fa4c(uVar5,local_44,uVar4,puVar12);
+        FUN_0042f740(*(undefined4 *)(local_30 + 0x14),0xff000014);
+        local_2c = (HDC)FUN_00430358(local_30);
+        SetTextColor(local_2c,0);
+        SetBkColor(local_2c,0xffffff);
+        DVar13 = 0xe20746;
+        iVar3 = 0;
+        iVar2 = 0;
+        FUN_00435ef4(local_1c);
+        pHVar6 = (HDC)FUN_00430358();
+        BitBlt(local_2c,0,0,local_20,local_24,pHVar6,iVar2,iVar3,DVar13);
+        iVar2 = FUN_00435ef4(local_18);
+        FUN_0042f740(*(undefined4 *)(iVar2 + 0x14),0x808080);
+        puVar12 = local_54;
+        uVar4 = FUN_00435ef4(local_18);
+        uVar5 = FUN_00435ef4(local_1c);
+        FUN_0042fa4c(uVar5,local_44,uVar4,puVar12);
+        FUN_0042f740(*(undefined4 *)(local_30 + 0x14),0xff000010);
+        local_2c = (HDC)FUN_00430358(local_30);
+        SetTextColor(local_2c,0);
+        SetBkColor(local_2c,0xffffff);
+        DVar13 = 0xe20746;
+        iVar3 = 0;
+        iVar2 = 0;
+        FUN_00435ef4(local_1c);
+        pHVar6 = (HDC)FUN_00430358();
+        BitBlt(local_2c,0,0,local_20,local_24,pHVar6,iVar2,iVar3,DVar13);
+        uVar4 = FUN_0042e774(*(undefined4 *)(local_8 + 0x1c));
+        iVar2 = FUN_00435ef4(local_18);
+        FUN_0042f740(*(undefined4 *)(iVar2 + 0x14),uVar4);
+        puVar12 = local_54;
+        uVar4 = FUN_00435ef4(local_18);
+        uVar5 = FUN_00435ef4(local_1c);
+        FUN_0042fa4c(uVar5,local_44,uVar4,puVar12);
+        FUN_0042f740(*(undefined4 *)(local_30 + 0x14),0xff00000f);
+        local_2c = (HDC)FUN_00430358(local_30);
+        SetTextColor(local_2c,0);
+        SetBkColor(local_2c,0xffffff);
+        DVar13 = 0xe20746;
+        iVar3 = 0;
+        iVar2 = 0;
+        FUN_00435ef4(local_1c);
+        pHVar6 = (HDC)FUN_00430358();
+        BitBlt(local_2c,0,0,local_20,local_24,pHVar6,iVar2,iVar3,DVar13);
+      }
+      puVar12 = puStack_68;
+      *in_FS_OFFSET = uStack_70;
+      puStack_68 = &DAT_0044b49d;
+      puStack_6c = (undefined1 *)0x44b48d;
+      FUN_00403d60(local_18,uStack_70,puVar12);
+      puStack_6c = (undefined1 *)0x44b495;
+      iVar2 = FUN_00403d60(local_1c);
+      return iVar2;
+    }
+    if (1 < (byte)(local_9 - 2)) goto LAB_0044b4bc;
+  }
+  puStack_68 = local_54;
+  puStack_6c = (undefined1 *)0x44b03f;
+  puStack_6c = (undefined1 *)FUN_00435ef4(*(undefined4 *)(local_8 + 4));
+  uStack_70 = 0x44b048;
+  uVar4 = FUN_00435ef4(local_14);
+  puVar12 = puStack_6c;
+  puStack_6c = (undefined1 *)0x44b051;
+  FUN_0042fa4c(uVar4,local_44,puVar12);
+  if (*(char *)(*(int *)(local_8 + 4) + 0x38) == '\x01') {
+    puStack_68 = (undefined1 *)0x44b071;
+    uVar4 = FUN_0044aa2c(*(undefined4 *)(local_8 + 8),local_14,*(undefined4 *)(local_8 + 0x1c));
+    *(undefined4 *)(local_8 + 0xc + (uint)local_9 * 4) = uVar4;
+  }
+  else {
+    puStack_68 = (undefined1 *)0x44b095;
+    uVar4 = FUN_0044aa2c(*(undefined4 *)(local_8 + 8),local_14,0x20000000);
+    *(undefined4 *)(local_8 + 0xc + (uint)local_9 * 4) = uVar4;
+  }
+LAB_0044b4bc:
+  puVar12 = puStack_5c;
+  *in_FS_OFFSET = uStack_64;
+  puStack_5c = &DAT_0044b4d9;
+  puStack_60 = (undefined1 *)0x44b4d1;
+  iVar2 = FUN_00403d60(local_14,uStack_64,puVar12);
+  return iVar2;
+}
+

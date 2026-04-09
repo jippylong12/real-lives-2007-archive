@@ -1,0 +1,37 @@
+
+void FUN_00413174(VARIANTARG *param_1,undefined4 param_2,int *param_3)
+
+{
+  ushort uVar1;
+  char cVar2;
+  int *local_c;
+  
+  uVar1 = (param_1->n1).n2.vt;
+  local_c = param_3;
+  if (uVar1 < 0x14) {
+    VariantClear(param_1);
+    FUN_00412e40();
+  }
+  else if (uVar1 == 0x100) {
+    (param_1->n1).n2.vt = 0;
+    FUN_00404b74((undefined1 *)((int)&param_1->n1 + 8));
+  }
+  else if (uVar1 == 0x101) {
+    (*DAT_008df814)(param_1);
+  }
+  else if ((uVar1 & 0x2000) == 0) {
+    cVar2 = FUN_0041b1c0(uVar1,&local_c);
+    if (cVar2 == '\0') {
+      VariantClear(param_1);
+      FUN_00412e40();
+    }
+    else {
+      (**(code **)(*local_c + 0x24))(local_c,param_1);
+    }
+  }
+  else {
+    FUN_00412ff8(param_1);
+  }
+  return;
+}
+

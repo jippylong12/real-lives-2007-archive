@@ -1,0 +1,23 @@
+
+undefined1 FUN_0042ff0c(int param_1)
+
+{
+  HDC hdc;
+  tagPOINT *lppoint;
+  tagPOINT local_11;
+  undefined1 local_9;
+  int local_8;
+  
+  local_9 = 0;
+  if ((*(byte *)(param_1 + 0x54) & 0x80) != 0) {
+    lppoint = &local_11;
+    local_8 = param_1;
+    hdc = (HDC)FUN_00430358(param_1);
+    GetWindowOrgEx(hdc,lppoint);
+    if (local_11.x != 0) {
+      local_9 = 1;
+    }
+  }
+  return local_9;
+}
+

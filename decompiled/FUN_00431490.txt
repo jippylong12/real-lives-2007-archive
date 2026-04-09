@@ -1,0 +1,42 @@
+
+void FUN_00431490(int *param_1,undefined4 param_2,int param_3,int *param_4,int *param_5)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  HDC hdc;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_a0;
+  undefined1 *puStack_9c;
+  undefined1 *puStack_98;
+  
+  puStack_98 = (undefined1 *)0x4314b4;
+  uVar1 = FUN_0040977c(param_3 << 4);
+  puStack_9c = &LAB_004317cc;
+  uStack_a0 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_a0;
+  puStack_98 = &stack0xfffffffc;
+  (**(code **)(*param_1 + 0xc))(param_1,uVar1,param_3 << 4);
+  if (*param_5 == 0 && param_5[1] == 0) {
+    iVar2 = GetSystemMetrics(0xb);
+    *param_4 = iVar2;
+    iVar2 = GetSystemMetrics(0xc);
+    param_4[1] = iVar2;
+  }
+  else {
+    *param_4 = *param_5;
+    param_4[1] = param_5[1];
+  }
+  hdc = GetDC((HWND)0x0);
+  if (hdc == (HDC)0x0) {
+    FUN_0043078c();
+  }
+  uVar1 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &stack0xffffff54;
+  GetDeviceCaps(hdc,0xe);
+  GetDeviceCaps(hdc,0xc);
+  *in_FS_OFFSET = uVar1;
+  ReleaseDC((HWND)0x0,hdc);
+  return;
+}
+

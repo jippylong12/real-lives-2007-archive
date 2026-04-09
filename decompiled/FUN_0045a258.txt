@@ -1,0 +1,40 @@
+
+byte FUN_0045a258(int *param_1)
+
+{
+  char cVar1;
+  byte local_9;
+  
+  local_9 = 0;
+  if (*(char *)((int)param_1 + 0x16a) != '\0') {
+    if (*(char *)((int)param_1 + 0x17d) == '\x01') {
+      local_9 = DAT_008c5de8;
+    }
+    else {
+      local_9 = DAT_008c5dea;
+    }
+  }
+  cVar1 = (**(code **)(*param_1 + 0x50))();
+  if (cVar1 != '\0') {
+    if (param_1[0x61] != 0) {
+      cVar1 = (**(code **)(*(int *)param_1[0x61] + 0x50))();
+      if (cVar1 == '\0') goto LAB_0045a2c1;
+    }
+    local_9 = local_9 | DAT_008c5dec;
+  }
+LAB_0045a2c1:
+  if ((*(char *)((int)param_1 + 0x57) == '\0') && ((*(byte *)(param_1 + 7) & 0x10) == 0)) {
+    local_9 = local_9 | DAT_008c5dee;
+  }
+  if ((char)param_1[0x5c] != '\0') {
+    local_9 = local_9 | DAT_008c5df0;
+  }
+  if ((char)param_1[0x5f] != '\0') {
+    local_9 = local_9 | DAT_008c5df2;
+  }
+  if (*(char *)((int)param_1 + 0x171) != '\0') {
+    local_9 = local_9 | DAT_008c5df6;
+  }
+  return local_9;
+}
+

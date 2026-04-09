@@ -1,0 +1,8 @@
+
+void FUN_00486948(int param_1,byte param_2)
+
+{
+  *(undefined *)(*(int *)(param_1 + 0x34) + 0x3c) = (&DAT_008c60e8)[param_2];
+  return;
+}
+

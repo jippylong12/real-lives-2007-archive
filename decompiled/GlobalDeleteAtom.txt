@@ -1,0 +1,12 @@
+
+ATOM __stdcall GlobalDeleteAtom(ATOM nAtom)
+
+{
+  ATOM AVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x0040771c. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  AVar1 = GlobalDeleteAtom(nAtom);
+  return AVar1;
+}
+

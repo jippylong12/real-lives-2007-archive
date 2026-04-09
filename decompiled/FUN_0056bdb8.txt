@@ -1,0 +1,117 @@
+
+void FUN_0056bdb8(char *param_1,short param_2)
+
+{
+  undefined1 *puVar1;
+  char cVar2;
+  int iVar3;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_30;
+  undefined1 *puStack_2c;
+  undefined1 *puStack_28;
+  undefined4 local_18;
+  undefined4 local_14;
+  undefined4 local_10;
+  undefined4 local_c;
+  undefined4 local_8;
+  
+  puStack_28 = &stack0xfffffffc;
+  local_8 = 0;
+  local_c = 0;
+  local_10 = 0;
+  local_14 = 0;
+  local_18 = 0;
+  puStack_2c = &LAB_0056bfae;
+  uStack_30 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_30;
+  puVar1 = &stack0xfffffffc;
+  if ((((param_2 != 1) && (puVar1 = &stack0xfffffffc, param_2 != 9)) &&
+      (puVar1 = &stack0xfffffffc, param_2 != 0xf)) && (puVar1 = &stack0xfffffffc, *param_1 != '\0'))
+  {
+    puVar1 = &stack0xfffffffc;
+    switch(param_2) {
+    case 2:
+      puStack_28 = &stack0xfffffffc;
+      FUN_00404dd8(&local_18,param_1);
+      iVar3 = FUN_00409ab4(local_18,"CURRENT_DATE");
+      puVar1 = puStack_28;
+      if (iVar3 != 0) {
+        FUN_005675d8(param_1);
+        puVar1 = puStack_28;
+      }
+      break;
+    case 4:
+      puStack_28 = &stack0xfffffffc;
+      FUN_00567528(param_1);
+      puVar1 = puStack_28;
+      break;
+    case 5:
+      puStack_28 = &stack0xfffffffc;
+      FUN_005673f4(param_1);
+      puVar1 = puStack_28;
+      break;
+    case 6:
+      puStack_28 = &stack0xfffffffc;
+      FUN_0056737c(param_1);
+      puVar1 = puStack_28;
+      break;
+    case 7:
+      puStack_28 = &stack0xfffffffc;
+      FUN_00567560(param_1);
+      puVar1 = puStack_28;
+      break;
+    case 8:
+      puStack_28 = &stack0xfffffffc;
+      FUN_0056759c(param_1);
+      puVar1 = puStack_28;
+      break;
+    case 10:
+      puStack_28 = &stack0xfffffffc;
+      FUN_00404dd8(&local_14,param_1);
+      iVar3 = FUN_00409ab4(local_14,"CURRENT_TIME");
+      puVar1 = puStack_28;
+      if (iVar3 != 0) {
+        FUN_00567650(param_1);
+        puVar1 = puStack_28;
+      }
+      break;
+    case 0xb:
+      puStack_28 = &stack0xfffffffc;
+      FUN_00404dd8(&local_8,param_1);
+      iVar3 = FUN_00409ab4(local_8,"CURRENT_TIMESTAMP");
+      puVar1 = puStack_28;
+      if (iVar3 != 0) {
+        FUN_00404dd8(&local_c,param_1);
+        iVar3 = FUN_00409ab4(local_c,"CURRENT_DATE");
+        puVar1 = puStack_28;
+        if (iVar3 != 0) {
+          FUN_00404dd8(&local_10,param_1);
+          iVar3 = FUN_00409ab4(local_10,"CURRENT_TIME");
+          puVar1 = puStack_28;
+          if (((iVar3 != 0) && (cVar2 = FUN_005675d8(param_1), puVar1 = puStack_28, cVar2 == '\0'))
+             && (cVar2 = FUN_00567614(param_1), puVar1 = puStack_28, cVar2 == '\0')) {
+            FUN_00567650(param_1);
+            puVar1 = puStack_28;
+          }
+        }
+      }
+      break;
+    case 0xc:
+      puStack_28 = &stack0xfffffffc;
+      FUN_005672f8(param_1);
+      puVar1 = puStack_28;
+      break;
+    case 0x12:
+      FUN_0056747c(param_1);
+      puVar1 = puStack_28;
+    }
+  }
+  puStack_28 = puVar1;
+  puVar1 = puStack_28;
+  *in_FS_OFFSET = uStack_30;
+  puStack_28 = &LAB_0056bfb5;
+  puStack_2c = (undefined1 *)0x56bfad;
+  FUN_00404b98(&local_18,5,puVar1);
+  return;
+}
+

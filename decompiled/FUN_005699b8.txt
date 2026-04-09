@@ -1,0 +1,35 @@
+
+void FUN_005699b8(undefined1 *param_1,char *param_2,char *param_3)
+
+{
+  int iVar1;
+  float10 in_ST0;
+  char *pcVar2;
+  char local_214 [256];
+  char local_114 [256];
+  undefined8 local_14;
+  
+  FUN_0040322c(local_214,param_1,param_3,0,0);
+  local_114[0] = '\0';
+  iVar1 = FUN_00402cb0(&DAT_00569ab0,param_1);
+  if (0 < iVar1) {
+    pcVar2 = local_214;
+    iVar1 = FUN_00402cb0(&DAT_00569ab0,param_1);
+    FUN_004029b0(param_1,1,iVar1 + -1,pcVar2);
+    pcVar2 = local_114;
+    iVar1 = FUN_00402cb0(&DAT_00569ab0,param_1);
+    FUN_004029b0(param_1,iVar1 + 1,*param_1,pcVar2);
+  }
+  if ((((local_214[0] == '\0') || (*param_2 == '\0')) || (local_114[0] == '\0')) ||
+     (*param_3 == '\0')) {
+    local_14._0_5_ = CONCAT14(4,param_1);
+    FUN_0058cc48("!\'%s\' is not a valid date and time",&local_14,0);
+  }
+  else {
+    FUN_00569078(local_214,param_2);
+    local_14 = (double)in_ST0;
+    FUN_00569408(local_114,param_3);
+  }
+  return;
+}
+

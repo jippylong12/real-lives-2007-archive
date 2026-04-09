@@ -1,0 +1,18 @@
+
+void FUN_004e3f10(int param_1,int param_2,int param_3,undefined4 param_4,int param_5,int param_6)
+
+{
+  HDC hdc;
+  int local_c;
+  int local_8;
+  
+  local_c = param_3;
+  local_8 = param_2;
+  FUN_004e2740(param_1,&local_8,&local_c,param_4);
+  FUN_004e2740(param_1,&param_6,&param_5,param_4);
+  hdc = (HDC)FUN_00430358(*(undefined4 *)(param_1 + 4));
+  MoveToEx(hdc,local_8,local_c,(LPPOINT)0x0);
+  LineTo(hdc,param_6,param_5);
+  return;
+}
+

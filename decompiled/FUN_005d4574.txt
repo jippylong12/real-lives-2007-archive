@@ -1,0 +1,34 @@
+
+short * FUN_005d4574(int param_1,short param_2)
+
+{
+  short *psVar1;
+  ushort uVar2;
+  short sVar3;
+  short *psVar4;
+  
+  if (param_2 == -1) {
+    psVar4 = (short *)(param_1 + 0x136c);
+  }
+  else if (param_2 == -2) {
+    psVar4 = (short *)(param_1 + 0x166c);
+  }
+  else {
+    psVar4 = (short *)0x0;
+    sVar3 = *(short *)(param_1 + 0x197);
+    if (sVar3 != 0) {
+      uVar2 = 1;
+      do {
+        psVar1 = *(short **)(param_1 + 0x368 + (uint)uVar2 * 4);
+        if (param_2 == *psVar1) {
+          *(ushort *)((int)psVar1 + 0x24d) = uVar2;
+          return psVar1;
+        }
+        uVar2 = uVar2 + 1;
+        sVar3 = sVar3 + -1;
+      } while (sVar3 != 0);
+    }
+  }
+  return psVar4;
+}
+

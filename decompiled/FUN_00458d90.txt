@@ -1,0 +1,19 @@
+
+void FUN_00458d90(int param_1,int param_2)
+
+{
+  if (DAT_008dfb20 == (HMODULE)0x0) {
+    DAT_008dfb20 = LoadLibraryA("RICHED32.DLL");
+    if (DAT_008dfb20 < (HMODULE)0x21) {
+      DAT_008dfb20 = (HMODULE)0x0;
+    }
+  }
+  FUN_00467d30(param_1,param_2);
+  FUN_004928e8(param_1,param_2,"RICHEDIT");
+  *(uint *)(param_2 + 4) =
+       *(uint *)(param_2 + 4) | *(uint *)(&DAT_008c5dd4 + (uint)*(byte *)(param_1 + 0x230) * 4) |
+       *(uint *)(&DAT_008c5ddc + (uint)*(byte *)(param_1 + 600) * 4);
+  *(uint *)(param_2 + 0x24) = *(uint *)(param_2 + 0x24) & 0xfffffffc;
+  return;
+}
+

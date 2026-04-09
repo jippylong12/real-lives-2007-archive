@@ -1,0 +1,28 @@
+
+void FUN_0046e244(int *param_1,int param_2)
+
+{
+  int *piVar1;
+  int local_18;
+  int local_10;
+  
+  if (param_2 != param_1[0x20]) {
+    local_18 = *(int *)(param_1[0x14] + 8);
+    if (-1 < local_18 + -1) {
+      local_10 = 0;
+      do {
+        piVar1 = (int *)FUN_00403f10(*(undefined4 *)(*(int *)(param_1[0x14] + 4) + local_10 * 4),
+                                     PTR_PTR_0046cf18);
+        if (piVar1 != (int *)0x0) {
+          (**(code **)(*piVar1 + 0x6c))(piVar1,param_2);
+        }
+        local_10 = local_10 + 1;
+        local_18 = local_18 + -1;
+      } while (local_18 != 0);
+    }
+    param_1[0x20] = param_2;
+    (**(code **)(*param_1 + 0x30))();
+  }
+  return;
+}
+

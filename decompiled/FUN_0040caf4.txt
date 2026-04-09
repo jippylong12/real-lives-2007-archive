@@ -1,0 +1,78 @@
+
+void FUN_0040caf4(int param_1,undefined4 *param_2,undefined4 param_3,int param_4)
+
+{
+  undefined1 *puVar1;
+  LPCSTR lpFormat;
+  LCID Locale;
+  undefined4 uVar2;
+  undefined4 *in_FS_OFFSET;
+  DWORD dwFlags;
+  SYSTEMTIME *lpDate;
+  CHAR *lpDateStr;
+  int iVar3;
+  undefined4 *puVar4;
+  undefined4 uStack_134;
+  undefined1 *puStack_130;
+  undefined1 *puStack_12c;
+  undefined4 local_128;
+  CHAR local_124 [256];
+  SYSTEMTIME local_24;
+  CHAR *local_14;
+  undefined4 local_10;
+  undefined4 *local_c;
+  int local_8;
+  
+  puStack_12c = &stack0xfffffffc;
+  local_128 = 0;
+  local_10 = 0;
+  puStack_130 = &LAB_0040cc61;
+  uStack_134 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_134;
+  local_c = param_2;
+  local_8 = param_1;
+  FUN_00404b74(param_2);
+  local_24.wYear = *(WORD *)(param_4 + -0xe);
+  local_24.wMonth = *(WORD *)(param_4 + -0x10);
+  local_24.wDay = *(WORD *)(param_4 + -0x12);
+  FUN_00404c0c(&local_10,&DAT_0040cc74);
+  iVar3 = 0x100;
+  lpDateStr = local_124;
+  lpFormat = (LPCSTR)FUN_00405050(local_10);
+  lpDate = &local_24;
+  dwFlags = 4;
+  Locale = GetThreadLocale();
+  iVar3 = GetDateFormatA(Locale,dwFlags,lpDate,lpFormat,lpDateStr,iVar3);
+  if (iVar3 != 0) {
+    FUN_00404de4(local_c,local_124,0x100);
+    if (local_8 == 1) {
+      if (DAT_008df748 == 4) {
+        if (DAT_008df74c == 1) {
+          uVar2 = FUN_00404e50(*local_c);
+          iVar3 = FUN_0040f6e4(*local_c,uVar2);
+          if (iVar3 == 4) {
+            iVar3 = FUN_0040f85c(*local_c,3);
+            local_14 = local_124 + iVar3 + -1;
+            FUN_00404d6c(&local_128,local_14);
+            uVar2 = FUN_0040f8d4(local_128,2);
+            FUN_00404c64(local_c,local_14,uVar2);
+          }
+        }
+      }
+      else if (DAT_008df748 == 0x11) {
+        puVar4 = local_c;
+        uVar2 = FUN_0040f8d4(*local_c,1);
+        FUN_004050b0(*local_c,1,uVar2,puVar4);
+      }
+    }
+  }
+  puVar1 = puStack_12c;
+  *in_FS_OFFSET = uStack_134;
+  puStack_12c = &LAB_0040cc68;
+  puStack_130 = (undefined1 *)0x40cc58;
+  FUN_00404b74(&local_128,uStack_134,puVar1);
+  puStack_130 = (undefined1 *)0x40cc60;
+  FUN_00404b74(&local_10);
+  return;
+}
+

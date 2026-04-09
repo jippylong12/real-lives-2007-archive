@@ -1,0 +1,11 @@
+
+void FUN_004e247c(int param_1,int param_2,int param_3)
+
+{
+  HDC hdc;
+  
+  hdc = (HDC)FUN_00430358(*(undefined4 *)(param_1 + 4));
+  LineTo(hdc,param_2,param_3);
+  return;
+}
+

@@ -1,0 +1,23 @@
+
+void FUN_004d0d24(int param_1)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  if ((*(int *)(param_1 + 0x244) != 0) && (*(int *)(param_1 + 0x240) != 0)) {
+    iVar1 = FUN_004c86c8(DAT_008dfca8,*(undefined4 *)(param_1 + 0x244));
+    if (iVar1 != 0) {
+      iVar1 = FUN_004c8e3c(iVar1,*(undefined4 *)(param_1 + 0x240),param_1);
+      if (iVar1 == 0) {
+        uVar2 = FUN_004c6eec();
+        iVar1 = FUN_004c8e3c(uVar2,*(undefined4 *)(param_1 + 0x240),param_1);
+        if (iVar1 != 0) {
+          FUN_004cb448(iVar1,1);
+        }
+      }
+    }
+  }
+  return;
+}
+

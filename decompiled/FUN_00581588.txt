@@ -1,0 +1,18 @@
+
+void FUN_00581588(int param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = *(int *)(*(int *)(param_1 + 8) + 8) + -1;
+  if (-1 < iVar1) {
+    do {
+      FUN_00420bf8(*(undefined4 *)(param_1 + 8),iVar1);
+      FUN_00403d60();
+      FUN_004209dc(*(undefined4 *)(param_1 + 8),iVar1);
+      iVar1 = iVar1 + -1;
+    } while (iVar1 != -1);
+  }
+  return;
+}
+

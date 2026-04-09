@@ -1,0 +1,16 @@
+
+LONG FUN_004199bc(undefined4 param_1,UINT param_2,LONG param_3)
+
+{
+  SAFEARRAY *psa;
+  LONG *plLbound;
+  LONG local_c;
+  
+  plLbound = &local_c;
+  local_c = param_3;
+  psa = (SAFEARRAY *)FUN_0041996c(param_1);
+  SafeArrayGetLBound(psa,param_2,plLbound);
+  FUN_00412e40();
+  return local_c;
+}
+

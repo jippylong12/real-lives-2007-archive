@@ -1,0 +1,18 @@
+
+void FUN_0044990c(int *param_1,undefined4 param_2)
+
+{
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_24;
+  undefined1 *puStack_20;
+  undefined1 *puStack_1c;
+  
+  puStack_1c = &stack0xfffffffc;
+  puStack_20 = &LAB_0044993e;
+  uStack_24 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_24;
+  (**(code **)(*param_1 + 0xc))(param_1,param_2);
+  *in_FS_OFFSET = uStack_24;
+  return;
+}
+

@@ -1,0 +1,32 @@
+
+undefined1 FUN_0049d8a4(int param_1)
+
+{
+  undefined1 uVar1;
+  char cVar2;
+  int iVar3;
+  undefined1 local_9;
+  
+  uVar1 = DAT_008c630c;
+  local_9 = DAT_008c630c;
+  iVar3 = FUN_00404e50(param_1);
+  if (3 < iVar3) {
+    iVar3 = FUN_00404e50(param_1);
+    cVar2 = FUN_0049d308(param_1,iVar3 + -1);
+    if (cVar2 == '\x06') {
+      iVar3 = FUN_00404e50(param_1);
+      cVar2 = FUN_0049d308(param_1,iVar3 + -2);
+      if (cVar2 != '\x06') {
+        iVar3 = FUN_00404e50(param_1);
+        cVar2 = FUN_0049d308(param_1,iVar3 + -3);
+        if (cVar2 != '\x06') {
+          return uVar1;
+        }
+      }
+      iVar3 = FUN_00404e50(param_1);
+      local_9 = *(undefined1 *)(param_1 + -1 + iVar3);
+    }
+  }
+  return local_9;
+}
+

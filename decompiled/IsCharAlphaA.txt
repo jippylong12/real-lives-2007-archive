@@ -1,0 +1,12 @@
+
+BOOL __stdcall IsCharAlphaA(CHAR ch)
+
+{
+  BOOL BVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x00407f24. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  BVar1 = IsCharAlphaA(ch);
+  return BVar1;
+}
+

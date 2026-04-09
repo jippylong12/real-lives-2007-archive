@@ -1,0 +1,29 @@
+
+bool FUN_004d6518(int *param_1,int param_2)
+
+{
+  int local_18;
+  int local_14;
+  bool local_d;
+  
+  local_d = false;
+  if (param_1 == (int *)0x0) {
+    local_d = param_2 == 0;
+  }
+  else if (param_2 != 0) {
+    if (-1 < *param_1) {
+      local_18 = *param_1 + 1;
+      local_14 = 0;
+      do {
+        if (param_1[local_14] != *(int *)(param_2 + local_14 * 4)) {
+          return false;
+        }
+        local_14 = local_14 + 1;
+        local_18 = local_18 + -1;
+      } while (local_18 != 0);
+    }
+    local_d = true;
+  }
+  return local_d;
+}
+

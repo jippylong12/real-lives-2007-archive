@@ -1,0 +1,29 @@
+
+void FUN_004766c8(int param_1,char param_2)
+
+{
+  undefined4 uVar1;
+  undefined4 local_10;
+  
+  if ((((((*(byte *)(param_1 + 0x2f4) & 8) == 0) && (*(int *)(DAT_008dfb74 + 0x44) != 0)) &&
+       (*(int *)(*(int *)(DAT_008dfb74 + 0x44) + 0x248) != 0)) &&
+      (*(int *)(DAT_008dfb74 + 0x44) != param_1)) &&
+     ((*(char *)(param_1 + 0x22f) == '\x01' ||
+      (*(char *)(*(int *)(DAT_008dfb74 + 0x44) + 0x22f) != '\x02')))) {
+    local_10 = 0;
+    if ((((*(byte *)(param_1 + 0x1c) & 0x10) == 0) && (*(int *)(param_1 + 0x248) != 0)) &&
+       ((*(char *)(*(int *)(param_1 + 0x248) + 0x5c) != '\0' ||
+        (*(char *)(param_1 + 0x22f) == '\x01')))) {
+      local_10 = *(undefined4 *)(param_1 + 0x248);
+    }
+    uVar1 = *(undefined4 *)(*(int *)(DAT_008dfb74 + 0x44) + 0x248);
+    if (param_2 == '\0') {
+      FUN_00486a50(uVar1,local_10);
+    }
+    else {
+      FUN_00486a18(uVar1,local_10);
+    }
+  }
+  return;
+}
+

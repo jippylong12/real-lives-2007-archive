@@ -1,0 +1,32 @@
+
+void FUN_00482128(undefined4 param_1,int param_2,byte param_3)
+
+{
+  int iVar1;
+  undefined4 local_18;
+  undefined4 local_14;
+  
+  local_18 = FUN_00483e14(param_1);
+  if (-1 < local_18 + -1) {
+    local_14 = 0;
+    do {
+      if (local_14 < param_2) {
+        iVar1 = FUN_00483e40(param_1,local_14);
+        if (param_3 < *(byte *)(iVar1 + 0x3f)) {
+          FUN_00480ecc(PTR_PTR_008de478);
+        }
+      }
+      else {
+        iVar1 = FUN_00483e40(param_1,local_14);
+        if (*(byte *)(iVar1 + 0x3f) < param_3) {
+          iVar1 = FUN_00483e40(param_1,local_14);
+          *(byte *)(iVar1 + 0x3f) = param_3;
+        }
+      }
+      local_14 = local_14 + 1;
+      local_18 = local_18 + -1;
+    } while (local_18 != 0);
+  }
+  return;
+}
+

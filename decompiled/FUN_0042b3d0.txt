@@ -1,0 +1,19 @@
+
+void FUN_0042b3d0(int param_1,int *param_2)
+
+{
+  undefined4 local_8;
+  
+  local_8 = 0;
+  if (param_2[8] != 0) {
+    local_8 = *(undefined4 *)(param_2[8] + 0x18);
+  }
+  (**(code **)(*param_2 + 4))
+            (param_2,&DAT_0042b464,*(short *)(param_1 + 0x18) != (short)local_8,FUN_0042b088,param_1
+             ,&LAB_0042b048,param_1);
+  (**(code **)(*param_2 + 4))
+            (param_2,&DAT_0042b474,local_8._2_2_ != *(short *)(param_1 + 0x1a),FUN_0042b0a8,param_1,
+             FUN_0042b068,param_1);
+  return;
+}
+

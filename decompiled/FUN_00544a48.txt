@@ -1,0 +1,18 @@
+
+void FUN_00544a48(int param_1,int param_2)
+
+{
+  float10 in_ST0;
+  
+  *(int *)(param_2 + 0x4c) = param_1;
+  *(int *)(param_1 + 0x118) = param_2;
+  FUN_0040322c(param_1 + 0x21c,param_2 + 0x6d);
+  FUN_0040322c(param_1 + 0x31c,param_1 + 0x21c);
+  FUN_0040322c(param_1 + 0x41c,param_2 + 0x16d);
+  *(undefined4 *)(param_1 + 0x51c) = *(undefined4 *)(param_2 + 0x270);
+  *(undefined1 *)(param_1 + 0x520) = *(undefined1 *)(param_2 + 0x60);
+  FUN_0040c908();
+  *(double *)(param_1 + 0x110) = (double)in_ST0;
+  return;
+}
+

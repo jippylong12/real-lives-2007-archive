@@ -1,0 +1,18 @@
+
+void FUN_004e238c(int param_1,int param_2,int param_3,undefined4 param_4)
+
+{
+  HDC hdc;
+  COLORREF color;
+  int c;
+  LPCSTR lpString;
+  
+  hdc = (HDC)FUN_00430358(*(undefined4 *)(param_1 + 4));
+  color = FUN_0042e774(*(undefined4 *)(*(int *)(param_1 + 8) + 0x18));
+  SetTextColor(hdc,color);
+  c = FUN_00404e50(param_4);
+  lpString = (LPCSTR)FUN_00405050(param_4);
+  TextOutA(hdc,param_2,param_3,lpString,c);
+  return;
+}
+

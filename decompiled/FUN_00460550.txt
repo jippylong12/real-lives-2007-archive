@@ -1,0 +1,28 @@
+
+int FUN_00460550(int param_1,char param_2)
+
+{
+  undefined1 uVar1;
+  int iVar2;
+  char extraout_DL;
+  char cVar3;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_1c;
+  
+  cVar3 = '\0';
+  if (param_2 != '\0') {
+    param_1 = FUN_004040c4();
+    cVar3 = extraout_DL;
+  }
+  uVar1 = FUN_0043c53c();
+  *(undefined1 *)(param_1 + 5) = uVar1;
+  iVar2 = FUN_00452e18();
+  *(bool *)(param_1 + 4) = 0x5ffff < iVar2;
+  FUN_0046143c(param_1);
+  if (cVar3 != '\0') {
+    FUN_0040411c(param_1);
+    *in_FS_OFFSET = uStack_1c;
+  }
+  return param_1;
+}
+

@@ -1,0 +1,31 @@
+
+void FUN_00402c50(void)
+
+{
+  undefined1 *puVar1;
+  LPSTR pCVar2;
+  undefined4 uVar3;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_1c;
+  undefined1 *puStack_18;
+  undefined1 *puStack_14;
+  int local_8;
+  
+  puStack_14 = &stack0xfffffffc;
+  local_8 = 0;
+  puStack_18 = &LAB_00402ca1;
+  uStack_1c = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_1c;
+  pCVar2 = GetCommandLineA();
+  uVar3 = FUN_00402b64(pCVar2,&local_8);
+  do {
+    uVar3 = FUN_00402b64(uVar3,&local_8);
+    puVar1 = puStack_14;
+  } while (local_8 != 0);
+  *in_FS_OFFSET = uStack_1c;
+  puStack_14 = &LAB_00402ca8;
+  puStack_18 = (undefined1 *)0x402ca0;
+  FUN_00404b74(&local_8,uStack_1c,puVar1);
+  return;
+}
+

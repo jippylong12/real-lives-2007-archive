@@ -1,0 +1,38 @@
+
+void FUN_0043406c(int *param_1,HENHMETAFILE param_2)
+
+{
+  UINT UVar1;
+  int iVar2;
+  tagENHMETAHEADER local_70;
+  
+  local_70.szlMicrometers.cx = (LONG)param_2;
+  local_70.szlMicrometers.cy = (LONG)param_1;
+  if (param_2 != (HENHMETAFILE)0x0) {
+    UVar1 = GetEnhMetaFileHeader(param_2,100,&local_70);
+    if (UVar1 == 0) {
+      FUN_00430780();
+    }
+  }
+  FUN_004343a4(local_70.szlMicrometers.cy);
+  if (*(int *)(*(int *)(local_70.szlMicrometers.cy + 0x28) + 8) != 0) {
+    DeleteEnhMetaFile(*(HENHMETAFILE *)(*(int *)(local_70.szlMicrometers.cy + 0x28) + 8));
+  }
+  FUN_0042ddcc(*(undefined4 *)(*(int *)(local_70.szlMicrometers.cy + 0x28) + 0x14));
+  *(undefined4 *)(*(int *)(local_70.szlMicrometers.cy + 0x28) + 0x14) = 0;
+  *(LONG *)(*(int *)(local_70.szlMicrometers.cy + 0x28) + 8) = local_70.szlMicrometers.cx;
+  *(undefined4 *)(*(int *)(local_70.szlMicrometers.cy + 0x28) + 0x1c) = 0;
+  *(undefined4 *)(*(int *)(local_70.szlMicrometers.cy + 0x28) + 0x20) = 0;
+  if ((HENHMETAFILE)local_70.szlMicrometers.cx != (HENHMETAFILE)0x0) {
+    *(LONG *)(*(int *)(local_70.szlMicrometers.cy + 0x28) + 0xc) =
+         local_70.rclFrame.right - local_70.rclFrame.left;
+    *(LONG *)(*(int *)(local_70.szlMicrometers.cy + 0x28) + 0x10) =
+         local_70.rclFrame.bottom - local_70.rclFrame.top;
+  }
+  iVar2 = (**(code **)(*(int *)local_70.szlMicrometers.cy + 0x24))();
+  *(bool *)(local_70.szlMicrometers.cy + 0x22) = iVar2 != 0;
+  (**(code **)(*(int *)local_70.szlMicrometers.cy + 0x10))
+            (local_70.szlMicrometers.cy,local_70.szlMicrometers.cy);
+  return;
+}
+

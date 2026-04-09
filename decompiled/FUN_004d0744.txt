@@ -1,0 +1,24 @@
+
+bool FUN_004d0744(int param_1,undefined1 param_2,undefined4 param_3)
+
+{
+  char local_12;
+  bool local_11;
+  undefined4 local_10;
+  undefined1 local_9;
+  int local_8;
+  
+  local_11 = false;
+  if (*(short *)(param_1 + 0x232) != 0) {
+    local_12 = '\0';
+    if (*(short *)(param_1 + 0x232) != 0) {
+      local_10 = param_3;
+      local_9 = param_2;
+      local_8 = param_1;
+      (**(code **)(param_1 + 0x230))(*(undefined4 *)(param_1 + 0x234),param_3,param_2,&local_12);
+      local_11 = local_12 == '\x04';
+    }
+  }
+  return local_11;
+}
+

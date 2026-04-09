@@ -1,0 +1,15 @@
+
+bool FUN_0047c0dc(int param_1,LPMSG param_2)
+
+{
+  BOOL BVar1;
+  undefined1 local_d;
+  
+  local_d = false;
+  if (*(int *)(param_1 + 0xb0) != 0) {
+    BVar1 = IsDialogMessageA(*(HWND *)(param_1 + 0xb0),param_2);
+    local_d = BVar1 != 0;
+  }
+  return local_d;
+}
+

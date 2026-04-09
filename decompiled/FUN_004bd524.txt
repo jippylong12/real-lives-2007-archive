@@ -1,0 +1,12 @@
+
+void FUN_004bd524(void)
+
+{
+  int in_stack_00000004;
+  
+  if (*(int *)(in_stack_00000004 + -0xc) == 0) {
+    *(undefined4 *)(in_stack_00000004 + -0xc) = **(undefined4 **)(in_stack_00000004 + -4);
+  }
+  return;
+}
+

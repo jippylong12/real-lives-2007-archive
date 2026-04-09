@@ -1,0 +1,13 @@
+
+void FUN_0047783c(int param_1)
+
+{
+  if ((*(byte *)(param_1 + 0x1c) & 2) == 0) {
+    FUN_00403f5c(param_1);
+  }
+  else {
+    *(byte *)(param_1 + 0x2f4) = *(byte *)(param_1 + 0x2f4) & 0xdf;
+  }
+  return;
+}
+

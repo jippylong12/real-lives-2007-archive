@@ -1,0 +1,17 @@
+
+undefined4 FUN_004ac4c0(int param_1)
+
+{
+  char cVar1;
+  undefined4 local_c;
+  
+  cVar1 = FUN_004ac5c0(param_1);
+  if ((cVar1 == '\0') || (*(int *)(param_1 + 0x1c) != 0)) {
+    local_c = *(undefined4 *)(param_1 + 0x1c);
+  }
+  else {
+    local_c = FUN_00421f24(*(undefined4 *)(param_1 + 0x10));
+  }
+  return local_c;
+}
+

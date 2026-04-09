@@ -1,0 +1,12 @@
+
+HRESULT __stdcall GetActiveObject(IID *rclsid,void *pvReserved,IUnknown **ppunk)
+
+{
+  HRESULT HVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x0041d5fc. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  HVar1 = GetActiveObject(rclsid,pvReserved,ppunk);
+  return HVar1;
+}
+

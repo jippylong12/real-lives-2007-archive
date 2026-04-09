@@ -1,0 +1,29 @@
+
+void FUN_0049010c(int param_1,int param_2,undefined4 param_3,byte param_4)
+
+{
+  byte bVar1;
+  undefined4 local_15;
+  undefined4 local_11;
+  undefined1 local_d;
+  int local_c;
+  int local_8;
+  
+  local_d = (undefined1)param_3;
+  if ((*(byte *)(param_1 + 0x51) & 0x10) == 0) {
+    local_c = param_2;
+    local_8 = param_1;
+    if ((*(int *)(param_1 + 0x48) < 0x8001) && (*(int *)(param_1 + 0x4c) < 0x8001)) {
+      bVar1 = FUN_00471288(*(undefined2 *)(param_2 + 4),param_2,param_3,
+                           (int)*(short *)(param_2 + 10),(int)*(short *)(param_2 + 8));
+      FUN_00403f5c(local_8,local_d,bVar1 | param_4);
+    }
+    else {
+      FUN_0048f9a0(param_1,&local_15);
+      bVar1 = FUN_00471288(*(undefined2 *)(local_c + 4));
+      FUN_00403f5c(local_8,local_d,bVar1 | param_4,local_11,local_15);
+    }
+  }
+  return;
+}
+

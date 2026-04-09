@@ -1,0 +1,11 @@
+
+void FUN_004726a4(int param_1)
+
+{
+  if (*(int *)(param_1 + 0x214) < 1) {
+    FUN_00471760(*(undefined4 *)(param_1 + 0x208));
+    FUN_00471760(*(undefined4 *)(param_1 + 0x20c));
+  }
+  return;
+}
+

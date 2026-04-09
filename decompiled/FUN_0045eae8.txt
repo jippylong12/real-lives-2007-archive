@@ -1,0 +1,28 @@
+
+void FUN_0045eae8(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  WPARAM wParam;
+  HWND hWnd;
+  UINT Msg;
+  undefined4 *lParam;
+  undefined4 local_34;
+  undefined4 local_30;
+  undefined4 local_2c;
+  undefined4 local_28;
+  undefined4 local_8;
+  
+  local_8 = param_1;
+  FUN_00403348(&local_34,0x2c,0);
+  local_34 = FUN_00496bd0(*(undefined4 *)(param_4 + -4));
+  local_30 = FUN_00496bd0(*(undefined4 *)(param_4 + -4));
+  local_2c = 0xfffffd3a;
+  local_28 = FUN_0045a9f4(local_8);
+  lParam = &local_34;
+  wParam = FUN_00496bd0(*(undefined4 *)(param_4 + -4));
+  Msg = 0x4e;
+  hWnd = (HWND)FUN_00496bd0(*(undefined4 *)(param_4 + -4));
+  SendMessageA(hWnd,Msg,wParam,(LPARAM)lParam);
+  return;
+}
+

@@ -1,0 +1,310 @@
+
+void FUN_006ec4d8(undefined4 param_1,int param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  
+  iVar1 = FUN_00405194("Hindu",*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x71c),param_3,param_2,
+                       param_1);
+  if (iVar1 == 0) {
+    iVar1 = FUN_00405194("Muslim",*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x71c));
+    if (iVar1 == 0) {
+      iVar1 = FUN_00405194("Christian",*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x71c));
+      if ((iVar1 == 0) &&
+         (iVar1 = FUN_00405194("Anglican",*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x71c)),
+         iVar1 == 0)) {
+        iVar1 = FUN_00405194("Catholic",*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x71c));
+        if (iVar1 != 0) {
+          FUN_00404b74(param_2 + 0x1bc);
+          FUN_00404b74(param_2 + 0x1c0);
+          FUN_00404b74(param_2 + 0x1c4);
+          FUN_00404b74(param_2 + 0x1c8);
+          FUN_00404b74(param_2 + 0x1cc);
+          FUN_00404b74(param_2 + 0x1d0);
+          FUN_00404b74(param_2 + 0x1d4);
+          FUN_00404b74(param_2 + 0x1d8);
+          FUN_00404b74(param_2 + 0x1dc);
+          FUN_00404b74(param_2 + 0x1e0);
+          FUN_00404b74(param_2 + 0x1e4);
+          FUN_00404b74(param_2 + 0x1e8);
+          FUN_00404b74(param_2 + 0x1ec);
+          FUN_00404b74(param_2 + 0x1f0);
+          FUN_00404b74(param_2 + 500);
+          FUN_00404b74(param_2 + 0x1f8);
+          FUN_00404b74(param_2 + 0x1fc);
+          FUN_00404b74(param_2 + 0x200);
+          return;
+        }
+        iVar1 = FUN_00405194("Orthodox",*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x71c));
+        if (iVar1 != 0) {
+          FUN_00404b74(param_2 + 0x1bc);
+          FUN_00404b74(param_2 + 0x1c0);
+          FUN_00404b74(param_2 + 0x1c4);
+          FUN_00404b74(param_2 + 0x1c8);
+          FUN_00404b74(param_2 + 0x1cc);
+          FUN_00404b74(param_2 + 0x1d0);
+          FUN_00404b74(param_2 + 0x1d4);
+          FUN_00404b74(param_2 + 0x1d8);
+          FUN_00404b74(param_2 + 0x1dc);
+          FUN_00404b74(param_2 + 0x1e0);
+          FUN_00404b74(param_2 + 0x1e4);
+          FUN_00404b74(param_2 + 0x1e8);
+          FUN_00404b74(param_2 + 0x1ec);
+          FUN_00404b74(param_2 + 0x1f0);
+          FUN_00404b74(param_2 + 500);
+          FUN_00404b74(param_2 + 0x1f8);
+          FUN_00404b74(param_2 + 0x1fc);
+          FUN_00404b74(param_2 + 0x200);
+          return;
+        }
+        iVar1 = FUN_00405194(&DAT_006ee150,*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x71c));
+        if ((iVar1 != 0) ||
+           (iVar1 = FUN_00405194(&DAT_006ee15c,*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x71c)),
+           iVar1 != 0)) {
+          FUN_00404bc8(param_2 + 0x1bc,
+                       "As a Jew your life is regulated by the ten commandments given to Moses on Mount Sinai as well as various commandments recorded in the book of Leviticus."
+                      );
+          FUN_00404bc8(param_2 + 0x1c0,
+                       "Among the rules are certain dietary regulations like not eating pork. Jews observe a Sabbath or day or rest from sundown Friday until sundown Saturday. Jewish religious services are normally led by a rabbi, an individual well schooled in Jewish law and tradition.\r\rSource: Religioustolerance.org, "
+                      );
+          FUN_00404bc8(param_2 + 0x1c4,"www.religioustolerance.org/jud_desc.htm");
+          FUN_00404bc8(param_2 + 0x1c8,
+                       "Jews celebrate several annual festivals including Passover, Rosh Hashanah, Sukkoth, Hanukkah, Purim, and Shavuot."
+                      );
+          FUN_00404bc8(param_2 + 0x1cc,
+                       "Passover celebrates the Jews\'s delivery from Egypt. Rosh Hashanah is the Jewish New Year. Sukkoth is an 8-day harvest festival. Hanukkah commemorates the war fought by the Maccabees for religious freedom from the Romans. Purim celebrates the defeat by Queen Esther of a plan to slaughter Persian Jews. Shavuot honors God\'s revelation of the Torah to the Jewish People.\r\rSource: Religioustolerance.org, "
+                      );
+          FUN_00404bc8(param_2 + 0x1d0,"www.religioustolerance.org/jud_desc.htm");
+          FUN_00404bc8(param_2 + 0x1d4,
+                       "The Jewish Bible contains the what is known by Christians as the Old Testament."
+                      );
+          FUN_00404bc8(param_2 + 0x1d8,
+                       "These books are divided into the Torah, or Pentateuch, which are the first five books, the Nevi\'im, and the Ketuvim. Also important to Jews is the Talmud, a group of writings containing stories, laws, medical knowledge, and commentary on Hebrew scriptures.\r\rSource: Religioustolerance.org, "
+                      );
+          FUN_00404bc8(param_2 + 0x1dc,"www.religioustolerance.org/jud_desc.htm");
+          FUN_00404b74(param_2 + 0x1e0);
+          FUN_00404b74(param_2 + 0x1e4);
+          FUN_00404b74(param_2 + 0x1e8);
+          FUN_00404bc8(param_2 + 0x1ec,"Jews believe in a single God who created all that exists.");
+          FUN_00404bc8(param_2 + 0x1f0,
+                       "God spoke to the Jews through prophets. Much of what he revealed is recorded in the Jewish Bible.\r\rSource: Religioustolerance.org, "
+                      );
+          FUN_00404bc8(param_2 + 500,"www.religioustolerance.org/jud_desc.htm");
+          FUN_00404b74(param_2 + 0x1f8);
+          FUN_00404b74(param_2 + 0x1fc);
+          FUN_00404b74(param_2 + 0x200);
+          return;
+        }
+        iVar1 = FUN_00405194(&DAT_006ee7dc,*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x71c));
+        if (iVar1 != 0) {
+          FUN_00404b74(param_2 + 0x1bc);
+          FUN_00404b74(param_2 + 0x1c0);
+          FUN_00404b74(param_2 + 0x1c4);
+          FUN_00404b74(param_2 + 0x1c8);
+          FUN_00404b74(param_2 + 0x1cc);
+          FUN_00404b74(param_2 + 0x1d0);
+          FUN_00404b74(param_2 + 0x1d4);
+          FUN_00404b74(param_2 + 0x1d8);
+          FUN_00404b74(param_2 + 0x1dc);
+          FUN_00404b74(param_2 + 0x1e0);
+          FUN_00404b74(param_2 + 0x1e4);
+          FUN_00404b74(param_2 + 0x1e8);
+          FUN_00404b74(param_2 + 0x1ec);
+          FUN_00404b74(param_2 + 0x1f0);
+          FUN_00404b74(param_2 + 500);
+          FUN_00404b74(param_2 + 0x1f8);
+          FUN_00404b74(param_2 + 0x1fc);
+          FUN_00404b74(param_2 + 0x200);
+          return;
+        }
+        iVar1 = FUN_00405194("Buddhist",*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x71c));
+        if (iVar1 != 0) {
+          FUN_00404bc8(param_2 + 0x1bc,
+                       "As a Buddhist you will endeavor to follow what is called the eightfold path."
+                      );
+          FUN_00404bc8(param_2 + 0x1c0,
+                       "The eightfold path consists of right understanding, right thinking, right speech, right conduct, right livelihood, right effort, right mindfulness, and right concentration.\r\rSource: Religioustolerance.org, "
+                      );
+          FUN_00404bc8(param_2 + 0x1c4,"www.religioustolerance.org/buddhism.htm");
+          FUN_00404bc8(param_2 + 0x1c8,
+                       "As a Buddhist, you are expected to follow a number of concepts and practices."
+                      );
+          FUN_00404bc8(param_2 + 0x1cc,
+                       "Concepts and practices important to Buddhists include \"dana\", or ceremonial giving; \"sila\", refraining from killing, stealing, wrong behavior, and use of drugs; \"karma\", balance of sin and merit which will influence your future lives; the Buddhist concept of the cosmos, with four underworlds and 21 heavenly realms; \"paritta\", ritual chanting; worship of relics of the Buddha or other symbolic relics; festivals and pilgrimages.\r\rSource: Religioustolerance.org, "
+                      );
+          FUN_00404bc8(param_2 + 0x1d0,"www.religioustolerance.org/buddhism.htm");
+          FUN_00404b74(param_2 + 0x1d4);
+          FUN_00404b74(param_2 + 0x1d8);
+          FUN_00404b74(param_2 + 0x1dc);
+          FUN_00404b74(param_2 + 0x1e0);
+          FUN_00404b74(param_2 + 0x1e4);
+          FUN_00404b74(param_2 + 0x1e8);
+          FUN_00404bc8(param_2 + 0x1ec,
+                       "Buddhists do not believe in a transcendent god, heaven or hell.");
+          FUN_00404bc8(param_2 + 0x1f0,
+                       "Buddhists do believe in reincarnation. If one relinquishes all attachment to desire or self, he or she can attain Nirvana.\r\rSource: Religioustolerance.org, "
+                      );
+          FUN_00404bc8(param_2 + 500,"www.religioustolerance.org/buddhism.htm");
+          FUN_00404bc8(param_2 + 0x1f8,
+                       "Buddhism was founded by Siddhartha Gautama, who was born in what is now Nepal in 562 BC. "
+                      );
+          FUN_00404bc8(param_2 + 0x1fc,
+                       "In 535 BC Siddhartha reached enlightenment and became the Buddha. He died in 483 BC.\r\rSource: Religioustolerance.org, "
+                      );
+          FUN_00404bc8(param_2 + 0x200,"www.religioustolerance.org/buddhism.htm");
+          return;
+        }
+        iVar1 = FUN_00405194("Taoist",*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x71c));
+        if (iVar1 != 0) {
+          FUN_00404bc8(param_2 + 0x1bc,
+                       "Taoists are usually concerned about health and nurturance of Ch\'i (air or breath)."
+                      );
+          FUN_00404bc8(param_2 + 0x1c0,
+                       "Exercise and movement techniques like Tai Chi are thought to eliminate blockages and balance the flow of Ch\'i.\r\rSource: Religioustolerance.org, "
+                      );
+          FUN_00404bc8(param_2 + 0x1c0,"www.religioustolerance.org/taoism.htm");
+          FUN_00404bc8(param_2 + 0x1c8,"As a Taoist, you should strive to become one with the Tao.")
+          ;
+          FUN_00404bc8(param_2 + 0x1cc,
+                       "The Tao surrounds everyone and therefore everyone must find enlightenment. The Tao is the force which flows through all life.\r\rSource: Religioustolerance.org, "
+                      );
+          FUN_00404bc8(param_2 + 0x1d0,"www.religioustolerance.org/taoism.htm");
+          FUN_00404bc8(param_2 + 0x1d4,
+                       "The most important sacred texts for Taoists are the Tao Te Ching and the Chuang-tzu."
+                      );
+          FUN_00404bc8(param_2 + 0x1d8,
+                       "The Tao Te Ching was written by Taoism\'s founder -- Lao Tse. It contains teachings on the nature of the Tao and the way to peace. The Chuang-tzu was named after its author and contains additional teachings and commentary on the Tao Te Ching.\r\rSource: Religioustolerance.org, "
+                      );
+          FUN_00404bc8(param_2 + 0x1dc,"www.religioustolerance.org/taoism.htm");
+          FUN_00404b74(param_2 + 0x1e0);
+          FUN_00404b74(param_2 + 0x1e4);
+          FUN_00404b74(param_2 + 0x1e8);
+          FUN_00404bc8(param_2 + 0x1ec,
+                       "Taoists believe in the two-sided nature of things -- the Yin and the Yang.")
+          ;
+          FUN_00404bc8(param_2 + 0x1f0,
+                       "Good and evil, light and dark, male and female, are all seen as aspects Yin and Yang. They are in balance in the universe unless upset by human intervention. The concept of Wu Wei (effectiveness through minimal action) is also important.\r\rSource: Religioustolerance.org, "
+                      );
+          FUN_00404bc8(param_2 + 500,"www.religioustolerance.org/taoism.htm");
+          FUN_00404b74(param_2 + 0x1f8);
+          FUN_00404b74(param_2 + 0x1fc);
+          FUN_00404b74(param_2 + 0x200);
+          return;
+        }
+        iVar1 = FUN_00405194("Shinto",*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x71c));
+        if (iVar1 == 0) {
+          return;
+        }
+        FUN_00404b74(param_2 + 0x1bc);
+        FUN_00404b74(param_2 + 0x1c0);
+        FUN_00404b74(param_2 + 0x1c4);
+        FUN_00404b74(param_2 + 0x1c8);
+        FUN_00404b74(param_2 + 0x1cc);
+        FUN_00404b74(param_2 + 0x1d0);
+        FUN_00404b74(param_2 + 0x1d4);
+        FUN_00404b74(param_2 + 0x1d8);
+        FUN_00404b74(param_2 + 0x1dc);
+        FUN_00404b74(param_2 + 0x1e0);
+        FUN_00404b74(param_2 + 0x1e4);
+        FUN_00404b74(param_2 + 0x1e8);
+        FUN_00404b74(param_2 + 0x1ec);
+        FUN_00404b74(param_2 + 0x1f0);
+        FUN_00404b74(param_2 + 500);
+        FUN_00404b74(param_2 + 0x1f8);
+        FUN_00404b74(param_2 + 0x1fc);
+        FUN_00404b74(param_2 + 0x200);
+        return;
+      }
+      FUN_00404b74(param_2 + 0x1bc);
+      FUN_00404b74(param_2 + 0x1c0);
+      FUN_00404b74(param_2 + 0x1c4);
+      FUN_00404b74(param_2 + 0x1c8);
+      FUN_00404b74(param_2 + 0x1cc);
+      FUN_00404b74(param_2 + 0x1d0);
+      FUN_00404b74(param_2 + 0x1d4);
+      FUN_00404b74(param_2 + 0x1d8);
+      FUN_00404b74(param_2 + 0x1dc);
+      FUN_00404b74(param_2 + 0x1e0);
+      FUN_00404b74(param_2 + 0x1e4);
+      FUN_00404b74(param_2 + 0x1e8);
+      FUN_00404b74(param_2 + 0x1ec);
+      FUN_00404b74(param_2 + 0x1f0);
+      FUN_00404b74(param_2 + 500);
+      FUN_00404b74(param_2 + 0x1f8);
+      FUN_00404b74(param_2 + 0x1fc);
+      FUN_00404b74(param_2 + 0x200);
+    }
+    else {
+      FUN_00404bc8(param_2 + 0x1bc,
+                   "As a Muslim you are expected to observe the five pillars of Islam.");
+      FUN_00404bc8(param_2 + 0x1c0,
+                   "The five pillars are \r - to recite the \"shahadah\" (\"There is no God but Allah, and Mohammed is his prophet\") at least once in your lifetime (most Muslims recite the shahadah daily).\r - to perform the \"salat\" (prayers) five times daily, facing Mecca.\r - to donate regularly to charity through \"zakat\" (a 2.5% charity tax on income and property).\r - to fast during daylight hours during the month of Ramadan.\r - to make at least one \"hajj\" (pilgrimage to Mecca) during your lifetime, if you can afford it.\r\rSource: Religioustolerance.org, "
+                  );
+      FUN_00404bc8(param_2 + 0x1c4,"www.religioustolerance.org/isl_intr.htm");
+      FUN_00404bc8(param_2 + 0x1c8,
+                   "As a Muslim you will be expected to avoid alcohol, drugs, and pork.");
+      FUN_00404bc8(param_2 + 0x1cc,
+                   "Faithful Muslims also avoid gambling.\r\rSource: Religioustolerance.org, ");
+      FUN_00404bc8(param_2 + 0x1d0,"www.religioustolerance.org/isl_intr.htm");
+      FUN_00404bc8(param_2 + 0x1d4,"The Koran is the holy text of Islam.");
+      FUN_00404bc8(param_2 + 0x1d8,
+                   "The Hadith (sayings of Mohammed) is also important, but is not considered to be the inspired word of God, since Mohammed was human and not divine.\r\rSource: Religioustolerance.org, "
+                  );
+      FUN_00404bc8(param_2 + 0x1dc,"www.religioustolerance.org/isl_intr.htm");
+      FUN_00404b74(param_2 + 0x1e0);
+      FUN_00404b74(param_2 + 0x1e4);
+      FUN_00404b74(param_2 + 0x1e8);
+      FUN_00404bc8(param_2 + 0x1ec,
+                   "Muslims believe that Mohammed was the last and greatest of God\'s prophets.");
+      FUN_00404bc8(param_2 + 0x1f0,
+                   "Muslims believe in one God. Abraham, Moses, and Jesus are considered to be important prophets. Muslims believe that considering Jesus to be God is blasphemous.\r\rSource: Religioustolerance.org, "
+                  );
+      FUN_00404bc8(param_2 + 500,"www.religioustolerance.org/isl_intr.htm");
+      FUN_00404bc8(param_2 + 0x1f8,
+                   "Islam began early in the 7th century when the angel Gabriel (Jibreel) read the first of a series of revelations to Mohammed."
+                  );
+      FUN_00404bc8(param_2 + 0x1fc,
+                   "In the year 622 Mohammed was forced to flee persecution and traveled from Mecca to the city of Medina, a trip known as the hejira. By Mohammed\'s death in 632, Islam had become the dominant religion of Arabia. Within a century Islam had spread across North Africa to Spain and east to Persia and India.\r\rSource:  Austin Diocese, "
+                  );
+      FUN_00404bc8(param_2 + 0x200,"www.austindiocese.org/epistle/Islam.pdf ");
+    }
+  }
+  else {
+    FUN_00404bc8(param_2 + 0x1bc,
+                 "As a Hindu you are expected to follow the ten great observances, or yama.");
+    FUN_00404bc8(param_2 + 0x1c0,
+                 "The ten great observances are Ahimsa (non-violence), Satya (truthfulness), Asteya (not stealing), Brahmacharya (divine conduct), Kshama (patience), Dhriti (steadfastness), Daya (compassion), Arjava (honesty), Mitahara (moderate appetite), and Saucha (purity).\r\rSource:  Hindukids.org, "
+                );
+    FUN_00404bc8(param_2 + 0x1c4,"www.hindukids.org/yama_great_observances.shtml");
+    FUN_00404bc8(param_2 + 0x1c8,
+                 "As a Hindu you should observe five daily duties (yajnas) and five ongoing duties."
+                );
+    FUN_00404bc8(param_2 + 0x1cc,
+                 "The daily duties are Deva Yajna (worshipping God), Brahma Yajna (studying the vedas and other scriptures), Petri Yajna (contemplation of the teaching of sages and forefathers), Bhuta Yajna (sharing food with those in need), and Nara Yajna (serving guests with love and respect). The five ongoing duties are to observe Dharma (righteousness), Tirthayatra (pilgrimage), Utsava (holy days), Samskaras (sacraments), and Sarva Brahma (realization that God is in all).\r\rSource:  Hindunet.org, "
+                );
+    FUN_00404bc8(param_2 + 0x1d0,"www.hindunet.org/day_as_hindu/");
+    FUN_00404bc8(param_2 + 0x1d4,"The Bhagavad Gita is the most important sacred text of Hinduism.")
+    ;
+    FUN_00404bc8(param_2 + 0x1d8,
+                 "Other important sacred texts are the Vedas, the Brahmanas, the Sutras, and the Aranyakas.\r\rSource:  Hindunet.org, "
+                );
+    FUN_00404bc8(param_2 + 0x1dc,"www.hindunet.org/day_as_hindu/");
+    FUN_00404b74(param_2 + 0x1e0);
+    FUN_00404b74(param_2 + 0x1e4);
+    FUN_00404b74(param_2 + 0x1e8);
+    FUN_00404bc8(param_2 + 0x1ec,
+                 "Your Hindu religion has aspects of both monotheism (having one god) and polytheism (having many gods)."
+                );
+    FUN_00404bc8(param_2 + 0x1f0,
+                 "God is known as \"Brahman\" in Hinduism, and as Brahman encompasses all reality. Brahman has three aspects: Brahma, the creator, Vishnu (or Krishna), the preserver, and Siva, the destroyer. Hindus believe in transmigration of souls. When you die, as a Hindu you believe that your soul transfers to another body. If your acts have been pure and good, then you are reborn at a higher level. If your acts have been bad, then you are reborn at a lower level, possibly even as an animal. When one reaches enlightenment the cycle of rebirths ends.\r\rSource: Religioustolerance.org, "
+                );
+    FUN_00404bc8(param_2 + 500,"www.religioustolerance.org/hinduism.htm");
+    FUN_00404bc8(param_2 + 0x1f8,"Hinduism is the oldest of the major religions.");
+    FUN_00404bc8(param_2 + 0x1fc,
+                 "Hinduism began some 4200 to 6000 years ago with the Indus Valley civilization.\r\rSource: Religioustolerance.org, "
+                );
+    FUN_00404bc8(param_2 + 0x200,"www.religioustolerance.org/hinduism.htm");
+  }
+  return;
+}
+

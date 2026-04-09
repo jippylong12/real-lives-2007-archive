@@ -1,0 +1,11 @@
+
+COLORREF FUN_00430290(int param_1,int param_2,int param_3)
+
+{
+  COLORREF CVar1;
+  
+  FUN_0043048c(param_1,DAT_004302cc);
+  CVar1 = GetPixel(*(HDC *)(param_1 + 4),param_2,param_3);
+  return CVar1;
+}
+

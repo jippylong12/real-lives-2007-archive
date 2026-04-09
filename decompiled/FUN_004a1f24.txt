@@ -1,0 +1,33 @@
+
+undefined1 FUN_004a1f24(byte *param_1)
+
+{
+  int iVar1;
+  undefined4 *puVar2;
+  byte *pbVar3;
+  byte local_30 [32];
+  byte *local_10;
+  byte local_a;
+  undefined1 local_9;
+  
+  local_a = *PTR_DAT_008ded28;
+  local_9 = 0;
+  local_10 = param_1;
+  while( true ) {
+    if (*local_10 == 0) {
+      return local_9;
+    }
+    puVar2 = &DAT_004a1f8c;
+    pbVar3 = local_30;
+    for (iVar1 = 8; iVar1 != 0; iVar1 = iVar1 + -1) {
+      *(undefined4 *)pbVar3 = *puVar2;
+      puVar2 = puVar2 + 1;
+      pbVar3 = pbVar3 + 4;
+    }
+    local_30[(int)(uint)local_a >> 3] = local_30[(int)(uint)local_a >> 3] | '\x01' << (local_a & 7);
+    if ((local_30[(int)(uint)*local_10 >> 3] >> (*local_10 & 7) & 1) == 0) break;
+    local_10 = local_10 + 1;
+  }
+  return 1;
+}
+

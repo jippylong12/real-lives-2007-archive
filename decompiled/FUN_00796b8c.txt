@@ -1,0 +1,86 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_00796b8c(int param_1)
+
+{
+  int *piVar1;
+  int iVar2;
+  undefined4 extraout_ECX;
+  undefined4 extraout_ECX_00;
+  undefined4 uVar3;
+  int extraout_EDX;
+  int extraout_EDX_00;
+  int extraout_EDX_01;
+  int extraout_EDX_02;
+  float10 in_ST2;
+  float10 in_ST3;
+  float10 in_ST4;
+  float10 in_ST5;
+  
+  piVar1 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"WealthPerCapita");
+  (**(code **)(*piVar1 + 0x54))();
+  piVar1 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"ExchangeRate");
+  (**(code **)(*piVar1 + 0x54))();
+  piVar1 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"PersonsPerVehicle"
+                              );
+  (**(code **)(*piVar1 + 0x54))();
+  in_ST2 = SQRT(in_ST2);
+  FUN_006410a8();
+  in_ST3 = in_ST3 / in_ST2;
+  iVar2 = FUN_00402dbc();
+  if (iVar2 >> 0x1f != extraout_EDX) {
+    iVar2 = thunk_FUN_00402974();
+  }
+  *(int *)(param_1 + 0x18) = iVar2;
+  piVar1 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                               "PersonsPerTelephone");
+  (**(code **)(*piVar1 + 0x54))();
+  in_ST3 = SQRT(in_ST3);
+  FUN_006410a8();
+  in_ST4 = in_ST4 / in_ST3;
+  iVar2 = FUN_00402dbc();
+  if (iVar2 >> 0x1f != extraout_EDX_00) {
+    iVar2 = thunk_FUN_00402974();
+  }
+  *(int *)(param_1 + 0x774) = iVar2;
+  piVar1 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"PersonsPerRadio");
+  (**(code **)(*piVar1 + 0x54))();
+  in_ST4 = SQRT(in_ST4);
+  FUN_006410a8();
+  in_ST5 = in_ST5 / in_ST4;
+  iVar2 = FUN_00402dbc();
+  if (iVar2 >> 0x1f != extraout_EDX_01) {
+    iVar2 = thunk_FUN_00402974();
+  }
+  *(int *)(param_1 + 0x70c) = iVar2;
+  piVar1 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                               "PersonsPerTelevision");
+  (**(code **)(*piVar1 + 0x54))();
+  in_ST5 = SQRT(in_ST5);
+  FUN_006410a8();
+  iVar2 = FUN_00402dbc();
+  uVar3 = extraout_ECX;
+  if (iVar2 >> 0x1f != extraout_EDX_02) {
+    iVar2 = thunk_FUN_00402974();
+    uVar3 = extraout_ECX_00;
+  }
+  *(int *)(param_1 + 0x778) = iVar2;
+  if (3 < *(int *)(param_1 + 0x18)) {
+    *(undefined4 *)(param_1 + 0x18) = 3;
+  }
+  if (5 < *(int *)(param_1 + 0x774)) {
+    *(undefined4 *)(param_1 + 0x774) = 5;
+  }
+  if (3 < *(int *)(param_1 + 0x70c)) {
+    *(undefined4 *)(param_1 + 0x70c) = 3;
+  }
+  if (3 < *(int *)(param_1 + 0x778)) {
+    *(undefined4 *)(param_1 + 0x778) = 3;
+  }
+  FUN_00796ea0(param_1,param_1,uVar3,in_ST5);
+  FUN_00797040(param_1);
+  FUN_007971f4(param_1);
+  return;
+}
+

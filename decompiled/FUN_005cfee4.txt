@@ -1,0 +1,24 @@
+
+undefined4 FUN_005cfee4(undefined4 param_1,short param_2)
+
+{
+  short sVar1;
+  byte bVar2;
+  int iVar3;
+  
+  iVar3 = FUN_005c4fec(param_1,0x1f);
+  bVar2 = 1;
+  while( true ) {
+    sVar1 = *(short *)(iVar3 + 0x101 + (uint)bVar2 * 2);
+    if (sVar1 == 0) {
+      return 0;
+    }
+    if (0x80 < bVar2) break;
+    if (sVar1 == param_2) {
+      return 1;
+    }
+    bVar2 = bVar2 + 1;
+  }
+  return 0;
+}
+

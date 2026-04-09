@@ -1,0 +1,17 @@
+
+void FUN_004726d8(int param_1,char param_2)
+
+{
+  if (*(char *)(param_1 + 0x210) != param_2) {
+    *(char *)(param_1 + 0x210) = param_2;
+    if (param_2 == '\0') {
+      FUN_004720ac(*(undefined4 *)(param_1 + 0x208),0);
+      FUN_004720ac(*(undefined4 *)(param_1 + 0x20c),0);
+    }
+    else {
+      FUN_004726a4(param_1);
+    }
+  }
+  return;
+}
+

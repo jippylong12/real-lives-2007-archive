@@ -1,0 +1,15 @@
+
+void FUN_005aef7c(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined2 extraout_var;
+  undefined1 local_104 [256];
+  
+  if (*(char *)(param_1 + 0x21c) != '\0') {
+    FUN_005aad48(param_1,local_104,param_3,&DAT_005aefe0);
+    FUN_00594f8c(DAT_008cc4d4,CONCAT22(extraout_var,0x272f),&DAT_005aefe0,&DAT_005aefe0,
+                 &DAT_005aefe0,&DAT_005aefe0,&DAT_005aefe0,&DAT_005aefe0,param_1 + 0x110,local_104);
+  }
+  return;
+}
+

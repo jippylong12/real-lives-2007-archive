@@ -1,0 +1,12 @@
+
+void FUN_0040a1b0(undefined4 param_1,uint param_2,undefined4 param_3)
+
+{
+  if (0x20 < param_2) {
+    param_2 = 0;
+  }
+  FUN_0040a050(param_1,param_2,0x10);
+  FUN_00404c64(param_3,&stack0xfffffffc);
+  return;
+}
+

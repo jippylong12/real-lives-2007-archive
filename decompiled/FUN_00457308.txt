@@ -1,0 +1,21 @@
+
+undefined4 FUN_00457308(undefined4 param_1)
+
+{
+  undefined1 local_48 [11];
+  byte local_3d;
+  undefined4 local_34;
+  undefined4 local_c;
+  undefined4 local_8;
+  
+  local_8 = param_1;
+  FUN_00457208(param_1,local_48);
+  if ((local_3d & 0x40) == 0) {
+    local_c = local_34;
+  }
+  else {
+    local_c = 0xff000008;
+  }
+  return local_c;
+}
+

@@ -1,0 +1,12 @@
+
+void FUN_004056d4(void)
+
+{
+  if (DAT_008c5010 != (code *)0x0) {
+    (*DAT_008c5010)();
+    return;
+  }
+  FUN_00402974(0x10);
+  return;
+}
+

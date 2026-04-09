@@ -1,0 +1,15 @@
+
+undefined4 FUN_004b7a60(int param_1)
+
+{
+  undefined4 local_c;
+  
+  if (*(int *)(param_1 + 4) == 0) {
+    local_c = 0;
+  }
+  else {
+    local_c = FUN_004b71e8(*(undefined4 *)(param_1 + 4));
+  }
+  return local_c;
+}
+

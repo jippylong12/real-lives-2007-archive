@@ -1,0 +1,12 @@
+
+HRESULT __stdcall VariantCopyInd(VARIANT *pvarDest,VARIANTARG *pvargSrc)
+
+{
+  HRESULT HVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x00411918. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  HVar1 = VariantCopyInd(pvarDest,pvargSrc);
+  return HVar1;
+}
+

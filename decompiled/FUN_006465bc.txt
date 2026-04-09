@@ -1,0 +1,22 @@
+
+void FUN_006465bc(int *param_1)
+
+{
+  char cVar1;
+  HWND hWnd;
+  RECT *lpRect;
+  
+  cVar1 = FUN_004970a0(param_1);
+  if (cVar1 != '\0') {
+    FUN_0064a1fc(param_1);
+    FUN_0064a314(param_1);
+    FUN_0064a0c8(param_1);
+    FUN_004d7968(param_1);
+    lpRect = (RECT *)0x0;
+    hWnd = (HWND)FUN_00496bd0(param_1);
+    ValidateRect(hWnd,lpRect);
+    (**(code **)(*param_1 + 0x7c))();
+  }
+  return;
+}
+

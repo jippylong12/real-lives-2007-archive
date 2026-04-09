@@ -1,0 +1,19 @@
+
+undefined1 FUN_004ba080(int *param_1,int param_2)
+
+{
+  int *piVar1;
+  
+  while( true ) {
+    if ((param_2 == 0) || (piVar1 = *(int **)(param_2 + 0x30), piVar1 == (int *)0x0)) {
+      return 0;
+    }
+    if (piVar1 == param_1) {
+      return 1;
+    }
+    if ((piVar1[0x21] != 0) && (*(int **)(piVar1[0x21] + 0x34) == param_1)) break;
+    param_2 = (**(code **)(*piVar1 + 0x128))();
+  }
+  return 1;
+}
+

@@ -1,0 +1,14 @@
+
+HWND FUN_0048b60c(POINT *param_1)
+
+{
+  char cVar1;
+  HWND hWnd;
+  
+  hWnd = WindowFromPoint(*param_1);
+  while ((hWnd != (HWND)0x0 && (cVar1 = FUN_0048b594(hWnd), cVar1 == '\0'))) {
+    hWnd = GetParent(hWnd);
+  }
+  return hWnd;
+}
+

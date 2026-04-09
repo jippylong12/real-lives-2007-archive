@@ -1,0 +1,14 @@
+
+void FUN_0042c858(HWND param_1)
+
+{
+  code *pcVar1;
+  
+  pcVar1 = (code *)GetWindowLongA(param_1,-4);
+  DestroyWindow(param_1);
+  if (pcVar1 != DefWindowProcA) {
+    FUN_0042c768(pcVar1);
+  }
+  return;
+}
+

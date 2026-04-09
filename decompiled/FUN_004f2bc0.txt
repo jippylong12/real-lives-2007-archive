@@ -1,0 +1,56 @@
+
+void FUN_004f2bc0(void)
+
+{
+  int *piVar1;
+  undefined4 uVar2;
+  char extraout_DL;
+  undefined4 extraout_EDX;
+  undefined4 extraout_EDX_00;
+  int iVar3;
+  int iVar4;
+  int iVar5;
+  
+  piVar1 = (int *)FUN_0040412c();
+  FUN_00410f88(piVar1 + 0x29);
+  FUN_004f0458(piVar1);
+  FUN_00410f88(piVar1 + 0x12);
+  iVar3 = *(int *)(piVar1[0x18] + 8);
+  if (-1 < iVar3 + -1) {
+    iVar4 = 0;
+    do {
+      uVar2 = FUN_00420bf8(piVar1[0x18],iVar4);
+      FUN_004f2a08(uVar2,piVar1);
+      iVar4 = iVar4 + 1;
+      iVar3 = iVar3 + -1;
+    } while (iVar3 != 0);
+  }
+  (**(code **)(*piVar1 + 0x98))();
+  FUN_00410f88(piVar1 + 0x18);
+  iVar3 = piVar1[0x20];
+  iVar4 = *(int *)(iVar3 + 8);
+  if (-1 < iVar4 + -1) {
+    iVar5 = 0;
+    do {
+      FUN_004efc44(iVar3,iVar5);
+      FUN_00403d60();
+      iVar5 = iVar5 + 1;
+      iVar4 = iVar4 + -1;
+    } while (iVar4 != 0);
+  }
+  FUN_00403d60(piVar1[0x20]);
+  FUN_00403d60(piVar1[0xf]);
+  FUN_00403d60(piVar1[0x22]);
+  FUN_00403d60(piVar1[0x19]);
+  uVar2 = extraout_EDX;
+  if (piVar1[0x1a] != 0) {
+    (**(code **)(*piVar1 + 0x7c))(piVar1,0);
+    uVar2 = extraout_EDX_00;
+  }
+  FUN_0042af10(piVar1,CONCAT31((int3)((uint)uVar2 >> 8),extraout_DL) & 0xfffffffc);
+  if ('\0' < extraout_DL) {
+    FUN_00404114(piVar1);
+  }
+  return;
+}
+

@@ -1,0 +1,430 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_00666d20(undefined4 param_1,int param_2)
+
+{
+  int *piVar1;
+  int iVar2;
+  float fVar3;
+  uint uVar4;
+  int iVar5;
+  int extraout_EDX;
+  int extraout_EDX_00;
+  uint uVar6;
+  float *in_FS_OFFSET;
+  float10 in_ST0;
+  float10 in_ST1;
+  float10 fVar7;
+  float10 fVar8;
+  float10 in_ST2;
+  float10 in_ST3;
+  float10 in_ST4;
+  float10 in_ST5;
+  undefined4 uVar9;
+  char *pcVar10;
+  undefined1 *puVar11;
+  undefined4 uVar12;
+  char *pcVar13;
+  char *pcVar14;
+  undefined *puVar15;
+  undefined *puVar16;
+  char *pcVar17;
+  undefined4 uVar18;
+  char *pcVar19;
+  undefined4 uVar20;
+  char *pcVar21;
+  undefined2 uVar22;
+  char *pcVar23;
+  undefined4 uVar24;
+  undefined4 uVar25;
+  undefined4 local_b4;
+  undefined4 local_b0;
+  undefined4 local_ac;
+  undefined4 local_a8;
+  undefined4 local_a4;
+  undefined4 local_a0;
+  undefined4 local_9c;
+  undefined4 local_98;
+  undefined4 local_94;
+  undefined4 local_90;
+  undefined4 local_8c;
+  undefined4 local_88;
+  undefined4 local_84;
+  undefined4 local_80;
+  undefined4 local_7c;
+  undefined4 local_78;
+  undefined4 local_74;
+  undefined4 local_70;
+  undefined4 local_6c;
+  undefined4 local_68;
+  undefined4 local_64;
+  undefined4 local_60;
+  undefined4 local_5c;
+  undefined4 local_58;
+  undefined4 local_54;
+  undefined4 local_50;
+  undefined4 local_4c;
+  undefined4 local_48;
+  undefined4 local_44;
+  undefined4 local_40;
+  undefined4 local_3c;
+  undefined4 local_38;
+  undefined4 local_34;
+  undefined4 local_30;
+  undefined4 local_2c;
+  undefined4 uStack_28;
+  float local_24;
+  float local_20;
+  float local_1c;
+  float local_18;
+  undefined1 *local_14;
+  undefined1 *local_10;
+  int local_c;
+  undefined4 local_8;
+  
+  local_10 = &stack0xfffffffc;
+  iVar5 = 0x16;
+  do {
+    iVar5 = iVar5 + -1;
+  } while (iVar5 != 0);
+  local_14 = &LAB_00667bef;
+  local_18 = *in_FS_OFFSET;
+  *in_FS_OFFSET = (float)&local_18;
+  local_1c = (float)DAT_008cd670;
+  local_20 = (float)DAT_008cd674;
+  local_24 = (float)DAT_008cd678;
+  uStack_28 = DAT_008cd67c;
+  local_2c = DAT_008cd680;
+  local_30 = DAT_008cd684;
+  local_34 = DAT_008cd688;
+  local_38 = DAT_008cd68c;
+  local_3c = DAT_008cd690;
+  local_40 = DAT_008cd694;
+  local_44 = DAT_008cd6c4;
+  local_48 = DAT_008cd6c8;
+  local_4c = DAT_008cd6cc;
+  local_50 = DAT_008cd6d0;
+  local_54 = DAT_008cd6d4;
+  local_58 = DAT_008cd6d8;
+  local_5c = DAT_008cd6dc;
+  local_60 = DAT_008cd6e0;
+  local_64 = DAT_008cd6e4;
+  local_68 = DAT_008cd6e8;
+  local_6c = DAT_008cd718;
+  local_70 = DAT_008cd71c;
+  local_74 = DAT_008cd720;
+  local_78 = DAT_008cd724;
+  local_7c = DAT_008cd728;
+  local_80 = DAT_008cd72c;
+  local_84 = DAT_008cd730;
+  local_88 = DAT_008cd734;
+  local_8c = DAT_008cd738;
+  local_90 = DAT_008cd73c;
+  local_94 = DAT_008cd76c;
+  local_98 = DAT_008cd770;
+  local_9c = DAT_008cd774;
+  local_a0 = DAT_008cd778;
+  local_a4 = DAT_008cd77c;
+  local_a8 = DAT_008cd780;
+  local_ac = DAT_008cd784;
+  local_b0 = DAT_008cd788;
+  local_b4 = DAT_008cd78c;
+  local_c = param_2;
+  local_8 = param_1;
+  FUN_0065ee84(param_1,param_2,0,DAT_008cd8e0,DAT_008cd8dc,DAT_008cd8d8,DAT_008cd8d4,DAT_008cd8d0,
+               DAT_008cd8cc,DAT_008cd8c8,DAT_008cd8c4,DAT_008cd8c0,DAT_008cd8bc,DAT_008cd88c,
+               DAT_008cd888,DAT_008cd884,DAT_008cd880,DAT_008cd87c,DAT_008cd878,DAT_008cd874,
+               DAT_008cd870,DAT_008cd86c,DAT_008cd868,DAT_008cd838,DAT_008cd834,DAT_008cd830,
+               DAT_008cd82c,DAT_008cd828,DAT_008cd824,DAT_008cd820,DAT_008cd81c,DAT_008cd818,
+               DAT_008cd814,DAT_008cd7e4,DAT_008cd7e0,DAT_008cd7dc,DAT_008cd7d8,DAT_008cd7d4,
+               DAT_008cd7d0,DAT_008cd7cc,DAT_008cd7c8,DAT_008cd7c4,DAT_008cd7c0,DAT_008cd790);
+  local_20 = (float)in_ST0;
+  FUN_0065f990(local_8,local_c);
+  fVar3 = DAT_008cd90c;
+  local_24 = (float)in_ST1;
+  uVar25 = DAT_008cd864;
+  FUN_00660284(local_8,local_c);
+  local_18 = (float)in_ST2;
+  if (*(int *)PTR_DAT_008de32c == local_c) {
+    FUN_00404c0c(&local_10,"You have ");
+    FUN_00404c0c(&local_14,"I have ");
+  }
+  else {
+    FUN_00404f10(&local_10,3);
+    FUN_00404f10(&local_14,3);
+  }
+  local_1c = (float)((float10)_DAT_00667c58 /
+                    SQRT(_DAT_00667c4c + (float10)*(int *)(local_c + 0x72c)));
+  local_20 = (local_20 * local_1c) / _DAT_008cd66c;
+  local_24 = local_24 * local_1c;
+  if ((local_20 == _DAT_00667c5c) && (*(char *)(local_c + 0x5b6) == '\0')) goto LAB_00667bc4;
+  if (*(char *)(local_c + 0x5b6) == '\0') {
+    FUN_00403384();
+    if (in_ST3 < (float10)local_20 / (float10)_DAT_00667e28) {
+      DAT_008e0e04 = *(int *)(local_c + 0x618);
+      DAT_008e0e08 = *(int *)(local_c + 0x72c);
+      fVar7 = (float10)*(int *)(local_c + 0x618) / _DAT_0066807c;
+      iVar5 = FUN_00402dbc();
+      if (iVar5 >> 0x1f != extraout_EDX) {
+        iVar5 = thunk_FUN_00402974();
+      }
+      *(int *)(local_c + 0x618) = iVar5;
+      fVar8 = (float10)*(int *)(local_c + 0x72c) / _DAT_00668088;
+      iVar5 = FUN_00402dbc();
+      if (iVar5 >> 0x1f != extraout_EDX_00) {
+        iVar5 = thunk_FUN_00402974();
+      }
+      *(int *)(local_c + 0x72c) = iVar5;
+      uVar4 = DAT_008e0e04 - *(int *)(*(int *)PTR_DAT_008de32c + 0x618);
+      if (SBORROW4(DAT_008e0e04,*(int *)(*(int *)PTR_DAT_008de32c + 0x618))) {
+        uVar4 = thunk_FUN_00402974();
+      }
+      uVar6 = (int)uVar4 >> 0x1f;
+      iVar5 = (uVar4 ^ uVar6) - uVar6;
+      if (SBORROW4(uVar4 ^ uVar6,uVar6)) {
+        iVar5 = thunk_FUN_00402974();
+      }
+      piVar1 = (int *)(local_c + 0xac);
+      iVar2 = *piVar1;
+      *piVar1 = *piVar1 + iVar5;
+      if (SCARRY4(iVar2,iVar5)) {
+        thunk_FUN_00402974();
+      }
+      uVar4 = DAT_008e0e08 - *(int *)(*(int *)PTR_DAT_008de32c + 0x72c);
+      if (SBORROW4(DAT_008e0e08,*(int *)(*(int *)PTR_DAT_008de32c + 0x72c))) {
+        uVar4 = thunk_FUN_00402974();
+      }
+      uVar6 = (int)uVar4 >> 0x1f;
+      iVar5 = (uVar4 ^ uVar6) - uVar6;
+      if (SBORROW4(uVar4 ^ uVar6,uVar6)) {
+        iVar5 = thunk_FUN_00402974();
+      }
+      piVar1 = (int *)(local_c + 0xb0);
+      iVar2 = *piVar1;
+      *piVar1 = *piVar1 + iVar5;
+      if (SCARRY4(iVar2,iVar5)) {
+        thunk_FUN_00402974();
+      }
+      FUN_00403384();
+      if ((float10)local_24 / (_DAT_00667c4c + (float10)local_20 * (float10)_DAT_008cd66c) <= fVar8)
+      {
+        if (*(int *)PTR_DAT_008de32c == local_c) {
+          FUN_0040c0a0("###,###,##0",&local_80);
+          FUN_00404f10(&local_7c,0xb);
+          uVar20 = local_7c;
+          FUN_00404e9c(&local_84,local_10,"bacterial meningitis.");
+          FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_84,uVar20);
+          FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"You have bacterial meningitis.");
+        }
+        *(undefined1 *)(local_c + 0x5b6) = 1;
+        FUN_00403384();
+        if (_DAT_006680dc <= fVar7) {
+          FUN_00403384();
+          if (_DAT_00668144 <= in_ST4) {
+            FUN_00403384();
+            if ((in_ST5 < _DAT_00668518) &&
+               (*(int *)(local_c + 0x7ac) = *(int *)(local_c + 0x7ac) / 5,
+               *(char *)(local_c + 0xc) == '\0')) {
+              fVar7 = (float10)_DAT_00667e28 / (float10)local_20;
+              FUN_0040c0a0("###,###,##0",&local_ac,5,SUB104(fVar7,0),(int)((unkuint10)fVar7 >> 0x20)
+                           ,(short)((unkuint10)fVar7 >> 0x40));
+              FUN_00404f10(&local_a8,0xb);
+              uVar20 = local_a8;
+              FUN_00404e9c(&local_b0,local_10,"become mentally retarded due to meningitis.");
+              FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_b0,uVar20);
+              if (*(int *)PTR_DAT_008de32c == local_c) {
+                FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"I\'ve become mentally retarded.");
+              }
+              else {
+                FUN_00404e9c(&local_b4,local_14,"become mentally retarded.");
+                FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_b4);
+              }
+            }
+          }
+          else {
+            *(undefined1 *)(local_c + 0xbd) = 1;
+            if (*(char *)(local_c + 0xc) == '\0') {
+              FUN_0040c0a0("###,###,##0",&local_9c);
+              FUN_00404f10(&local_98,0xb);
+              uVar20 = local_98;
+              FUN_00404e9c(&local_a0,local_10,"seizure disorder due to meningitis.");
+              FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_a0,uVar20);
+              if (*(int *)PTR_DAT_008de32c == local_c) {
+                FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"I\'ve got seizure disorder.");
+              }
+              else {
+                FUN_00404e9c(&local_a4,local_14,"seizure disorder.");
+                FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_a4);
+              }
+            }
+          }
+        }
+        else if (*(char *)(local_c + 0xc) == '\0') {
+          FUN_0040c0a0("###,###,##0",&local_8c);
+          FUN_00404f10(&local_88,0xb);
+          uVar20 = local_88;
+          FUN_00404e9c(&local_90,local_10,"gone deaf from bacterial meningitis.");
+          FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_90,uVar20);
+          if (*(int *)PTR_DAT_008de32c == local_c) {
+            FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"I\'ve gone deaf.");
+          }
+          else {
+            FUN_00404e9c(&local_94,local_14,"gone deaf.");
+            FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_94);
+          }
+        }
+      }
+      else {
+        *(undefined4 *)(local_c + 0x618) = 0;
+        if (*(char *)(local_c + 0xc) == '\0') {
+          uVar24 = 0;
+          pcVar23 = 
+          "Meningitis is an inflammation of the meninges, the membranes covering the brain and spinal cord. Bacteria produce the most life-threatening forms of meningitis. Bacterial meningitis occurs when normally occuring bacteria invade the bloodstream eventually reach the brain lining, where they multiply and cause pus to form and swelling to occur. immediate treatment with antibiotics is required, without which the patient may die.\r\rAbout 1 in every "
+          ;
+          FUN_0040c0a0("###,###,##0",&local_60);
+          uVar22 = (undefined2)local_60;
+          pcVar21 = " people in your ";
+          uVar20 = *(undefined4 *)(local_c + 0x660);
+          pcVar19 = "\'s age group, sex, and socio-economic class in ";
+          pcVar17 = " dies from bacterial meningitis each year.";
+          puVar16 = &DAT_00667ed0;
+          puVar15 = &DAT_00667ed0;
+          pcVar14 = 
+          "Calculated estimate based on sources: Encyclopedia Britannica CD 1999, (c) 1994-1999 Encyclopedia Britannica, Inc. "
+          ;
+          pcVar13 = 
+          "and Global Health Statistics by Christopher J. L. Murray and Alan D. Lopez, (c) 1996 World Health Organization"
+          ;
+          uVar18 = DAT_008e0e0c;
+          FUN_00404f10(&local_5c,0xb);
+          pcVar10 = "died at age ";
+          puVar11 = local_10;
+          uVar12 = local_5c;
+          FUN_0040a09c(*(undefined4 *)(local_c + 8),&local_68);
+          uVar9 = local_68;
+          FUN_00404f10(&local_64,4);
+          FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_64," from bacterial meningitis.",uVar9,
+                       pcVar10,puVar11,uVar12,pcVar13,pcVar14,puVar15,puVar16,pcVar17,uVar18,pcVar19
+                       ,uVar20,pcVar21,uVar22,pcVar23,uVar24);
+          if (*(int *)PTR_DAT_008de32c == local_c) {
+            FUN_0040a09c(*(undefined4 *)(local_c + 8),&local_70);
+            FUN_00404f10(&local_6c,3);
+            FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_6c);
+          }
+          else {
+            FUN_0040a09c(*(undefined4 *)(local_c + 8),&local_78);
+            FUN_00404f10(&local_74,4);
+            FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_74);
+          }
+        }
+        FUN_00793c54(local_c);
+      }
+    }
+  }
+  else {
+    FUN_00403384();
+    if ((float10)local_24 / (_DAT_00667c4c + (float10)local_20 * (float10)_DAT_008cd66c) <= in_ST3)
+    {
+      FUN_00403384();
+      if (in_ST4 <= (float10)local_18) {
+LAB_006673b5:
+        FUN_00403384();
+        if (((float10)_DAT_0066801c / (float10)local_18 <= in_ST5) || (local_18 <= _DAT_0066801c))
+        goto LAB_00667b64;
+      }
+      else if (_DAT_0066801c <= local_18) goto LAB_006673b5;
+      *(undefined1 *)(local_c + 0x5b6) = 0;
+      piVar1 = (int *)(local_c + 0x618);
+      iVar5 = *piVar1;
+      *piVar1 = *piVar1 + *(int *)(local_c + 0xac);
+      if (SCARRY4(iVar5,*(int *)(local_c + 0xac))) {
+        thunk_FUN_00402974();
+      }
+      *(undefined4 *)(local_c + 0xac) = 0;
+      piVar1 = (int *)(local_c + 0x72c);
+      iVar5 = *piVar1;
+      *piVar1 = *piVar1 + *(int *)(local_c + 0xb0);
+      if (SCARRY4(iVar5,*(int *)(local_c + 0xb0))) {
+        thunk_FUN_00402974();
+      }
+      *(undefined4 *)(local_c + 0xb0) = 0;
+      if (100 < *(int *)(local_c + 0x618)) {
+        *(undefined4 *)(local_c + 0x618) = 100;
+      }
+      if (*(char *)(local_c + 0xc) == '\0') {
+        FUN_0040c0a0("###,###,##0",&local_50);
+        FUN_00404f10(&local_4c,0xb);
+        uVar20 = local_4c;
+        FUN_00404e9c(&local_54,local_10,"been cured of bacterial meningitis.");
+        FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_54,uVar20);
+        FUN_00404e9c(&local_58,local_14,"been cured of bacterial meningitis.");
+        FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_58);
+      }
+    }
+    else {
+      *(undefined4 *)(local_c + 0x618) = 0;
+      if (*(char *)(local_c + 0xc) == '\0') {
+        uVar24 = 0;
+        pcVar23 = 
+        "Meningitis is an inflammation of the meninges, the membranes covering the brain and spinal cord. Bacteria produce the most life-threatening forms of meningitis. Bacterial meningitis occurs when normally occuring bacteria invade the bloodstream eventually reach the brain lining, where they multiply and cause pus to form and swelling to occur. immediate treatment with antibiotics is required, without which the patient may die.\r\rAbout 1 in every "
+        ;
+        FUN_0040c0a0("###,###,##0",&local_30);
+        uVar22 = (undefined2)local_30;
+        pcVar21 = " people in your ";
+        uVar20 = *(undefined4 *)(local_c + 0x660);
+        pcVar19 = "\'s age group, sex, and socio-economic class in ";
+        pcVar17 = " dies from bacterial meningitis each year.";
+        puVar16 = &DAT_00667ed0;
+        puVar15 = &DAT_00667ed0;
+        pcVar14 = 
+        "Calculated estimate based on sources: Encyclopedia Britannica CD 1999, (c) 1994-1999 Encyclopedia Britannica, Inc. "
+        ;
+        pcVar13 = 
+        "and Global Health Statistics by Christopher J. L. Murray and Alan D. Lopez, (c) 1996 World Health Organization"
+        ;
+        uVar18 = DAT_008e0e0c;
+        FUN_00404f10(&local_2c,0xb);
+        pcVar10 = "died at age ";
+        puVar11 = local_10;
+        uVar12 = local_2c;
+        FUN_0040a09c(*(undefined4 *)(local_c + 8),&local_38);
+        uVar9 = local_38;
+        FUN_00404f10(&local_34,4);
+        FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_34," from bacterial meningitis.",uVar9,
+                     pcVar10,puVar11,uVar12,pcVar13,pcVar14,puVar15,puVar16,pcVar17,uVar18,pcVar19,
+                     uVar20,pcVar21,uVar22,pcVar23,uVar24);
+        if (*(int *)PTR_DAT_008de32c == local_c) {
+          FUN_0040a09c(*(undefined4 *)(local_c + 8),&local_40);
+          FUN_00404f10(&local_3c,3);
+          FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_3c);
+        }
+        else {
+          FUN_0040a09c(*(undefined4 *)(local_c + 8),&local_48);
+          FUN_00404f10(&local_44,4);
+          FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_44);
+        }
+      }
+      FUN_00793c54(local_c);
+    }
+  }
+LAB_00667b64:
+  if (100 < *(int *)(local_c + 0x618)) {
+    *(undefined4 *)(local_c + 0x618) = 100;
+  }
+  if (*(int *)(local_c + 0x618) < 0) {
+    *(undefined4 *)(local_c + 0x618) = 0;
+  }
+  if (100 < *(int *)(local_c + 0x72c)) {
+    *(undefined4 *)(local_c + 0x72c) = 100;
+  }
+  if (*(int *)(local_c + 0x72c) < 0) {
+    *(undefined4 *)(local_c + 0x72c) = 0;
+  }
+LAB_00667bc4:
+  *in_FS_OFFSET = fVar3;
+  FUN_00404b98(&local_b4,0x23,uVar25,&LAB_00667bf6);
+  FUN_00404b98(&local_14,2);
+  return;
+}
+

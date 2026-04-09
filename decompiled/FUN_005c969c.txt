@@ -1,0 +1,33 @@
+
+void FUN_005c969c(int param_1,int param_2)
+
+{
+  undefined2 extraout_var;
+  undefined *puVar1;
+  undefined4 uStack_124;
+  undefined4 uStack_120;
+  undefined1 *puStack_11c;
+  int iStack_118;
+  undefined4 uStack_114;
+  int iStack_110;
+  undefined *puStack_10c;
+  
+  puStack_10c = &DAT_005c9730;
+  uStack_114 = 0;
+  puStack_11c = &LAB_005c9778;
+  uStack_120 = 1;
+  uStack_124 = 1;
+  iStack_118 = param_1;
+  iStack_110 = param_2;
+  FUN_00576ab8(CONCAT22((short)((uint)*(int *)(param_1 + 0x104) >> 0x10),0x2743),
+               *(int *)(param_1 + 0x104) + 0x10c,param_1 + 0x110);
+  if (*(char *)(param_2 + 0x236) != '\x04') {
+    puVar1 = &DAT_005c9744;
+    FUN_005aad48(param_1,&uStack_124);
+    FUN_00594f8c(DAT_008cc4d4,CONCAT22(extraout_var,0x2743),&DAT_005c9744,&DAT_005c9744,
+                 &DAT_005c9744,".filter expression must be a boolean expression",&DAT_005c9744,
+                 &DAT_005c9744,param_1 + 0x110,&uStack_124,puVar1);
+  }
+  return;
+}
+

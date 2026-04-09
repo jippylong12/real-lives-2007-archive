@@ -1,0 +1,51 @@
+
+undefined4 FUN_0058f108(char param_1,char param_2)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = 0;
+  if ((((param_1 == '\x01') || (param_1 == '\x03')) || (param_1 == '\t')) || (param_1 == '\x0f')) {
+    if ((param_1 == '\x01') && (param_2 == '2')) {
+      uVar1 = 0x27;
+    }
+    else {
+      uVar1 = 0x201;
+    }
+  }
+  else {
+    switch(param_1) {
+    case '\x02':
+      uVar1 = 4;
+      break;
+    case '\x04':
+      uVar1 = 2;
+      break;
+    case '\x05':
+      uVar1 = 2;
+      break;
+    case '\x06':
+      uVar1 = 4;
+      break;
+    case '\a':
+      uVar1 = 8;
+      break;
+    case '\b':
+      uVar1 = 0x22;
+      break;
+    case '\n':
+      uVar1 = 4;
+      break;
+    case '\v':
+      uVar1 = 8;
+      break;
+    case '\f':
+      uVar1 = 2;
+      break;
+    case '\x12':
+      uVar1 = 8;
+    }
+  }
+  return uVar1;
+}
+

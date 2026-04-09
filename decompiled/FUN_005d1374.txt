@@ -1,0 +1,15 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_005d1374(int param_1,undefined4 param_2)
+
+{
+  FUN_005aab6c(param_2,param_1 + 0x185);
+  *(int *)(param_1 + 0x185) = *(int *)(param_1 + 0x185) + 1;
+  FUN_005aab6c(param_2,param_1 + 0x18d);
+  FUN_005aab6c(param_2,param_1 + 0x1a7);
+  *(double *)(param_1 + 0x1a7) = *(double *)(param_1 + 0x1a7) - (double)_DAT_005d13cc;
+  FUN_005aab6c(param_2,param_1 + 0x191);
+  return;
+}
+

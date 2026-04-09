@@ -1,0 +1,16 @@
+
+FARPROC FUN_00411e1c(LPCSTR param_1,FARPROC param_2,undefined4 param_3,int param_4)
+
+{
+  undefined4 local_10;
+  
+  local_10 = param_2;
+  if (*(int *)(param_4 + -4) != 0) {
+    local_10 = GetProcAddress(*(HMODULE *)(param_4 + -4),param_1);
+    if (local_10 == (FARPROC)0x0) {
+      local_10 = param_2;
+    }
+  }
+  return local_10;
+}
+

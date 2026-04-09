@@ -1,0 +1,30 @@
+
+void FUN_00649fb4(int param_1,byte param_2)
+
+{
+  int *piVar1;
+  int iVar2;
+  int iVar3;
+  undefined1 local_9;
+  
+  if (*(char *)(*(int *)(param_1 + 700) + 0x15) != '\0') {
+    piVar1 = *(int **)(param_1 + 700);
+    local_9 = param_2;
+    if ((param_2 & 4) != 0) {
+      iVar2 = (**(code **)(*piVar1 + 0x28))();
+      (**(code **)(**(int **)(param_1 + 700) + 0x40))(*(int **)(param_1 + 700),-1 - iVar2);
+      local_9 = param_2 & 0xfb;
+    }
+    if ((local_9 & 8) != 0) {
+      iVar2 = (**(code **)(*piVar1 + 0x38))();
+      iVar3 = (**(code **)(*piVar1 + 0x28))();
+      (**(code **)(**(int **)(param_1 + 700) + 0x40))(*(int **)(param_1 + 700),iVar2 - iVar3);
+      local_9 = local_9 & 0xf7;
+    }
+    if (DAT_0064a048 != local_9) {
+      FUN_004dd6e0(param_1,local_9);
+    }
+  }
+  return;
+}
+

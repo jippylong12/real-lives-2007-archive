@@ -1,0 +1,12 @@
+
+bool FUN_0040accc(undefined4 param_1)
+
+{
+  LPCSTR lpPathName;
+  BOOL BVar1;
+  
+  lpPathName = (LPCSTR)FUN_00405050(param_1);
+  BVar1 = SetCurrentDirectoryA(lpPathName);
+  return BVar1 != 0;
+}
+

@@ -1,0 +1,9 @@
+
+void FUN_00515c28(undefined4 param_1,uint param_2)
+
+{
+  FUN_00515bd8(param_1,(int)param_2 >> 8 & 0xff);
+  FUN_00515bd8(param_1,param_2 & 0xff);
+  return;
+}
+

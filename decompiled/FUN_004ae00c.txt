@@ -1,0 +1,31 @@
+
+void FUN_004ae00c(undefined4 param_1,int *param_2)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  code *pcVar3;
+  undefined4 uVar4;
+  undefined1 *puVar5;
+  undefined1 *puVar6;
+  
+  puVar6 = &LAB_004aeb88;
+  puVar5 = &LAB_004afaec;
+  uVar4 = param_1;
+  uVar2 = param_1;
+  uVar1 = FUN_004adf2c();
+  (**(code **)(*param_2 + 4))(param_2,"AttributeSet",uVar1,puVar5,uVar4,puVar6,uVar2);
+  puVar6 = &LAB_004aebe4;
+  puVar5 = &LAB_004afb0c;
+  uVar4 = param_1;
+  uVar2 = param_1;
+  uVar1 = FUN_004adf74();
+  (**(code **)(*param_2 + 4))(param_2,"Calculated",uVar1,puVar5,uVar4,puVar6,uVar2);
+  pcVar3 = FUN_004aec08;
+  puVar5 = &LAB_004afb28;
+  uVar4 = param_1;
+  uVar2 = FUN_004adfc0();
+  (**(code **)(*param_2 + 4))(param_2,"Lookup",uVar2,puVar5,param_1,pcVar3,uVar4);
+  return;
+}
+

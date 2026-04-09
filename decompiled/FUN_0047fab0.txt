@@ -1,0 +1,34 @@
+
+void FUN_0047fab0(undefined4 param_1,undefined4 param_2)
+
+{
+  undefined1 *puVar1;
+  IStream *pIVar2;
+  IStream *pstm;
+  HIMAGELIST p_Var3;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_28;
+  undefined1 *puStack_24;
+  undefined1 *puStack_20;
+  
+  puStack_20 = (undefined1 *)0x0;
+  puStack_24 = (undefined1 *)0x47face;
+  pIVar2 = (IStream *)FUN_0042bfe0(PTR_PTR_0041e8f8,1,param_2);
+  puStack_24 = &LAB_0047fb0f;
+  uStack_28 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_28;
+  pstm = pIVar2;
+  if (pIVar2 != (IStream *)0x0) {
+    pstm = pIVar2 + 5;
+  }
+  puStack_20 = &stack0xfffffffc;
+  p_Var3 = ImageList_Read(pstm);
+  FUN_0047e5d4(param_1,p_Var3);
+  puVar1 = puStack_20;
+  *in_FS_OFFSET = uStack_28;
+  puStack_20 = &LAB_0047fb16;
+  puStack_24 = (undefined1 *)0x47fb0e;
+  FUN_00403d60(pIVar2,uStack_28,puVar1);
+  return;
+}
+

@@ -1,0 +1,10 @@
+
+void FUN_004bb004(int *param_1)
+
+{
+  if (0 < param_1[0x14]) {
+    (**(code **)(*param_1 + 0x188))(param_1,param_1[0x15]);
+  }
+  return;
+}
+

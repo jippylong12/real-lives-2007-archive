@@ -1,0 +1,16 @@
+
+undefined4 FUN_00566908(undefined4 param_1)
+
+{
+  char cVar1;
+  
+  cVar1 = FUN_005668e4(param_1);
+  if (cVar1 == '\0') {
+    cVar1 = FUN_00566900(param_1);
+    if (cVar1 == '\0') {
+      return 0;
+    }
+  }
+  return 1;
+}
+

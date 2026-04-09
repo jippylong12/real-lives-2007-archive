@@ -1,0 +1,12 @@
+
+BOOL __stdcall IsAccelerator(HACCEL hAccel,int cAccelEntries,LPMSG lpMsg,WORD *lpwCmd)
+
+{
+  BOOL BVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x0041d5e4. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  BVar1 = IsAccelerator(hAccel,cAccelEntries,lpMsg,lpwCmd);
+  return BVar1;
+}
+

@@ -1,0 +1,12 @@
+
+int __stdcall GetRgnBox(HRGN hrgn,LPRECT lprc)
+
+{
+  int iVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x00407a2c. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  iVar1 = GetRgnBox(hrgn,lprc);
+  return iVar1;
+}
+

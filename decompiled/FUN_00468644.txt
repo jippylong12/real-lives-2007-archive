@@ -1,0 +1,11 @@
+
+void FUN_00468644(int param_1,int param_2)
+
+{
+  FUN_00468458(param_1,param_2);
+  FUN_004928e8(param_1,param_2,"BUTTON");
+  *(uint *)(param_2 + 4) =
+       *(uint *)(param_2 + 4) | *(uint *)(&DAT_008c5f18 + (uint)*(byte *)(param_1 + 0x210) * 4);
+  return;
+}
+

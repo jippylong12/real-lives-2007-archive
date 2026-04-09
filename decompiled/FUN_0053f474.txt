@@ -1,0 +1,49 @@
+
+undefined4 FUN_0053f474(int param_1)
+
+{
+  bool bVar1;
+  bool bVar2;
+  char cVar3;
+  int iVar4;
+  undefined4 uVar5;
+  int iVar6;
+  int iVar7;
+  
+  bVar2 = false;
+  bVar1 = false;
+  iVar6 = *(int *)(*(int *)(param_1 + 0x678) + 8);
+  if (-1 < iVar6 + -1) {
+    iVar7 = 0;
+    do {
+      iVar4 = FUN_00420bf8(*(undefined4 *)(param_1 + 0x678),iVar7);
+      if (*(char *)(iVar4 + 0x31c) == '\0') {
+        if (*(char *)(iVar4 + 0x31b) == '\0') {
+          bVar2 = true;
+        }
+        else if (*(int *)(iVar4 + 0x424) == 0) {
+          bVar2 = true;
+        }
+        else {
+          cVar3 = FUN_0057d32c(*(undefined4 *)(iVar4 + 0x424));
+          if (cVar3 != '\0') {
+            bVar2 = true;
+          }
+        }
+      }
+      else {
+        bVar1 = true;
+      }
+      iVar7 = iVar7 + 1;
+      iVar6 = iVar6 + -1;
+    } while (iVar6 != 0);
+  }
+  if ((!bVar1) || (bVar2)) {
+    uVar5 = 0;
+  }
+  else {
+    uVar5 = 1;
+  }
+  return uVar5;
+}
+

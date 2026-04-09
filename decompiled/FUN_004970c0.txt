@@ -1,0 +1,41 @@
+
+void FUN_004970c0(int param_1)
+
+{
+  BOOL BVar1;
+  uint uVar2;
+  WINDOWPLACEMENT local_48;
+  undefined1 local_1c [12];
+  int local_10;
+  HWND local_c;
+  int local_8;
+  
+  local_8 = param_1;
+  BVar1 = IsIconic(*(HWND *)(param_1 + 0x180));
+  if (BVar1 == 0) {
+    GetWindowRect(*(HWND *)(local_8 + 0x180),(LPRECT)local_1c);
+  }
+  else {
+    local_48.length = 0x2c;
+    GetWindowPlacement(*(HWND *)(local_8 + 0x180),&local_48);
+    local_1c._0_4_ = local_48.rcNormalPosition.left;
+    local_1c._4_4_ = local_48.rcNormalPosition.top;
+    local_1c._8_4_ = local_48.rcNormalPosition.right;
+    local_10 = local_48.rcNormalPosition.bottom;
+  }
+  uVar2 = GetWindowLongA(*(HWND *)(local_8 + 0x180),-0x10);
+  if ((uVar2 & 0x40000000) != 0) {
+    local_c = (HWND)GetWindowLongA(*(HWND *)(local_8 + 0x180),-8);
+    if (local_c != (HWND)0x0) {
+      ScreenToClient(local_c,(LPPOINT)local_1c);
+      ScreenToClient(local_c,(LPPOINT)(local_1c + 8));
+    }
+  }
+  *(undefined4 *)(local_8 + 0x40) = local_1c._0_4_;
+  *(undefined4 *)(local_8 + 0x44) = local_1c._4_4_;
+  *(undefined4 *)(local_8 + 0x48) = local_1c._8_4_ - local_1c._0_4_;
+  *(int *)(local_8 + 0x4c) = local_10 - local_1c._4_4_;
+  FUN_0048d4e4(local_8);
+  return;
+}
+

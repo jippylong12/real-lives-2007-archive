@@ -1,0 +1,16 @@
+
+void FUN_005492d8(undefined4 param_1,int param_2)
+
+{
+  int local_8;
+  
+  local_8 = param_2;
+  FUN_00545478(param_1,&local_8,4);
+  FUN_00545478(param_1,local_8 + 0x111,*(undefined1 *)(local_8 + 0x110));
+  FUN_00545478(param_1,local_8 + 0x21d,1);
+  FUN_00545478(param_1,local_8 + 0x222,1);
+  FUN_00545478(param_1,local_8 + 0x220,1);
+  FUN_00545478(param_1,local_8 + 0x221,1);
+  return;
+}
+

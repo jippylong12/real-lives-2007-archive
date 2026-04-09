@@ -1,0 +1,19 @@
+
+void FUN_0047d4cc(int param_1)
+
+{
+  tagPOINT local_10;
+  int local_8;
+  
+  local_8 = param_1;
+  FUN_0047d35c(param_1);
+  if (*(char *)(local_8 + 0x89) == '\0') {
+    GetCursorPos(&local_10);
+    FUN_0047d878(local_8,&local_10);
+  }
+  else if (*(char *)(local_8 + 0x89) == '\x01') {
+    FUN_0047d510(local_8);
+  }
+  return;
+}
+

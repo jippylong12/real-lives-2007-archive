@@ -1,0 +1,12 @@
+
+void FUN_0047de3c(undefined4 param_1)
+
+{
+  undefined *puVar1;
+  
+  puVar1 = PTR_DAT_008decf0;
+  *(undefined4 *)(PTR_DAT_008decf0 + 4) = param_1;
+  *(undefined1 **)puVar1 = &LAB_0047de18;
+  return;
+}
+

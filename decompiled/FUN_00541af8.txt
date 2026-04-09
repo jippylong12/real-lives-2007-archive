@@ -1,0 +1,57 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_00541af8(int param_1,int param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined2 extraout_var;
+  undefined4 *puVar3;
+  undefined4 *puVar4;
+  undefined4 *in_FS_OFFSET;
+  byte bVar5;
+  undefined *in_stack_ffffffc0;
+  undefined *in_stack_ffffffc8;
+  undefined4 uStack_20;
+  undefined1 *puStack_1c;
+  undefined1 *puStack_18;
+  undefined4 local_8;
+  
+  bVar5 = 0;
+  puStack_18 = &stack0xfffffffc;
+  local_8 = 0;
+  puStack_1c = &LAB_00541bc8;
+  uStack_20 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_20;
+  iVar1 = *(int *)(*(int *)(param_1 + 4) + 0x10c);
+  *(undefined4 *)(iVar1 + 0x20a) = _DAT_00541bd8;
+  *(undefined4 *)(iVar1 + 0x20e) = s_value_expression_00541bd9._3_4_;
+  *(undefined4 *)(iVar1 + 0x212) = s_value_expression_00541bd9._7_4_;
+  *(undefined4 *)(iVar1 + 0x216) = s_value_expression_00541bd9._11_4_;
+  *(char *)(iVar1 + 0x21a) = s_value_expression_00541bd9[0xf];
+  FUN_00582440(iVar1);
+  iVar2 = FUN_0058c578(iVar1,DAT_00541bec);
+  *(int *)(param_2 + 0x108) = iVar2;
+  if (iVar2 == 0) {
+    in_stack_ffffffc8 = &DAT_00541bf4;
+    in_stack_ffffffc0 = &DAT_00541bf0;
+    FUN_00594f8c(*(undefined4 *)PTR_DAT_008de2c4,CONCAT22(extraout_var,0x2ead),&DAT_00541bf0,
+                 &DAT_00541bf0,&DAT_00541bf0,&DAT_00541bf4,&DAT_00541bf0,&DAT_00541bf0,&DAT_00541bf0
+                 ,&DAT_00541bf0,&DAT_00541bf0);
+  }
+  FUN_00582c8c(iVar1,&local_8);
+  FUN_00404e2c(param_2 + 8,local_8,0xff);
+  puVar3 = (undefined4 *)(iVar1 + 0x20e + (uint)bVar5 * -8);
+  *(undefined4 *)(iVar1 + 0x20a) = s_SQL_statement_00541c10._0_4_;
+  puVar4 = puVar3 + (uint)bVar5 * -2 + 1;
+  *puVar3 = *(undefined4 *)("\rSQL statement" + (uint)bVar5 * -8 + 4);
+  *puVar4 = *(undefined4 *)("\rSQL statement" + (uint)bVar5 * -8 + (uint)bVar5 * -8 + 8);
+  *(undefined2 *)(puVar4 + (uint)bVar5 * -2 + 1) =
+       *(undefined2 *)
+        ("\rSQL statement" + (uint)bVar5 * -8 + (uint)bVar5 * -8 + 8 + ((uint)bVar5 * -2 + 1) * 4);
+  *in_FS_OFFSET = in_stack_ffffffc0;
+  FUN_00404b74(&local_8,in_stack_ffffffc0,in_stack_ffffffc8,&LAB_00541bcf);
+  return;
+}
+

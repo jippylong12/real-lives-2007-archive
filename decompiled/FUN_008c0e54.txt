@@ -1,0 +1,168 @@
+
+void FUN_008c0e54(int param_1)
+
+{
+  char cVar1;
+  int *piVar2;
+  int iVar3;
+  undefined4 *in_FS_OFFSET;
+  undefined1 uVar4;
+  undefined4 uVar5;
+  char *pcVar6;
+  char *pcVar7;
+  undefined4 uStack_28;
+  undefined1 *puStack_24;
+  undefined1 *puStack_20;
+  undefined4 local_1c;
+  undefined4 local_18;
+  undefined4 local_14;
+  undefined4 local_10;
+  undefined4 uStack_c;
+  int local_8;
+  
+  puStack_20 = &stack0xfffffffc;
+  uStack_c = 0;
+  local_10 = 0;
+  local_14 = 0;
+  local_18 = 0;
+  local_1c = 0;
+  puStack_24 = &LAB_008c12f7;
+  uStack_28 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_28;
+  local_8 = param_1;
+  piVar2 = (int *)FUN_004b9984(*(undefined4 *)(param_1 + 0x530),"CIACountryCode");
+  (**(code **)(*piVar2 + 0x60))(piVar2,&local_10);
+  FUN_00404e9c(*(int *)(local_8 + 0x4f4) + 0x1c0,"http://education.yahoo.com/reference/factbook/",
+               local_10);
+  pcVar7 = "http://www.encyclopedia.com/html/section/";
+  piVar2 = (int *)FUN_004b9984(*(undefined4 *)(DAT_008e3db0 + 0x530),"EncyclopediaHistoryName");
+  (**(code **)(*piVar2 + 0x60))(piVar2,&local_14,*piVar2,pcVar7);
+  pcVar7 = "_history.asp";
+  uVar5 = local_14;
+  FUN_00404f10(*(int *)(local_8 + 0x4f8) + 0x1c0,3);
+  pcVar6 = "http://www.picturesofplaces.com/";
+  piVar2 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"PicturesCode");
+  (**(code **)(*piVar2 + 0x60))(piVar2,&local_18,*piVar2,pcVar6,pcVar7,uVar5);
+  pcVar7 = ".html";
+  uVar5 = local_18;
+  FUN_00404f10(*(int *)(local_8 + 0x4fc) + 0x1c0,3);
+  piVar2 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"LonelyPlanetCode");
+  (**(code **)(*piVar2 + 0x60))(piVar2,&local_1c,*piVar2,pcVar7,uVar5);
+  iVar3 = *(int *)(local_8 + 0x514) + 0x1c0;
+  uVar4 = iVar3 == 0;
+  FUN_00404e9c(iVar3,"http://www.lonelyplanet.com/worldguide/destinations/",local_1c);
+  FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x71c),"Hindu");
+  if ((bool)uVar4) {
+    FUN_00404bc8(*(int *)(local_8 + 0x518) + 0x1c0,"http://www.religioustolerance.org/hinduism.htm")
+    ;
+  }
+  else {
+    FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x71c),"muslim");
+    if (!(bool)uVar4) {
+      FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x71c),"moslem");
+      if (!(bool)uVar4) {
+        FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x71c),"Sunni Muslim");
+        if (!(bool)uVar4) {
+          FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x71c),"jewish");
+          if (!(bool)uVar4) {
+            FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x71c),"Judaism");
+            if (!(bool)uVar4) {
+              FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x71c),"Jewish");
+              if (!(bool)uVar4) {
+                FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x71c),"christian");
+                if (!(bool)uVar4) {
+                  FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x71c),"Christian");
+                  if (!(bool)uVar4) {
+                    FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x71c),"protestant");
+                    if (!(bool)uVar4) {
+                      FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x71c),
+                                   "roman catholic");
+                      if (!(bool)uVar4) {
+                        FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x71c),
+                                     "Roman Catholic");
+                        if (!(bool)uVar4) {
+                          FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x71c),"catholic")
+                          ;
+                          if (!(bool)uVar4) {
+                            FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x71c),
+                                         "Russian Orthodox");
+                            if (!(bool)uVar4) {
+                              FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x71c),
+                                           "Greek Orthodox");
+                              if (!(bool)uVar4) {
+                                FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x71c),
+                                             "buddhist");
+                                if (!(bool)uVar4) {
+                                  FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x71c),
+                                               "Buddhist");
+                                  if (!(bool)uVar4) {
+                                    FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x71c),
+                                                 &DAT_008c16e0);
+                                    if (!(bool)uVar4) {
+                                      FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x71c)
+                                                   ,&DAT_008c16f0);
+                                      if (!(bool)uVar4) {
+                                        FUN_00404f9c(*(undefined4 *)
+                                                      (*(int *)PTR_DAT_008de32c + 0x71c),"atheist");
+                                        if ((bool)uVar4) {
+                                          FUN_00404bc8(*(int *)(local_8 + 0x518) + 0x1c0,
+                                                                                                              
+                                                  "http://www.religioustolerance.org/atheism.htm");
+                                        }
+                                        else {
+                                          FUN_00404bc8(*(int *)(local_8 + 0x518) + 0x1c0,
+                                                       "http://www.religioustolerance.org");
+                                        }
+                                        goto LAB_008c1237;
+                                      }
+                                    }
+                                    FUN_00404bc8(*(int *)(local_8 + 0x518) + 0x1c0,
+                                                 "http://www.religioustolerance.org/sikhism.htm");
+                                    goto LAB_008c1237;
+                                  }
+                                }
+                                FUN_00404bc8(*(int *)(local_8 + 0x518) + 0x1c0,
+                                             "http://www.religioustolerance.org/buddhism.htm");
+                                goto LAB_008c1237;
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+                FUN_00404bc8(*(int *)(local_8 + 0x518) + 0x1c0,
+                             "http://www.religioustolerance.org/christ.htm");
+                goto LAB_008c1237;
+              }
+            }
+          }
+          FUN_00404bc8(*(int *)(local_8 + 0x518) + 0x1c0,
+                       "http://www.religioustolerance.org/judaism.htm");
+          goto LAB_008c1237;
+        }
+      }
+    }
+    FUN_00404bc8(*(int *)(local_8 + 0x518) + 0x1c0,"http://www.religioustolerance.org/islam.htm");
+  }
+LAB_008c1237:
+  cVar1 = FUN_008c17f8();
+  if (cVar1 == '\0') {
+    (**(code **)(**(int **)(local_8 + 0x4f4) + 100))(*(int **)(local_8 + 0x4f4),0);
+    (**(code **)(**(int **)(local_8 + 0x4f8) + 100))(*(int **)(local_8 + 0x4f8),0);
+    (**(code **)(**(int **)(local_8 + 0x4fc) + 100))(*(int **)(local_8 + 0x4fc),0);
+    (**(code **)(**(int **)(local_8 + 0x514) + 100))(*(int **)(local_8 + 0x514),0);
+    (**(code **)(**(int **)(local_8 + 0x518) + 100))(*(int **)(local_8 + 0x518),0);
+  }
+  else {
+    FUN_0047408c(*(undefined4 *)PTR_DAT_008deb14,1);
+    FUN_00457064(*(undefined4 *)(*(int *)PTR_DAT_008deb14 + 0x2f8),0x32);
+    FUN_00457064(*(undefined4 *)(*(int *)PTR_DAT_008deb14 + 0x2f8),100);
+    FUN_0047408c(*(undefined4 *)PTR_DAT_008deb14,0);
+  }
+  *in_FS_OFFSET = pcVar7;
+  FUN_00404b98(&local_1c,5,pcVar6,&LAB_008c12fe);
+  return;
+}
+

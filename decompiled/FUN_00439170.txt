@@ -1,0 +1,17 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+int FUN_00439170(void)
+
+{
+  float10 in_stack_00000004;
+  undefined4 local_8;
+  
+  local_8 = FUN_00402dc8();
+  FUN_00402d98();
+  if (in_stack_00000004 < (float10)_DAT_004391a0) {
+    local_8 = local_8 + -1;
+  }
+  return local_8;
+}
+

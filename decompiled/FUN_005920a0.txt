@@ -1,0 +1,19 @@
+
+void FUN_005920a0(int param_1)
+
+{
+  *(undefined2 *)(param_1 + 0x20) = 0;
+  *(undefined4 *)(param_1 + 0x24) = 0;
+  *(undefined4 *)(param_1 + 0x28) = 0;
+  *(undefined1 *)(param_1 + 0x2c) = 0;
+  *(undefined1 *)(param_1 + 300) = 0;
+  *(undefined1 *)(param_1 + 0x22c) = 0;
+  *(undefined1 *)(param_1 + 0x32c) = 0;
+  *(undefined1 *)(param_1 + 0x42c) = 0;
+  *(undefined1 *)(param_1 + 0x52c) = 0;
+  *(undefined1 *)(param_1 + 0x62c) = 0;
+  *(undefined1 *)(param_1 + 0x72c) = 0;
+  *(undefined1 *)(param_1 + 0x82c) = 0;
+  return;
+}
+

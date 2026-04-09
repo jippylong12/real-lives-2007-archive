@@ -1,0 +1,89 @@
+
+void FUN_004d7fe4(uint *param_1,int param_2,uint param_3,char param_4,int param_5)
+
+{
+  char cVar1;
+  int iVar2;
+  DWORD cWidth;
+  HPEN pHVar3;
+  uint csz;
+  HDC hdc;
+  LOGBRUSH *plbrush;
+  POINT *apt;
+  DWORD cStyle;
+  DWORD *pDVar4;
+  LOGBRUSH local_40;
+  int local_34;
+  int local_30;
+  int local_2c;
+  LONG local_28;
+  LONG local_24;
+  int local_20;
+  POINT *local_1c;
+  uint local_18;
+  int local_14;
+  uint local_10;
+  int local_c;
+  uint *local_8;
+  
+  local_34 = *(int *)(*(int *)(*(int *)(param_5 + 0x1c) + -4) + 0x208);
+  if (*param_1 != 0) {
+    local_10 = param_3;
+    local_c = param_2;
+    local_8 = param_1;
+    FUN_0042f4ec(*(undefined4 *)(local_34 + 0x10),
+                 *(undefined4 *)(*(int *)(*(int *)(param_5 + 0x1c) + -4) + 0x244));
+    if (param_4 == '\0') {
+      FUN_0042f350(*(undefined4 *)(local_34 + 0x10),*(undefined4 *)(param_5 + 8));
+    }
+    else {
+      FUN_0042f350(*(undefined4 *)(local_34 + 0x10),*(undefined4 *)(param_5 + 0xc));
+    }
+    iVar2 = FUN_0042f4d0(*(undefined4 *)(local_34 + 0x10));
+    if (1 < iVar2) {
+      local_40.lbStyle = 0;
+      local_40.lbColor = FUN_0042f334(*(undefined4 *)(local_34 + 0x10));
+      local_40.lbHatch = 0;
+      pDVar4 = (DWORD *)0x0;
+      cStyle = 0;
+      plbrush = &local_40;
+      cWidth = FUN_0042f4d0(*(undefined4 *)(local_34 + 0x10));
+      pHVar3 = ExtCreatePen(0x12200,cWidth,plbrush,cStyle,pDVar4);
+      FUN_0042f420(*(undefined4 *)(local_34 + 0x10),pHVar3);
+    }
+    local_1c = *(POINT **)(*(int *)(param_5 + 0x1c) + -8);
+    local_14 = (*(code *)local_8[10])(local_8[0xb],local_c);
+    local_14 = local_14 + *(int *)(*(int *)(param_5 + 0x14) + local_10 * 4) + (*local_8 >> 1);
+    cVar1 = FUN_00403f5c(*(undefined4 *)(*(int *)(param_5 + 0x1c) + -4));
+    if ((cVar1 != '\0') && (local_10 == 0)) {
+      local_14 = local_14 + 1;
+    }
+    local_24 = *(LONG *)(*(int *)(param_5 + 0x14) + (local_10 ^ 1) * 4);
+    local_28 = *(LONG *)(*(int *)(param_5 + 0x14) + ((local_10 ^ 1) + 2) * 4);
+    local_20 = *(int *)(*(int *)(param_5 + 0x14) + (local_10 + 2) * 4) + *local_8;
+    local_2c = *(int *)(*(int *)(param_5 + 0x1c) + -0xc) << 2;
+    local_18 = 0;
+    do {
+      (&local_1c->x)[local_18 + local_10] = local_14;
+      (&local_1c->x)[(local_10 ^ 1) + local_18] = local_24;
+      (&local_1c[1].x)[local_18 + local_10] = local_14;
+      (&local_1c[1].x)[local_18 + (local_10 ^ 1)] = local_28;
+      local_18 = local_18 + 4;
+      do {
+        local_c = local_c + 1;
+        local_30 = (*(code *)local_8[10])(local_8[0xb],local_c);
+        local_30 = local_30 + *local_8;
+        if (0 < local_30) break;
+      } while (local_c <= (int)local_8[4]);
+      local_14 = local_14 + local_30;
+    } while (((local_14 <= local_20) && (local_c <= (int)local_8[4])) && ((int)local_18 <= local_2c)
+            );
+    csz = local_18 >> 2;
+    pDVar4 = *(DWORD **)(*(int *)(param_5 + 0x1c) + -0x10);
+    apt = local_1c;
+    hdc = (HDC)FUN_00430358(*(undefined4 *)(*(int *)(*(int *)(param_5 + 0x1c) + -4) + 0x208));
+    PolyPolyline(hdc,apt,pDVar4,csz);
+  }
+  return;
+}
+

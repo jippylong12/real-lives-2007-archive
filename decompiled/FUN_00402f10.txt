@@ -1,0 +1,16 @@
+
+DWORD FUN_00402f10(undefined4 *param_1)
+
+{
+  char cVar1;
+  DWORD DVar2;
+  
+  *(undefined2 *)(param_1 + 1) = 0xd7b0;
+  cVar1 = FUN_00402f00(*param_1);
+  if (cVar1 == '\0') {
+    DVar2 = GetLastError();
+    return DVar2;
+  }
+  return 0;
+}
+

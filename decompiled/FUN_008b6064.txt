@@ -1,0 +1,1313 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_008b6064(int param_1)
+
+{
+  float fVar1;
+  undefined4 uVar2;
+  int *piVar3;
+  int iVar4;
+  float *in_FS_OFFSET;
+  unkbyte10 in_ST0;
+  float10 fVar5;
+  float10 fVar6;
+  float10 fVar7;
+  float10 fVar8;
+  float10 fVar9;
+  float10 fVar10;
+  float10 fVar11;
+  float10 fVar12;
+  float10 in_ST1;
+  float10 in_ST2;
+  float10 in_ST3;
+  float10 in_ST4;
+  float10 in_ST5;
+  float10 in_ST6;
+  float10 in_ST7;
+  undefined4 local_15c;
+  undefined4 local_158;
+  undefined4 local_154;
+  undefined4 local_150;
+  undefined4 local_14c;
+  undefined4 local_148;
+  undefined4 local_144;
+  undefined4 local_140;
+  undefined4 local_13c;
+  undefined4 local_138;
+  undefined4 local_134;
+  undefined4 local_130;
+  undefined4 local_12c;
+  undefined4 local_128;
+  undefined4 local_124;
+  undefined4 local_120;
+  undefined4 local_11c;
+  undefined4 local_118;
+  undefined4 local_114;
+  undefined4 local_110;
+  undefined1 local_10c [4];
+  undefined4 local_108;
+  undefined1 local_104 [4];
+  undefined4 local_100;
+  undefined4 local_fc;
+  undefined4 local_f8;
+  undefined1 local_f4 [4];
+  undefined4 local_f0;
+  undefined1 local_ec [4];
+  undefined4 local_e8;
+  undefined1 local_e4 [4];
+  undefined4 local_e0;
+  undefined1 local_dc [4];
+  undefined4 local_d8;
+  undefined1 local_d4 [4];
+  undefined4 local_d0;
+  undefined1 local_cc [4];
+  undefined4 local_c8;
+  undefined1 local_c4 [4];
+  undefined4 local_c0;
+  undefined1 local_bc [4];
+  undefined4 local_b8;
+  undefined *local_b4;
+  undefined4 local_b0;
+  undefined2 local_ac;
+  undefined2 uStack_aa;
+  undefined *local_a8;
+  undefined4 local_a4;
+  undefined2 local_a0;
+  undefined2 uStack_9e;
+  undefined *local_9c;
+  undefined2 local_98;
+  undefined2 uStack_96;
+  undefined8 local_94;
+  undefined2 local_8c;
+  undefined2 uStack_8a;
+  undefined2 local_88;
+  undefined2 uStack_86;
+  undefined *local_84;
+  undefined2 local_80;
+  undefined2 uStack_7e;
+  char *local_7c;
+  undefined *local_78;
+  undefined2 local_74;
+  undefined2 uStack_72;
+  char *local_70;
+  undefined *local_6c;
+  undefined2 local_68;
+  undefined2 uStack_66;
+  undefined *local_64;
+  undefined *local_60;
+  undefined4 local_5c;
+  undefined *local_58;
+  undefined *local_54;
+  undefined4 local_50;
+  char *local_4c;
+  undefined *local_48;
+  undefined4 local_44;
+  char *local_40;
+  undefined *local_3c;
+  undefined4 local_38;
+  char *local_34;
+  undefined *local_30;
+  undefined4 local_2c;
+  char *local_28;
+  undefined *local_24;
+  undefined2 local_20;
+  undefined2 uStack_1e;
+  undefined2 local_1c;
+  undefined2 uStack_1a;
+  float local_18;
+  undefined1 *local_14;
+  undefined1 *local_10;
+  float local_c;
+  int local_8;
+  
+  local_10 = &stack0xfffffffc;
+  iVar4 = 0x2b;
+  do {
+    iVar4 = iVar4 + -1;
+  } while (iVar4 != 0);
+  local_14 = &LAB_008b793e;
+  local_18 = *in_FS_OFFSET;
+  *in_FS_OFFSET = (float)&local_18;
+  local_1c = 0x609b;
+  uStack_1a = 0x8b;
+  local_8 = param_1;
+  FUN_0048e2e0(*(undefined4 *)(param_1 + 0x450),*(undefined4 *)(param_1 + 0x888));
+  local_1c = 0x60ae;
+  uStack_1a = 0x8b;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"Population");
+  local_1c = 0x60b3;
+  uStack_1a = 0x8b;
+  (**(code **)(*piVar3 + 0x54))();
+  local_24 = (undefined *)in_ST0;
+  local_20 = (undefined2)((unkuint10)in_ST0 >> 0x20);
+  uStack_1e = (undefined2)((unkuint10)in_ST0 >> 0x30);
+  local_1c = (undefined2)((unkuint10)in_ST0 >> 0x40);
+  local_28 = (char *)0x8b60c7;
+  fVar10 = in_ST7;
+  FUN_0040c0a0("###,###,###,##0",&local_6c);
+  local_1c = 0x60d7;
+  uStack_1a = 0x8b;
+  FUN_00404e9c(&local_68,"Pop: ",local_6c);
+  local_1c = 0x60e8;
+  uStack_1a = 0x8b;
+  FUN_0048e2e0(*(undefined4 *)(local_8 + 0x454),CONCAT22(uStack_66,local_68));
+  local_1c = 0x60fb;
+  uStack_1a = 0x8b;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"CurrencyName");
+  local_1c = 0x6103;
+  uStack_1a = 0x8b;
+  (**(code **)(*piVar3 + 0x60))(piVar3,&local_74);
+  local_1c = 0x6113;
+  uStack_1a = 0x8b;
+  FUN_00404e9c(&local_70,"Curr: ",CONCAT22(uStack_72,local_74));
+  local_1c = 0x6124;
+  uStack_1a = 0x8b;
+  FUN_0048e2e0(*(undefined4 *)(local_8 + 0x458),local_70);
+  local_1c = 0x6137;
+  uStack_1a = 0x8b;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"PoliticalRights");
+  local_1c = 0x613f;
+  uStack_1a = 0x8b;
+  (**(code **)(*piVar3 + 0x60))(piVar3,&local_7c);
+  local_1c = 0x614f;
+  uStack_1a = 0x8b;
+  FUN_00404e9c(&local_78,&DAT_008b79d0,local_7c);
+  local_1c = 0x6160;
+  uStack_1a = 0x8b;
+  FUN_0048e2e0(*(undefined4 *)(local_8 + 0x45c),local_78);
+  local_1c = 0x6173;
+  uStack_1a = 0x8b;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"PoliticalRights");
+  local_1c = 0x6178;
+  uStack_1a = 0x8b;
+  iVar4 = (**(code **)(*piVar3 + 0x58))();
+  if (iVar4 < 5) {
+    local_1c = 25000;
+    uStack_1a = 0x8b;
+    piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"PoliticalRights");
+    local_1c = 0x61ad;
+    uStack_1a = 0x8b;
+    iVar4 = (**(code **)(*piVar3 + 0x58))();
+    if (iVar4 == 1) {
+      local_1c = 0x61c6;
+      uStack_1a = 0x8b;
+      FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x45c) + 0x68),0xff0000);
+    }
+    else {
+      local_1c = 0x61db;
+      uStack_1a = 0x8b;
+      FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x45c) + 0x68),0);
+    }
+  }
+  else {
+    local_1c = 0x6193;
+    uStack_1a = 0x8b;
+    FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x45c) + 0x68),0xff);
+  }
+  local_1c = 0x61ee;
+  uStack_1a = 0x8b;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"Civil Liberties");
+  local_1c = 0x61f6;
+  uStack_1a = 0x8b;
+  (**(code **)(*piVar3 + 0x60))(piVar3,&local_84);
+  local_1c = 0x6206;
+  uStack_1a = 0x8b;
+  FUN_00404e9c(&local_80,&DAT_008b79f8,local_84);
+  local_1c = 0x6217;
+  uStack_1a = 0x8b;
+  FUN_0048e2e0(*(undefined4 *)(local_8 + 0x460),CONCAT22(uStack_7e,local_80));
+  local_1c = 0x622a;
+  uStack_1a = 0x8b;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"Civil Liberties");
+  local_1c = 0x622f;
+  uStack_1a = 0x8b;
+  iVar4 = (**(code **)(*piVar3 + 0x58))();
+  if (iVar4 < 5) {
+    local_1c = 0x625f;
+    uStack_1a = 0x8b;
+    piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"Civil Liberties");
+    local_1c = 0x6264;
+    uStack_1a = 0x8b;
+    iVar4 = (**(code **)(*piVar3 + 0x58))();
+    if (iVar4 == 1) {
+      local_1c = 0x627d;
+      uStack_1a = 0x8b;
+      FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x460) + 0x68),0xff0000);
+    }
+    else {
+      local_1c = 0x6292;
+      uStack_1a = 0x8b;
+      FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x460) + 0x68),0);
+    }
+  }
+  else {
+    local_1c = 0x624a;
+    uStack_1a = 0x8b;
+    FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x460) + 0x68),0xff);
+  }
+  local_1c = 0x62a5;
+  uStack_1a = 0x8b;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"Corruption");
+  local_1c = 0x62aa;
+  uStack_1a = 0x8b;
+  (**(code **)(*piVar3 + 0x54))();
+  local_c = (float)in_ST1;
+  if ((float10)local_c <= _DAT_008b7a14) {
+    if ((float10)local_c <= _DAT_008b7a20) {
+      if ((float10)local_c <= _DAT_008b7a2c) {
+        if ((float10)local_c <= _DAT_008b7a38) {
+          if ((float10)local_c <= _DAT_008b7a44) {
+            if ((float10)local_c <= _DAT_008b7a50) {
+              local_10 = (undefined1 *)0x7;
+            }
+            else {
+              local_10 = (undefined1 *)0x6;
+            }
+          }
+          else {
+            local_10 = (undefined1 *)0x5;
+          }
+        }
+        else {
+          local_10 = (undefined1 *)0x4;
+        }
+      }
+      else {
+        local_10 = (undefined1 *)0x3;
+      }
+    }
+    else {
+      local_10 = (undefined1 *)0x2;
+    }
+  }
+  else {
+    local_10 = (undefined1 *)0x1;
+  }
+  local_1c = 0x634d;
+  uStack_1a = 0x8b;
+  FUN_0040a09c(local_10,&local_8c);
+  local_1c = 0x6363;
+  uStack_1a = 0x8b;
+  FUN_00404e9c(&local_88,"Corr: ",CONCAT22(uStack_8a,local_8c));
+  local_1c = 0x6377;
+  uStack_1a = 0x8b;
+  FUN_0048e2e0(*(undefined4 *)(local_8 + 0x464),CONCAT22(uStack_86,local_88));
+  if ((int)local_10 < 5) {
+    if (local_10 == (undefined1 *)0x1) {
+      local_1c = 0x63b1;
+      uStack_1a = 0x8b;
+      FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x464) + 0x68),0xff0000);
+    }
+    else {
+      local_1c = 0x63c6;
+      uStack_1a = 0x8b;
+      FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x464) + 0x68),0);
+    }
+  }
+  else {
+    local_1c = 0x6393;
+    uStack_1a = 0x8b;
+    FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x464) + 0x68),0xff);
+  }
+  local_1c = 0x63d9;
+  uStack_1a = 0x8b;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"WarDeaths");
+  local_1c = 0x63de;
+  uStack_1a = 0x8b;
+  (**(code **)(*piVar3 + 0x54))();
+  local_94 = (double)in_ST2;
+  local_1c = 0x63f8;
+  uStack_1a = 0x8b;
+  fVar11 = fVar10;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"Population");
+  local_1c = 0x63fd;
+  uStack_1a = 0x8b;
+  (**(code **)(*piVar3 + 0x54))();
+  local_14 = (undefined1 *)(float)((float10)local_94 / in_ST3);
+  local_1c = 0x641a;
+  uStack_1a = 0x8b;
+  fVar12 = fVar11;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"MaleLifeExpectancy");
+  local_1c = 0x641f;
+  uStack_1a = 0x8b;
+  (**(code **)(*piVar3 + 0x54))();
+  local_18 = (float)in_ST4;
+  fVar5 = (float10)local_18;
+  local_24 = SUB104(fVar5,0);
+  local_20 = (undefined2)((unkuint10)fVar5 >> 0x20);
+  uStack_1e = (undefined2)((unkuint10)fVar5 >> 0x30);
+  local_1c = (undefined2)((unkuint10)fVar5 >> 0x40);
+  local_28 = (char *)0x8b643d;
+  FUN_0040c0a0(&DAT_008b7aa4,&local_9c);
+  local_1c = 0x6453;
+  uStack_1a = 0x8b;
+  FUN_00404e9c(&local_98,"MLE: ",local_9c);
+  local_1c = 0x6467;
+  uStack_1a = 0x8b;
+  FUN_0048e2e0(*(undefined4 *)(local_8 + 0x468),CONCAT22(uStack_96,local_98));
+  fVar5 = fVar12;
+  if (local_18 <= _DAT_008b7abc) {
+    if (local_18 <= _DAT_008b7ac0) {
+      local_1c = 0x64c6;
+      uStack_1a = 0x8b;
+      FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x468) + 0x68),0xff);
+    }
+    else {
+      local_1c = 0x64ae;
+      uStack_1a = 0x8b;
+      FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x468) + 0x68),0);
+    }
+  }
+  else {
+    local_1c = 0x648b;
+    uStack_1a = 0x8b;
+    FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x468) + 0x68),0xff0000);
+  }
+  local_1c = 0x64d9;
+  uStack_1a = 0x8b;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"FemaleLifeExpectancy");
+  local_1c = 0x64de;
+  uStack_1a = 0x8b;
+  (**(code **)(*piVar3 + 0x54))();
+  uStack_1a = (undefined2)((uint)(float)in_ST5 >> 0x10);
+  fVar6 = (float10)(float)in_ST5;
+  local_24 = SUB104(fVar6,0);
+  local_20 = (undefined2)((unkuint10)fVar6 >> 0x20);
+  uStack_1e = (undefined2)((unkuint10)fVar6 >> 0x30);
+  local_1c = (undefined2)((unkuint10)fVar6 >> 0x40);
+  local_28 = (char *)0x8b64fc;
+  FUN_0040c0a0(&DAT_008b7aec,&local_a4);
+  local_1c = 0x6512;
+  uStack_1a = 0x8b;
+  FUN_00404e9c(&local_a0,"FLE: ",local_a4);
+  local_1c = 0x6526;
+  uStack_1a = 0x8b;
+  FUN_0048e2e0(*(undefined4 *)(local_8 + 0x46c),CONCAT22(uStack_9e,local_a0));
+  fVar6 = fVar5;
+  if ((float)CONCAT22(uStack_1a,local_1c) <= _DAT_008b7b04) {
+    if ((float)CONCAT22(uStack_1a,local_1c) <= _DAT_008b7b08) {
+      local_1c = 0x6585;
+      uStack_1a = 0x8b;
+      FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x46c) + 0x68),0xff);
+    }
+    else {
+      local_1c = 0x656d;
+      uStack_1a = 0x8b;
+      FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x46c) + 0x68),0);
+    }
+  }
+  else {
+    local_1c = 0x654a;
+    uStack_1a = 0x8b;
+    FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x46c) + 0x68),0xff0000);
+  }
+  local_1c = 0x6598;
+  uStack_1a = 0x8b;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"InfantMortality");
+  local_1c = 0x659d;
+  uStack_1a = 0x8b;
+  (**(code **)(*piVar3 + 0x54))();
+  fVar7 = (float10)(float)in_ST6;
+  local_24 = SUB104(fVar7,0);
+  local_20 = (undefined2)((unkuint10)fVar7 >> 0x20);
+  uStack_1e = (undefined2)((unkuint10)fVar7 >> 0x30);
+  local_1c = (undefined2)((unkuint10)fVar7 >> 0x40);
+  local_28 = (char *)0x8b65bb;
+  FUN_0040c0a0(&DAT_008b7aec,&local_ac);
+  local_1c = 0x65d1;
+  uStack_1a = 0x8b;
+  FUN_00404e9c(&local_a8,&DAT_008b7b2c,CONCAT22(uStack_aa,local_ac));
+  local_1c = 0x65e5;
+  uStack_1a = 0x8b;
+  FUN_0048e2e0(*(undefined4 *)(local_8 + 0x470),local_a8);
+  fVar7 = fVar6;
+  if ((float)CONCAT22(uStack_1e,local_20) <= _DAT_008b7b34) {
+    if ((float)CONCAT22(uStack_1e,local_20) <= _DAT_008b7b38) {
+      local_1c = 0x6644;
+      uStack_1a = 0x8b;
+      FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x470) + 0x68),0xff0000);
+    }
+    else {
+      local_1c = 0x662c;
+      uStack_1a = 0x8b;
+      FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x470) + 0x68),0);
+    }
+  }
+  else {
+    local_1c = 0x6609;
+    uStack_1a = 0x8b;
+    FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x470) + 0x68),0xff);
+  }
+  local_1c = 0x6657;
+  uStack_1a = 0x8b;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"Wasting");
+  local_1c = 0x665c;
+  uStack_1a = 0x8b;
+  (**(code **)(*piVar3 + 0x54))();
+  local_1c = 0x7b54;
+  uStack_1a = 0x8b;
+  fVar8 = (float10)(float)in_ST7;
+  local_28 = SUB104(fVar8,0);
+  local_24 = (undefined *)((unkuint10)fVar8 >> 0x20);
+  local_20 = (undefined2)((unkuint10)fVar8 >> 0x40);
+  local_2c._0_2_ = 0x667f;
+  local_2c._2_2_ = 0x8b;
+  FUN_0040c0a0(&DAT_008b7aa4,&local_b4);
+  local_20 = SUB42(local_b4,0);
+  uStack_1e = (undefined2)((uint)local_b4 >> 0x10);
+  local_24 = &DAT_008b7b68;
+  local_28 = (char *)0x8b669a;
+  FUN_00404f10(&local_b0,3);
+  local_28 = (char *)0x8b66ae;
+  FUN_0048e2e0(*(undefined4 *)(local_8 + 0x474),local_b0);
+  fVar8 = fVar7;
+  if ((float)local_24 <= _DAT_008b7b6c) {
+    if ((float)local_24 <= _DAT_008b7b70) {
+      local_28 = (char *)0x8b670d;
+      FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x474) + 0x68),0xff0000);
+    }
+    else {
+      local_28 = (char *)0x8b66f5;
+      FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x474) + 0x68),0);
+    }
+  }
+  else {
+    local_28 = (char *)0x8b66d2;
+    FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x474) + 0x68),0xff);
+  }
+  local_28 = (char *)0x8b6720;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"Stunting");
+  local_28 = (char *)0x8b6725;
+  (**(code **)(*piVar3 + 0x54))();
+  local_28 = "Stunting: ";
+  fVar9 = (float10)1.280946e-38;
+  local_34 = SUB104(fVar9,0);
+  local_30 = (undefined *)((unkuint10)fVar9 >> 0x20);
+  local_2c._0_2_ = (undefined2)((unkuint10)fVar9 >> 0x40);
+  local_38._0_2_ = 0x6748;
+  local_38._2_2_ = 0x8b;
+  FUN_0040c0a0(&DAT_008b7aa4,local_bc);
+  local_2c._0_2_ = local_bc._0_2_;
+  local_2c._2_2_ = local_bc._2_2_;
+  local_30 = &DAT_008b7b68;
+  local_34 = (char *)0x8b6763;
+  FUN_00404f10(&local_b8,3);
+  local_34 = (char *)0x8b6777;
+  FUN_0048e2e0(*(undefined4 *)(local_8 + 0x478),local_b8);
+  fVar9 = fVar8;
+  if ((float)local_28 <= _DAT_008b7b9c) {
+    if ((float)local_28 <= _DAT_008b7ba0) {
+      local_34 = (char *)0x8b67d6;
+      FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x478) + 0x68),0xff0000);
+    }
+    else {
+      local_34 = (char *)0x8b67be;
+      FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x478) + 0x68),0);
+    }
+  }
+  else {
+    local_34 = (char *)0x8b679b;
+    FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x478) + 0x68),0xff);
+  }
+  local_34 = (char *)0x8b67e9;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"Goitre");
+  local_34 = (char *)0x8b67ee;
+  (**(code **)(*piVar3 + 0x54))();
+  local_2c = (float)fVar10;
+  local_34 = "Goitre: ";
+  fVar10 = (float10)local_2c;
+  local_40 = SUB104(fVar10,0);
+  local_3c = (undefined *)((unkuint10)fVar10 >> 0x20);
+  local_38._0_2_ = (undefined2)((unkuint10)fVar10 >> 0x40);
+  local_44._0_2_ = 0x6811;
+  local_44._2_2_ = 0x8b;
+  FUN_0040c0a0(&DAT_008b7aa4,local_c4);
+  local_38._0_2_ = local_c4._0_2_;
+  local_38._2_2_ = local_c4._2_2_;
+  local_3c = &DAT_008b7b68;
+  local_40 = (char *)0x8b682c;
+  FUN_00404f10(&local_c0,3);
+  local_40 = (char *)0x8b6840;
+  FUN_0048e2e0(*(undefined4 *)(local_8 + 0x47c),local_c0);
+  fVar10 = fVar9;
+  if (local_2c <= _DAT_008b7bc8) {
+    if (local_2c <= _DAT_008b7b6c) {
+      local_40 = (char *)0x8b689f;
+      FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x47c) + 0x68),0xff0000);
+    }
+    else {
+      local_40 = (char *)0x8b6887;
+      FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x47c) + 0x68),0);
+    }
+  }
+  else {
+    local_40 = (char *)0x8b6864;
+    FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x47c) + 0x68),0xff);
+  }
+  local_40 = (char *)0x8b68b2;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"SafeWaterUrban");
+  local_40 = (char *)0x8b68b7;
+  (**(code **)(*piVar3 + 0x54))();
+  local_30 = (undefined *)(float)fVar11;
+  local_40 = "SWU: ";
+  fVar11 = (float10)(float)local_30;
+  local_4c = SUB104(fVar11,0);
+  local_48 = (undefined *)((unkuint10)fVar11 >> 0x20);
+  local_44._0_2_ = (undefined2)((unkuint10)fVar11 >> 0x40);
+  local_50._0_2_ = 0x68da;
+  local_50._2_2_ = 0x8b;
+  FUN_0040c0a0(&DAT_008b7aa4,local_cc);
+  local_44._0_2_ = local_cc._0_2_;
+  local_44._2_2_ = local_cc._2_2_;
+  local_48 = &DAT_008b7b68;
+  local_4c = (char *)0x8b68f5;
+  FUN_00404f10(&local_c8,3);
+  local_4c = (char *)0x8b6909;
+  FUN_0048e2e0(*(undefined4 *)(local_8 + 0x480),local_c8);
+  fVar11 = fVar10;
+  if (_DAT_008b7b34 <= (float)local_30) {
+    if (_DAT_008b7bf4 <= (float)local_30) {
+      local_4c = (char *)0x8b6968;
+      FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x480) + 0x68),0xff0000);
+    }
+    else {
+      local_4c = (char *)0x8b6950;
+      FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x480) + 0x68),0);
+    }
+  }
+  else {
+    local_4c = (char *)0x8b692d;
+    FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x480) + 0x68),0xff);
+  }
+  local_4c = (char *)0x8b697b;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"SafeWaterRural");
+  local_4c = (char *)0x8b6980;
+  (**(code **)(*piVar3 + 0x54))();
+  local_34 = (char *)(float)fVar12;
+  local_4c = "SWR: ";
+  fVar12 = (float10)(float)local_34;
+  local_58 = SUB104(fVar12,0);
+  local_54 = (undefined *)((unkuint10)fVar12 >> 0x20);
+  local_50._0_2_ = (undefined2)((unkuint10)fVar12 >> 0x40);
+  local_5c._0_2_ = 0x69a3;
+  local_5c._2_2_ = 0x8b;
+  FUN_0040c0a0(&DAT_008b7aa4,local_d4);
+  local_50._0_2_ = local_d4._0_2_;
+  local_50._2_2_ = local_d4._2_2_;
+  local_54 = &DAT_008b7b68;
+  local_58 = (undefined *)0x8b69be;
+  FUN_00404f10(&local_d0,3);
+  local_58 = (undefined *)0x8b69d2;
+  FUN_0048e2e0(*(undefined4 *)(local_8 + 0x48c),local_d0);
+  fVar12 = fVar11;
+  if (_DAT_008b7c20 <= (float)local_34) {
+    if (_DAT_008b7c24 <= (float)local_34) {
+      local_58 = (undefined *)0x8b6a31;
+      FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x48c) + 0x68),0xff0000);
+    }
+    else {
+      local_58 = (undefined *)0x8b6a19;
+      FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x48c) + 0x68),0);
+    }
+  }
+  else {
+    local_58 = (undefined *)0x8b69f6;
+    FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x48c) + 0x68),0xff);
+  }
+  local_58 = (undefined *)0x8b6a44;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"SanitationUrban");
+  local_58 = (undefined *)0x8b6a49;
+  (**(code **)(*piVar3 + 0x54))();
+  local_38 = (float)fVar5;
+  local_58 = &DAT_008b7c48;
+  fVar5 = (float10)local_38;
+  local_64 = SUB104(fVar5,0);
+  local_60 = (undefined *)((unkuint10)fVar5 >> 0x20);
+  local_5c._0_2_ = (undefined2)((unkuint10)fVar5 >> 0x40);
+  local_68 = 0x6a6c;
+  uStack_66 = 0x8b;
+  FUN_0040c0a0(&DAT_008b7aa4,local_dc);
+  local_5c._0_2_ = local_dc._0_2_;
+  local_5c._2_2_ = local_dc._2_2_;
+  local_60 = &DAT_008b7b68;
+  local_64 = (undefined *)0x8b6a87;
+  FUN_00404f10(&local_d8,3);
+  local_64 = (undefined *)0x8b6a9b;
+  FUN_0048e2e0(*(undefined4 *)(local_8 + 0x484),local_d8);
+  fVar5 = fVar12;
+  if (_DAT_008b7b34 <= local_38) {
+    if (_DAT_008b7bf4 <= local_38) {
+      local_64 = (undefined *)0x8b6afa;
+      FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x484) + 0x68),0xff0000);
+    }
+    else {
+      local_64 = (undefined *)0x8b6ae2;
+      FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x484) + 0x68),0);
+    }
+  }
+  else {
+    local_64 = (undefined *)0x8b6abf;
+    FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x484) + 0x68),0xff);
+  }
+  local_64 = (undefined *)0x8b6b0d;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"SanitationRural");
+  local_64 = (undefined *)0x8b6b12;
+  (**(code **)(*piVar3 + 0x54))();
+  local_3c = (undefined *)(float)fVar6;
+  local_64 = &DAT_008b7c70;
+  fVar6 = (float10)(float)local_3c;
+  local_70 = SUB104(fVar6,0);
+  local_6c = (undefined *)((unkuint10)fVar6 >> 0x20);
+  local_68 = (undefined2)((unkuint10)fVar6 >> 0x40);
+  local_74 = 0x6b35;
+  uStack_72 = 0x8b;
+  FUN_0040c0a0(&DAT_008b7aa4,local_e4);
+  local_68 = local_e4._0_2_;
+  uStack_66 = local_e4._2_2_;
+  local_6c = &DAT_008b7b68;
+  local_70 = (char *)0x8b6b50;
+  FUN_00404f10(&local_e0,3);
+  local_70 = (char *)0x8b6b64;
+  FUN_0048e2e0(*(undefined4 *)(local_8 + 0x490),local_e0);
+  fVar6 = fVar5;
+  if (_DAT_008b7c20 <= (float)local_3c) {
+    if (_DAT_008b7c24 <= (float)local_3c) {
+      local_70 = (char *)0x8b6bc3;
+      FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x490) + 0x68),0xff0000);
+    }
+    else {
+      local_70 = (char *)0x8b6bab;
+      FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x490) + 0x68),0);
+    }
+  }
+  else {
+    local_70 = (char *)0x8b6b88;
+    FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x490) + 0x68),0xff);
+  }
+  local_70 = (char *)0x8b6bd6;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"HealthServicesUrban");
+  local_70 = (char *)0x8b6bdb;
+  (**(code **)(*piVar3 + 0x54))();
+  local_40 = (char *)(float)fVar7;
+  local_70 = "HSU: ";
+  fVar7 = (float10)(float)local_40;
+  local_7c = SUB104(fVar7,0);
+  local_78 = (undefined *)((unkuint10)fVar7 >> 0x20);
+  local_74 = (undefined2)((unkuint10)fVar7 >> 0x40);
+  local_80 = 0x6bfe;
+  uStack_7e = 0x8b;
+  FUN_0040c0a0(&DAT_008b7aa4,local_ec);
+  local_74 = local_ec._0_2_;
+  uStack_72 = local_ec._2_2_;
+  local_78 = &DAT_008b7b68;
+  local_7c = (char *)0x8b6c19;
+  FUN_00404f10(&local_e8,3);
+  local_7c = (char *)0x8b6c2d;
+  FUN_0048e2e0(*(undefined4 *)(local_8 + 0x488),local_e8);
+  fVar7 = fVar6;
+  if (_DAT_008b7b34 <= (float)local_40) {
+    if (_DAT_008b7bf4 <= (float)local_40) {
+      local_7c = (char *)0x8b6c8c;
+      FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x488) + 0x68),0xff0000);
+    }
+    else {
+      local_7c = (char *)0x8b6c74;
+      FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x488) + 0x68),0);
+    }
+  }
+  else {
+    local_7c = (char *)0x8b6c51;
+    FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x488) + 0x68),0xff);
+  }
+  local_7c = (char *)0x8b6c9f;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"HealthServicesRural");
+  local_7c = (char *)0x8b6ca4;
+  (**(code **)(*piVar3 + 0x54))();
+  local_44 = (float)fVar8;
+  local_7c = "HSR: ";
+  fVar8 = (float10)local_44;
+  local_88 = SUB102(fVar8,0);
+  uStack_86 = (undefined2)((unkuint10)fVar8 >> 0x10);
+  local_84 = (undefined *)((unkuint10)fVar8 >> 0x20);
+  local_80 = (undefined2)((unkuint10)fVar8 >> 0x40);
+  local_8c = 0x6cc7;
+  uStack_8a = 0x8b;
+  FUN_0040c0a0(&DAT_008b7aa4,local_f4);
+  local_80 = local_f4._0_2_;
+  uStack_7e = local_f4._2_2_;
+  local_84 = &DAT_008b7b68;
+  local_88 = 0x6ce2;
+  uStack_86 = 0x8b;
+  FUN_00404f10(&local_f0,3);
+  local_88 = 0x6cf6;
+  uStack_86 = 0x8b;
+  FUN_0048e2e0(*(undefined4 *)(local_8 + 0x494),local_f0);
+  if (_DAT_008b7c20 <= local_44) {
+    if (_DAT_008b7c24 <= local_44) {
+      local_88 = 0x6d55;
+      uStack_86 = 0x8b;
+      FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x494) + 0x68),0xff0000);
+    }
+    else {
+      local_88 = 0x6d3d;
+      uStack_86 = 0x8b;
+      FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x494) + 0x68),0);
+    }
+  }
+  else {
+    local_88 = 0x6d1a;
+    uStack_86 = 0x8b;
+    FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x494) + 0x68),0xff);
+  }
+  local_88 = 0x6d68;
+  uStack_86 = 0x8b;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"BirthRate");
+  local_88 = 0x6d6d;
+  uStack_86 = 0x8b;
+  (**(code **)(*piVar3 + 0x54))();
+  local_48 = (undefined *)(float)fVar9;
+  fVar8 = (float10)(float)local_48;
+  local_94._4_4_ = SUB104(fVar8,0);
+  local_8c = (undefined2)((unkuint10)fVar8 >> 0x20);
+  uStack_8a = (undefined2)((unkuint10)fVar8 >> 0x30);
+  local_88 = (undefined2)((unkuint10)fVar8 >> 0x40);
+  local_94._0_4_ = (undefined *)0x8b6d8b;
+  FUN_0040c0a0(&DAT_008b7aa4,&local_fc);
+  local_88 = 0x6da1;
+  uStack_86 = 0x8b;
+  FUN_00404e9c(&local_f8,&DAT_008b7cec,local_fc);
+  local_88 = 0x6db5;
+  uStack_86 = 0x8b;
+  FUN_0048e2e0(*(undefined4 *)(local_8 + 0x498),local_f8);
+  if ((float)local_48 <= _DAT_008b7cf4) {
+    if ((float)local_48 <= _DAT_008b7bc8) {
+      local_88 = 0x6e14;
+      uStack_86 = 0x8b;
+      FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x498) + 0x68),0xff0000);
+    }
+    else {
+      local_88 = 0x6dfc;
+      uStack_86 = 0x8b;
+      FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x498) + 0x68),0);
+    }
+  }
+  else {
+    local_88 = 0x6dd9;
+    uStack_86 = 0x8b;
+    FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x498) + 0x68),0xff);
+  }
+  local_88 = 0x6e27;
+  uStack_86 = 0x8b;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"MaleLiteracy");
+  local_88 = 0x6e2c;
+  uStack_86 = 0x8b;
+  (**(code **)(*piVar3 + 0x54))();
+  local_4c = (char *)(float)fVar10;
+  local_88 = 0x7d18;
+  uStack_86 = 0x8b;
+  fVar10 = (float10)(float)local_4c;
+  local_94._0_4_ = SUB104(fVar10,0);
+  local_94._4_4_ = (undefined *)((unkuint10)fVar10 >> 0x20);
+  local_8c = (undefined2)((unkuint10)fVar10 >> 0x40);
+  local_98 = 0x6e4f;
+  uStack_96 = 0x8b;
+  FUN_0040c0a0(&DAT_008b7aa4,local_104);
+  local_8c = local_104._0_2_;
+  uStack_8a = local_104._2_2_;
+  local_94._4_4_ = &DAT_008b7b68;
+  local_94._0_4_ = (undefined *)0x8b6e6a;
+  FUN_00404f10(&local_100,3);
+  local_94._0_4_ = (undefined *)0x8b6e7e;
+  FUN_0048e2e0(*(undefined4 *)(local_8 + 0x49c),local_100);
+  if (_DAT_008b7ac0 <= (float)local_4c) {
+    if (_DAT_008b7bf4 <= (float)local_4c) {
+      local_94._0_4_ = (undefined *)0x8b6edd;
+      FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x49c) + 0x68),0xff0000);
+    }
+    else {
+      local_94._0_4_ = (undefined *)0x8b6ec5;
+      FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x49c) + 0x68),0);
+    }
+  }
+  else {
+    local_94._0_4_ = (undefined *)0x8b6ea2;
+    FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x49c) + 0x68),0xff);
+  }
+  local_94._0_4_ = (undefined *)0x8b6ef0;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"FemaleLiteracy");
+  local_94._0_4_ = (undefined *)0x8b6ef5;
+  (**(code **)(*piVar3 + 0x54))();
+  local_50 = (float)fVar11;
+  local_94._0_4_ = &DAT_008b7d40;
+  fVar10 = (float10)local_50;
+  local_a0 = SUB102(fVar10,0);
+  uStack_9e = (undefined2)((unkuint10)fVar10 >> 0x10);
+  local_9c = (undefined *)((unkuint10)fVar10 >> 0x20);
+  local_98 = (undefined2)((unkuint10)fVar10 >> 0x40);
+  local_a4 = 0x8b6f18;
+  FUN_0040c0a0(&DAT_008b7aa4,local_10c);
+  local_98 = local_10c._0_2_;
+  uStack_96 = local_10c._2_2_;
+  local_9c = &DAT_008b7b68;
+  local_a0 = 0x6f33;
+  uStack_9e = 0x8b;
+  FUN_00404f10(&local_108,3);
+  local_a0 = 0x6f47;
+  uStack_9e = 0x8b;
+  FUN_0048e2e0(*(undefined4 *)(local_8 + 0x4a0),local_108);
+  if (_DAT_008b7ac0 <= local_50) {
+    if (_DAT_008b7bf4 <= local_50) {
+      local_a0 = 0x6fa6;
+      uStack_9e = 0x8b;
+      FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x4a0) + 0x68),0xff0000);
+    }
+    else {
+      local_a0 = 0x6f8e;
+      uStack_9e = 0x8b;
+      FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x4a0) + 0x68),0);
+    }
+  }
+  else {
+    local_a0 = 0x6f6b;
+    uStack_9e = 0x8b;
+    FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x4a0) + 0x68),0xff);
+  }
+  local_a0 = 0x6fb9;
+  uStack_9e = 0x8b;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"PersonsPerTelephone");
+  local_a0 = 0x6fc4;
+  uStack_9e = 0x8b;
+  (**(code **)(*piVar3 + 0x60))(piVar3,&local_114);
+  local_a0 = 0x6fda;
+  uStack_9e = 0x8b;
+  FUN_00404e9c(&local_110,"PPT: ",local_114);
+  local_a0 = 0x6fee;
+  uStack_9e = 0x8b;
+  FUN_0048e2e0(*(undefined4 *)(local_8 + 0x4a4),local_110);
+  local_a0 = 0x7001;
+  uStack_9e = 0x8b;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"PersonsPerTelephone");
+  local_a0 = 0x7006;
+  uStack_9e = 0x8b;
+  iVar4 = (**(code **)(*piVar3 + 0x58))();
+  if (iVar4 < 0x1f) {
+    local_a0 = 0x7036;
+    uStack_9e = 0x8b;
+    FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x4a4) + 0x68),0);
+  }
+  else {
+    local_a0 = 0x7021;
+    uStack_9e = 0x8b;
+    FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x4a4) + 0x68),0xff);
+  }
+  local_a0 = 0x7049;
+  uStack_9e = 0x8b;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"PersonsPerRadio");
+  local_a0 = 0x7054;
+  uStack_9e = 0x8b;
+  (**(code **)(*piVar3 + 0x60))(piVar3,&local_11c);
+  local_a0 = 0x706a;
+  uStack_9e = 0x8b;
+  FUN_00404e9c(&local_118,"PPR: ",local_11c);
+  local_a0 = 0x707e;
+  uStack_9e = 0x8b;
+  FUN_0048e2e0(*(undefined4 *)(local_8 + 0x4a8),local_118);
+  local_a0 = 0x7091;
+  uStack_9e = 0x8b;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"PersonsPerRadio");
+  local_a0 = 0x7096;
+  uStack_9e = 0x8b;
+  iVar4 = (**(code **)(*piVar3 + 0x58))();
+  if (iVar4 < 0xb) {
+    local_a0 = 0x70c6;
+    uStack_9e = 0x8b;
+    FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x4a8) + 0x68),0);
+  }
+  else {
+    local_a0 = 0x70b1;
+    uStack_9e = 0x8b;
+    FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x4a8) + 0x68),0xff);
+  }
+  local_a0 = 0x70d9;
+  uStack_9e = 0x8b;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"PersonsPerVehicle");
+  local_a0 = 0x70e4;
+  uStack_9e = 0x8b;
+  (**(code **)(*piVar3 + 0x60))(piVar3,&local_124);
+  local_a0 = 0x70fa;
+  uStack_9e = 0x8b;
+  FUN_00404e9c(&local_120,"PPV: ",local_124);
+  local_a0 = 0x710e;
+  uStack_9e = 0x8b;
+  FUN_0048e2e0(*(undefined4 *)(local_8 + 0x4ac),local_120);
+  local_a0 = 0x7121;
+  uStack_9e = 0x8b;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"PersonsPerVehicle");
+  local_a0 = 0x7126;
+  uStack_9e = 0x8b;
+  iVar4 = (**(code **)(*piVar3 + 0x58))();
+  if (iVar4 < 0x1f) {
+    local_a0 = 0x7156;
+    uStack_9e = 0x8b;
+    FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x4ac) + 0x68),0);
+  }
+  else {
+    local_a0 = 0x7141;
+    uStack_9e = 0x8b;
+    FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x4ac) + 0x68),0xff);
+  }
+  local_a0 = 0x7169;
+  uStack_9e = 0x8b;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),&DAT_008b7dd0);
+  local_a0 = 0x716e;
+  uStack_9e = 0x8b;
+  (**(code **)(*piVar3 + 0x54))();
+  local_54 = (undefined *)(float)fVar12;
+  fVar10 = (float10)(float)local_54;
+  local_a8 = SUB104(fVar10,0);
+  local_a4 = (undefined4)((unkuint10)fVar10 >> 0x20);
+  local_a0 = (undefined2)((unkuint10)fVar10 >> 0x40);
+  local_ac = 0x718c;
+  uStack_aa = 0x8b;
+  FUN_0040c0a0("###,###,###,##0",&local_12c);
+  local_a0 = 0x71a2;
+  uStack_9e = 0x8b;
+  FUN_00404e9c(&local_128,"PP: $",local_12c);
+  local_a0 = 0x71b6;
+  uStack_9e = 0x8b;
+  FUN_0048e2e0(*(undefined4 *)(local_8 + 0x4b0),local_128);
+  if (_DAT_008b7de4 <= (float)local_54) {
+    if (_DAT_008b7de8 <= (float)local_54) {
+      local_a0 = 0x7215;
+      uStack_9e = 0x8b;
+      FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x4b0) + 0x68),0xff0000);
+    }
+    else {
+      local_a0 = 0x71fd;
+      uStack_9e = 0x8b;
+      FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x4b0) + 0x68),0);
+    }
+  }
+  else {
+    local_a0 = 0x71da;
+    uStack_9e = 0x8b;
+    FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x4b0) + 0x68),0xff);
+  }
+  local_a0 = 0x7228;
+  uStack_9e = 0x8b;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"WealthPerCapita");
+  local_a0 = 0x722d;
+  uStack_9e = 0x8b;
+  (**(code **)(*piVar3 + 0x54))();
+  local_58 = (undefined *)(float)fVar5;
+  fVar10 = (float10)(float)local_58;
+  local_a8 = SUB104(fVar10,0);
+  local_a4 = (undefined4)((unkuint10)fVar10 >> 0x20);
+  local_a0 = (undefined2)((unkuint10)fVar10 >> 0x40);
+  local_ac = 0x724b;
+  uStack_aa = 0x8b;
+  FUN_0040c0a0("###,###,###,##0",&local_134);
+  local_a0 = 0x7261;
+  uStack_9e = 0x8b;
+  FUN_00404e9c(&local_130,"WPC: $",local_134);
+  local_a0 = 0x7275;
+  uStack_9e = 0x8b;
+  FUN_0048e2e0(*(undefined4 *)(local_8 + 0x4b4),local_130);
+  if (_DAT_008b7de4 <= (float)local_58) {
+    if (_DAT_008b7de8 <= (float)local_58) {
+      local_a0 = 0x72d4;
+      uStack_9e = 0x8b;
+      FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x4b4) + 0x68),0xff0000);
+    }
+    else {
+      local_a0 = 0x72bc;
+      uStack_9e = 0x8b;
+      FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x4b4) + 0x68),0);
+    }
+  }
+  else {
+    local_a0 = 0x7299;
+    uStack_9e = 0x8b;
+    FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x4b4) + 0x68),0xff);
+  }
+  local_a0 = 0x72e7;
+  uStack_9e = 0x8b;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),&DAT_008b7e1c);
+  local_a0 = 0x72ec;
+  uStack_9e = 0x8b;
+  (**(code **)(*piVar3 + 0x54))();
+  local_5c = (float)fVar6;
+  fVar10 = (float10)local_5c / (float10)_DAT_008b7e24;
+  local_a8 = SUB104(fVar10,0);
+  local_a4 = (undefined4)((unkuint10)fVar10 >> 0x20);
+  local_a0 = (undefined2)((unkuint10)fVar10 >> 0x40);
+  local_ac = 0x7310;
+  uStack_aa = 0x8b;
+  FUN_0040c0a0(&DAT_008b7e30,&local_13c);
+  local_a0 = 0x7326;
+  uStack_9e = 0x8b;
+  FUN_00404e9c(&local_138,"GINI: ",local_13c);
+  local_a0 = 0x733a;
+  uStack_9e = 0x8b;
+  FUN_0048e2e0(*(undefined4 *)(local_8 + 0x4b8),local_138);
+  if (local_5c <= _DAT_008b7c20) {
+    if (local_5c <= _DAT_008b7b9c) {
+      local_a0 = 0x7399;
+      uStack_9e = 0x8b;
+      FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x4b8) + 0x68),0xff0000);
+    }
+    else {
+      local_a0 = 0x7381;
+      uStack_9e = 0x8b;
+      FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x4b8) + 0x68),0);
+    }
+  }
+  else {
+    local_a0 = 0x735e;
+    uStack_9e = 0x8b;
+    FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x4b8) + 0x68),0xff);
+  }
+  local_a0 = 0x7e50;
+  uStack_9e = 0x8b;
+  local_a4 = 0x8b73b1;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"PercentUrban");
+  local_a4 = 0x8b73bc;
+  (**(code **)(*piVar3 + 0x60))(piVar3,&local_144);
+  local_a4 = local_144;
+  local_a8 = &DAT_008b7b68;
+  local_ac = 0x73d7;
+  uStack_aa = 0x8b;
+  FUN_00404f10(&local_140,3);
+  local_ac = 0x73eb;
+  uStack_aa = 0x8b;
+  FUN_0048e2e0(*(undefined4 *)(local_8 + 0x4bc),local_140);
+  local_ac = 0x73fe;
+  uStack_aa = 0x8b;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),&DAT_008b7e78);
+  local_ac = 0x7403;
+  uStack_aa = 0x8b;
+  (**(code **)(*piVar3 + 0x54))();
+  local_60 = (undefined *)(float)fVar7;
+  fVar10 = (float10)(float)local_60;
+  local_b4 = SUB104(fVar10,0);
+  local_b0 = (undefined4)((unkuint10)fVar10 >> 0x20);
+  local_ac = (undefined2)((unkuint10)fVar10 >> 0x40);
+  local_b8 = 0x8b7421;
+  FUN_0040c0a0(&DAT_008b7e30,&local_14c);
+  local_ac = 0x7437;
+  uStack_aa = 0x8b;
+  FUN_00404e9c(&local_148,"HDI: ",local_14c);
+  local_ac = 0x744b;
+  uStack_aa = 0x8b;
+  FUN_0048e2e0(*(undefined4 *)(local_8 + 0x4c0),local_148);
+  if ((float10)(float)local_60 <= _DAT_008b7e8c) {
+    if ((float10)(float)local_60 <= _DAT_008b7e98) {
+      local_ac = 0x74aa;
+      uStack_aa = 0x8b;
+      FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x4c0) + 0x68),0xff);
+    }
+    else {
+      local_ac = 0x7492;
+      uStack_aa = 0x8b;
+      FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x4c0) + 0x68),0);
+    }
+  }
+  else {
+    local_ac = 0x746f;
+    uStack_aa = 0x8b;
+    FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x4c0) + 0x68),0xff0000);
+  }
+  fVar1 = (float)local_60 / SQRT(SQRT(SQRT((float)local_54)));
+  if ((float10)fVar1 <= _DAT_008b7ea4) {
+    if (fVar1 <= _DAT_008b7eb0) {
+      if ((float10)fVar1 <= _DAT_008b7eb4) {
+        if ((float10)fVar1 <= _DAT_008b7ec0) {
+          if ((float10)fVar1 <= _DAT_008b7ecc) {
+            if ((float10)fVar1 <= _DAT_008b7ed8) {
+              local_64 = (undefined *)0x40e00000;
+            }
+            else {
+              local_64 = (undefined *)0x40c00000;
+            }
+          }
+          else {
+            local_64 = (undefined *)0x40a00000;
+          }
+        }
+        else {
+          local_64 = (undefined *)0x40800000;
+        }
+      }
+      else {
+        local_64 = (undefined *)0x40400000;
+      }
+    }
+    else {
+      local_64 = (undefined *)0x40000000;
+    }
+  }
+  else {
+    local_64 = (undefined *)0x3f800000;
+  }
+  if ((float)local_64 <= _DAT_008b7ee4) {
+    if ((float)local_64 == _DAT_008b7ee8) {
+      local_ac = 0x7595;
+      uStack_aa = 0x8b;
+      FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x4c4) + 0x68),0xff0000);
+    }
+    else {
+      local_ac = 0x75aa;
+      uStack_aa = 0x8b;
+      FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x4c4) + 0x68),0);
+    }
+  }
+  else {
+    local_ac = 0x756f;
+    uStack_aa = 0x8b;
+    FUN_0042ed60(*(undefined4 *)(*(int *)(local_8 + 0x4c4) + 0x68),0xff);
+  }
+  fVar10 = (float10)(float)local_64;
+  local_b4 = SUB104(fVar10,0);
+  local_b0 = (undefined4)((unkuint10)fVar10 >> 0x20);
+  local_ac = (undefined2)((unkuint10)fVar10 >> 0x40);
+  local_b8 = 0x8b75c4;
+  FUN_0040c0a0(&DAT_008b7ef4,&local_154);
+  local_ac = 0x75da;
+  uStack_aa = 0x8b;
+  FUN_00404e9c(&local_150,"GSS: ",local_154);
+  local_ac = 0x75ee;
+  uStack_aa = 0x8b;
+  FUN_0048e2e0(*(undefined4 *)(local_8 + 0x4c4),local_150);
+  local_ac = 0x7e50;
+  uStack_aa = 0x8b;
+  local_b0 = 0x8b7606;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(local_8 + 0x530),"PercentUrban");
+  local_b0 = 0x8b7611;
+  (**(code **)(*piVar3 + 0x60))(piVar3,&local_15c);
+  local_b0 = local_15c;
+  local_b4 = &DAT_008b7b68;
+  local_b8 = 0x8b762c;
+  FUN_00404f10(&local_158,3);
+  local_b8 = 0x8b7640;
+  FUN_0048e2e0(*(undefined4 *)(local_8 + 0x4bc),local_158);
+  local_b8 = 0x8b7658;
+  FUN_00404bc8(*(int *)(local_8 + 0x450) + 0x80,"Short country name, English spelling");
+  local_b8 = 0x8b7670;
+  FUN_00404bc8(*(int *)(local_8 + 0x454) + 0x80,
+               "Population. Source: US Census Bureau International Database 2007");
+  local_b8 = 0x8b7688;
+  FUN_00404bc8(*(int *)(local_8 + 0x458) + 0x80,"Local currency");
+  local_b8 = 0x8b76a0;
+  FUN_00404bc8(*(int *)(local_8 + 0x45c) + 0x80,
+               "Political rights. The ability of individuals to change and affect the government. Scale of 1 to 7, with 1 indicating an abundance and 7 indicating a lack of political rights.Source: 2007 Freedom in the World, www.freedomhouse.org"
+              );
+  local_b8 = 0x8b76b8;
+  FUN_00404bc8(*(int *)(local_8 + 0x460) + 0x80,
+               "Civil liberties. Freedom from government intervention in an individual\'s activites. Scale of 1 to 7, with 1 indicating an abundance and 7 indicating a lack of civil liberties.Source: 2007 Freedom in the World, www.freedomhouse.org"
+              );
+  local_b8 = 0x8b76d0;
+  FUN_00404bc8(*(int *)(local_8 + 0x464) + 0x80,
+               "Corruption. Scale of 1 to 7, with 1 being a lack of apparent corruption and 7 indicating rampant corruption. Source: Corruption perception index 2006, Transparency International, www.transparency.org/policy_research/surveys_indices/cpi/2006"
+              );
+  local_b8 = 0x8b76e8;
+  FUN_00404bc8(*(int *)(local_8 + 0x498) + 0x80,
+               "Birth rate per 1000 people per year. Source: www.indexmundi.com");
+  local_b8 = 0x8b7700;
+  FUN_00404bc8(*(int *)(local_8 + 0x49c) + 0x80,
+               "Male adult literacy. Source: UNICEF, State of the World\'s Children 2007, http://www.unicef.org/sowc07/statistics/tables.php"
+              );
+  local_b8 = 0x8b7718;
+  FUN_00404bc8(*(int *)(local_8 + 0x4a0) + 0x80,
+               "Female adult literacy. Source: UNICEF, State of the World\'s Children 2007, http://www.unicef.org/sowc07/statistics/tables.php"
+              );
+  local_b8 = 0x8b7730;
+  FUN_00404bc8(*(int *)(local_8 + 0x4b0) + 0x80,
+               "Average purchasing power. Gross National Product per capita in US dollars, adjusted for cost of living. Source: www.indexmundi.com"
+              );
+  local_b8 = 0x8b7748;
+  FUN_00404bc8(*(int *)(local_8 + 0x4b4) + 0x80,"Wealth per capita");
+  local_b8 = 0x8b7760;
+  FUN_00404bc8(*(int *)(local_8 + 0x4b8) + 0x80,
+               "GINI Index. Inequality of income where 1.00 is absolute inequality and 0.00 is absolute equality. Source: World Bank, PovcalNet, http://iresearch.worldbank.org"
+              );
+  local_b8 = 0x8b7778;
+  FUN_00404bc8(*(int *)(local_8 + 0x4c0) + 0x80,
+               "Human development index. Scale: 0 to 1.0. A composite of buying power, educational attainment, and life expectancy. Source: United Nations Development Programme, www.undp.org/hdr2001/indicator/pdf/hdr_2001_table_12.pdf"
+              );
+  local_b8 = 0x8b7790;
+  FUN_00404bc8(*(int *)(local_8 + 0x4c4) + 0x80,
+               "Government social services. Quality and availability of educational, health, and other government services. This is a function of HDI and PP. Scale of 1 to 7, with 1 indicating excellent and 7 indicating poor government services."
+              );
+  local_b8 = 0x8b77a8;
+  FUN_00404bc8(*(int *)(local_8 + 0x4a4) + 0x80,
+               "Persons per telephone. Source: Encyclopedia Britannica CD 1999 , (c) 1994-1999 Encyclopedia Britannica, Inc."
+              );
+  local_b8 = 0x8b77c0;
+  FUN_00404bc8(*(int *)(local_8 + 0x4a8) + 0x80,
+               "Persons per radio. Source: Encyclopedia Britannica CD 1999 , (c) 1994-1999 Encyclopedia Britannica, Inc."
+              );
+  local_b8 = 0x8b77d8;
+  FUN_00404bc8(*(int *)(local_8 + 0x4ac) + 0x80,
+               "Persons per vehicle. Source: Encyclopedia Britannica CD 1999 , (c) 1994-1999 Encyclopedia Britannica, Inc."
+              );
+  local_b8 = 0x8b77f0;
+  FUN_00404bc8(*(int *)(local_8 + 0x4bc) + 0x80,"Percent urban. Source: www.indexmundi.com");
+  local_b8 = 0x8b7808;
+  FUN_00404bc8(*(int *)(local_8 + 0x468) + 0x80,
+               "Male life expectancy. Source: World Factbook 2007, education.yahoo.com/reference/factbook"
+              );
+  local_b8 = 0x8b7820;
+  FUN_00404bc8(*(int *)(local_8 + 0x46c) + 0x80,
+               "Female life expectancy. Source: World Factbook 2007, education.yahoo.com/reference/factbook"
+              );
+  local_b8 = 0x8b7838;
+  FUN_00404bc8(*(int *)(local_8 + 0x470) + 0x80,
+               "Infant mortality, per 1000 live births. Source: www.indexmundi.com");
+  local_b8 = 0x8b7850;
+  FUN_00404bc8(*(int *)(local_8 + 0x474) + 0x80,
+               "Percentage of population wasting away from inadequate food. Source: World Bank, PovcalNet, http://iresearch.worldbank.org"
+              );
+  local_b8 = 0x8b7868;
+  FUN_00404bc8(*(int *)(local_8 + 0x478) + 0x80,
+               "Percentage of population with stunted growth from inadequate protein. Source: World Bank, PovcalNet, http://iresearch.worldbank.org"
+              );
+  local_b8 = 0x8b7880;
+  FUN_00404bc8(*(int *)(local_8 + 0x47c) + 0x80,
+               "Percentage of population with goiter from inadequate iodine. World Bank, PovcalNet, http://iresearch.worldbank.org"
+              );
+  local_b8 = 0x8b7898;
+  FUN_00404bc8(*(int *)(local_8 + 0x480) + 0x80,
+               "Safe water urban. Percentage of urban population with access to safe water. Source: Encyclopedia Britannica CD 1999 , (c) 1994-1999 Encyclopedia Britannica, Inc."
+              );
+  local_b8 = 0x8b78b0;
+  FUN_00404bc8(*(int *)(local_8 + 0x48c) + 0x80,
+               "Safe water rural. Percentage of rural population with access to safe water. Source: Encyclopedia Britannica CD 1999 , (c) 1994-1999 Encyclopedia Britannica, Inc."
+              );
+  local_b8 = 0x8b78c8;
+  FUN_00404bc8(*(int *)(local_8 + 0x484) + 0x80,
+               "Sanitation urban. Percentage of urban population with adequate human waste disposal. Source: Encyclopedia Britannica CD 1999 , (c) 1994-1999 Encyclopedia Britannica, Inc."
+              );
+  local_b8 = 0x8b78e0;
+  FUN_00404bc8(*(int *)(local_8 + 0x490) + 0x80,
+               "Sanitation rural. Percentage of rural population with adequate human waste disposal. Source: Encyclopedia Britannica CD 1999 , (c) 1994-1999 Encyclopedia Britannica, Inc."
+              );
+  local_b8 = 0x8b78f8;
+  FUN_00404bc8(*(int *)(local_8 + 0x488) + 0x80,
+               "Health services urban. Percentage of urban population with access to modern health care. Source: Encyclopedia Britannica CD 1999 , (c) 1994-1999 Encyclopedia Britannica, Inc."
+              );
+  local_b8 = 0x8b7910;
+  FUN_00404bc8(*(int *)(local_8 + 0x494) + 0x80,
+               "Health services rural. Percentage of rural population with access to modern health care. Source: Encyclopedia Britannica CD 1999 , (c) 1994-1999 Encyclopedia Britannica, Inc."
+              );
+  uVar2 = CONCAT22(uStack_aa,local_ac);
+  *in_FS_OFFSET = (float)local_b4;
+  local_ac = 0x7945;
+  uStack_aa = 0x8b;
+  local_b0 = 0x8b792d;
+  FUN_00404b98(&local_15c,0x32,uVar2);
+  local_b0 = 0x8b793d;
+  FUN_00404b98(&local_8c,10);
+  return;
+}
+

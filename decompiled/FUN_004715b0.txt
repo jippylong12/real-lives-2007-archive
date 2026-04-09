@@ -1,0 +1,19 @@
+
+void FUN_004715b0(int param_1,int param_2)
+
+{
+  char cVar1;
+  
+  cVar1 = FUN_00403eec(param_2,PTR_PTR_0046e794);
+  if (cVar1 == '\0') {
+    FUN_004215bc(param_1,param_2);
+  }
+  else {
+    FUN_00472100(param_1,*(undefined1 *)(param_2 + 0x1c));
+    FUN_004720ac(param_1,*(undefined4 *)(param_2 + 0x10));
+    FUN_00471e68(param_1,*(undefined4 *)(param_2 + 0xc));
+    *(undefined2 *)(param_1 + 8) = *(undefined2 *)(param_2 + 8);
+  }
+  return;
+}
+

@@ -1,0 +1,10 @@
+
+WORD FUN_0040c950(void)
+
+{
+  _SYSTEMTIME local_16;
+  
+  GetLocalTime(&local_16);
+  return local_16.wYear;
+}
+

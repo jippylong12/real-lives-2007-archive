@@ -1,0 +1,232 @@
+
+void FUN_006fe95c(undefined4 param_1)
+
+{
+  undefined1 *puVar1;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_218;
+  undefined1 *puStack_214;
+  undefined1 *puStack_210;
+  undefined1 local_20c [4];
+  undefined1 local_208 [8];
+  undefined1 local_200 [4];
+  undefined1 local_1fc [8];
+  undefined1 local_1f4 [4];
+  undefined1 local_1f0 [8];
+  undefined1 local_1e8 [4];
+  undefined1 local_1e4 [8];
+  undefined1 local_1dc [4];
+  undefined1 local_1d8 [8];
+  undefined1 local_1d0 [4];
+  undefined1 local_1cc [8];
+  undefined1 local_1c4 [4];
+  undefined1 local_1c0 [8];
+  undefined1 local_1b8 [4];
+  undefined1 local_1b4 [8];
+  undefined1 local_1ac [4];
+  undefined1 local_1a8 [8];
+  undefined1 local_1a0 [4];
+  undefined1 local_19c [8];
+  undefined1 local_194 [4];
+  undefined1 local_190 [8];
+  undefined1 local_188 [4];
+  undefined1 local_184 [8];
+  undefined1 local_17c [4];
+  undefined1 local_178 [8];
+  undefined1 local_170 [4];
+  undefined1 local_16c [8];
+  undefined1 local_164 [4];
+  undefined1 local_160 [8];
+  undefined1 local_158 [4];
+  undefined1 local_154 [8];
+  undefined1 local_14c [4];
+  undefined1 local_148 [8];
+  undefined1 local_140 [4];
+  undefined1 local_13c [4];
+  undefined1 local_138 [4];
+  undefined1 local_134 [4];
+  undefined1 local_130 [8];
+  undefined1 local_128 [4];
+  undefined1 local_124 [8];
+  undefined1 local_11c [4];
+  undefined1 local_118 [8];
+  undefined1 local_110 [12];
+  undefined1 local_104 [4];
+  undefined1 local_100 [8];
+  undefined1 local_f8 [4];
+  undefined1 local_f4 [8];
+  undefined1 local_ec [4];
+  undefined1 local_e8 [8];
+  undefined1 local_e0 [4];
+  undefined1 local_dc [8];
+  undefined1 local_d4 [4];
+  undefined1 local_d0 [8];
+  undefined1 local_c8 [4];
+  undefined1 local_c4 [8];
+  undefined1 local_bc [4];
+  undefined1 local_b8 [8];
+  undefined1 local_b0 [4];
+  undefined1 local_ac [8];
+  undefined1 local_a4 [4];
+  undefined1 local_a0 [8];
+  undefined1 local_98 [4];
+  undefined1 local_94 [8];
+  undefined1 local_8c [4];
+  undefined1 local_88 [8];
+  undefined1 local_80 [4];
+  undefined1 local_7c [8];
+  undefined1 local_74 [4];
+  undefined1 local_70 [8];
+  undefined1 local_68 [4];
+  undefined1 local_64 [4];
+  undefined1 local_60 [4];
+  undefined1 local_5c [4];
+  undefined1 local_58 [8];
+  undefined1 local_50 [4];
+  undefined1 local_4c [8];
+  undefined1 local_44 [4];
+  undefined1 local_40 [8];
+  undefined1 local_38 [4];
+  undefined1 local_34 [8];
+  undefined1 local_2c [4];
+  undefined1 local_28 [8];
+  undefined1 local_20 [4];
+  undefined1 local_1c [8];
+  undefined1 local_14 [4];
+  undefined1 local_10 [8];
+  undefined4 local_8;
+  
+  puStack_210 = (undefined1 *)0x6fe979;
+  local_8 = param_1;
+  FUN_004055d0(local_20c,PTR_DAT_006eadd8);
+  puStack_214 = &LAB_006fedbe;
+  uStack_218 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_218;
+  puStack_210 = &stack0xfffffffc;
+  FUN_00404b74(local_20c);
+  FUN_00404b74(local_208);
+  FUN_00404b74(local_200);
+  FUN_00404b74(local_1fc);
+  FUN_00404b74(local_1f4);
+  FUN_00404b74(local_1f0);
+  FUN_00404b74(local_1e8);
+  FUN_00404b74(local_1e4);
+  FUN_00404b74(local_1dc);
+  FUN_00404b74(local_1d8);
+  FUN_00404b74(local_1d0);
+  FUN_00404b74(local_1cc);
+  FUN_00404b74(local_1c4);
+  FUN_00404b74(local_1c0);
+  FUN_00404b74(local_1b8);
+  FUN_00404b74(local_1b4);
+  FUN_00404b74(local_1ac);
+  FUN_00404b74(local_1a8);
+  FUN_00404b74(local_1a0);
+  FUN_00404b74(local_19c);
+  FUN_00404b74(local_194);
+  FUN_00404b74(local_190);
+  FUN_00404b74(local_188);
+  FUN_00404b74(local_184);
+  FUN_00404b74(local_17c);
+  FUN_00404b74(local_178);
+  FUN_00404b74(local_170);
+  FUN_00404b74(local_16c);
+  FUN_00404b74(local_164);
+  FUN_00404b74(local_160);
+  if (*(char *)(*(int *)PTR_DAT_008de32c + 0x7d5) == '\0') {
+    FUN_00404c0c(local_158,
+                 "Most rural Brazilians work in agriculture on large farms or ranches or on small family plots."
+                );
+    FUN_00404c0c(local_154,
+                 "Most rural families in the Northeast are particularly poor and malnutrition is prevalent. Rural housing is usually of one or two bedrooms with clay walls and a tile roof. In the Amazon Basin wood and palm thatch are more common building materials.\r\rSources: Encarta 2007 and Worldbook Online."
+                );
+  }
+  else {
+    FUN_00404c0c(local_158,
+                 "Great disparity of wealth and income causes contrasting lifestyles in Brazil\'s cities."
+                );
+    FUN_00404c0c(local_154,
+                 "For rich Brazilians, life in the city is little different from that of city dwellers in North America and Western Europe. However, many Brazilian\'s live in slums, called favelas, without sewers or running water. Life in the favelas is difficult and crime, malnutrition, and disease are everyday problems. Street children, often abandoned by parents who could not afford to feed them, are numerous.\r\rSources: Encarta 2007 and Worldbook Online."
+                );
+  }
+  FUN_00404c0c(local_14c,"There are more Catholics in Brazil than in any other country.");
+  FUN_00404c0c(local_148,&DAT_006ff1d8);
+  FUN_00404c0c(local_140,"Conditions in Brazil\'s police stations and prisons are brutal.");
+  FUN_00404c0c(local_13c,
+               "Mistreatment of prisoners is common in Brazil and deaths in custody are generally not investigated. Police and death squads operate in Brazil with links to official security forces. Human rights and land reform activists have been attacked with impunity.\r\rSource: Amnesty International, "
+              );
+  FUN_00404c0c(local_138,"web.amnesty.org/report2006");
+  FUN_00404b74(local_134);
+  FUN_00404b74(local_130);
+  FUN_00404b74(local_128);
+  FUN_00404b74(local_124);
+  FUN_00404b74(local_11c);
+  FUN_00404b74(local_118);
+  FUN_00404b74(local_110);
+  FUN_00404b74(local_104);
+  FUN_00404b74(local_100);
+  FUN_00404b74(local_f8);
+  FUN_00404b74(local_f4);
+  FUN_00404b74(local_ec);
+  FUN_00404b74(local_e8);
+  FUN_00404b74(local_e0);
+  FUN_00404b74(local_dc);
+  FUN_00404b74(local_d4);
+  FUN_00404b74(local_d0);
+  FUN_00404b74(local_c8);
+  FUN_00404b74(local_c4);
+  FUN_00404b74(local_bc);
+  FUN_00404b74(local_b8);
+  FUN_00404b74(local_b0);
+  FUN_00404b74(local_ac);
+  FUN_00404c0c(local_a4,"Brazil\'s climate is warm year-round.");
+  FUN_00404c0c(local_a0,
+               "In Amazon basin, the tropical climate keeps thing warm and humid. Northeastern Brazil is arid, with an average of only about 30 inches of rain per year, primarily during the rainy season from December to April. The central and southern plateau regions are cooler than the Amazon Basin or the Northeast.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_98);
+  FUN_00404b74(local_94);
+  FUN_00404c0c(local_8c,"Staple Brazilian foods include beans, manioc (cassava), wheat, and rice.");
+  FUN_00404c0c(local_88,
+               "Wealthy Brazilians usually eat similar foods to those consumed in Western Europe and North America. Poorer Brazilian\'s eat less meat and more staple starches. African influences are strong in the food of the Northeast. National dishes of Brazil included feijoada, a dish of black beans, rice, and pork; churrasco (barbecued beef); and vatapa in the northeast, an African-influenced dish of fish, onion, tomato, coconut, and spices. Coffee is the most popular beverage, served strong and sweet.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_80);
+  FUN_00404b74(local_7c);
+  FUN_00404c0c(local_74,
+               "Football (soccer) is the most popular participant and spectator sport in Brazil.");
+  FUN_00404c0c(local_70,
+               "Millions of people play soccer in Brazil and follow local professional teams. Most Brazilians follow the exploits of the national team, which has won the World Cup four times, more than any other country. Legendary Brazilian players such as Pele, Garrincha, Tostao, and today\'s Ronaldo are household names the world over.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_68,
+               "Following three centuries under the rule of Portugal, Brazil became an independent nation in 1822."
+              );
+  FUN_00404c0c(local_64,
+               "By far the largest and most populous country in South America, Brazil has overcome more than half a century of military intervention in the governance of the country to pursue industrial and agricultural growth and development of the interior. Exploiting vast natural resources and a large labor pool, Brazil became Latin America\'s leading economic power by the 1970s. Highly unequal income distribution remains a pressing problem.\r\rQuote from: World Factbook 2007, "
+              );
+  FUN_00404c0c(local_60,"education.yahoo.com/reference/factbook/br/");
+  FUN_00404c0c(local_5c,
+               "Brazil can be divided into three primary geographical regions: the Amazon Basin, the Northeast, and the central and southern plateaus."
+              );
+  FUN_00404c0c(local_58,
+               "The Amazon Basin occupies over half of Brazil and is primarily lowland tropical rainforest, called selva. There are two upland areas within the basin: the Guiana Highlands and the Brazilian Highlands. Manaus is the largest city of this sparsely populated region. The Northeast is made up of two subregions: the coastal plain and the sertao. The coastal plain is fertile and includes the cities of Fortaleza, Recife, and Salvador (Bahia). The sertao has thin soils and is scarcely populated. It is primarily used for cattle grazing. The Northeast as a whole is drier than the rest of Brazil. It is a region of widespread poverty. Most of Brazil\'s population lives in the central and southern plateau region, especially around the cities of Sao Paulo and Rio de Janeiro. The area is fertile and grows most of Brazil\'s coffee and other crops. It is well endowed with minerals as well.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_50);
+  FUN_00404b74(local_4c);
+  FUN_00404b74(local_44);
+  FUN_00404b74(local_40);
+  FUN_00404b74(local_38);
+  FUN_00404b74(local_34);
+  FUN_00404b74(local_2c);
+  FUN_00404b74(local_28);
+  FUN_00404b74(local_20);
+  FUN_00404b74(local_1c);
+  FUN_00404b74(local_14);
+  FUN_00404b74(local_10);
+  FUN_006eb200(local_8,local_20c);
+  puVar1 = puStack_210;
+  *in_FS_OFFSET = uStack_218;
+  puStack_210 = &LAB_006fedc5;
+  puStack_214 = (undefined1 *)0x6fedbd;
+  FUN_004056a0(local_20c,PTR_DAT_006eadd8,puVar1);
+  return;
+}
+

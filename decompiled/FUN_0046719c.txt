@@ -1,0 +1,22 @@
+
+void FUN_0046719c(int param_1,int param_2)
+
+{
+  FUN_00492a10(param_1,param_2);
+  FUN_004928e8(param_1,param_2,&LAB_0046727c);
+  *(uint *)(param_2 + 4) =
+       *(uint *)(param_2 + 4) | 0xc0 |
+       *(uint *)(&DAT_008c5ea0 + (uint)*(byte *)(param_1 + 0x20c) * 4) |
+       *(uint *)(&DAT_008c5eb8 + (uint)(*(char *)(param_1 + 0x20d) != '\0') * 4) |
+       *(uint *)(&DAT_008c5ec0 + (uint)*(byte *)(param_1 + 0x20e) * 4) |
+       *(uint *)(&DAT_008c5ec8 + (uint)*(byte *)(param_1 + 0x213) * 4) |
+       *(uint *)(&DAT_008c5ed4 + (uint)*(byte *)(param_1 + 0x211) * 4) |
+       *(uint *)(&DAT_008c5edc + (uint)*(byte *)(param_1 + 0x212) * 4);
+  if (((*PTR_DAT_008de778 != '\0') && (*(char *)(param_1 + 0x1a5) != '\0')) &&
+     (*(char *)(param_1 + 0x20c) == '\x01')) {
+    *(uint *)(param_2 + 4) = *(uint *)(param_2 + 4) & 0xff7fffff;
+    *(uint *)(param_2 + 8) = *(uint *)(param_2 + 8) | 0x200;
+  }
+  return;
+}
+

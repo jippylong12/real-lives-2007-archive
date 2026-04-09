@@ -1,0 +1,85 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_007a1460(int param_1)
+
+{
+  float fVar1;
+  int *piVar2;
+  undefined4 uVar3;
+  int iVar4;
+  int iVar5;
+  undefined4 extraout_EDX;
+  undefined4 extraout_EDX_00;
+  undefined4 extraout_EDX_01;
+  undefined4 extraout_EDX_02;
+  bool bVar6;
+  float10 in_ST0;
+  float10 fVar7;
+  float10 in_ST1;
+  
+  piVar2 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"ProdPerCapita");
+  (**(code **)(*piVar2 + 0x54))();
+  fVar7 = (float10)_DAT_008de18c;
+  piVar2 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),&DAT_007a1804);
+  (**(code **)(*piVar2 + 0x54))();
+  *(float *)(*(int *)PTR_DAT_008de520 + 0xe10) =
+       (float)((in_ST0 / fVar7) / (in_ST1 / (float10)_DAT_008de190));
+  piVar2 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"ProdPerCapita");
+  (**(code **)(*piVar2 + 0x54))();
+  piVar2 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"WealthPerCapita");
+  (**(code **)(*piVar2 + 0x54))();
+  fVar1 = *(float *)(param_1 + 0x714);
+  piVar2 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),&DAT_007a1828);
+  (**(code **)(*piVar2 + 0x54))();
+  piVar2 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"BirthRate");
+  (**(code **)(*piVar2 + 0x54))();
+  FUN_00402dbc();
+  uVar3 = FUN_00402dbc();
+  FUN_00402dbc();
+  if ((float10)fVar1 < _DAT_007a1854) {
+    uVar3 = FUN_00402dbc();
+    *(float *)(param_1 + 0x6ec) = (float)CONCAT44(extraout_EDX_00,uVar3);
+  }
+  else {
+    *(float *)(param_1 + 0x6ec) =
+         (_DAT_007a1834 - fVar1) * _DAT_007a1838 * (float)CONCAT44(extraout_EDX,uVar3) *
+         _DAT_007a1878;
+  }
+  if (*(char *)(param_1 + 0x7d5) == '\0') {
+    fVar7 = (float10)*(float *)(param_1 + 0x6ec) / _DAT_007a1880;
+    uVar3 = FUN_00402dbc();
+    *(float *)(param_1 + 0x6ec) = (float)CONCAT44(extraout_EDX_02,uVar3);
+  }
+  else {
+    fVar7 = _DAT_007a1880 * (float10)*(float *)(param_1 + 0x6ec);
+    uVar3 = FUN_00402dbc();
+    *(float *)(param_1 + 0x6ec) = (float)CONCAT44(extraout_EDX_01,uVar3);
+  }
+  if (*(int *)(param_1 + 0xd4) == 0) {
+    if (((0x14 < *(int *)(param_1 + 8)) && (bVar6 = *(int *)(param_1 + 0x690) == 0, !bVar6)) &&
+       (FUN_00404f9c(*(undefined4 *)(param_1 + 0x690),"student"), !bVar6)) {
+      iVar5 = *(int *)(param_1 + 8) + -0xf;
+      if (SBORROW4(*(int *)(param_1 + 8),0xf)) {
+        iVar5 = thunk_FUN_00402974();
+      }
+      *(float *)(param_1 + 0x6ec) = ((float)iVar5 / _DAT_007a188c) * *(float *)(param_1 + 0x6ec);
+    }
+  }
+  else {
+    iVar5 = *(int *)(*(int *)(param_1 + 0xd4) + 8);
+    iVar4 = iVar5 + -0xf;
+    if (SBORROW4(iVar5,0xf)) {
+      iVar4 = thunk_FUN_00402974();
+    }
+    *(float *)(param_1 + 0x6ec) = ((float)iVar4 / _DAT_007a188c) * *(float *)(param_1 + 0x6ec);
+  }
+  piVar2 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"ExchangeRate");
+  (**(code **)(*piVar2 + 0x54))();
+  *(float *)(param_1 + 0x64c) =
+       (float)((fVar7 * (float10)*(float *)(param_1 + 0x6ec)) / (float10)_DAT_007a1830);
+  *(float *)(param_1 + 0x640) =
+       (*(float *)(param_1 + 0x64c) + *(float *)(param_1 + 0x654)) - *(float *)(param_1 + 0x658);
+  return;
+}
+

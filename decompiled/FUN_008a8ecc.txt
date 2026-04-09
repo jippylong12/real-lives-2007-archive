@@ -1,0 +1,2121 @@
+
+/* WARNING: Type propagation algorithm not settling */
+
+void FUN_008a8ecc(int param_1,undefined4 param_2)
+
+{
+  undefined1 *puVar1;
+  uint uVar2;
+  int iVar3;
+  int *piVar4;
+  undefined4 *puVar5;
+  undefined4 uVar6;
+  uint uVar7;
+  uint extraout_EDX;
+  int iVar8;
+  int extraout_EDX_00;
+  uint extraout_EDX_01;
+  uint extraout_EDX_02;
+  int extraout_EDX_03;
+  uint extraout_EDX_04;
+  uint extraout_EDX_05;
+  int extraout_EDX_06;
+  uint extraout_EDX_07;
+  uint extraout_EDX_08;
+  int extraout_EDX_09;
+  uint extraout_EDX_10;
+  uint extraout_EDX_11;
+  int extraout_EDX_12;
+  uint extraout_EDX_13;
+  int extraout_EDX_14;
+  uint extraout_EDX_15;
+  int extraout_EDX_16;
+  undefined4 *in_FS_OFFSET;
+  bool bVar9;
+  undefined1 uVar10;
+  char *pcVar11;
+  undefined4 uVar12;
+  undefined *puVar13;
+  undefined4 uStack_240;
+  undefined1 *puStack_23c;
+  undefined1 *puStack_238;
+  undefined4 local_230;
+  undefined4 local_22c;
+  undefined4 local_228;
+  int local_224 [122];
+  undefined4 local_3c;
+  char local_35;
+  undefined4 local_34;
+  undefined4 local_30;
+  undefined4 local_2c;
+  undefined4 local_28;
+  undefined4 local_20;
+  undefined4 local_1c;
+  uint local_18;
+  uint local_14;
+  uint local_10;
+  int local_c;
+  int local_8;
+  
+  local_230 = 0;
+  local_22c = 0;
+  local_228 = 0;
+  local_1c = 0;
+  local_20 = 0;
+  puStack_238 = (undefined1 *)0x8a8f0c;
+  local_3c = param_2;
+  local_8 = param_1;
+  FUN_00405600(local_224,PTR_LAB_008a8ea4,0x14);
+  puStack_23c = &LAB_008ab38f;
+  uStack_240 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_240;
+  puStack_238 = &stack0xfffffffc;
+  FUN_00404c0c(&local_1c,*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x54));
+  FUN_00404c0c(&local_20,*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x718));
+  local_2c = *(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x6a0);
+  local_28 = *(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x6a4);
+  local_34 = *(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x6b8);
+  local_30 = *(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x6bc);
+  local_10 = 0;
+  do {
+    uVar2 = local_10;
+    if (0x13 < local_10) {
+      uVar2 = thunk_FUN_00402974();
+    }
+    iVar3 = (int)((longlong)(int)uVar2 * 3);
+    if ((longlong)iVar3 != (longlong)(int)uVar2 * 3) {
+      iVar3 = thunk_FUN_00402974();
+    }
+    FUN_00404b74(local_224 + iVar3 * 2);
+    uVar2 = local_10;
+    if (0x13 < local_10) {
+      uVar2 = thunk_FUN_00402974();
+    }
+    iVar3 = (int)((longlong)(int)uVar2 * 3);
+    if ((longlong)iVar3 != (longlong)(int)uVar2 * 3) {
+      iVar3 = thunk_FUN_00402974();
+    }
+    FUN_00404b74(local_224 + iVar3 * 2U + 1);
+    uVar2 = local_10;
+    if (0x13 < local_10) {
+      uVar2 = thunk_FUN_00402974();
+    }
+    iVar3 = (int)((longlong)(int)uVar2 * 3);
+    if ((longlong)iVar3 != (longlong)(int)uVar2 * 3) {
+      iVar3 = thunk_FUN_00402974();
+    }
+    local_224[iVar3 * 2 + 2] = 0;
+    local_224[iVar3 * 2 + 3] = 0;
+    uVar2 = local_10;
+    if (0x13 < local_10) {
+      uVar2 = thunk_FUN_00402974();
+    }
+    iVar3 = (int)((longlong)(int)uVar2 * 3);
+    if ((longlong)iVar3 != (longlong)(int)uVar2 * 3) {
+      iVar3 = thunk_FUN_00402974();
+    }
+    local_224[iVar3 * 2 + 4] = 0;
+    local_224[iVar3 * 2 + 5] = 0;
+    local_10 = local_10 + 1;
+  } while (local_10 != 0x14);
+  local_10 = 0;
+  do {
+    piVar4 = *(int **)(*(int *)(*(int *)PTR_DAT_008ded2c + 0x2fc) + 0x218);
+    (**(code **)(*piVar4 + 0x20))(piVar4,local_10,0);
+    local_10 = local_10 + 1;
+  } while (local_10 != 0x14);
+  bVar9 = true;
+  local_10 = 0;
+  do {
+    FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),"Afghanistan");
+    if (bVar9) {
+      FUN_007f6af4(*(undefined4 *)PTR_DAT_008ded90);
+    }
+    else {
+      FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),"Albania");
+      if (bVar9) {
+        FUN_007f7074(*(undefined4 *)PTR_DAT_008ded90);
+      }
+      else {
+        FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),"Algeria");
+        if (bVar9) {
+          FUN_007f7cf4(*(undefined4 *)PTR_DAT_008ded90);
+        }
+        else {
+          FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),"Andorra");
+          if (bVar9) {
+            FUN_007f92a0(*(undefined4 *)PTR_DAT_008ded90);
+          }
+          else {
+            FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),"Angola");
+            if (bVar9) {
+              FUN_007f97c0(*(undefined4 *)PTR_DAT_008ded90);
+            }
+            else {
+              FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),"Antigua and Barbuda");
+              if (bVar9) {
+                FUN_007fa42c(*(undefined4 *)PTR_DAT_008ded90);
+              }
+              else {
+                FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),"Argentina");
+                if (bVar9) {
+                  FUN_007fa940(*(undefined4 *)PTR_DAT_008ded90);
+                }
+                else {
+                  FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),"Armenia");
+                  if (bVar9) {
+                    FUN_007fb68c(*(undefined4 *)PTR_DAT_008ded90);
+                  }
+                  else {
+                    FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),"Australia");
+                    if (bVar9) {
+                      FUN_007fcaa8(*(undefined4 *)PTR_DAT_008ded90);
+                    }
+                    else {
+                      FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),"Austria");
+                      if (bVar9) {
+                        FUN_007fd1a8(*(undefined4 *)PTR_DAT_008ded90);
+                      }
+                      else {
+                        FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),"Azerbaijan");
+                        if (bVar9) {
+                          FUN_007fd798(*(undefined4 *)PTR_DAT_008ded90);
+                        }
+                        else {
+                          FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),"Bahrain");
+                          if (bVar9) {
+                            FUN_007fdc34(*(undefined4 *)PTR_DAT_008ded90);
+                          }
+                          else {
+                            FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),"Bangladesh");
+                            if (bVar9) {
+                              FUN_007fe320(*(undefined4 *)PTR_DAT_008ded90);
+                            }
+                            else {
+                              FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),"Barbados");
+                              if (bVar9) {
+                                FUN_007fe75c(*(undefined4 *)PTR_DAT_008ded90);
+                              }
+                              else {
+                                FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),"Belarus");
+                                if (bVar9) {
+                                  FUN_007fee78(*(undefined4 *)PTR_DAT_008ded90);
+                                }
+                                else {
+                                  FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),"Belgium");
+                                  if (bVar9) {
+                                    FUN_007ff2b0(*(undefined4 *)PTR_DAT_008ded90);
+                                  }
+                                  else {
+                                    FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),"Belize");
+                                    if (bVar9) {
+                                      FUN_007ffa1c(*(undefined4 *)PTR_DAT_008ded90);
+                                    }
+                                    else {
+                                      FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),"Benin");
+                                      if (bVar9) {
+                                        FUN_007fff90(*(undefined4 *)PTR_DAT_008ded90);
+                                      }
+                                      else {
+                                        FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),"Bhutan");
+                                        if (bVar9) {
+                                          FUN_00800684(*(undefined4 *)PTR_DAT_008ded90);
+                                        }
+                                        else {
+                                          FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),"Bolivia");
+                                          if (bVar9) {
+                                            FUN_00800f78(*(undefined4 *)PTR_DAT_008ded90);
+                                          }
+                                          else {
+                                            FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),
+                                                         "Bosnia and Herzegovina");
+                                            if (bVar9) {
+                                              FUN_0080166c(*(undefined4 *)PTR_DAT_008ded90);
+                                            }
+                                            else {
+                                              FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),
+                                                           "Botswana");
+                                              if (bVar9) {
+                                                FUN_00803f50(*(undefined4 *)PTR_DAT_008ded90);
+                                              }
+                                              else {
+                                                FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),
+                                                             "Brazil");
+                                                if (bVar9) {
+                                                  FUN_00804b94(*(undefined4 *)PTR_DAT_008ded90);
+                                                }
+                                                else {
+                                                  FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),
+                                                               "Brunei");
+                                                  if (bVar9) {
+                                                    FUN_00805a8c(*(undefined4 *)PTR_DAT_008ded90);
+                                                  }
+                                                  else {
+                                                    FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),
+                                                                 "Bulgaria");
+                                                    if (bVar9) {
+                                                      FUN_00805ec4(*(undefined4 *)PTR_DAT_008ded90);
+                                                    }
+                                                    else {
+                                                      FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),
+                                                                   "Burkina Faso");
+                                                      if (bVar9) {
+                                                        FUN_008063d4(*(undefined4 *)PTR_DAT_008ded90
+                                                                    );
+                                                      }
+                                                      else {
+                                                        FUN_00404f9c(*(undefined4 *)
+                                                                      (local_8 + 0x888),"Burundi");
+                                                        if (bVar9) {
+                                                          FUN_008076e0(*(undefined4 *)
+                                                                        PTR_DAT_008ded90);
+                                                        }
+                                                        else {
+                                                          FUN_00404f9c(*(undefined4 *)
+                                                                        (local_8 + 0x888),"Cambodia"
+                                                                      );
+                                                          if (bVar9) {
+                                                            FUN_00807e84(*(undefined4 *)
+                                                                          PTR_DAT_008ded90);
+                                                          }
+                                                          else {
+                                                            FUN_00404f9c(*(undefined4 *)
+                                                                          (local_8 + 0x888),
+                                                                         "Cameroon");
+                                                            if (bVar9) {
+                                                              FUN_008088d4(*(undefined4 *)
+                                                                            PTR_DAT_008ded90);
+                                                            }
+                                                            else {
+                                                              FUN_00404f9c(*(undefined4 *)
+                                                                            (local_8 + 0x888),
+                                                                           "Canada");
+                                                              if (bVar9) {
+                                                                FUN_00809170(*(undefined4 *)
+                                                                              PTR_DAT_008ded90);
+                                                              }
+                                                              else {
+                                                                FUN_00404f9c(*(undefined4 *)
+                                                                              (local_8 + 0x888),
+                                                                             "Cape Verde");
+                                                                if (bVar9) {
+                                                                  FUN_00809c10(*(undefined4 *)
+                                                                                PTR_DAT_008ded90);
+                                                                }
+                                                                else {
+                                                                  FUN_00404f9c(*(undefined4 *)
+                                                                                (local_8 + 0x888),
+                                                                               &DAT_008ab5e4);
+                                                                  if (bVar9) {
+                                                                    FUN_0080a3f0(*(undefined4 *)
+                                                                                  PTR_DAT_008ded90);
+                                                                  }
+                                                                  else {
+                                                                    FUN_00404f9c(*(undefined4 *)
+                                                                                  (local_8 + 0x888),
+                                                                                 "Chile");
+                                                                    if (bVar9) {
+                                                                      FUN_0080adf0(*(undefined4 *)
+                                                                                    PTR_DAT_008ded90
+                                                                                  );
+                                                                    }
+                                                                    else {
+                                                                      FUN_00404f9c(*(undefined4 *)
+                                                                                    (local_8 + 0x888
+                                                                                    ),"China");
+                                                                      if (bVar9) {
+                                                                        FUN_0080b6c8(*(undefined4 *)
+                                                                                                                                                                            
+                                                  PTR_DAT_008ded90);
+                                                  }
+                                                  else {
+                                                    FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),
+                                                                 "Colombia");
+                                                    if (bVar9) {
+                                                      FUN_0080f13c(*(undefined4 *)PTR_DAT_008ded90);
+                                                    }
+                                                    else {
+                                                      FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),
+                                                                   "Costa Rica");
+                                                      if (bVar9) {
+                                                        FUN_008101d8(*(undefined4 *)PTR_DAT_008ded90
+                                                                    );
+                                                      }
+                                                      else {
+                                                        FUN_00404f9c(*(undefined4 *)
+                                                                      (local_8 + 0x888),
+                                                                     "Cote d\'Ivoire");
+                                                        if (bVar9) {
+                                                          FUN_008106d0(*(undefined4 *)
+                                                                        PTR_DAT_008ded90);
+                                                        }
+                                                        else {
+                                                          FUN_00404f9c(*(undefined4 *)
+                                                                        (local_8 + 0x888),"Croatia")
+                                                          ;
+                                                          if (bVar9) {
+                                                            FUN_00812050(*(undefined4 *)
+                                                                          PTR_DAT_008ded90);
+                                                          }
+                                                          else {
+                                                            FUN_00404f9c(*(undefined4 *)
+                                                                          (local_8 + 0x888),
+                                                                         &DAT_008ab664);
+                                                            if (bVar9) {
+                                                              FUN_00812b04(*(undefined4 *)
+                                                                            PTR_DAT_008ded90);
+                                                            }
+                                                            else {
+                                                              FUN_00404f9c(*(undefined4 *)
+                                                                            (local_8 + 0x888),
+                                                                           "Cyprus");
+                                                              if (bVar9) {
+                                                                FUN_008132a4(*(undefined4 *)
+                                                                              PTR_DAT_008ded90);
+                                                              }
+                                                              else {
+                                                                FUN_00404f9c(*(undefined4 *)
+                                                                              (local_8 + 0x888),
+                                                                             "Denmark");
+                                                                if (bVar9) {
+                                                                  FUN_00813738(*(undefined4 *)
+                                                                                PTR_DAT_008ded90);
+                                                                }
+                                                                else {
+                                                                  FUN_00404f9c(*(undefined4 *)
+                                                                                (local_8 + 0x888),
+                                                                               "Djibouti");
+                                                                  if (bVar9) {
+                                                                    FUN_00813f14(*(undefined4 *)
+                                                                                  PTR_DAT_008ded90);
+                                                                  }
+                                                                  else {
+                                                                    FUN_00404f9c(*(undefined4 *)
+                                                                                  (local_8 + 0x888),
+                                                                                 "Dominica");
+                                                                    if (bVar9) {
+                                                                      FUN_00814388(*(undefined4 *)
+                                                                                    PTR_DAT_008ded90
+                                                                                  );
+                                                                    }
+                                                                    else {
+                                                                      FUN_00404f9c(*(undefined4 *)
+                                                                                    (local_8 + 0x888
+                                                                                    ),"Ecuador");
+                                                                      if (bVar9) {
+                                                                        FUN_00814ad0(*(undefined4 *)
+                                                                                                                                                                            
+                                                  PTR_DAT_008ded90);
+                                                  }
+                                                  else {
+                                                    FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),
+                                                                 "Egypt");
+                                                    if (bVar9) {
+                                                      FUN_0081570c(*(undefined4 *)PTR_DAT_008ded90);
+                                                    }
+                                                    else {
+                                                      FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),
+                                                                   "El Salvador");
+                                                      if (bVar9) {
+                                                        FUN_008164d8(*(undefined4 *)PTR_DAT_008ded90
+                                                                    );
+                                                      }
+                                                      else {
+                                                        FUN_00404f9c(*(undefined4 *)
+                                                                      (local_8 + 0x888),
+                                                                     "Equatorial Guinea");
+                                                        if (bVar9) {
+                                                          FUN_00816d88(*(undefined4 *)
+                                                                        PTR_DAT_008ded90);
+                                                        }
+                                                        else {
+                                                          FUN_00404f9c(*(undefined4 *)
+                                                                        (local_8 + 0x888),"Eritrea")
+                                                          ;
+                                                          if (bVar9) {
+                                                            FUN_008172b0(*(undefined4 *)
+                                                                          PTR_DAT_008ded90);
+                                                          }
+                                                          else {
+                                                            FUN_00404f9c(*(undefined4 *)
+                                                                          (local_8 + 0x888),
+                                                                         "Estonia");
+                                                            if (bVar9) {
+                                                              FUN_008179b8(*(undefined4 *)
+                                                                            PTR_DAT_008ded90);
+                                                            }
+                                                            else {
+                                                              FUN_00404f9c(*(undefined4 *)
+                                                                            (local_8 + 0x888),
+                                                                           "Ethiopia");
+                                                              if (bVar9) {
+                                                                FUN_008182a0(*(undefined4 *)
+                                                                              PTR_DAT_008ded90);
+                                                              }
+                                                              else {
+                                                                FUN_00404f9c(*(undefined4 *)
+                                                                              (local_8 + 0x888),
+                                                                             &DAT_008ab740);
+                                                                if (bVar9) {
+                                                                  FUN_00818d0c(*(undefined4 *)
+                                                                                PTR_DAT_008ded90);
+                                                                }
+                                                                else {
+                                                                  FUN_00404f9c(*(undefined4 *)
+                                                                                (local_8 + 0x888),
+                                                                               "Finland");
+                                                                  if (bVar9) {
+                                                                    FUN_008190a0(*(undefined4 *)
+                                                                                  PTR_DAT_008ded90);
+                                                                  }
+                                                                  else {
+                                                                    FUN_00404f9c(*(undefined4 *)
+                                                                                  (local_8 + 0x888),
+                                                                                 "France");
+                                                                    if (bVar9) {
+                                                                      FUN_00819894(*(undefined4 *)
+                                                                                    PTR_DAT_008ded90
+                                                                                  );
+                                                                    }
+                                                                    else {
+                                                                      FUN_00404f9c(*(undefined4 *)
+                                                                                    (local_8 + 0x888
+                                                                                    ),
+                                                  "French Guiana");
+                                                  if (bVar9) {
+                                                    FUN_0081c7a8(*(undefined4 *)PTR_DAT_008ded90);
+                                                  }
+                                                  else {
+                                                    FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),
+                                                                 "French Polynesia");
+                                                    if (bVar9) {
+                                                      FUN_0081c9e4(*(undefined4 *)PTR_DAT_008ded90);
+                                                    }
+                                                    else {
+                                                      FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),
+                                                                   "Gabon");
+                                                      if (bVar9) {
+                                                        FUN_0081cc30(*(undefined4 *)PTR_DAT_008ded90
+                                                                    );
+                                                      }
+                                                      else {
+                                                        FUN_00404f9c(*(undefined4 *)
+                                                                      (local_8 + 0x888),"Gambia");
+                                                        if (bVar9) {
+                                                          FUN_0081d4a0(*(undefined4 *)
+                                                                        PTR_DAT_008ded90);
+                                                        }
+                                                        else {
+                                                          FUN_00404f9c(*(undefined4 *)
+                                                                        (local_8 + 0x888),"Georgia")
+                                                          ;
+                                                          if (bVar9) {
+                                                            FUN_0081d9f4(*(undefined4 *)
+                                                                          PTR_DAT_008ded90);
+                                                          }
+                                                          else {
+                                                            FUN_00404f9c(*(undefined4 *)
+                                                                          (local_8 + 0x888),
+                                                                         "Germany");
+                                                            if (bVar9) {
+                                                              FUN_0081e00c(*(undefined4 *)
+                                                                            PTR_DAT_008ded90);
+                                                            }
+                                                            else {
+                                                              FUN_00404f9c(*(undefined4 *)
+                                                                            (local_8 + 0x888),
+                                                                           "Ghana");
+                                                              if (bVar9) {
+                                                                FUN_00820a58(*(undefined4 *)
+                                                                              PTR_DAT_008ded90);
+                                                              }
+                                                              else {
+                                                                FUN_00404f9c(*(undefined4 *)
+                                                                              (local_8 + 0x888),
+                                                                             "Greece");
+                                                                if (bVar9) {
+                                                                  FUN_0082127c(*(undefined4 *)
+                                                                                PTR_DAT_008ded90);
+                                                                }
+                                                                else {
+                                                                  FUN_00404f9c(*(undefined4 *)
+                                                                                (local_8 + 0x888),
+                                                                               "Grenada");
+                                                                  if (bVar9) {
+                                                                    FUN_00821ee8(*(undefined4 *)
+                                                                                  PTR_DAT_008ded90);
+                                                                  }
+                                                                  else {
+                                                                    FUN_00404f9c(*(undefined4 *)
+                                                                                  (local_8 + 0x888),
+                                                                                 "Guadeloupe");
+                                                                    if (bVar9) {
+                                                                      FUN_008223ac(*(undefined4 *)
+                                                                                    PTR_DAT_008ded90
+                                                                                  );
+                                                                    }
+                                                                    else {
+                                                                      FUN_00404f9c(*(undefined4 *)
+                                                                                    (local_8 + 0x888
+                                                                                    ),&DAT_008ab828)
+                                                                      ;
+                                                                      if (bVar9) {
+                                                                        FUN_00822700(*(undefined4 *)
+                                                                                                                                                                            
+                                                  PTR_DAT_008ded90);
+                                                  }
+                                                  else {
+                                                    FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),
+                                                                 "Guatemala");
+                                                    if (bVar9) {
+                                                      FUN_00822948(*(undefined4 *)PTR_DAT_008ded90);
+                                                    }
+                                                    else {
+                                                      FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),
+                                                                   "Guinea");
+                                                      if (bVar9) {
+                                                        FUN_0082355c(*(undefined4 *)PTR_DAT_008ded90
+                                                                    );
+                                                      }
+                                                      else {
+                                                        FUN_00404f9c(*(undefined4 *)
+                                                                      (local_8 + 0x888),
+                                                                     "Guinea-Bissau");
+                                                        if (bVar9) {
+                                                          FUN_00824518(*(undefined4 *)
+                                                                        PTR_DAT_008ded90);
+                                                        }
+                                                        else {
+                                                          FUN_00404f9c(*(undefined4 *)
+                                                                        (local_8 + 0x888),"Guyana");
+                                                          if (bVar9) {
+                                                            FUN_00824b68(*(undefined4 *)
+                                                                          PTR_DAT_008ded90);
+                                                          }
+                                                          else {
+                                                            FUN_00404f9c(*(undefined4 *)
+                                                                          (local_8 + 0x888),"Haiti")
+                                                            ;
+                                                            if (bVar9) {
+                                                              FUN_008252ec(*(undefined4 *)
+                                                                            PTR_DAT_008ded90);
+                                                            }
+                                                            else {
+                                                              FUN_00404f9c(*(undefined4 *)
+                                                                            (local_8 + 0x888),
+                                                                           "Honduras");
+                                                              if (bVar9) {
+                                                                FUN_00825910(*(undefined4 *)
+                                                                              PTR_DAT_008ded90);
+                                                              }
+                                                              else {
+                                                                FUN_00404f9c(*(undefined4 *)
+                                                                              (local_8 + 0x888),
+                                                                             "Hong Kong");
+                                                                if (bVar9) {
+                                                                  FUN_00826348(*(undefined4 *)
+                                                                                PTR_DAT_008ded90);
+                                                                }
+                                                                else {
+                                                                  FUN_00404f9c(*(undefined4 *)
+                                                                                (local_8 + 0x888),
+                                                                               "Hungary");
+                                                                  if (bVar9) {
+                                                                    FUN_008265d0(*(undefined4 *)
+                                                                                  PTR_DAT_008ded90);
+                                                                  }
+                                                                  else {
+                                                                    FUN_00404f9c(*(undefined4 *)
+                                                                                  (local_8 + 0x888),
+                                                                                 "Iceland");
+                                                                    if (bVar9) {
+                                                                      FUN_008270cc(*(undefined4 *)
+                                                                                    PTR_DAT_008ded90
+                                                                                  );
+                                                                    }
+                                                                    else {
+                                                                      FUN_00404f9c(*(undefined4 *)
+                                                                                    (local_8 + 0x888
+                                                                                    ),"India");
+                                                                      if (bVar9) {
+                                                                        FUN_0082761c(*(undefined4 *)
+                                                                                                                                                                            
+                                                  PTR_DAT_008ded90);
+                                                  }
+                                                  else {
+                                                    FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),
+                                                                 "Indonesia");
+                                                    if (bVar9) {
+                                                      FUN_0082c064(*(undefined4 *)PTR_DAT_008ded90);
+                                                    }
+                                                    else {
+                                                      FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),
+                                                                   &DAT_008ab900);
+                                                      if (bVar9) {
+                                                        FUN_0082d400(*(undefined4 *)PTR_DAT_008ded90
+                                                                    );
+                                                      }
+                                                      else {
+                                                        FUN_00404f9c(*(undefined4 *)
+                                                                      (local_8 + 0x888),
+                                                                     &DAT_008ab910);
+                                                        if (bVar9) {
+                                                          FUN_0082e348(*(undefined4 *)
+                                                                        PTR_DAT_008ded90);
+                                                        }
+                                                        else {
+                                                          FUN_00404f9c(*(undefined4 *)
+                                                                        (local_8 + 0x888),"Ireland")
+                                                          ;
+                                                          if (bVar9) {
+                                                            FUN_0082edd4(*(undefined4 *)
+                                                                          PTR_DAT_008ded90);
+                                                          }
+                                                          else {
+                                                            FUN_00404f9c(*(undefined4 *)
+                                                                          (local_8 + 0x888),"Israel"
+                                                                        );
+                                                            if (bVar9) {
+                                                              FUN_0082fbe0(*(undefined4 *)
+                                                                            PTR_DAT_008ded90);
+                                                            }
+                                                            else {
+                                                              FUN_00404f9c(*(undefined4 *)
+                                                                            (local_8 + 0x888),
+                                                                           "Italy");
+                                                              if (bVar9) {
+                                                                FUN_00830128(*(undefined4 *)
+                                                                              PTR_DAT_008ded90);
+                                                              }
+                                                              else {
+                                                                FUN_00404f9c(*(undefined4 *)
+                                                                              (local_8 + 0x888),
+                                                                             "Jamaica");
+                                                                if (bVar9) {
+                                                                  FUN_0083305c(*(undefined4 *)
+                                                                                PTR_DAT_008ded90);
+                                                                }
+                                                                else {
+                                                                  FUN_00404f9c(*(undefined4 *)
+                                                                                (local_8 + 0x888),
+                                                                               "Japan");
+                                                                  if (bVar9) {
+                                                                    FUN_008338e8(*(undefined4 *)
+                                                                                  PTR_DAT_008ded90);
+                                                                  }
+                                                                  else {
+                                                                    FUN_00404f9c(*(undefined4 *)
+                                                                                  (local_8 + 0x888),
+                                                                                 "Jordan");
+                                                                    if (bVar9) {
+                                                                      FUN_00837608(*(undefined4 *)
+                                                                                    PTR_DAT_008ded90
+                                                                                  );
+                                                                    }
+                                                                    else {
+                                                                      FUN_00404f9c(*(undefined4 *)
+                                                                                    (local_8 + 0x888
+                                                                                    ),"Kazakhstan");
+                                                                      if (bVar9) {
+                                                                        FUN_00837ccc(*(undefined4 *)
+                                                                                                                                                                            
+                                                  PTR_DAT_008ded90);
+                                                  }
+                                                  else {
+                                                    FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),
+                                                                 "Kenya");
+                                                    if (bVar9) {
+                                                      FUN_00838848(*(undefined4 *)PTR_DAT_008ded90);
+                                                    }
+                                                    else {
+                                                      FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),
+                                                                   "Kiribati");
+                                                      if (bVar9) {
+                                                        FUN_00838f74(*(undefined4 *)PTR_DAT_008ded90
+                                                                    );
+                                                      }
+                                                      else {
+                                                        FUN_00404f9c(*(undefined4 *)
+                                                                      (local_8 + 0x888),"Kuwait");
+                                                        if (bVar9) {
+                                                          FUN_008391f8(*(undefined4 *)
+                                                                        PTR_DAT_008ded90);
+                                                        }
+                                                        else {
+                                                          FUN_00404f9c(*(undefined4 *)
+                                                                        (local_8 + 0x888),
+                                                                       "Kyrgyzstan");
+                                                          if (bVar9) {
+                                                            FUN_00839660(*(undefined4 *)
+                                                                          PTR_DAT_008ded90);
+                                                          }
+                                                          else {
+                                                            FUN_00404f9c(*(undefined4 *)
+                                                                          (local_8 + 0x888),
+                                                                         &DAT_008ab9dc);
+                                                            if (bVar9) {
+                                                              FUN_00839bbc(*(undefined4 *)
+                                                                            PTR_DAT_008ded90);
+                                                            }
+                                                            else {
+                                                              FUN_00404f9c(*(undefined4 *)
+                                                                            (local_8 + 0x888),
+                                                                           "Latvia");
+                                                              if (bVar9) {
+                                                                FUN_0083a568(*(undefined4 *)
+                                                                              PTR_DAT_008ded90);
+                                                              }
+                                                              else {
+                                                                FUN_00404f9c(*(undefined4 *)
+                                                                              (local_8 + 0x888),
+                                                                             "Lebanon");
+                                                                if (bVar9) {
+                                                                  FUN_0083aaac(*(undefined4 *)
+                                                                                PTR_DAT_008ded90);
+                                                                }
+                                                                else {
+                                                                  FUN_00404f9c(*(undefined4 *)
+                                                                                (local_8 + 0x888),
+                                                                               "Lesotho");
+                                                                  if (bVar9) {
+                                                                    FUN_0083afc8(*(undefined4 *)
+                                                                                  PTR_DAT_008ded90);
+                                                                  }
+                                                                  else {
+                                                                    FUN_00404f9c(*(undefined4 *)
+                                                                                  (local_8 + 0x888),
+                                                                                 "Liberia");
+                                                                    if (bVar9) {
+                                                                      FUN_0083b640(*(undefined4 *)
+                                                                                    PTR_DAT_008ded90
+                                                                                  );
+                                                                    }
+                                                                    else {
+                                                                      FUN_00404f9c(*(undefined4 *)
+                                                                                    (local_8 + 0x888
+                                                                                    ),"Libya");
+                                                                      if (bVar9) {
+                                                                        FUN_0083c1c8(*(undefined4 *)
+                                                                                                                                                                            
+                                                  PTR_DAT_008ded90);
+                                                  }
+                                                  else {
+                                                    FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),
+                                                                 "Liechtenstein");
+                                                    if (bVar9) {
+                                                      FUN_0083ca14(*(undefined4 *)PTR_DAT_008ded90);
+                                                    }
+                                                    else {
+                                                      FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),
+                                                                   "Lithuania");
+                                                      if (bVar9) {
+                                                        FUN_0083cc68(*(undefined4 *)PTR_DAT_008ded90
+                                                                    );
+                                                      }
+                                                      else {
+                                                        FUN_00404f9c(*(undefined4 *)
+                                                                      (local_8 + 0x888),"Luxembourg"
+                                                                    );
+                                                        if (bVar9) {
+                                                          FUN_0083d2b4(*(undefined4 *)
+                                                                        PTR_DAT_008ded90);
+                                                        }
+                                                        else {
+                                                          FUN_00404f9c(*(undefined4 *)
+                                                                        (local_8 + 0x888),
+                                                                       "Macedonia");
+                                                          if (bVar9) {
+                                                            FUN_0083db4c(*(undefined4 *)
+                                                                          PTR_DAT_008ded90);
+                                                          }
+                                                          else {
+                                                            FUN_00404f9c(*(undefined4 *)
+                                                                          (local_8 + 0x888),
+                                                                         "Madagascar");
+                                                            if (bVar9) {
+                                                              FUN_0083e904(*(undefined4 *)
+                                                                            PTR_DAT_008ded90);
+                                                            }
+                                                            else {
+                                                              FUN_00404f9c(*(undefined4 *)
+                                                                            (local_8 + 0x888),
+                                                                           "Malawi");
+                                                              if (bVar9) {
+                                                                FUN_0083edc4(*(undefined4 *)
+                                                                              PTR_DAT_008ded90);
+                                                              }
+                                                              else {
+                                                                FUN_00404f9c(*(undefined4 *)
+                                                                              (local_8 + 0x888),
+                                                                             "Malaysia");
+                                                                if (bVar9) {
+                                                                  FUN_0083fa28(*(undefined4 *)
+                                                                                PTR_DAT_008ded90);
+                                                                }
+                                                                else {
+                                                                  FUN_00404f9c(*(undefined4 *)
+                                                                                (local_8 + 0x888),
+                                                                               &DAT_008abac8);
+                                                                  if (bVar9) {
+                                                                    FUN_008404b4(*(undefined4 *)
+                                                                                  PTR_DAT_008ded90);
+                                                                  }
+                                                                  else {
+                                                                    FUN_00404f9c(*(undefined4 *)
+                                                                                  (local_8 + 0x888),
+                                                                                 "Malta");
+                                                                    if (bVar9) {
+                                                                      FUN_00840b40(*(undefined4 *)
+                                                                                    PTR_DAT_008ded90
+                                                                                  );
+                                                                    }
+                                                                    else {
+                                                                      FUN_00404f9c(*(undefined4 *)
+                                                                                    (local_8 + 0x888
+                                                                                    ),"Martinique");
+                                                                      if (bVar9) {
+                                                                        FUN_00840f28(*(undefined4 *)
+                                                                                                                                                                            
+                                                  PTR_DAT_008ded90);
+                                                  }
+                                                  else {
+                                                    FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),
+                                                                 "Mauritania");
+                                                    if (bVar9) {
+                                                      FUN_008413cc(*(undefined4 *)PTR_DAT_008ded90);
+                                                    }
+                                                    else {
+                                                      FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),
+                                                                   "Mauritius");
+                                                      if (bVar9) {
+                                                        FUN_00841be8(*(undefined4 *)PTR_DAT_008ded90
+                                                                    );
+                                                      }
+                                                      else {
+                                                        FUN_00404f9c(*(undefined4 *)
+                                                                      (local_8 + 0x888),"Mexico");
+                                                        if (bVar9) {
+                                                          FUN_00842048(*(undefined4 *)
+                                                                        PTR_DAT_008ded90);
+                                                        }
+                                                        else {
+                                                          FUN_00404f9c(*(undefined4 *)
+                                                                        (local_8 + 0x888),
+                                                                       "Micronesia");
+                                                          if (bVar9) {
+                                                            FUN_008431b8(*(undefined4 *)
+                                                                          PTR_DAT_008ded90);
+                                                          }
+                                                          else {
+                                                            FUN_00404f9c(*(undefined4 *)
+                                                                          (local_8 + 0x888),
+                                                                         "Moldova");
+                                                            if (bVar9) {
+                                                              FUN_00843564(*(undefined4 *)
+                                                                            PTR_DAT_008ded90);
+                                                            }
+                                                            else {
+                                                              FUN_00404f9c(*(undefined4 *)
+                                                                            (local_8 + 0x888),
+                                                                           "Mongolia");
+                                                              if (bVar9) {
+                                                                FUN_00843bd8(*(undefined4 *)
+                                                                              PTR_DAT_008ded90);
+                                                              }
+                                                              else {
+                                                                FUN_00404f9c(*(undefined4 *)
+                                                                              (local_8 + 0x888),
+                                                                             "Morocco");
+                                                                if (bVar9) {
+                                                                  FUN_008447a4(*(undefined4 *)
+                                                                                PTR_DAT_008ded90);
+                                                                }
+                                                                else {
+                                                                  FUN_00404f9c(*(undefined4 *)
+                                                                                (local_8 + 0x888),
+                                                                               "Mozambique");
+                                                                  if (bVar9) {
+                                                                    FUN_008459d4(*(undefined4 *)
+                                                                                  PTR_DAT_008ded90);
+                                                                  }
+                                                                  else {
+                                                                    FUN_00404f9c(*(undefined4 *)
+                                                                                  (local_8 + 0x888),
+                                                                                 "Burma");
+                                                                    if (bVar9) {
+                                                                      FUN_00846260(*(undefined4 *)
+                                                                                    PTR_DAT_008ded90
+                                                                                  );
+                                                                    }
+                                                                    else {
+                                                                      FUN_00404f9c(*(undefined4 *)
+                                                                                    (local_8 + 0x888
+                                                                                    ),"Namibia");
+                                                                      if (bVar9) {
+                                                                        FUN_00846c3c(*(undefined4 *)
+                                                                                                                                                                            
+                                                  PTR_DAT_008ded90);
+                                                  }
+                                                  else {
+                                                    FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),
+                                                                 "Nepal");
+                                                    if (bVar9) {
+                                                      FUN_00847584(*(undefined4 *)PTR_DAT_008ded90);
+                                                    }
+                                                    else {
+                                                      FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),
+                                                                   "New Caledonia");
+                                                      if (bVar9) {
+                                                        FUN_00847adc(*(undefined4 *)PTR_DAT_008ded90
+                                                                    );
+                                                      }
+                                                      else {
+                                                        FUN_00404f9c(*(undefined4 *)
+                                                                      (local_8 + 0x888),
+                                                                     "New Zealand");
+                                                        if (bVar9) {
+                                                          FUN_00847e48(*(undefined4 *)
+                                                                        PTR_DAT_008ded90);
+                                                        }
+                                                        else {
+                                                          FUN_00404f9c(*(undefined4 *)
+                                                                        (local_8 + 0x888),
+                                                                       "Nicaragua");
+                                                          if (bVar9) {
+                                                            FUN_00848728(*(undefined4 *)
+                                                                          PTR_DAT_008ded90);
+                                                          }
+                                                          else {
+                                                            FUN_00404f9c(*(undefined4 *)
+                                                                          (local_8 + 0x888),"Niger")
+                                                            ;
+                                                            if (bVar9) {
+                                                              FUN_00849008(*(undefined4 *)
+                                                                            PTR_DAT_008ded90);
+                                                            }
+                                                            else {
+                                                              FUN_00404f9c(*(undefined4 *)
+                                                                            (local_8 + 0x888),
+                                                                           "Nigeria");
+                                                              if (bVar9) {
+                                                                FUN_008495c0(*(undefined4 *)
+                                                                              PTR_DAT_008ded90);
+                                                              }
+                                                              else {
+                                                                FUN_00404f9c(*(undefined4 *)
+                                                                              (local_8 + 0x888),
+                                                                             "Norway");
+                                                                if (bVar9) {
+                                                                  FUN_0084b134(*(undefined4 *)
+                                                                                PTR_DAT_008ded90);
+                                                                }
+                                                                else {
+                                                                  FUN_00404f9c(*(undefined4 *)
+                                                                                (local_8 + 0x888),
+                                                                               &DAT_008abc30);
+                                                                  if (bVar9) {
+                                                                    FUN_0084bb90(*(undefined4 *)
+                                                                                  PTR_DAT_008ded90);
+                                                                  }
+                                                                  else {
+                                                                    FUN_00404f9c(*(undefined4 *)
+                                                                                  (local_8 + 0x888),
+                                                                                 "Pakistan");
+                                                                    if (bVar9) {
+                                                                      FUN_0084c248(*(undefined4 *)
+                                                                                    PTR_DAT_008ded90
+                                                                                  );
+                                                                    }
+                                                                    else {
+                                                                      FUN_00404f9c(*(undefined4 *)
+                                                                                    (local_8 + 0x888
+                                                                                    ),"Panama");
+                                                                      if (bVar9) {
+                                                                        FUN_0084d778(*(undefined4 *)
+                                                                                                                                                                            
+                                                  PTR_DAT_008ded90);
+                                                  }
+                                                  else {
+                                                    FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),
+                                                                 "Papua New Guinea");
+                                                    if (bVar9) {
+                                                      FUN_0084de24(*(undefined4 *)PTR_DAT_008ded90);
+                                                    }
+                                                    else {
+                                                      FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),
+                                                                   "Paraguay");
+                                                      if (bVar9) {
+                                                        FUN_0084eab0(*(undefined4 *)PTR_DAT_008ded90
+                                                                    );
+                                                      }
+                                                      else {
+                                                        FUN_00404f9c(*(undefined4 *)
+                                                                      (local_8 + 0x888),
+                                                                     &DAT_008abc94);
+                                                        if (bVar9) {
+                                                          FUN_0084f51c(*(undefined4 *)
+                                                                        PTR_DAT_008ded90);
+                                                        }
+                                                        else {
+                                                          FUN_00404f9c(*(undefined4 *)
+                                                                        (local_8 + 0x888),"Poland");
+                                                          if (bVar9) {
+                                                            FUN_0085040c(*(undefined4 *)
+                                                                          PTR_DAT_008ded90);
+                                                          }
+                                                          else {
+                                                            FUN_00404f9c(*(undefined4 *)
+                                                                          (local_8 + 0x888),
+                                                                         "Portugal");
+                                                            if (bVar9) {
+                                                              FUN_0085197c(*(undefined4 *)
+                                                                            PTR_DAT_008ded90);
+                                                            }
+                                                            else {
+                                                              FUN_00404f9c(*(undefined4 *)
+                                                                            (local_8 + 0x888),
+                                                                           "Puerto Rico");
+                                                              if (bVar9) {
+                                                                FUN_008524a8(*(undefined4 *)
+                                                                              PTR_DAT_008ded90);
+                                                              }
+                                                              else {
+                                                                FUN_00404f9c(*(undefined4 *)
+                                                                              (local_8 + 0x888),
+                                                                             "Qatar");
+                                                                if (bVar9) {
+                                                                  FUN_00852cfc(*(undefined4 *)
+                                                                                PTR_DAT_008ded90);
+                                                                }
+                                                                else {
+                                                                  FUN_00404f9c(*(undefined4 *)
+                                                                                (local_8 + 0x888),
+                                                                               "Reunion");
+                                                                  if (bVar9) {
+                                                                    FUN_00853304(*(undefined4 *)
+                                                                                  PTR_DAT_008ded90);
+                                                                  }
+                                                                  else {
+                                                                    FUN_00404f9c(*(undefined4 *)
+                                                                                  (local_8 + 0x888),
+                                                                                 "Romania");
+                                                                    if (bVar9) {
+                                                                      FUN_008536c4(*(undefined4 *)
+                                                                                    PTR_DAT_008ded90
+                                                                                  );
+                                                                    }
+                                                                    else {
+                                                                      FUN_00404f9c(*(undefined4 *)
+                                                                                    (local_8 + 0x888
+                                                                                    ),"Russia");
+                                                                      if (bVar9) {
+                                                                        FUN_00854b20(*(undefined4 *)
+                                                                                                                                                                            
+                                                  PTR_DAT_008ded90);
+                                                  }
+                                                  else {
+                                                    FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),
+                                                                 "Rwanda");
+                                                    if (bVar9) {
+                                                      FUN_00857110(*(undefined4 *)PTR_DAT_008ded90);
+                                                    }
+                                                    else {
+                                                      FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),
+                                                                   "Saint Lucia");
+                                                      if (bVar9) {
+                                                        FUN_008576e4(*(undefined4 *)PTR_DAT_008ded90
+                                                                    );
+                                                      }
+                                                      else {
+                                                        FUN_00404f9c(*(undefined4 *)
+                                                                      (local_8 + 0x888),
+                                                                                                                                          
+                                                  "Saint Vincent and the Grenadines");
+                                                  if (bVar9) {
+                                                    FUN_00857cc4(*(undefined4 *)PTR_DAT_008ded90);
+                                                  }
+                                                  else {
+                                                    FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),
+                                                                 "Sao Tome and Principe");
+                                                    if (bVar9) {
+                                                      FUN_008582c8(*(undefined4 *)PTR_DAT_008ded90);
+                                                    }
+                                                    else {
+                                                      FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),
+                                                                   "Saudi Arabia");
+                                                      if (bVar9) {
+                                                        FUN_00858868(*(undefined4 *)PTR_DAT_008ded90
+                                                                    );
+                                                      }
+                                                      else {
+                                                        FUN_00404f9c(*(undefined4 *)
+                                                                      (local_8 + 0x888),"Senegal");
+                                                        if (bVar9) {
+                                                          FUN_00859104(*(undefined4 *)
+                                                                        PTR_DAT_008ded90);
+                                                        }
+                                                        else {
+                                                          FUN_00404f9c(*(undefined4 *)
+                                                                        (local_8 + 0x888),
+                                                                       "Seychelles");
+                                                          if (bVar9) {
+                                                            FUN_008597c8(*(undefined4 *)
+                                                                          PTR_DAT_008ded90);
+                                                          }
+                                                          else {
+                                                            FUN_00404f9c(*(undefined4 *)
+                                                                          (local_8 + 0x888),
+                                                                         "Sierra Leone");
+                                                            if (bVar9) {
+                                                              FUN_00859cd4(*(undefined4 *)
+                                                                            PTR_DAT_008ded90);
+                                                            }
+                                                            else {
+                                                              FUN_00404f9c(*(undefined4 *)
+                                                                            (local_8 + 0x888),
+                                                                           "Singapore");
+                                                              if (bVar9) {
+                                                                FUN_0085a4bc(*(undefined4 *)
+                                                                              PTR_DAT_008ded90);
+                                                              }
+                                                              else {
+                                                                FUN_00404f9c(*(undefined4 *)
+                                                                              (local_8 + 0x888),
+                                                                             "Slovakia");
+                                                                if (bVar9) {
+                                                                  FUN_0085ad5c(*(undefined4 *)
+                                                                                PTR_DAT_008ded90);
+                                                                }
+                                                                else {
+                                                                  FUN_00404f9c(*(undefined4 *)
+                                                                                (local_8 + 0x888),
+                                                                               "Slovenia");
+                                                                  if (bVar9) {
+                                                                    FUN_0085b1f4(*(undefined4 *)
+                                                                                  PTR_DAT_008ded90);
+                                                                  }
+                                                                  else {
+                                                                    FUN_00404f9c(*(undefined4 *)
+                                                                                  (local_8 + 0x888),
+                                                                                 "Somalia");
+                                                                    if (bVar9) {
+                                                                      FUN_0085b838(*(undefined4 *)
+                                                                                    PTR_DAT_008ded90
+                                                                                  );
+                                                                    }
+                                                                    else {
+                                                                      FUN_00404f9c(*(undefined4 *)
+                                                                                    (local_8 + 0x888
+                                                                                    ),"South Africa"
+                                                                                  );
+                                                                      if (bVar9) {
+                                                                        FUN_0085c1d4(*(undefined4 *)
+                                                                                                                                                                            
+                                                  PTR_DAT_008ded90);
+                                                  }
+                                                  else {
+                                                    FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),
+                                                                 "Spain");
+                                                    if (bVar9) {
+                                                      FUN_0085d828(*(undefined4 *)PTR_DAT_008ded90);
+                                                    }
+                                                    else {
+                                                      FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),
+                                                                   "Sri Lanka");
+                                                      if (bVar9) {
+                                                        FUN_0085e43c(*(undefined4 *)PTR_DAT_008ded90
+                                                                    );
+                                                      }
+                                                      else {
+                                                        FUN_00404f9c(*(undefined4 *)
+                                                                      (local_8 + 0x888),"Suriname");
+                                                        if (bVar9) {
+                                                          FUN_0085f08c(*(undefined4 *)
+                                                                        PTR_DAT_008ded90);
+                                                        }
+                                                        else {
+                                                          FUN_00404f9c(*(undefined4 *)
+                                                                        (local_8 + 0x888),
+                                                                       "Swaziland");
+                                                          if (bVar9) {
+                                                            FUN_0085f800(*(undefined4 *)
+                                                                          PTR_DAT_008ded90);
+                                                          }
+                                                          else {
+                                                            FUN_00404f9c(*(undefined4 *)
+                                                                          (local_8 + 0x888),"Sweden"
+                                                                        );
+                                                            if (bVar9) {
+                                                              FUN_0085fc74(*(undefined4 *)
+                                                                            PTR_DAT_008ded90);
+                                                            }
+                                                            else {
+                                                              FUN_00404f9c(*(undefined4 *)
+                                                                            (local_8 + 0x888),
+                                                                           "Switzerland");
+                                                              if (bVar9) {
+                                                                FUN_00860960(*(undefined4 *)
+                                                                              PTR_DAT_008ded90);
+                                                              }
+                                                              else {
+                                                                FUN_00404f9c(*(undefined4 *)
+                                                                              (local_8 + 0x888),
+                                                                             "Syria");
+                                                                if (bVar9) {
+                                                                  FUN_00861844(*(undefined4 *)
+                                                                                PTR_DAT_008ded90);
+                                                                }
+                                                                else {
+                                                                  FUN_00404f9c(*(undefined4 *)
+                                                                                (local_8 + 0x888),
+                                                                               "Taiwan");
+                                                                  if (bVar9) {
+                                                                    FUN_00862008(*(undefined4 *)
+                                                                                  PTR_DAT_008ded90);
+                                                                  }
+                                                                  else {
+                                                                    FUN_00404f9c(*(undefined4 *)
+                                                                                  (local_8 + 0x888),
+                                                                                 "Tajikistan");
+                                                                    if (bVar9) {
+                                                                      FUN_00862890(*(undefined4 *)
+                                                                                    PTR_DAT_008ded90
+                                                                                  );
+                                                                    }
+                                                                    else {
+                                                                      FUN_00404f9c(*(undefined4 *)
+                                                                                    (local_8 + 0x888
+                                                                                    ),"Tanzania");
+                                                                      if (bVar9) {
+                                                                        FUN_00862cf4(*(undefined4 *)
+                                                                                                                                                                            
+                                                  PTR_DAT_008ded90);
+                                                  }
+                                                  else {
+                                                    FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),
+                                                                 "Thailand");
+                                                    if (bVar9) {
+                                                      FUN_00863954(*(undefined4 *)PTR_DAT_008ded90);
+                                                    }
+                                                    else {
+                                                      FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),
+                                                                   &DAT_008abf10);
+                                                      if (bVar9) {
+                                                        FUN_00864654(*(undefined4 *)PTR_DAT_008ded90
+                                                                    );
+                                                      }
+                                                      else {
+                                                        FUN_00404f9c(*(undefined4 *)
+                                                                      (local_8 + 0x888),"Tonga");
+                                                        if (bVar9) {
+                                                          FUN_0086518c(*(undefined4 *)
+                                                                        PTR_DAT_008ded90);
+                                                        }
+                                                        else {
+                                                          FUN_00404f9c(*(undefined4 *)
+                                                                        (local_8 + 0x888),
+                                                                       "Trinidad and Tobago");
+                                                          if (bVar9) {
+                                                            FUN_008654d4(*(undefined4 *)
+                                                                          PTR_DAT_008ded90);
+                                                          }
+                                                          else {
+                                                            FUN_00404f9c(*(undefined4 *)
+                                                                          (local_8 + 0x888),
+                                                                         "Tunisia");
+                                                            if (bVar9) {
+                                                              FUN_00865bc8(*(undefined4 *)
+                                                                            PTR_DAT_008ded90);
+                                                            }
+                                                            else {
+                                                              FUN_00404f9c(*(undefined4 *)
+                                                                            (local_8 + 0x888),
+                                                                           "Turkey");
+                                                              if (bVar9) {
+                                                                FUN_008666e0(*(undefined4 *)
+                                                                              PTR_DAT_008ded90);
+                                                              }
+                                                              else {
+                                                                FUN_00404f9c(*(undefined4 *)
+                                                                              (local_8 + 0x888),
+                                                                             "Turkmenistan");
+                                                                if (bVar9) {
+                                                                  FUN_008689d0(*(undefined4 *)
+                                                                                PTR_DAT_008ded90);
+                                                                }
+                                                                else {
+                                                                  FUN_00404f9c(*(undefined4 *)
+                                                                                (local_8 + 0x888),
+                                                                               "Uganda");
+                                                                  if (bVar9) {
+                                                                    FUN_00868dc8(*(undefined4 *)
+                                                                                  PTR_DAT_008ded90);
+                                                                  }
+                                                                  else {
+                                                                    FUN_00404f9c(*(undefined4 *)
+                                                                                  (local_8 + 0x888),
+                                                                                 "Uruguay");
+                                                                    if (bVar9) {
+                                                                      FUN_00869178(*(undefined4 *)
+                                                                                    PTR_DAT_008ded90
+                                                                                  );
+                                                                    }
+                                                                    else {
+                                                                      FUN_00404f9c(*(undefined4 *)
+                                                                                    (local_8 + 0x888
+                                                                                    ),"Uzbekistan");
+                                                                      if (bVar9) {
+                                                                        FUN_00869be4(*(undefined4 *)
+                                                                                                                                                                            
+                                                  PTR_DAT_008ded90);
+                                                  }
+                                                  else {
+                                                    FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),
+                                                                 "Vanuatu");
+                                                    if (bVar9) {
+                                                      FUN_0086a37c(*(undefined4 *)PTR_DAT_008ded90);
+                                                    }
+                                                    else {
+                                                      FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),
+                                                                   "Venezuela");
+                                                      if (bVar9) {
+                                                        FUN_0086a93c(*(undefined4 *)PTR_DAT_008ded90
+                                                                    );
+                                                      }
+                                                      else {
+                                                        FUN_00404f9c(*(undefined4 *)
+                                                                      (local_8 + 0x888),"Vietnam");
+                                                        if (bVar9) {
+                                                          FUN_0086b60c(*(undefined4 *)
+                                                                        PTR_DAT_008ded90);
+                                                        }
+                                                        else {
+                                                          FUN_00404f9c(*(undefined4 *)
+                                                                        (local_8 + 0x888),"Yemen");
+                                                          if (bVar9) {
+                                                            FUN_0086cf68(*(undefined4 *)
+                                                                          PTR_DAT_008ded90);
+                                                          }
+                                                          else {
+                                                            FUN_00404f9c(*(undefined4 *)
+                                                                          (local_8 + 0x888),
+                                                                         "Yugoslavia");
+                                                            if (bVar9) {
+                                                              FUN_0086d820(*(undefined4 *)
+                                                                            PTR_DAT_008ded90);
+                                                            }
+                                                            else {
+                                                              FUN_00404f9c(*(undefined4 *)
+                                                                            (local_8 + 0x888),
+                                                                                                                                                      
+                                                  "the Congo Democratic Republic");
+                                                  if (bVar9) {
+                                                    FUN_0086e8a8(*(undefined4 *)PTR_DAT_008ded90);
+                                                  }
+                                                  else {
+                                                    FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),
+                                                                 "Zambia");
+                                                    if (bVar9) {
+                                                      FUN_0086f150(*(undefined4 *)PTR_DAT_008ded90);
+                                                    }
+                                                    else {
+                                                      FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),
+                                                                   "Zimbabwe");
+                                                      if (bVar9) {
+                                                        FUN_0086f990(*(undefined4 *)PTR_DAT_008ded90
+                                                                    );
+                                                      }
+                                                      else {
+                                                        FUN_00404f9c(*(undefined4 *)
+                                                                      (local_8 + 0x888),
+                                                                     "the Bahamas");
+                                                        if (bVar9) {
+                                                          FUN_0086ffd8(*(undefined4 *)
+                                                                        PTR_DAT_008ded90);
+                                                        }
+                                                        else {
+                                                          FUN_00404f9c(*(undefined4 *)
+                                                                        (local_8 + 0x888),
+                                                                                                                                              
+                                                  "the Central African Republic");
+                                                  if (bVar9) {
+                                                    FUN_00870400(*(undefined4 *)PTR_DAT_008ded90);
+                                                  }
+                                                  else {
+                                                    FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),
+                                                                 "the Comoros");
+                                                    if (bVar9) {
+                                                      FUN_00870de0(*(undefined4 *)PTR_DAT_008ded90);
+                                                    }
+                                                    else {
+                                                      FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),
+                                                                   "the Congo");
+                                                      if (bVar9) {
+                                                        FUN_0087114c(*(undefined4 *)PTR_DAT_008ded90
+                                                                    );
+                                                      }
+                                                      else {
+                                                        FUN_00404f9c(*(undefined4 *)
+                                                                      (local_8 + 0x888),
+                                                                     "the Czech Republic");
+                                                        if (bVar9) {
+                                                          FUN_0087180c(*(undefined4 *)
+                                                                        PTR_DAT_008ded90);
+                                                        }
+                                                        else {
+                                                          FUN_00404f9c(*(undefined4 *)
+                                                                        (local_8 + 0x888),
+                                                                       "the Dominican Republic");
+                                                          if (bVar9) {
+                                                            FUN_00871dcc(*(undefined4 *)
+                                                                          PTR_DAT_008ded90);
+                                                          }
+                                                          else {
+                                                            FUN_00404f9c(*(undefined4 *)
+                                                                          (local_8 + 0x888),
+                                                                         "the Maldives");
+                                                            if (bVar9) {
+                                                              FUN_00872d00(*(undefined4 *)
+                                                                            PTR_DAT_008ded90);
+                                                            }
+                                                            else {
+                                                              FUN_00404f9c(*(undefined4 *)
+                                                                            (local_8 + 0x888),
+                                                                           "the Netherlands");
+                                                              if (bVar9) {
+                                                                FUN_00872f48(*(undefined4 *)
+                                                                              PTR_DAT_008ded90);
+                                                              }
+                                                              else {
+                                                                FUN_00404f9c(*(undefined4 *)
+                                                                              (local_8 + 0x888),
+                                                                             "the Philippines");
+                                                                if (bVar9) {
+                                                                  FUN_008738a4(*(undefined4 *)
+                                                                                PTR_DAT_008ded90);
+                                                                }
+                                                                else {
+                                                                  FUN_00404f9c(*(undefined4 *)
+                                                                                (local_8 + 0x888),
+                                                                               "the Solomon Islands"
+                                                                              );
+                                                                  if (bVar9) {
+                                                                    FUN_00875374(*(undefined4 *)
+                                                                                  PTR_DAT_008ded90);
+                                                                  }
+                                                                  else {
+                                                                    FUN_00404f9c(*(undefined4 *)
+                                                                                  (local_8 + 0x888),
+                                                                                 "the Sudan");
+                                                                    if (bVar9) {
+                                                                      FUN_0087598c(*(undefined4 *)
+                                                                                    PTR_DAT_008ded90
+                                                                                  );
+                                                                    }
+                                                                    else {
+                                                                      FUN_00404f9c(*(undefined4 *)
+                                                                                    (local_8 + 0x888
+                                                                                    ),"the Ukraine")
+                                                                      ;
+                                                                      if (bVar9) {
+                                                                        FUN_00876108(*(undefined4 *)
+                                                                                                                                                                            
+                                                  PTR_DAT_008ded90);
+                                                  }
+                                                  else {
+                                                    FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),
+                                                                 "the United Arab Emirates");
+                                                    if (bVar9) {
+                                                      FUN_00876d64(*(undefined4 *)PTR_DAT_008ded90);
+                                                    }
+                                                    else {
+                                                      FUN_00404f9c(*(undefined4 *)(local_8 + 0x888),
+                                                                   "the United Kingdom");
+                                                      if (bVar9) {
+                                                        FUN_00877244(*(undefined4 *)PTR_DAT_008ded90
+                                                                    );
+                                                      }
+                                                      else {
+                                                        FUN_00404f9c(*(undefined4 *)
+                                                                      (local_8 + 0x888),
+                                                                     "the United States");
+                                                        if (bVar9) {
+                                                          FUN_008793b8(*(undefined4 *)
+                                                                        PTR_DAT_008ded90);
+                                                        }
+                                                        else {
+                                                          FUN_00404f9c(*(undefined4 *)
+                                                                        (local_8 + 0x888),
+                                                                       "North Korea");
+                                                          if (bVar9) {
+                                                            FUN_0084a9d4(*(undefined4 *)
+                                                                          PTR_DAT_008ded90);
+                                                          }
+                                                          else {
+                                                            FUN_00404f9c(*(undefined4 *)
+                                                                          (local_8 + 0x888),
+                                                                         "South Korea");
+                                                            if (bVar9) {
+                                                              FUN_0085cf84(*(undefined4 *)
+                                                                            PTR_DAT_008ded90);
+                                                            }
+                                                          }
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                }
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+    uVar2 = local_10;
+    if (0x13 < local_10) {
+      uVar2 = thunk_FUN_00402974();
+    }
+    iVar3 = (int)((longlong)(int)uVar2 * 3);
+    if ((longlong)iVar3 != (longlong)(int)uVar2 * 3) {
+      iVar3 = thunk_FUN_00402974();
+    }
+    FUN_00404c0c(local_224 + iVar3 * 2,*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x54));
+    uVar2 = local_10;
+    if (0x13 < local_10) {
+      uVar2 = thunk_FUN_00402974();
+    }
+    iVar3 = (int)((longlong)(int)uVar2 * 3);
+    if ((longlong)iVar3 != (longlong)(int)uVar2 * 3) {
+      iVar3 = thunk_FUN_00402974();
+    }
+    FUN_00404c0c(local_224 + iVar3 * 2U + 1,*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x718));
+    uVar2 = local_10;
+    if (0x13 < local_10) {
+      uVar2 = thunk_FUN_00402974();
+    }
+    iVar3 = (int)((longlong)(int)uVar2 * 3);
+    if ((longlong)iVar3 != (longlong)(int)uVar2 * 3) {
+      iVar3 = thunk_FUN_00402974();
+    }
+    iVar8 = *(int *)PTR_DAT_008de32c;
+    local_224[iVar3 * 2 + 2] = *(undefined4 *)(iVar8 + 0x6a0);
+    local_224[iVar3 * 2 + 3] = *(undefined4 *)(iVar8 + 0x6a4);
+    uVar2 = local_10;
+    if (0x13 < local_10) {
+      uVar2 = thunk_FUN_00402974();
+    }
+    iVar3 = (int)((longlong)(int)uVar2 * 3);
+    if ((longlong)iVar3 != (longlong)(int)uVar2 * 3) {
+      iVar3 = thunk_FUN_00402974();
+    }
+    iVar8 = *(int *)PTR_DAT_008de32c;
+    local_224[iVar3 * 2 + 4] = *(undefined4 *)(iVar8 + 0x6b8);
+    local_224[iVar3 * 2 + 5] = *(undefined4 *)(iVar8 + 0x6bc);
+    local_10 = local_10 + 1;
+    bVar9 = local_10 == 0x14;
+  } while (!bVar9);
+  local_10 = 1;
+  do {
+    uVar2 = local_10 - 1;
+    if (SBORROW4(local_10,1)) {
+      uVar2 = thunk_FUN_00402974();
+    }
+    if (-1 < (int)uVar2) {
+      local_14 = uVar2;
+      do {
+        uVar2 = local_10;
+        if (0x13 < local_10) {
+          uVar2 = thunk_FUN_00402974();
+        }
+        iVar3 = (int)((longlong)(int)uVar2 * 3);
+        if ((longlong)iVar3 != (longlong)(int)uVar2 * 3) {
+          iVar3 = thunk_FUN_00402974();
+        }
+        iVar3 = local_224[iVar3 * 2];
+        uVar10 = local_14 == 0x13;
+        uVar2 = local_14;
+        if (0x13 < local_14) {
+          iVar3 = thunk_FUN_00402974(iVar3);
+          uVar2 = extraout_EDX;
+        }
+        iVar8 = (int)((longlong)(int)uVar2 * 3);
+        if ((longlong)iVar8 != (longlong)(int)uVar2 * 3) {
+          iVar3 = thunk_FUN_00402974();
+          iVar8 = extraout_EDX_00;
+        }
+        FUN_00404f9c(iVar3,local_224[iVar8 * 2]);
+        if ((bool)uVar10) {
+          uVar2 = local_10;
+          if (0x13 < local_10) {
+            uVar2 = thunk_FUN_00402974();
+          }
+          iVar3 = (int)((longlong)(int)uVar2 * 3);
+          if ((longlong)iVar3 != (longlong)(int)uVar2 * 3) {
+            iVar3 = thunk_FUN_00402974();
+          }
+          FUN_00404b74(local_224 + iVar3 * 2);
+          uVar2 = local_10;
+          if (0x13 < local_10) {
+            uVar2 = thunk_FUN_00402974();
+          }
+          iVar3 = (int)((longlong)(int)uVar2 * 3);
+          if ((longlong)iVar3 != (longlong)(int)uVar2 * 3) {
+            iVar3 = thunk_FUN_00402974();
+          }
+          FUN_00404b74(local_224 + iVar3 * 2U + 1);
+        }
+        local_14 = local_14 - 1;
+      } while (local_14 != 0xffffffff);
+    }
+    local_10 = local_10 + 1;
+  } while (local_10 != 0x14);
+  local_14 = 1;
+  do {
+    local_10 = 1;
+    do {
+      uVar2 = local_10;
+      if (0x13 < local_10) {
+        uVar2 = thunk_FUN_00402974();
+      }
+      iVar3 = (int)((longlong)(int)uVar2 * 3);
+      if ((longlong)iVar3 != (longlong)(int)uVar2 * 3) {
+        iVar3 = thunk_FUN_00402974();
+      }
+      if (local_224[iVar3 * 2] == 0) {
+        uVar2 = local_10;
+        if (0x13 < local_10) {
+          uVar2 = thunk_FUN_00402974();
+        }
+        iVar3 = (int)((longlong)(int)uVar2 * 3);
+        if ((longlong)iVar3 != (longlong)(int)uVar2 * 3) {
+          iVar3 = thunk_FUN_00402974();
+        }
+        piVar4 = local_224 + iVar3 * 2;
+        uVar2 = local_10 + 1;
+        if (SCARRY4(local_10,1)) {
+          piVar4 = (int *)thunk_FUN_00402974(piVar4);
+          uVar2 = extraout_EDX_01;
+        }
+        if (0x13 < uVar2) {
+          piVar4 = (int *)thunk_FUN_00402974();
+          uVar2 = extraout_EDX_02;
+        }
+        iVar3 = (int)((longlong)(int)uVar2 * 3);
+        if ((longlong)iVar3 != (longlong)(int)uVar2 * 3) {
+          piVar4 = (int *)thunk_FUN_00402974(piVar4);
+          iVar3 = extraout_EDX_03;
+        }
+        FUN_00404c0c(piVar4,local_224[iVar3 * 2]);
+        uVar2 = local_10;
+        if (0x13 < local_10) {
+          uVar2 = thunk_FUN_00402974();
+        }
+        iVar3 = (int)((longlong)(int)uVar2 * 3);
+        if ((longlong)iVar3 != (longlong)(int)uVar2 * 3) {
+          iVar3 = thunk_FUN_00402974();
+        }
+        puVar5 = local_224 + iVar3 * 2U + 1;
+        uVar2 = local_10 + 1;
+        if (SCARRY4(local_10,1)) {
+          puVar5 = (undefined4 *)thunk_FUN_00402974(puVar5);
+          uVar2 = extraout_EDX_04;
+        }
+        if (0x13 < uVar2) {
+          puVar5 = (undefined4 *)thunk_FUN_00402974();
+          uVar2 = extraout_EDX_05;
+        }
+        iVar3 = (int)((longlong)(int)uVar2 * 3);
+        if ((longlong)iVar3 != (longlong)(int)uVar2 * 3) {
+          puVar5 = (undefined4 *)thunk_FUN_00402974(puVar5);
+          iVar3 = extraout_EDX_06;
+        }
+        FUN_00404c0c(puVar5,local_224[iVar3 * 2U + 1]);
+        uVar2 = local_10;
+        if (0x13 < local_10) {
+          uVar2 = thunk_FUN_00402974();
+        }
+        iVar3 = (int)((longlong)(int)uVar2 * 3);
+        if ((longlong)iVar3 != (longlong)(int)uVar2 * 3) {
+          iVar3 = thunk_FUN_00402974();
+        }
+        uVar2 = local_10 + 1;
+        if (SCARRY4(local_10,1)) {
+          iVar3 = thunk_FUN_00402974();
+          uVar2 = extraout_EDX_07;
+        }
+        if (0x13 < uVar2) {
+          iVar3 = thunk_FUN_00402974();
+          uVar2 = extraout_EDX_08;
+        }
+        iVar8 = (int)((longlong)(int)uVar2 * 3);
+        if ((longlong)iVar8 != (longlong)(int)uVar2 * 3) {
+          iVar3 = thunk_FUN_00402974();
+          iVar8 = extraout_EDX_09;
+        }
+        local_224[iVar3 * 2 + 2] = local_224[iVar8 * 2 + 2];
+        local_224[iVar3 * 2 + 3] = local_224[iVar8 * 2 + 3];
+        uVar2 = local_10;
+        if (0x13 < local_10) {
+          uVar2 = thunk_FUN_00402974();
+        }
+        iVar3 = (int)((longlong)(int)uVar2 * 3);
+        if ((longlong)iVar3 != (longlong)(int)uVar2 * 3) {
+          iVar3 = thunk_FUN_00402974();
+        }
+        uVar2 = local_10 + 1;
+        if (SCARRY4(local_10,1)) {
+          iVar3 = thunk_FUN_00402974();
+          uVar2 = extraout_EDX_10;
+        }
+        if (0x13 < uVar2) {
+          iVar3 = thunk_FUN_00402974();
+          uVar2 = extraout_EDX_11;
+        }
+        iVar8 = (int)((longlong)(int)uVar2 * 3);
+        if ((longlong)iVar8 != (longlong)(int)uVar2 * 3) {
+          iVar3 = thunk_FUN_00402974();
+          iVar8 = extraout_EDX_12;
+        }
+        local_224[iVar3 * 2 + 4] = local_224[iVar8 * 2 + 4];
+        local_224[iVar3 * 2 + 5] = local_224[iVar8 * 2 + 5];
+        uVar2 = local_10 + 1;
+        if (SCARRY4(local_10,1)) {
+          uVar2 = thunk_FUN_00402974();
+        }
+        if (0x13 < uVar2) {
+          uVar2 = thunk_FUN_00402974();
+        }
+        iVar3 = (int)((longlong)(int)uVar2 * 3);
+        if ((longlong)iVar3 != (longlong)(int)uVar2 * 3) {
+          iVar3 = thunk_FUN_00402974();
+        }
+        FUN_00404b74(local_224 + iVar3 * 2);
+        uVar2 = local_10 + 1;
+        if (SCARRY4(local_10,1)) {
+          uVar2 = thunk_FUN_00402974();
+        }
+        if (0x13 < uVar2) {
+          uVar2 = thunk_FUN_00402974();
+        }
+        iVar3 = (int)((longlong)(int)uVar2 * 3);
+        if ((longlong)iVar3 != (longlong)(int)uVar2 * 3) {
+          iVar3 = thunk_FUN_00402974();
+        }
+        FUN_00404b74(local_224 + iVar3 * 2U + 1);
+      }
+      local_10 = local_10 + 1;
+    } while (local_10 != 0x13);
+    local_14 = local_14 + 1;
+  } while (local_14 != 0x13);
+  local_10 = 0;
+  do {
+    uVar2 = local_10;
+    if (0x13 < local_10) {
+      uVar2 = thunk_FUN_00402974();
+    }
+    iVar3 = (int)((longlong)(int)uVar2 * 3);
+    if ((longlong)iVar3 != (longlong)(int)uVar2 * 3) {
+      iVar3 = thunk_FUN_00402974();
+    }
+    if (local_224[iVar3 * 2] != 0) {
+      uVar2 = local_10;
+      if (0x13 < local_10) {
+        uVar2 = thunk_FUN_00402974();
+      }
+      iVar3 = (int)((longlong)(int)uVar2 * 3);
+      if ((longlong)iVar3 != (longlong)(int)uVar2 * 3) {
+        iVar3 = thunk_FUN_00402974();
+      }
+      iVar3 = local_224[iVar3 * 2];
+      puVar13 = &DAT_008ac20c;
+      uVar2 = local_10;
+      if (0x13 < local_10) {
+        uVar2 = thunk_FUN_00402974();
+      }
+      iVar8 = (int)((longlong)(int)uVar2 * 3);
+      if ((longlong)iVar8 != (longlong)(int)uVar2 * 3) {
+        iVar8 = thunk_FUN_00402974();
+      }
+      uVar6 = local_224[iVar8 * 2U + 1];
+      FUN_00404f10(&local_228,3);
+      piVar4 = *(int **)(*(int *)(*(int *)PTR_DAT_008ded2c + 0x2fc) + 0x218);
+      (**(code **)(*piVar4 + 0x20))(piVar4,local_10,local_228,uVar6,puVar13,iVar3);
+    }
+    local_10 = local_10 + 1;
+  } while (local_10 != 0x14);
+  local_35 = '\0';
+  (**(code **)(**(int **)(*(int *)PTR_DAT_008ded2c + 0x2fc) + 0xd0))
+            (*(int **)(*(int *)PTR_DAT_008ded2c + 0x2fc),0);
+  local_c = (**(code **)(**(int **)PTR_DAT_008ded2c + 0xec))();
+  local_18 = 0;
+  if (local_c == 1) {
+    local_18 = (**(code **)(**(int **)(*(int *)PTR_DAT_008ded2c + 0x2fc) + 0xcc))();
+  }
+  else if (local_c == 2) {
+    FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x54,local_1c);
+    FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x718,local_20);
+    iVar3 = *(int *)PTR_DAT_008de32c;
+    *(undefined4 *)(iVar3 + 0x6a0) = local_2c;
+    *(undefined4 *)(iVar3 + 0x6a4) = local_28;
+    iVar3 = *(int *)PTR_DAT_008de32c;
+    *(undefined4 *)(iVar3 + 0x6b8) = local_34;
+    *(undefined4 *)(iVar3 + 0x6bc) = local_30;
+    local_35 = '\x01';
+  }
+  if (local_35 == '\0') {
+    iVar3 = *(int *)PTR_DAT_008de32c + 0x54;
+    uVar2 = local_18;
+    if (0x13 < local_18) {
+      iVar3 = thunk_FUN_00402974(iVar3);
+      uVar2 = extraout_EDX_13;
+    }
+    iVar8 = (int)((longlong)(int)uVar2 * 3);
+    if ((longlong)iVar8 != (longlong)(int)uVar2 * 3) {
+      iVar3 = thunk_FUN_00402974();
+      iVar8 = extraout_EDX_14;
+    }
+    FUN_00404bc8(iVar3,local_224[iVar8 * 2]);
+    iVar3 = *(int *)PTR_DAT_008de32c + 0x718;
+    uVar2 = local_18;
+    if (0x13 < local_18) {
+      iVar3 = thunk_FUN_00402974(iVar3);
+      uVar2 = extraout_EDX_15;
+    }
+    iVar8 = (int)((longlong)(int)uVar2 * 3);
+    if ((longlong)iVar8 != (longlong)(int)uVar2 * 3) {
+      iVar3 = thunk_FUN_00402974();
+      iVar8 = extraout_EDX_16;
+    }
+    FUN_00404bc8(iVar3,local_224[iVar8 * 2U + 1]);
+    uVar2 = local_18;
+    if (0x13 < local_18) {
+      uVar2 = thunk_FUN_00402974();
+    }
+    iVar3 = (int)((longlong)(int)uVar2 * 3);
+    if ((longlong)iVar3 != (longlong)(int)uVar2 * 3) {
+      iVar3 = thunk_FUN_00402974();
+    }
+    iVar8 = *(int *)PTR_DAT_008de32c;
+    *(int *)(iVar8 + 0x6a0) = local_224[iVar3 * 2 + 2];
+    *(int *)(iVar8 + 0x6a4) = local_224[iVar3 * 2 + 3];
+    uVar2 = local_18;
+    if (0x13 < local_18) {
+      uVar2 = thunk_FUN_00402974();
+    }
+    iVar3 = (int)((longlong)(int)uVar2 * 3);
+    if ((longlong)iVar3 != (longlong)(int)uVar2 * 3) {
+      iVar3 = thunk_FUN_00402974();
+    }
+    iVar8 = *(int *)PTR_DAT_008de32c;
+    *(int *)(iVar8 + 0x6b8) = local_224[iVar3 * 2 + 4];
+    *(int *)(iVar8 + 0x6bc) = local_224[iVar3 * 2 + 5];
+    *(undefined1 *)(*(int *)PTR_DAT_008de32c + 0x7d5) = 1;
+    uVar6 = CONCAT31((int3)((uint)*(int *)(local_8 + 0x430) >> 8),
+                     *(undefined1 *)(*(int *)(local_8 + 0x430) + 0x16a));
+    uVar12 = CONCAT31((int3)((uint)*(int *)(local_8 + 0x510) >> 8),
+                      *(undefined1 *)(*(int *)(local_8 + 0x510) + 0x16a));
+    uVar2 = (**(code **)(**(int **)(local_8 + 0x378) + 0x50))();
+    uVar2 = uVar2 ^ 1;
+    uVar7 = (**(code **)(**(int **)(local_8 + 0x37c) + 0x50))();
+    FUN_0064c098(*(undefined4 *)PTR_DAT_008de43c,uVar7 ^ 1,uVar2,uVar12,uVar6);
+    FUN_0064c7e0(*(undefined4 *)PTR_DAT_008de43c);
+    uVar12 = 0;
+    pcVar11 = "You have moved to ";
+    uVar6 = *(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x54);
+    puVar13 = &DAT_008ac234;
+    FUN_00404f10(&local_22c,3);
+    FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_22c,0,puVar13,uVar6,pcVar11,uVar12);
+    FUN_00404f10(&local_230,3);
+    FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_230);
+  }
+  puVar1 = puStack_238;
+  *in_FS_OFFSET = uStack_240;
+  puStack_238 = &LAB_008ab396;
+  puStack_23c = (undefined1 *)0x8ab36b;
+  FUN_00404b98(&local_230,3,puVar1);
+  puStack_23c = (undefined1 *)0x8ab381;
+  FUN_004056ec(local_224,PTR_LAB_008a8ea4,0x14);
+  puStack_23c = (undefined1 *)0x8ab38e;
+  FUN_00404b98(&local_20,2);
+  return;
+}
+

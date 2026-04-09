@@ -1,0 +1,36 @@
+
+void FUN_00466f7c(undefined4 param_1,int param_2)
+
+{
+  HWND pHVar1;
+  int lParam;
+  UINT UVar2;
+  WPARAM *wParam;
+  WPARAM wParam_00;
+  int *lParam_00;
+  LPARAM lParam_01;
+  WPARAM local_14;
+  int local_10;
+  int local_c;
+  undefined4 local_8;
+  
+  lParam_00 = &local_10;
+  wParam = &local_14;
+  UVar2 = 0xb0;
+  local_c = param_2;
+  local_8 = param_1;
+  pHVar1 = (HWND)FUN_00496bd0(param_1);
+  SendMessageA(pHVar1,UVar2,(WPARAM)wParam,(LPARAM)lParam_00);
+  lParam = local_14 + local_c;
+  UVar2 = 0xb1;
+  local_10 = lParam;
+  pHVar1 = (HWND)FUN_00496bd0(local_8);
+  SendMessageA(pHVar1,UVar2,local_14,lParam);
+  lParam_01 = 0;
+  wParam_00 = 0;
+  UVar2 = 0xb7;
+  pHVar1 = (HWND)FUN_00496bd0(local_8);
+  SendMessageA(pHVar1,UVar2,wParam_00,lParam_01);
+  return;
+}
+

@@ -1,0 +1,82 @@
+
+void FUN_005377e4(int param_1)
+
+{
+  char cVar1;
+  undefined4 uVar2;
+  uint uVar3;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uVar4;
+  undefined4 uStack_1028;
+  undefined1 *puStack_1024;
+  undefined1 *puStack_1020;
+  undefined4 uStack_101c;
+  undefined1 *puStack_1018;
+  undefined1 *puStack_1014;
+  int local_1010;
+  int local_100c;
+  int local_1004 [1024];
+  
+  local_1010 = *(int *)(param_1 + 0x664);
+  *(undefined1 *)(local_1010 + 0x21d) = 1;
+  *(undefined1 *)(local_1010 + 0x222) = 0;
+  *(undefined1 *)(local_1010 + 0x220) = 0;
+  local_100c = param_1;
+  local_1004[0] = param_1;
+  if (*(char *)(param_1 + 0x8e0) == '\0') {
+    puStack_1014 = (undefined1 *)0x537974;
+    FUN_005ab5d0(local_1010,0);
+    puStack_1018 = &LAB_00537a62;
+    uStack_101c = *in_FS_OFFSET;
+    *in_FS_OFFSET = &uStack_101c;
+    puStack_1024 = (undefined1 *)0x537988;
+    puStack_1020 = &stack0xfffffffc;
+    puStack_1014 = &stack0xfffffffc;
+    FUN_0053759c();
+    puStack_1024 = &LAB_00537a40;
+    uStack_1028 = *in_FS_OFFSET;
+    *in_FS_OFFSET = &uStack_1028;
+    puStack_1020 = &stack0xfffffffc;
+    FUN_005cd8f8(local_1010,local_100c,&LAB_0054304c);
+    uVar2 = (**(code **)(**(int **)(local_100c + 0x45c) + 0x14))();
+    uVar3 = (uint)*(byte *)(local_100c + 0x660);
+    uVar4 = 0;
+    uVar2 = FUN_005c66f4(local_1010,local_100c + 0x359,*(undefined1 *)(local_100c + 0x459),0,
+                         *(undefined1 *)(local_100c + 0x45a),uVar3,local_100c + 0x560,
+                         local_100c + 0x460,0x3ff,local_1004,uVar2);
+    *(undefined4 *)(local_100c + 0x2c) = uVar2;
+    *in_FS_OFFSET = uVar4;
+    FUN_00537778(0,uVar4,uVar3,&stack0xfffffffc,&LAB_00537a47);
+    return;
+  }
+  puStack_1014 = (undefined1 *)0x53785d;
+  cVar1 = FUN_005a328c(*(undefined4 *)(param_1 + 0x14),local_1010 + 0x110);
+  if (cVar1 != '\0') {
+    puStack_1014 = (undefined1 *)0x537872;
+    FUN_005ab5d0(local_1010,0);
+    puStack_1018 = &LAB_00537960;
+    uStack_101c = *in_FS_OFFSET;
+    *in_FS_OFFSET = &uStack_101c;
+    puStack_1024 = (undefined1 *)0x537886;
+    puStack_1020 = &stack0xfffffffc;
+    puStack_1014 = &stack0xfffffffc;
+    FUN_0053759c();
+    puStack_1024 = &LAB_0053793e;
+    uStack_1028 = *in_FS_OFFSET;
+    *in_FS_OFFSET = &uStack_1028;
+    puStack_1020 = &stack0xfffffffc;
+    FUN_005cd8f8(local_1010,local_100c,&LAB_0054304c);
+    uVar2 = (**(code **)(**(int **)(local_100c + 0x45c) + 0x14))();
+    uVar3 = (uint)*(byte *)(local_100c + 0x660);
+    uVar4 = 0;
+    uVar2 = FUN_005c66f4(local_1010,local_100c + 0x359,*(undefined1 *)(local_100c + 0x459),0,
+                         *(undefined1 *)(local_100c + 0x45a),uVar3,local_100c + 0x560,
+                         local_100c + 0x460,0x3ff,local_1004,uVar2);
+    *(undefined4 *)(local_100c + 0x2c) = uVar2;
+    *in_FS_OFFSET = uVar4;
+    FUN_00537778(0,uVar4,uVar3,&stack0xfffffffc,&LAB_00537945);
+    return;
+  }
+  return;
+}
+

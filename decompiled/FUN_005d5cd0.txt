@@ -1,0 +1,22 @@
+
+uint FUN_005d5cd0(int param_1)
+
+{
+  int *piVar1;
+  short sVar2;
+  uint uVar3;
+  
+  if (*(byte *)(param_1 + 0x24) < 2) {
+    uVar3 = 0;
+    piVar1 = (int *)((uint)*(ushort *)(param_1 + 0x32) + *(int *)(param_1 + 0x10) + 4);
+    for (sVar2 = *(short *)(param_1 + 0x25); sVar2 != 0; sVar2 = sVar2 + -1) {
+      uVar3 = uVar3 + *piVar1;
+      piVar1 = (int *)((int)piVar1 + *(ushort *)(param_1 + 0x32) + 10);
+    }
+  }
+  else {
+    uVar3 = (uint)*(ushort *)(param_1 + 0x25);
+  }
+  return uVar3;
+}
+

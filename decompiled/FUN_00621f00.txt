@@ -1,0 +1,276 @@
+
+void FUN_00621f00(undefined4 param_1,char param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  uint uVar3;
+  
+  DAT_008e0d90 = 0x5d;
+  DAT_008e0d94 = 0x3c;
+  DAT_008e0d8c = 0x42;
+  FUN_00404bc8(&DAT_008e042c,"Aleksy");
+  FUN_00404bc8(&DAT_008e0430,"Alfons");
+  FUN_00404bc8(&DAT_008e0434,"Ambrozy");
+  FUN_00404bc8(&DAT_008e0438,"Anatol");
+  FUN_00404bc8(&DAT_008e043c,"Andrzej");
+  FUN_00404bc8(&DAT_008e0440,"Antoni");
+  FUN_00404bc8(&DAT_008e0444,"Aureli");
+  FUN_00404bc8(&DAT_008e0448,"Blasej");
+  FUN_00404bc8(&DAT_008e044c,"Bogdan");
+  FUN_00404bc8(&DAT_008e0450,"Bogumil");
+  FUN_00404bc8(&DAT_008e0454,"Boleslaw");
+  FUN_00404bc8(&DAT_008e0458,"Bonifasy");
+  FUN_00404bc8(&DAT_008e045c,"Borys");
+  FUN_00404bc8(&DAT_008e0460,"Bratumil");
+  FUN_00404bc8(&DAT_008e0464,"Bronislaw");
+  FUN_00404bc8(&DAT_008e0468,"Cecyl");
+  FUN_00404bc8(&DAT_008e046c,"Cezar");
+  FUN_00404bc8(&DAT_008e0470,"Cyryl");
+  FUN_00404bc8(&DAT_008e0474,"Czeslaw");
+  FUN_00404bc8(&DAT_008e0478,"Daniel");
+  FUN_00404bc8(&DAT_008e047c,"Darjusz");
+  FUN_00404bc8(&DAT_008e0480,"Dawid");
+  FUN_00404bc8(&DAT_008e0484,"Dobromierz");
+  FUN_00404bc8(&DAT_008e0488,"Dobromil");
+  FUN_00404bc8(&DAT_008e048c,"Dominik");
+  FUN_00404bc8(&DAT_008e0490,"Donat");
+  FUN_00404bc8(&DAT_008e0494,"Dragomir");
+  FUN_00404bc8(&DAT_008e0498,"Eduard");
+  FUN_00404bc8(&DAT_008e049c,"Feodor");
+  FUN_00404bc8(&DAT_008e04a0,"Filip");
+  FUN_00404bc8(&DAT_008e04a4,"Flawiusz");
+  FUN_00404bc8(&DAT_008e04a8,"Franciszk");
+  FUN_00404bc8(&DAT_008e04ac,"Fredek");
+  FUN_00404bc8(&DAT_008e04b0,"Gabrjel");
+  FUN_00404bc8(&DAT_008e04b4,"Gawel");
+  FUN_00404bc8(&DAT_008e04b8,"Grzegorz");
+  FUN_00404bc8(&DAT_008e04bc,"Henryk");
+  FUN_00404bc8(&DAT_008e04c0,"Hieronym");
+  FUN_00404bc8(&DAT_008e04c4,"Ignacy");
+  FUN_00404bc8(&DAT_008e04c8,"Izaak");
+  FUN_00404bc8(&DAT_008e04cc,"Izydor");
+  FUN_00404bc8(&DAT_008e04d0,"Jacek");
+  FUN_00404bc8(&DAT_008e04d4,"Jakob");
+  FUN_00404bc8(&DAT_008e04d8,"Janek");
+  FUN_00404bc8(&DAT_008e04dc,"Janos");
+  FUN_00404bc8(&DAT_008e04e0,"Jaromil");
+  FUN_00404bc8(&DAT_008e04e4,"Jaroslaw");
+  FUN_00404bc8(&DAT_008e04e8,"Jerzy");
+  FUN_00404bc8(&DAT_008e04ec,"Joachim");
+  FUN_00404bc8(&DAT_008e04f0,"Jonasz");
+  FUN_00404bc8(&DAT_008e04f4,"Josef");
+  FUN_00404bc8(&DAT_008e04f8,"Juliusz");
+  FUN_00404bc8(&DAT_008e04fc,"Karol");
+  FUN_00404bc8(&DAT_008e0500,"Kasimierz");
+  FUN_00404bc8(&DAT_008e0504,"Kasper");
+  FUN_00404bc8(&DAT_008e0508,"Konstantyn");
+  FUN_00404bc8(&DAT_008e050c,"Kozmy");
+  FUN_00404bc8(&DAT_008e0510,"Krzysctof");
+  FUN_00404bc8(&DAT_008e0514,"Laurencjusz");
+  FUN_00404bc8(&DAT_008e0518,&DAT_006230d8);
+  FUN_00404bc8(&DAT_008e051c,&DAT_006230e8);
+  FUN_00404bc8(&DAT_008e0520,"Lubomierz");
+  FUN_00404bc8(&DAT_008e0524,"Lubomil");
+  FUN_00404bc8(&DAT_008e0528,"Lucjan");
+  FUN_00404bc8(&DAT_008e052c,"Ludwik");
+  FUN_00404bc8(&DAT_008e0530,"Marcely");
+  FUN_00404bc8(&DAT_008e0534,"Marcin");
+  FUN_00404bc8(&DAT_008e0538,"Mateusz");
+  FUN_00404bc8(&DAT_008e053c,"Michal");
+  FUN_00404bc8(&DAT_008e0540,"Mieczyslaw");
+  FUN_00404bc8(&DAT_008e0544,"Mikolaj");
+  FUN_00404bc8(&DAT_008e0548,"Natan");
+  FUN_00404bc8(&DAT_008e054c,"Patrycy");
+  FUN_00404bc8(&DAT_008e0550,"Pawel");
+  FUN_00404bc8(&DAT_008e0554,"Piotr");
+  FUN_00404bc8(&DAT_008e0558,"Radoslaw");
+  FUN_00404bc8(&DAT_008e055c,"Renat");
+  FUN_00404bc8(&DAT_008e0560,"Sergiusz");
+  FUN_00404bc8(&DAT_008e0564,"Stanislaw");
+  FUN_00404bc8(&DAT_008e0568,"Stefan");
+  FUN_00404bc8(&DAT_008e056c,"Szczezny");
+  FUN_00404bc8(&DAT_008e0570,"Szymon");
+  FUN_00404bc8(&DAT_008e0574,"Tadeusz");
+  FUN_00404bc8(&DAT_008e0578,"Tomasz");
+  FUN_00404bc8(&DAT_008e057c,"Tomislav");
+  FUN_00404bc8(&DAT_008e0580,"Tymoteusz");
+  FUN_00404bc8(&DAT_008e0584,"Ulrik");
+  FUN_00404bc8(&DAT_008e0588,"Valentyn");
+  FUN_00404bc8(&DAT_008e058c,"Wenceslaw");
+  FUN_00404bc8(&DAT_008e0590,"Wilek");
+  FUN_00404bc8(&DAT_008e0594,"Wladislaw");
+  FUN_00404bc8(&DAT_008e0598,"Wojciech");
+  FUN_00404bc8(&DAT_008e059c,"Zbigniew");
+  FUN_00404bc8(&DAT_008dff7c,"Alicja");
+  FUN_00404bc8(&DAT_008dff80,"Alinka");
+  FUN_00404bc8(&DAT_008dff84,"Anastazja");
+  FUN_00404bc8(&DAT_008dff88,&DAT_00623360);
+  FUN_00404bc8(&DAT_008dff8c,"Bogdana");
+  FUN_00404bc8(&DAT_008dff90,"Bogumila");
+  FUN_00404bc8(&DAT_008dff94,"Boleslawa");
+  FUN_00404bc8(&DAT_008dff98,"Cecylja");
+  FUN_00404bc8(&DAT_008dff9c,&DAT_006233b8);
+  FUN_00404bc8(&DAT_008dffa0,"Chesna");
+  FUN_00404bc8(&DAT_008dffa4,&DAT_006233d8);
+  FUN_00404bc8(&DAT_008dffa8,&DAT_006233e8);
+  FUN_00404bc8(&DAT_008dffac,"Daniela");
+  FUN_00404bc8(&DAT_008dffb0,"Dobrila");
+  FUN_00404bc8(&DAT_008dffb4,"Elena");
+  FUN_00404bc8(&DAT_008dffb8,"Eliza");
+  FUN_00404bc8(&DAT_008dffbc,"Emilja");
+  FUN_00404bc8(&DAT_008dffc0,&DAT_00623448);
+  FUN_00404bc8(&DAT_008dffc4,"Felicja");
+  FUN_00404bc8(&DAT_008dffc8,"Franciszka");
+  FUN_00404bc8(&DAT_008dffcc,"Gabriela");
+  FUN_00404bc8(&DAT_008dffd0,"Gizela");
+  FUN_00404bc8(&DAT_008dffd4,"Gracja");
+  FUN_00404bc8(&DAT_008dffd8,"Hanna");
+  FUN_00404bc8(&DAT_008dffdc,"Henryka");
+  FUN_00404bc8(&DAT_008dffe0,&DAT_006234cc);
+  FUN_00404bc8(&DAT_008dffe4,"Irena");
+  FUN_00404bc8(&DAT_008dffe8,"Izabel");
+  FUN_00404bc8(&DAT_008dffec,&DAT_006234fc);
+  FUN_00404bc8(&DAT_008dfff0,"Jozefina");
+  FUN_00404bc8(&DAT_008dfff4,"Julja");
+  FUN_00404bc8(&DAT_008dfff8,"Kamila");
+  FUN_00404bc8(&DAT_008dfffc,"Karin");
+  FUN_00404bc8(&DAT_008e0000,"Karolina");
+  FUN_00404bc8(&DAT_008e0004,"Katarzyna");
+  FUN_00404bc8(&DAT_008e0008,"Katrin");
+  FUN_00404bc8(&DAT_008e000c,"Katya");
+  FUN_00404bc8(&DAT_008e0010,"Klara");
+  FUN_00404bc8(&DAT_008e0014,"Klaudja");
+  FUN_00404bc8(&DAT_008e0018,"Konstancja");
+  FUN_00404bc8(&DAT_008e001c,"Lechsinska");
+  FUN_00404bc8(&DAT_008e0020,"Letycia");
+  FUN_00404bc8(&DAT_008e0024,"Lidia");
+  FUN_00404bc8(&DAT_008e0028,"Liljana");
+  FUN_00404bc8(&DAT_008e002c,"Lucja");
+  FUN_00404bc8(&DAT_008e0030,"Maria-Teresa");
+  FUN_00404bc8(&DAT_008e0034,"Marika");
+  FUN_00404bc8(&DAT_008e0038,"Marja");
+  FUN_00404bc8(&DAT_008e003c,"Martyna");
+  FUN_00404bc8(&DAT_008e0040,"Miloslawa");
+  FUN_00404bc8(&DAT_008e0044,"Monika");
+  FUN_00404bc8(&DAT_008e0048,&DAT_0062368c);
+  FUN_00404bc8(&DAT_008e004c,"Radmilla");
+  FUN_00404bc8(&DAT_008e0050,"Raina");
+  FUN_00404bc8(&DAT_008e0054,"Rebeka");
+  FUN_00404bc8(&DAT_008e0058,&DAT_006236d0);
+  FUN_00404bc8(&DAT_008e005c,"Ruzha");
+  FUN_00404bc8(&DAT_008e0060,&DAT_006236f0);
+  FUN_00404bc8(&DAT_008e0064,"Stefania");
+  FUN_00404bc8(&DAT_008e0068,"Tekla");
+  FUN_00404bc8(&DAT_008e08dc,"Balanowsk");
+  FUN_00404bc8(&DAT_008e08e0,"Balzac");
+  FUN_00404bc8(&DAT_008e08e4,"Bartosz");
+  FUN_00404bc8(&DAT_008e08e8,"Blaszczyk");
+  FUN_00404bc8(&DAT_008e08ec,"Borzecki");
+  FUN_00404bc8(&DAT_008e08f0,"Brezinsk");
+  FUN_00404bc8(&DAT_008e08f4,"Charnowsk");
+  FUN_00404bc8(&DAT_008e08f8,"Ciesinsk");
+  FUN_00404bc8(&DAT_008e08fc,"Cimonszevicz");
+  FUN_00404bc8(&DAT_008e0900,"Czernin");
+  FUN_00404bc8(&DAT_008e0904,"Dabrowsk");
+  FUN_00404bc8(&DAT_008e0908,"Dlugosielsk");
+  FUN_00404bc8(&DAT_008e090c,"Dobrzynsk");
+  FUN_00404bc8(&DAT_008e0910,"Dzikiewicz");
+  FUN_00404bc8(&DAT_008e0914,"Freinkel");
+  FUN_00404bc8(&DAT_008e0918,"Gerkasy");
+  FUN_00404bc8(&DAT_008e091c,"Gierulewicz");
+  FUN_00404bc8(&DAT_008e0920,"Gorszinsk");
+  FUN_00404bc8(&DAT_008e0924,"Grabowsk");
+  FUN_00404bc8(&DAT_008e0928,"Haczek");
+  FUN_00404bc8(&DAT_008e092c,"Hanusz");
+  FUN_00404bc8(&DAT_008e0930,"Holowycz");
+  FUN_00404bc8(&DAT_008e0934,"Jancewycz");
+  FUN_00404bc8(&DAT_008e0938,"Jankowsk");
+  FUN_00404bc8(&DAT_008e093c,"Jaruzelsk");
+  FUN_00404bc8(&DAT_008e0940,"Jaworsk");
+  FUN_00404bc8(&DAT_008e0944,"Kantorowicz");
+  FUN_00404bc8(&DAT_008e0948,"Karczmarek");
+  FUN_00404bc8(&DAT_008e094c,"Kawczinsk");
+  FUN_00404bc8(&DAT_008e0950,"Kieslowsk");
+  FUN_00404bc8(&DAT_008e0954,"Kolodowicz");
+  FUN_00404bc8(&DAT_008e0958,"Konarsk");
+  FUN_00404bc8(&DAT_008e095c,"Korda");
+  FUN_00404bc8(&DAT_008e0960,"Kosko");
+  FUN_00404bc8(&DAT_008e0964,"Kowalsk");
+  FUN_00404bc8(&DAT_008e0968,"Kubrick");
+  FUN_00404bc8(&DAT_008e096c,"Lewinsk");
+  FUN_00404bc8(&DAT_008e0970,"Liszinsk");
+  FUN_00404bc8(&DAT_008e0974,"Maciek");
+  FUN_00404bc8(&DAT_008e0978,"Malinowsk");
+  FUN_00404bc8(&DAT_008e097c,"Marcinkiewicz");
+  FUN_00404bc8(&DAT_008e0980,"Mazur");
+  FUN_00404bc8(&DAT_008e0984,"Nowak");
+  FUN_00404bc8(&DAT_008e0988,"Paderewsk");
+  FUN_00404bc8(&DAT_008e098c,"Pilaszynsk");
+  FUN_00404bc8(&DAT_008e0990,"Plazewsk");
+  FUN_00404bc8(&DAT_008e0994,"Pollack");
+  FUN_00404bc8(&DAT_008e0998,"Rostow");
+  FUN_00404bc8(&DAT_008e099c,"Roszko");
+  FUN_00404bc8(&DAT_008e09a0,"Rozycki");
+  FUN_00404bc8(&DAT_008e09a4,"Shablovsk");
+  FUN_00404bc8(&DAT_008e09a8,"Slowacki");
+  FUN_00404bc8(&DAT_008e09ac,"Sokolowsk");
+  FUN_00404bc8(&DAT_008e09b0,"Stasic");
+  FUN_00404bc8(&DAT_008e09b4,"Swoboda");
+  FUN_00404bc8(&DAT_008e09b8,"Szymonowsk");
+  FUN_00404bc8(&DAT_008e09bc,"Tomaszewicz");
+  FUN_00404bc8(&DAT_008e09c0,"Walesa");
+  FUN_00404bc8(&DAT_008e09c4,"Weclawek");
+  FUN_00404bc8(&DAT_008e09c8,"Wieniawsk");
+  FUN_00404bc8(&DAT_008e09cc,"Witold");
+  FUN_00404bc8(&DAT_008e09d0,"Wojcik");
+  FUN_00404bc8(&DAT_008e09d4,"Wolinsk");
+  FUN_00404bc8(&DAT_008e09d8,"Wysocki");
+  FUN_00404bc8(&DAT_008e09dc,"Zagorsk");
+  FUN_00404bc8(&DAT_008e09e0,"Zelinsk");
+  if (param_2 == '\0') {
+    iVar1 = FUN_00403368(DAT_008e0d94);
+    iVar2 = iVar1 + 1;
+    if (SCARRY4(iVar1,1)) {
+      iVar2 = thunk_FUN_00402974();
+    }
+    uVar3 = iVar2 - 1;
+    if (299 < uVar3) {
+      uVar3 = thunk_FUN_00402974();
+    }
+    FUN_00404bc8(&DAT_008e0d98,(&DAT_008dff78)[uVar3 + 1]);
+  }
+  else {
+    iVar1 = FUN_00403368(DAT_008e0d90);
+    iVar2 = iVar1 + 1;
+    if (SCARRY4(iVar1,1)) {
+      iVar2 = thunk_FUN_00402974();
+    }
+    uVar3 = iVar2 - 1;
+    if (299 < uVar3) {
+      uVar3 = thunk_FUN_00402974();
+    }
+    FUN_00404bc8(&DAT_008e0d98,*(undefined4 *)(&DAT_008e0428 + (uVar3 + 1) * 4));
+  }
+  iVar1 = FUN_00403368(DAT_008e0d8c);
+  iVar2 = iVar1 + 1;
+  if (SCARRY4(iVar1,1)) {
+    iVar2 = thunk_FUN_00402974();
+  }
+  uVar3 = iVar2 - 1;
+  if (299 < uVar3) {
+    uVar3 = thunk_FUN_00402974();
+  }
+  FUN_00404bc8(&DAT_008e0d9c,*(undefined4 *)(&DAT_008e08d8 + (uVar3 + 1) * 4));
+  iVar1 = FUN_00405194(&DAT_00623be0,DAT_008e0d9c);
+  if (0 < iVar1) {
+    if (param_2 == '\0') {
+      FUN_00404e58(&DAT_008e0d9c,&DAT_00623bf8);
+    }
+    else {
+      FUN_00404e58(&DAT_008e0d9c,&DAT_00623bec);
+    }
+  }
+  return;
+}
+

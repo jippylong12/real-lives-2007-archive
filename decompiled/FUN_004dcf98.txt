@@ -1,0 +1,23 @@
+
+void FUN_004dcf98(void)
+
+{
+  int iVar1;
+  int in_stack_00000004;
+  
+  *(undefined4 *)(*(int *)(in_stack_00000004 + -4) + 0x280) =
+       *(undefined4 *)(*(int *)(in_stack_00000004 + -4) + 0x228);
+  *(undefined4 *)(*(int *)(in_stack_00000004 + -4) + 0x284) =
+       *(undefined4 *)(*(int *)(in_stack_00000004 + -4) + 0x22c);
+  (**(code **)(**(int **)(*(int *)(in_stack_00000004 + -4) + 0x27c) + 0x100))();
+  iVar1 = FUN_004d2b88(*(undefined4 *)(*(int *)(in_stack_00000004 + -4) + 0x27c));
+  if (iVar1 == -1) {
+    *(undefined1 *)(*(int *)(in_stack_00000004 + -4) + 0x219) = 0;
+  }
+  else {
+    *(undefined1 *)(*(int *)(in_stack_00000004 + -4) + 0x219) = 1;
+  }
+  FUN_0046702c(*(undefined4 *)(*(int *)(in_stack_00000004 + -4) + 0x27c));
+  return;
+}
+

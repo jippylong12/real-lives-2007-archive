@@ -1,0 +1,44 @@
+
+void FUN_0043e520(HWND param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  uint uVar4;
+  int cx;
+  int cy;
+  UINT uFlags;
+  tagRECT local_1c;
+  undefined4 local_c;
+  HWND local_8;
+  
+  local_8 = param_1;
+  GetWindowRect(param_1,&local_1c);
+  if (*(int *)(*(int *)PTR_DAT_008de9dc + 0x44) == 0) {
+    local_c = FUN_004797a0(*(undefined4 *)PTR_DAT_008ded74,0);
+  }
+  else if (*(int *)(*(int *)PTR_DAT_008ded74 + 0x6c) == 0) {
+    local_c = FUN_00474e00(*(undefined4 *)(*(int *)PTR_DAT_008de9dc + 0x44));
+  }
+  else {
+    local_c = FUN_00474e00(*(undefined4 *)(*(int *)PTR_DAT_008ded74 + 0x6c));
+  }
+  uFlags = 0x15;
+  cy = 0;
+  cx = 0;
+  iVar1 = FUN_00479374(local_c);
+  iVar2 = FUN_00479350(local_c);
+  iVar2 = (iVar2 - local_1c.bottom) + local_1c.top;
+  iVar1 = iVar1 + iVar2 / 3;
+  iVar2 = FUN_0047932c(local_c,iVar2 % 3);
+  iVar3 = FUN_00479398(local_c);
+  uVar4 = (iVar3 - local_1c.right) + local_1c.left;
+  iVar3 = (int)uVar4 >> 1;
+  if (iVar3 < 0) {
+    iVar3 = iVar3 + (uint)((uVar4 & 1) != 0);
+  }
+  SetWindowPos(local_8,(HWND)0x0,iVar2 + iVar3,iVar1,cx,cy,uFlags);
+  return;
+}
+

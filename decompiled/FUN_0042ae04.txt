@@ -1,0 +1,38 @@
+
+DWORD FUN_0042ae04(int param_1)
+
+{
+  DWORD DVar1;
+  BOOL BVar2;
+  tagMSG local_34;
+  DWORD local_18;
+  HANDLE local_14;
+  undefined4 local_10;
+  DWORD local_c;
+  int local_8;
+  
+  local_14 = *(HANDLE *)(param_1 + 4);
+  local_8 = param_1;
+  DVar1 = GetCurrentThreadId();
+  if (DVar1 == *(DWORD *)PTR_DAT_008dedd4) {
+    local_18 = 0;
+    local_10 = DAT_008df854;
+    do {
+      if (local_18 == 2) {
+        PeekMessageA(&local_34,(HWND)0x0,0,0,0);
+      }
+      local_18 = MsgWaitForMultipleObjects(2,&local_14,0,1000,0x40);
+      FUN_0042ab1c(local_8,local_18 != 0xffffffff);
+      if (local_18 == 1) {
+        FUN_0042a6ac(0);
+      }
+    } while (local_18 != 0);
+  }
+  else {
+    WaitForSingleObject(local_14,0xffffffff);
+  }
+  BVar2 = GetExitCodeThread(local_14,&local_c);
+  FUN_0042ab1c(local_8,BVar2 != 0);
+  return local_c;
+}
+

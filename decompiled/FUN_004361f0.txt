@@ -1,0 +1,26 @@
+
+uint FUN_004361f0(int *param_1)
+
+{
+  char cVar1;
+  int iVar2;
+  undefined4 uVar3;
+  uint local_c;
+  
+  if (param_1[0xd] == 0x20000000) {
+    cVar1 = FUN_0043603c(param_1);
+    if (cVar1 == '\0') {
+      iVar2 = (**(code **)(*param_1 + 0x20))();
+      uVar3 = FUN_00435ef4(param_1);
+      local_c = FUN_00430290(uVar3,0,iVar2 + -1);
+    }
+    else {
+      local_c = 0xffffff;
+    }
+  }
+  else {
+    local_c = FUN_0042e774(param_1[0xd]);
+  }
+  return local_c | 0x2000000;
+}
+

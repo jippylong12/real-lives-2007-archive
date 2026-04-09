@@ -1,0 +1,12 @@
+
+HRESULT __stdcall SafeArrayUnaccessData(SAFEARRAY *psa)
+
+{
+  HRESULT HVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x00411dfc. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  HVar1 = SafeArrayUnaccessData(psa);
+  return HVar1;
+}
+

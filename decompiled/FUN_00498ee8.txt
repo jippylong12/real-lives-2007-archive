@@ -1,0 +1,28 @@
+
+bool FUN_00498ee8(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  char cVar1;
+  BOOL BVar2;
+  int local_19;
+  int local_15;
+  bool local_11;
+  undefined4 local_10;
+  undefined4 local_c;
+  int local_8;
+  
+  local_10 = param_3;
+  local_c = param_2;
+  local_8 = param_1;
+  cVar1 = FUN_0047e3ac(param_1);
+  if (cVar1 == '\0') {
+    local_11 = false;
+  }
+  else {
+    FUN_00498b98(*(undefined4 *)(local_8 + 0x6c),local_c,local_10,&local_19);
+    BVar2 = ImageList_DragMove(local_19,local_15);
+    local_11 = BVar2 != 0;
+  }
+  return local_11;
+}
+

@@ -1,0 +1,29 @@
+
+void FUN_004f4358(int param_1,int param_2)
+
+{
+  char cVar1;
+  
+  cVar1 = FUN_00403eec(param_2,PTR_PTR_004e9818);
+  if (cVar1 != '\0') {
+    *(undefined1 *)(param_1 + 0x302) = *(undefined1 *)(param_2 + 0x302);
+    (**(code **)(**(int **)(param_1 + 0x2f4) + 8))
+              (*(int **)(param_1 + 0x2f4),*(undefined4 *)(param_2 + 0x2f4));
+    *(undefined1 *)(param_1 + 0x301) = *(undefined1 *)(param_2 + 0x301);
+    (**(code **)(**(int **)(param_1 + 0x2f8) + 8))
+              (*(int **)(param_1 + 0x2f8),*(undefined4 *)(param_2 + 0x2f8));
+    (**(code **)(**(int **)(param_1 + 0x2ec) + 8))
+              (*(int **)(param_1 + 0x2ec),*(undefined4 *)(param_2 + 0x2ec));
+    *(undefined4 *)(param_1 + 0x334) = *(undefined4 *)(param_2 + 0x334);
+    *(undefined4 *)(param_1 + 0x330) = *(undefined4 *)(param_2 + 0x330);
+    (**(code **)(**(int **)(param_1 + 0x2fc) + 8))
+              (*(int **)(param_1 + 0x2fc),*(undefined4 *)(param_2 + 0x2fc));
+    *(undefined1 *)(param_1 + 0x338) = *(undefined1 *)(param_2 + 0x338);
+    (**(code **)(**(int **)(param_1 + 0x2f0) + 8))
+              (*(int **)(param_1 + 0x2f0),*(undefined4 *)(param_2 + 0x2f0));
+    *(undefined1 *)(param_1 + 0x300) = *(undefined1 *)(param_2 + 0x300);
+  }
+  FUN_004e7448(param_1,param_2);
+  return;
+}
+

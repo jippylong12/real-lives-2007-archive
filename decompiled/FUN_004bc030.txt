@@ -1,0 +1,19 @@
+
+void FUN_004bc030(int *param_1,undefined4 *param_2)
+
+{
+  char cVar1;
+  undefined4 uVar2;
+  
+  cVar1 = FUN_004bbf6c(param_1);
+  if (cVar1 == '\0') {
+    FUN_00404b74(param_2);
+  }
+  else {
+    FUN_004051dc(param_2,param_1[0x19]);
+    uVar2 = FUN_004baf4c(param_1);
+    (**(code **)(*param_1 + 0x1b4))(param_1,uVar2,*param_2);
+  }
+  return;
+}
+

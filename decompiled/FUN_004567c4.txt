@@ -1,0 +1,30 @@
+
+void FUN_004567c4(int param_1)
+
+{
+  char cVar1;
+  HWND pHVar2;
+  UINT UVar3;
+  WPARAM WVar4;
+  LPARAM LVar5;
+  
+  cVar1 = FUN_004970a0(param_1);
+  if (cVar1 != '\0') {
+    if ((*(int *)(param_1 + 0x22c) == 0) && (*(int *)(param_1 + 0x230) == 0)) {
+      LVar5 = 0;
+      WVar4 = 1;
+      UVar3 = 0x413;
+      pHVar2 = (HWND)FUN_00496bd0(param_1);
+      SendMessageA(pHVar2,UVar3,WVar4,LVar5);
+    }
+    else {
+      LVar5 = FUN_004081a4(*(undefined2 *)(param_1 + 0x22c),*(undefined2 *)(param_1 + 0x230));
+      WVar4 = 1;
+      UVar3 = 0x40a;
+      pHVar2 = (HWND)FUN_00496bd0(param_1);
+      SendMessageA(pHVar2,UVar3,WVar4,LVar5);
+    }
+  }
+  return;
+}
+

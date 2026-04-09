@@ -1,0 +1,20 @@
+
+int FUN_005e91f4(int param_1,char param_2,undefined1 param_3)
+
+{
+  int iVar1;
+  undefined1 local_108 [259];
+  undefined1 local_5;
+  
+  local_5 = param_3;
+  iVar1 = FUN_005aa284(PTR_PTR_0058eeac,1,*(undefined4 *)(*(int *)(param_1 + 0x344) + 0x40),0);
+  FUN_00404e2c(local_108,*(undefined4 *)(param_1 + 0x364),0xff);
+  FUN_005aa614(iVar1,local_108);
+  *(undefined1 *)(iVar1 + 0x21d) = local_5;
+  *(undefined1 *)(iVar1 + 0x21e) = *(undefined1 *)(param_1 + 0x361);
+  if (param_2 != '\0') {
+    FUN_005ab5d0(iVar1,0);
+  }
+  return iVar1;
+}
+

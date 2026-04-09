@@ -1,0 +1,14 @@
+
+void FUN_004e65b8(int *param_1)
+
+{
+  int iVar1;
+  
+  if ((*param_1 == 8) && (*(int *)(PTR_DAT_008dedd8 + 4) == 0x11)) {
+    iVar1 = FUN_004e6594();
+    iVar1 = MulDiv(*(int *)(PTR_DAT_008dedc8 + 4),0x48,iVar1);
+    *param_1 = -iVar1;
+  }
+  return;
+}
+

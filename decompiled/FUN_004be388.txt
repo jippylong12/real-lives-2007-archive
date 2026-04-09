@@ -1,0 +1,25 @@
+
+undefined4 FUN_004be388(undefined4 param_1,int param_2)
+
+{
+  short sVar1;
+  undefined4 uVar2;
+  float10 in_ST0;
+  double local_1c [2];
+  int local_c;
+  undefined4 local_8;
+  
+  local_c = param_2;
+  local_8 = param_1;
+  sVar1 = FUN_00419614(param_2);
+  if (sVar1 == 0x100) {
+    FUN_0040c150(*(undefined4 *)(local_c + 8));
+  }
+  else {
+    FUN_00415770(local_c);
+  }
+  local_1c[0] = (double)in_ST0;
+  uVar2 = FUN_004be4d4(local_8,6,local_1c,8);
+  return uVar2;
+}
+

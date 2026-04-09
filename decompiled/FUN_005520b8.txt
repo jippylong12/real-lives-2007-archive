@@ -1,0 +1,101 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+char FUN_005520b8(int param_1)
+
+{
+  undefined1 uVar1;
+  char cVar2;
+  int iVar3;
+  int extraout_EDX;
+  undefined4 *in_FS_OFFSET;
+  byte bVar4;
+  float10 fVar5;
+  undefined1 auStackY_d02 [2978];
+  undefined4 uVar6;
+  undefined4 uStack_12c;
+  undefined1 *puStack_128;
+  undefined1 *puStack_124;
+  undefined4 local_114;
+  undefined2 uStack_110;
+  undefined1 auStack_10e [250];
+  undefined4 local_14;
+  undefined4 local_10;
+  char local_9;
+  int local_8;
+  
+  bVar4 = 0;
+  puStack_124 = &stack0xfffffffc;
+  local_9 = 0;
+  puStack_128 = &LAB_005523a8;
+  uStack_12c = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_12c;
+  local_8 = param_1;
+  FUN_00545368(param_1,param_1 + 0x58);
+  FUN_00545368(local_8,local_8 + 0x60);
+  uVar1 = FUN_00545368(local_8,local_8 + 0x16e);
+  *(undefined1 *)(local_8 + 0x16d) = uVar1;
+  FUN_00545368(local_8,local_8 + 0x270);
+  fVar5 = (float10)*(longlong *)(local_8 + 0x58) / (float10)_DAT_005523d4;
+  iVar3 = FUN_00402dc8();
+  if ((extraout_EDX == 0) && (iVar3 == 4)) {
+    if (*(char *)(local_8 + 0x60) == '\0') {
+      *(undefined2 *)(local_8 + 0x2b1) = 0x2c0d;
+      FUN_0040c908();
+      uVar6 = *(undefined4 *)(local_8 + 0x4c);
+      FUN_0055743c(*(undefined4 *)(local_8 + 0x48),1,0xb,uVar6,*(undefined4 *)(local_8 + 8),
+                   *(undefined2 *)(local_8 + 0x28d),&DAT_005523f4,*(undefined1 *)(local_8 + 0x60),
+                   local_8 + 0x6d,*(undefined4 *)(local_8 + 0x58),*(undefined4 *)(local_8 + 0x5c),
+                   0x9d08,0,"8Admin connection rejected, encrypted connection required",
+                   (double)fVar5);
+    }
+    else {
+      cVar2 = FUN_0055cc68(*(undefined4 *)(*(int *)(local_8 + 0x48) + 0x404),local_8 + 0x6d);
+      if (cVar2 == '\0') {
+        *(undefined2 *)(local_8 + 0x2b1) = 0x2c13;
+        FUN_0040c908();
+        uVar6 = *(undefined4 *)(local_8 + 0x4c);
+        FUN_0055743c(*(undefined4 *)(local_8 + 0x48),1,10,uVar6,*(undefined4 *)(local_8 + 8),
+                     *(undefined2 *)(local_8 + 0x28d),&DAT_005523f4,*(undefined1 *)(local_8 + 0x60),
+                     local_8 + 0x6d,*(undefined4 *)(local_8 + 0x58),*(undefined4 *)(local_8 + 0x5c),
+                     0x9d08,0,"-Admin connection rejected, address is blocked",(double)fVar5);
+      }
+      else {
+        FUN_0055908c(*(undefined4 *)(local_8 + 0x48),local_8);
+        *(undefined2 *)(local_8 + 0x2b1) = 0;
+        FUN_0040c908();
+        uVar6 = *(undefined4 *)(local_8 + 0x4c);
+        FUN_0055743c(*(undefined4 *)(local_8 + 0x48),0,3,uVar6,*(undefined4 *)(local_8 + 8),
+                     *(undefined2 *)(local_8 + 0x28d),&DAT_005523f4,*(undefined1 *)(local_8 + 0x60),
+                     local_8 + 0x6d,*(undefined4 *)(local_8 + 0x58),*(undefined4 *)(local_8 + 0x5c),
+                     0x9d08,0,&DAT_005523d8,(double)fVar5);
+      }
+    }
+  }
+  else {
+    *(undefined2 *)(local_8 + 0x2b1) = 0x2c16;
+    FUN_0040c908();
+    uVar6 = *(undefined4 *)(local_8 + 0x4c);
+    FUN_0055743c(*(undefined4 *)(local_8 + 0x48),1,0xb,uVar6,*(undefined4 *)(local_8 + 8),
+                 *(undefined2 *)(local_8 + 0x28d),&DAT_005523f4,*(undefined1 *)(local_8 + 0x60),
+                 local_8 + 0x6d,*(undefined4 *)(local_8 + 0x58),*(undefined4 *)(local_8 + 0x5c),
+                 0x9d08,0,"-Connection rejected, incorrect client version",(double)fVar5);
+  }
+  local_9 = *(short *)(local_8 + 0x2b1) == 0;
+  FUN_00545454(local_8);
+  if (local_9 != '\0') {
+    FUN_00545478(local_8,local_8 + 0x4c,4);
+    local_14 = 0x9d08;
+    local_10 = 0;
+    FUN_00545478(local_8,&local_14,8);
+    local_114 = DAT_00552494;
+    (&uStack_110)[(uint)bVar4 * -4] = (&DAT_00552498)[(uint)bVar4 * -4];
+    auStack_10e[(uint)bVar4 * -4 + (uint)bVar4 * -8] =
+         (&DAT_0055249a)[(uint)bVar4 * -4 + (uint)bVar4 * -8];
+    FUN_00545478(local_8,(int)&local_114 + 1,local_114 & 0xff);
+  }
+  FUN_005454e8(local_8);
+  *in_FS_OFFSET = uVar6;
+  return local_9;
+}
+

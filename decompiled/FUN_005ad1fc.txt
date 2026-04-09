@@ -1,0 +1,18 @@
+
+void FUN_005ad1fc(undefined4 param_1,undefined4 *param_2,undefined4 param_3)
+
+{
+  undefined4 uVar1;
+  undefined4 *puVar2;
+  undefined4 uVar3;
+  
+  uVar3 = 1;
+  puVar2 = param_2;
+  uVar1 = FUN_005ad1e4(param_1,param_2,param_3,param_2,1);
+  FUN_005ad27c(param_1,uVar1,0,puVar2,uVar3);
+  uVar1 = FUN_005d9508(*param_2);
+  FUN_005ad1f0(param_1,uVar1);
+  (**(code **)(*(int *)*param_2 + 0x14))((int *)*param_2,0);
+  return;
+}
+

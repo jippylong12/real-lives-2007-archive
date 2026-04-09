@@ -1,0 +1,15 @@
+
+bool FUN_00493bb8(undefined4 param_1,int *param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  iVar1 = FUN_0048a28c(param_1);
+  if (iVar1 != 0) {
+    iVar2 = FUN_0048fb38(iVar1,*param_2 + 0xbc00,param_2[1],param_2[2]);
+    param_2[3] = iVar2;
+  }
+  return iVar1 != 0;
+}
+

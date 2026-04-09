@@ -1,0 +1,32 @@
+
+int FUN_00410880(void)
+
+{
+  bool bVar1;
+  HGLOBAL hResData;
+  int iVar2;
+  undefined4 local_8;
+  
+  hResData = (HGLOBAL)FUN_004107e8();
+  if (hResData == (HGLOBAL)0x0) {
+    local_8 = DAT_008c532c;
+  }
+  else {
+    local_8 = FUN_004107a4(hResData);
+    iVar2 = FUN_004107b4(hResData);
+    if ((((DAT_008c5320 == local_8) && (DAT_008c5330 == iVar2)) ||
+        ((DAT_008c5324 == local_8 && (DAT_008c5334 == iVar2)))) ||
+       ((DAT_008c5328 == local_8 && (DAT_008c5338 == iVar2)))) {
+      bVar1 = true;
+    }
+    else {
+      bVar1 = false;
+    }
+    FreeResource(hResData);
+    if (!bVar1) {
+      FUN_004107cc();
+    }
+  }
+  return local_8;
+}
+

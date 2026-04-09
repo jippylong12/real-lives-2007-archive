@@ -1,0 +1,14 @@
+
+void FUN_0040831c(undefined4 param_1,int *param_2)
+
+{
+  short local_8;
+  short sStack_6;
+  
+  local_8 = (short)param_1;
+  *param_2 = (int)local_8;
+  sStack_6 = (short)((uint)param_1 >> 0x10);
+  param_2[1] = (int)sStack_6;
+  return;
+}
+

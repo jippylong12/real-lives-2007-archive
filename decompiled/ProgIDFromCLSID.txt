@@ -1,0 +1,12 @@
+
+HRESULT __stdcall ProgIDFromCLSID(IID *clsid,LPOLESTR *lplpszProgID)
+
+{
+  HRESULT HVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x0041d5c4. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  HVar1 = ProgIDFromCLSID(clsid,lplpszProgID);
+  return HVar1;
+}
+

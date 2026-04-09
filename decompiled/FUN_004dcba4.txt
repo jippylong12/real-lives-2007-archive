@@ -1,0 +1,16 @@
+
+void FUN_004dcba4(int param_1,char param_2)
+
+{
+  if (param_2 == '\0') {
+    FUN_004d78e8(param_1);
+  }
+  else {
+    FUN_004d7904(param_1);
+    if (*(int *)(param_1 + 0x27c) != 0) {
+      FUN_004d6db4(*(undefined4 *)(param_1 + 0x27c));
+    }
+  }
+  return;
+}
+

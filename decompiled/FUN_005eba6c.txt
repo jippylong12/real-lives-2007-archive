@@ -1,0 +1,10 @@
+
+undefined4 FUN_005eba6c(int param_1)
+
+{
+  if (*(int *)(param_1 + 0xc) == 0) {
+    *(int *)(param_1 + 0xc) = param_1;
+  }
+  return *(undefined4 *)(param_1 + 0xc);
+}
+

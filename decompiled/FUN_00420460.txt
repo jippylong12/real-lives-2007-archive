@@ -1,0 +1,35 @@
+
+undefined4 FUN_00420460(undefined4 param_1,HMODULE param_2,undefined4 *param_3)
+
+{
+  LPCSTR lpName;
+  HRSRC pHVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  undefined4 uVar4;
+  undefined4 *in_FS_OFFSET;
+  LPCSTR lpType;
+  undefined1 *puVar5;
+  HMODULE local_c;
+  
+  puVar5 = &stack0xfffffffc;
+  local_c = param_2;
+  if (param_2 == (HMODULE)0x0) {
+    local_c = DAT_008df668;
+  }
+  lpType = (LPCSTR)0xa;
+  lpName = (LPCSTR)FUN_00405050(param_1);
+  pHVar1 = FindResourceA(local_c,lpName,lpType);
+  if (pHVar1 != (HRSRC)0x0) {
+    uVar2 = FUN_00424978(PTR_LAB_0041e76c,1,local_c);
+    uVar4 = *in_FS_OFFSET;
+    *in_FS_OFFSET = &stack0xffffffd8;
+    uVar3 = FUN_0042426c(uVar2,*param_3);
+    *param_3 = uVar3;
+    *in_FS_OFFSET = uVar4;
+    uVar4 = FUN_00403d60(uVar2,uVar4,puVar5);
+    return uVar4;
+  }
+  return 0;
+}
+

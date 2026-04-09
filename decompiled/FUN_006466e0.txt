@@ -1,0 +1,35 @@
+
+void FUN_006466e0(undefined4 param_1)
+
+{
+  char cVar1;
+  HWND pHVar2;
+  BOOL BVar3;
+  UINT UVar4;
+  UINT wMsgFilterMax;
+  WPARAM wParam;
+  UINT wRemoveMsg;
+  LPARAM lParam;
+  tagMSG local_24;
+  undefined4 local_8;
+  
+  local_8 = param_1;
+  cVar1 = FUN_004970a0(param_1);
+  if (cVar1 != '\0') {
+    wRemoveMsg = 0;
+    wMsgFilterMax = 0x464;
+    UVar4 = 0x464;
+    pHVar2 = (HWND)FUN_00496bd0(local_8);
+    BVar3 = PeekMessageA(&local_24,pHVar2,UVar4,wMsgFilterMax,wRemoveMsg);
+    if (BVar3 == 0) {
+      lParam = 0;
+      wParam = 0;
+      UVar4 = 0x464;
+      pHVar2 = (HWND)FUN_00496bd0(local_8);
+      PostMessageA(pHVar2,UVar4,wParam,lParam);
+    }
+  }
+  FUN_00646120(local_8);
+  return;
+}
+

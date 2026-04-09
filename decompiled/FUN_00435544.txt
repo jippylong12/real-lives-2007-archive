@@ -1,0 +1,25 @@
+
+HPALETTE FUN_00435544(HPALETTE param_1)
+
+{
+  int iVar1;
+  LOGPALETTE local_414 [128];
+  UINT local_10;
+  HPALETTE local_c;
+  HPALETTE local_8;
+  
+  local_c = (HPALETTE)0x0;
+  if (param_1 != (HPALETTE)0x0) {
+    local_10 = 0;
+    local_8 = param_1;
+    iVar1 = GetObjectA(param_1,4,&local_10);
+    if ((iVar1 != 0) && (local_10 != 0)) {
+      local_414[0].palVersion = 0x300;
+      local_414[0].palNumEntries = (WORD)local_10;
+      GetPaletteEntries(local_8,0,local_10,local_414[0].palPalEntry);
+      local_c = CreatePalette(local_414);
+    }
+  }
+  return local_c;
+}
+

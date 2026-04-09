@@ -1,0 +1,17 @@
+
+void FUN_0052503c(int param_1,short *param_2)
+
+{
+  undefined4 uVar1;
+  char cVar2;
+  
+  uVar1 = *(undefined4 *)(*(int *)(param_1 + 4) + 0x10c);
+  while( true ) {
+    cVar2 = FUN_00582c80(uVar1,0x28);
+    if (cVar2 == '\0') break;
+    *param_2 = *param_2 + 1;
+    FUN_0058261c(uVar1);
+  }
+  return;
+}
+

@@ -1,0 +1,35 @@
+
+void FUN_0049c250(void)
+
+{
+  int iVar1;
+  int iVar2;
+  int in_stack_00000004;
+  
+  iVar1 = *(int *)(*(int *)(in_stack_00000004 + -4) + 0x18);
+  if (*(char *)(*(int *)(*(int *)(*(int *)(in_stack_00000004 + -4) + 0x60) + 0x14) + 0x10) == '\x01'
+     ) {
+    iVar2 = FUN_004993f0(*(undefined4 *)(*(int *)(in_stack_00000004 + -4) + 0x60),1);
+    if (*(int *)(*(int *)(in_stack_00000004 + -4) + 0x54) <= iVar2 + iVar1) {
+      *(int *)(*(int *)(in_stack_00000004 + -4) + 0x54) = iVar2 + iVar1;
+    }
+    iVar2 = FUN_0049be9c(*(undefined4 *)(in_stack_00000004 + -4),
+                         *(undefined4 *)(*(int *)(in_stack_00000004 + -4) + 0x60));
+    if (iVar2 - iVar1 <= *(int *)(*(int *)(in_stack_00000004 + -4) + 0x54)) {
+      *(int *)(*(int *)(in_stack_00000004 + -4) + 0x54) = iVar2 - iVar1;
+    }
+  }
+  else {
+    iVar2 = FUN_004993f0(*(undefined4 *)(*(int *)(in_stack_00000004 + -4) + 0x60),2);
+    if (*(int *)(*(int *)(in_stack_00000004 + -4) + 0x50) <= iVar2 + iVar1) {
+      *(int *)(*(int *)(in_stack_00000004 + -4) + 0x50) = iVar2 + iVar1;
+    }
+    iVar2 = FUN_0049be9c(*(undefined4 *)(in_stack_00000004 + -4),
+                         *(undefined4 *)(*(int *)(in_stack_00000004 + -4) + 0x60));
+    if (iVar2 - iVar1 <= *(int *)(*(int *)(in_stack_00000004 + -4) + 0x50)) {
+      *(int *)(*(int *)(in_stack_00000004 + -4) + 0x50) = iVar2 - iVar1;
+    }
+  }
+  return;
+}
+

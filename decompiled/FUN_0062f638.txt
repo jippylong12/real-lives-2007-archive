@@ -1,0 +1,167 @@
+
+void FUN_0062f638(undefined4 param_1,char param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  uint uVar3;
+  
+  DAT_008e0d90 = 0x48;
+  DAT_008e0d94 = 0x2f;
+  DAT_008e0d8c = 0x49;
+  FUN_00404bc8(&DAT_008e042c,&DAT_0062fe08);
+  FUN_00404bc8(&DAT_008e0430,&DAT_0062fe18);
+  FUN_00404bc8(&DAT_008e0434,"Abebe");
+  FUN_00404bc8(&DAT_008e0438,&DAT_0062fe38);
+  FUN_00404bc8(&DAT_008e043c,"Aklilu");
+  FUN_00404bc8(&DAT_008e0440,"Alemahehu");
+  FUN_00404bc8(&DAT_008e0444,"Amsalu");
+  FUN_00404bc8(&DAT_008e0448,"Ashenafi");
+  FUN_00404bc8(&DAT_008e044c,"Asrat");
+  FUN_00404bc8(&DAT_008e0450,"Bayisa");
+  FUN_00404bc8(&DAT_008e0454,"Haile");
+  FUN_00404bc8(&DAT_008e0458,"Bakele");
+  FUN_00404bc8(&DAT_008e045c,"Bekila");
+  FUN_00404bc8(&DAT_008e0460,"Bisrat");
+  FUN_00404bc8(&DAT_008e0464,"Debebe");
+  FUN_00404bc8(&DAT_008e0468,"Demessie");
+  FUN_00404bc8(&DAT_008e046c,"Dilgassa");
+  FUN_00404bc8(&DAT_008e0470,"Edemariam");
+  FUN_00404bc8(&DAT_008e0474,"Ephram");
+  FUN_00404bc8(&DAT_008e0478,"Fekadu");
+  FUN_00404bc8(&DAT_008e047c,"Gabre");
+  FUN_00404bc8(&DAT_008e0480,"Gebre-Selassie");
+  FUN_00404bc8(&DAT_008e0484,"Gebre");
+  FUN_00404bc8(&DAT_008e0488,"Gebre-Egziabhear");
+  FUN_00404bc8(&DAT_008e048c,"Gebre-Giorgios");
+  FUN_00404bc8(&DAT_008e0490,"Gebre-Mariam");
+  FUN_00404bc8(&DAT_008e0494,"Gebre-Tsadik");
+  FUN_00404bc8(&DAT_008e0498,"Geressu");
+  FUN_00404bc8(&DAT_008e049c,"Gurmu");
+  FUN_00404bc8(&DAT_008e04a0,"Habtamu");
+  FUN_00404bc8(&DAT_008e04a4,"Haddis");
+  FUN_00404bc8(&DAT_008e04a8,"Haile");
+  FUN_00404bc8(&DAT_008e04ac,"Haile-Mariam");
+  FUN_00404bc8(&DAT_008e04b0,"Hailu");
+  FUN_00404bc8(&DAT_008e04b4,"Iskinder");
+  FUN_00404bc8(&DAT_008e04b8,"Ikangaa");
+  FUN_00404bc8(&DAT_008e04bc,&DAT_00630084);
+  FUN_00404bc8(&DAT_008e04c0,"Kedir");
+  FUN_00404bc8(&DAT_008e04c4,"Kelile");
+  FUN_00404bc8(&DAT_008e04c8,"Ketema");
+  FUN_00404bc8(&DAT_008e04cc,"Kidane");
+  FUN_00404bc8(&DAT_008e04d0,"Kutre");
+  FUN_00404bc8(&DAT_008e04d4,&DAT_006300e4);
+  FUN_00404bc8(&DAT_008e04d8,&DAT_006300f4);
+  FUN_00404bc8(&DAT_008e04dc,"Mehani");
+  FUN_00404bc8(&DAT_008e04e0,"Mehret");
+  FUN_00404bc8(&DAT_008e04e4,"Mekonen");
+  FUN_00404bc8(&DAT_008e04e8,"Melesse");
+  FUN_00404bc8(&DAT_008e04ec,"Menelik");
+  FUN_00404bc8(&DAT_008e04f0,"Mengistu");
+  FUN_00404bc8(&DAT_008e04f4,"Mezegubu");
+  FUN_00404bc8(&DAT_008e04f8,"Mustefa");
+  FUN_00404bc8(&DAT_008e04fc,&DAT_0063018c);
+  FUN_00404bc8(&DAT_008e0500,"Sarsa");
+  FUN_00404bc8(&DAT_008e0504,"Sarsa-Dengal");
+  FUN_00404bc8(&DAT_008e0508,"Selam");
+  FUN_00404bc8(&DAT_008e050c,"Selassie");
+  FUN_00404bc8(&DAT_008e0510,"Taddese");
+  FUN_00404bc8(&DAT_008e0514,"Tamirat");
+  FUN_00404bc8(&DAT_008e0518,"Tecle");
+  FUN_00404bc8(&DAT_008e051c,"Teferi");
+  FUN_00404bc8(&DAT_008e0520,"Tekle-Ab");
+  FUN_00404bc8(&DAT_008e0524,"Tekle-Giorgis");
+  FUN_00404bc8(&DAT_008e0528,"Tekle-Mariam");
+  FUN_00404bc8(&DAT_008e052c,"Tewolde");
+  FUN_00404bc8(&DAT_008e0530,&DAT_0063027c);
+  FUN_00404bc8(&DAT_008e0534,&DAT_0063028c);
+  FUN_00404bc8(&DAT_008e0538,"Wolde");
+  FUN_00404bc8(&DAT_008e053c,"Wolde-Selassie");
+  FUN_00404bc8(&DAT_008e0540,"Wolde-Tsadik");
+  FUN_00404bc8(&DAT_008e0544,"Yekuno-Amlak");
+  FUN_00404bc8(&DAT_008e0548,"Yifter");
+  FUN_00404bc8(&DAT_008dff7c,"Abeba");
+  FUN_00404bc8(&DAT_008dff80,"Alemnesh");
+  FUN_00404bc8(&DAT_008dff84,"Ayelak");
+  FUN_00404bc8(&DAT_008dff88,&DAT_00630338);
+  FUN_00404bc8(&DAT_008dff8c,"Azmera");
+  FUN_00404bc8(&DAT_008dff90,"Bisrat");
+  FUN_00404bc8(&DAT_008dff94,"Derartu");
+  FUN_00404bc8(&DAT_008dff98,"Desta");
+  FUN_00404bc8(&DAT_008dff9c,&DAT_00630378);
+  FUN_00404bc8(&DAT_008dffa0,"Elshaday");
+  FUN_00404bc8(&DAT_008dffa4,"Fatima");
+  FUN_00404bc8(&DAT_008dffa8,"Fatuma");
+  FUN_00404bc8(&DAT_008dffac,"Gelila");
+  FUN_00404bc8(&DAT_008dffb0,"Genet");
+  FUN_00404bc8(&DAT_008dffb4,&DAT_006303dc);
+  FUN_00404bc8(&DAT_008dffb8,&DAT_006303ec);
+  FUN_00404bc8(&DAT_008dffbc,"Heran");
+  FUN_00404bc8(&DAT_008dffc0,"Jember");
+  FUN_00404bc8(&DAT_008dffc4,"Kidan");
+  FUN_00404bc8(&DAT_008dffc8,"Kifle");
+  FUN_00404bc8(&DAT_008dffcc,"Kutre");
+  FUN_00404bc8(&DAT_008dffd0,"Leki-Ye-Delu");
+  FUN_00404bc8(&DAT_008dffd4,"Mahabuba");
+  FUN_00404bc8(&DAT_008dffd8,"Mahdere");
+  FUN_00404bc8(&DAT_008dffdc,"Makeda");
+  FUN_00404bc8(&DAT_008dffe0,"Mamitu");
+  FUN_00404bc8(&DAT_008dffe4,"Mariame");
+  FUN_00404bc8(&DAT_008dffe8,"Meklit");
+  FUN_00404bc8(&DAT_008dffec,"Meseret");
+  FUN_00404bc8(&DAT_008dfff0,"Miriam");
+  FUN_00404bc8(&DAT_008dfff4,"Nashrat");
+  FUN_00404bc8(&DAT_008dfff8,"Ozoro");
+  FUN_00404bc8(&DAT_008dfffc,"Rekik");
+  FUN_00404bc8(&DAT_008e0000,"Seble");
+  FUN_00404bc8(&DAT_008e0004,"Seble-Wengu");
+  FUN_00404bc8(&DAT_008e0008,"Selassie");
+  FUN_00404bc8(&DAT_008e000c,"Sewit");
+  FUN_00404bc8(&DAT_008e0010,&DAT_0063053c);
+  FUN_00404bc8(&DAT_008e0014,"Totit");
+  FUN_00404bc8(&DAT_008e0018,"Tsega");
+  FUN_00404bc8(&DAT_008e001c,"Uk\'ume");
+  FUN_00404bc8(&DAT_008e0020,"Walletta");
+  FUN_00404bc8(&DAT_008e0024,"Woyin-Eshet");
+  FUN_00404bc8(&DAT_008e0028,"Yehudit");
+  FUN_00404bc8(&DAT_008e002c,"Yeshi");
+  FUN_00404bc8(&DAT_008e0030,"Yordanos");
+  FUN_00404bc8(&DAT_008e0034,"Zewdnesh");
+  if (param_2 == '\0') {
+    iVar1 = FUN_00403368(DAT_008e0d94);
+    iVar2 = iVar1 + 1;
+    if (SCARRY4(iVar1,1)) {
+      iVar2 = thunk_FUN_00402974();
+    }
+    uVar3 = iVar2 - 1;
+    if (299 < uVar3) {
+      uVar3 = thunk_FUN_00402974();
+    }
+    FUN_00404bc8(&DAT_008e0d98,(&DAT_008dff78)[uVar3 + 1]);
+  }
+  else {
+    iVar1 = FUN_00403368(DAT_008e0d90);
+    iVar2 = iVar1 + 1;
+    if (SCARRY4(iVar1,1)) {
+      iVar2 = thunk_FUN_00402974();
+    }
+    uVar3 = iVar2 - 1;
+    if (299 < uVar3) {
+      uVar3 = thunk_FUN_00402974();
+    }
+    FUN_00404bc8(&DAT_008e0d98,*(undefined4 *)(&DAT_008e0428 + (uVar3 + 1) * 4));
+  }
+  iVar1 = FUN_00403368(DAT_008e0d90);
+  iVar2 = iVar1 + 1;
+  if (SCARRY4(iVar1,1)) {
+    iVar2 = thunk_FUN_00402974();
+  }
+  uVar3 = iVar2 - 1;
+  if (299 < uVar3) {
+    uVar3 = thunk_FUN_00402974();
+  }
+  FUN_00404bc8(&DAT_008e0d9c,*(undefined4 *)(&DAT_008e0428 + (uVar3 + 1) * 4));
+  return;
+}
+

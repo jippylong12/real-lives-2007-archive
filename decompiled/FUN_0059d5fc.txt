@@ -1,0 +1,63 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+int FUN_0059d5fc(int param_1,char param_2,undefined4 param_3)
+
+{
+  undefined4 uVar1;
+  undefined4 extraout_ECX;
+  char extraout_DL;
+  undefined4 *puVar2;
+  undefined4 *in_FS_OFFSET;
+  byte bVar3;
+  undefined4 uStack_124;
+  undefined1 local_108 [259];
+  char local_5;
+  
+  bVar3 = 0;
+  local_5 = '\0';
+  if (param_2 != '\0') {
+    param_1 = FUN_004040c4();
+    param_3 = extraout_ECX;
+    local_5 = extraout_DL;
+  }
+  *(undefined4 *)(param_1 + 4) = param_3;
+  uVar1 = FUN_00403d30(PTR_PTR_0041dd9c,1);
+  *(undefined4 *)(param_1 + 8) = uVar1;
+  uVar1 = FUN_00403d30(PTR_PTR_0041dd9c,1);
+  *(undefined4 *)(param_1 + 0x110) = uVar1;
+  *(undefined1 *)(param_1 + 0x116) = 0xf;
+  *(undefined2 *)(param_1 + 0x118) = 100;
+  *(undefined1 *)(param_1 + 0x11a) = 0;
+  *(undefined2 *)(param_1 + 0x10c) = 0x14;
+  FUN_00567c20(local_108);
+  FUN_0040322c(param_1 + 0xc,local_108);
+  uVar1 = FUN_00567ab8();
+  *(undefined4 *)(param_1 + 0x120) = uVar1;
+  FUN_00567ac4(uVar1);
+  uVar1 = FUN_00444994(PTR_PTR_0044165c,1,0);
+  *(undefined4 *)(param_1 + 0x128) = uVar1;
+  *(undefined1 *)(param_1 + 0x140) = 0;
+  puVar2 = (undefined4 *)(param_1 + 0x145 + (uint)bVar3 * -8);
+  *(undefined4 *)(param_1 + 0x141) = _DAT_0059d710;
+  *puVar2 = *(undefined4 *)("elevatesoft\t127.0.0.1" + (uint)bVar3 * -8 + 3);
+  puVar2[(uint)bVar3 * -2 + 1] =
+       *(undefined4 *)("elevatesoft\t127.0.0.1" + (uint)bVar3 * -8 + (uint)bVar3 * -8 + 7);
+  *(undefined1 *)(param_1 + 0x25c) = 0;
+  uVar1 = FUN_00567ab8();
+  *(undefined4 *)(param_1 + 0x76c) = uVar1;
+  FUN_00567ac4(uVar1);
+  *(undefined2 *)(param_1 + 0x7c4) = 300;
+  puVar2 = (undefined4 *)(param_1 + 0x363 + (uint)bVar3 * -8);
+  *(undefined4 *)(param_1 + 0x35f) = s_elevatesoft_127_0_0_1_0059d711._11_4_;
+  *puVar2 = *(undefined4 *)("elevatesoft\t127.0.0.1" + (uint)bVar3 * -8 + 0xf);
+  *(undefined2 *)(puVar2 + (uint)bVar3 * -2 + 1) =
+       *(undefined2 *)("elevatesoft\t127.0.0.1" + (uint)bVar3 * -8 + (uint)bVar3 * -8 + 0x13);
+  *(undefined4 *)(param_1 + 0x460) = 0x2ee5;
+  if (local_5 != '\0') {
+    FUN_0040411c(param_1);
+    *in_FS_OFFSET = uStack_124;
+  }
+  return param_1;
+}
+

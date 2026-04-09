@@ -1,0 +1,19 @@
+
+undefined4 FUN_005b6a28(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined4 uVar1;
+  undefined1 auStack_1018 [12];
+  int iStack_100c;
+  
+  iStack_100c = param_1;
+  FUN_005be150(param_1,param_2,auStack_1018);
+  uVar1 = FUN_005b85d8(param_1,auStack_1018);
+  if ((char)uVar1 != '\0') {
+    FUN_005b65d8(param_1,0);
+    FUN_00402b24(*(undefined4 *)(*(int *)(param_1 + 0x228) + 0x10),param_3,
+                 *(undefined2 *)(param_1 + 0x3a42));
+  }
+  return uVar1;
+}
+

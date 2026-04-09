@@ -1,0 +1,15 @@
+
+int FUN_004ae6cc(int *param_1)
+
+{
+  int local_c;
+  
+  if (param_1[0x15] < 1) {
+    local_c = (**(code **)(*param_1 + 0x78))();
+  }
+  else {
+    local_c = param_1[0x15];
+  }
+  return local_c;
+}
+

@@ -1,0 +1,15 @@
+
+void FUN_0055a244(undefined4 param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  
+  iVar1 = FUN_0042a904(PTR_PTR_005448d4,1,1);
+  *(undefined4 *)(iVar1 + 0x40) = param_1;
+  FUN_0040322c(iVar1 + 0x44,param_2);
+  *(undefined1 *)(iVar1 + 0xf) = 1;
+  FUN_0042ab90(iVar1,2);
+  FUN_0042adb8(iVar1);
+  return;
+}
+

@@ -1,0 +1,55 @@
+
+void FUN_00565168(void)
+
+{
+  uint uVar1;
+  uint uVar2;
+  int iVar3;
+  uint uVar4;
+  uint uVar5;
+  uint uVar6;
+  uint uVar7;
+  undefined4 extraout_ECX;
+  undefined4 extraout_ECX_00;
+  undefined4 extraout_ECX_01;
+  undefined4 extraout_ECX_02;
+  undefined4 extraout_ECX_03;
+  int extraout_EDX;
+  int extraout_EDX_00;
+  int extraout_EDX_01;
+  int extraout_EDX_02;
+  uint in_stack_00000004;
+  int in_stack_00000008;
+  undefined4 uVar8;
+  undefined4 uVar9;
+  undefined4 uVar10;
+  undefined4 uVar11;
+  
+  uVar11 = 0;
+  uVar10 = 1000;
+  uVar9 = 7;
+  uVar8 = 0x57b12c00;
+  iVar3 = FUN_0056502c();
+  uVar4 = FUN_00405b94(iVar3,iVar3 >> 0x1f,extraout_ECX,uVar8,uVar9);
+  uVar9 = 0;
+  uVar8 = 86400000;
+  iVar3 = FUN_00565048();
+  uVar5 = FUN_00405b94(iVar3,iVar3 >> 0x1f,extraout_ECX_00,uVar8,uVar9);
+  uVar1 = (in_stack_00000004 - uVar4) - uVar5;
+  uVar9 = 0;
+  uVar8 = 3600000;
+  iVar3 = FUN_00565084();
+  uVar6 = FUN_00405b94(iVar3,iVar3 >> 0x1f,extraout_ECX_01,uVar8,uVar9);
+  uVar2 = uVar1 - uVar6;
+  uVar9 = 0;
+  uVar8 = 60000;
+  iVar3 = FUN_005650e4();
+  uVar7 = FUN_00405b94(iVar3,iVar3 >> 0x1f,extraout_ECX_02,uVar8,uVar9);
+  FUN_00405bdc(uVar2 - uVar7,
+               (((((((in_stack_00000008 - extraout_EDX) - (uint)(in_stack_00000004 < uVar4)) -
+                   extraout_EDX_00) - (uint)(in_stack_00000004 - uVar4 < uVar5)) - extraout_EDX_01)
+                - (uint)(uVar1 < uVar6)) - extraout_EDX_02) - (uint)(uVar2 < uVar7),extraout_ECX_03,
+               uVar10,uVar11);
+  return;
+}
+

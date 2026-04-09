@@ -1,0 +1,21 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_004eb0d4(int param_1,int param_2)
+
+{
+  undefined4 uVar1;
+  
+  if (param_2 < 1) {
+    uVar1 = 1;
+  }
+  else {
+    if (0 < *(int *)(param_1 + 0x50)) {
+      FUN_00402dbc();
+    }
+    uVar1 = FUN_00402dbc();
+  }
+  FUN_004eaf24(param_1,uVar1);
+  return;
+}
+

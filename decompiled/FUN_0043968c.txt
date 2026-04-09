@@ -1,0 +1,13 @@
+
+void FUN_0043968c(void)
+
+{
+  if (DAT_008df934 == (HMODULE)0x0) {
+    DAT_008df934 = GetModuleHandleA("comctl32.dll");
+    if (DAT_008df934 != (HMODULE)0x0) {
+      DAT_008df938 = GetProcAddress(DAT_008df934,"InitCommonControlsEx");
+    }
+  }
+  return;
+}
+

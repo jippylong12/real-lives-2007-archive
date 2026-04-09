@@ -1,0 +1,54 @@
+
+void FUN_0058cad8(int param_1,undefined4 *param_2)
+
+{
+  undefined1 *puVar1;
+  undefined4 uVar2;
+  int iVar3;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_2c;
+  undefined1 *puStack_28;
+  undefined1 *puStack_24;
+  undefined4 local_14;
+  undefined4 local_10;
+  undefined4 local_c;
+  int local_8;
+  
+  puStack_24 = &stack0xfffffffc;
+  local_c = 0;
+  local_10 = 0;
+  local_14 = 0;
+  puStack_28 = &LAB_0058cbb5;
+  uStack_2c = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_2c;
+  if ((byte)(*(char *)(param_1 + 0x318) - 3U) < 2) {
+    iVar3 = (*(int *)(param_1 + 0x31c) - *(int *)(param_1 + 0x314)) + -2;
+    local_8 = *(int *)(param_1 + 0x314) + 1;
+  }
+  else {
+    local_8 = *(int *)(param_1 + 0x314);
+    iVar3 = *(int *)(param_1 + 0x310) - local_8;
+  }
+  FUN_004051dc(param_2,iVar3);
+  uVar2 = FUN_00405050(*param_2);
+  FUN_00402b24(local_8,uVar2,iVar3);
+  if (*(char *)(param_1 + 0x318) == '\x03') {
+    FUN_00565a24(0x27,*param_2,&local_c);
+    FUN_00404bc8(param_2,local_c);
+  }
+  else if (*(char *)(param_1 + 0x318) == '\x04') {
+    FUN_00565a24(0x22,*param_2,&local_10);
+    FUN_00404bc8(param_2,local_10);
+  }
+  else {
+    FUN_00565a24(0x20,*param_2,&local_14);
+    FUN_00404bc8(param_2,local_14);
+  }
+  puVar1 = puStack_24;
+  *in_FS_OFFSET = uStack_2c;
+  puStack_24 = &LAB_0058cbbc;
+  puStack_28 = (undefined1 *)0x58cbb4;
+  FUN_00404b98(&local_14,3,puVar1);
+  return;
+}
+

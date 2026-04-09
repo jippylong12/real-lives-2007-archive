@@ -1,0 +1,533 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_006a8494(undefined4 param_1,int param_2)
+
+{
+  int iVar1;
+  float fVar2;
+  int *piVar3;
+  int iVar4;
+  uint uVar5;
+  int extraout_EDX;
+  int extraout_EDX_00;
+  uint uVar6;
+  int extraout_EDX_01;
+  int extraout_EDX_02;
+  int extraout_EDX_03;
+  int extraout_EDX_04;
+  float *in_FS_OFFSET;
+  float10 in_ST0;
+  float10 in_ST1;
+  float10 fVar7;
+  float10 in_ST2;
+  float10 in_ST3;
+  undefined4 uVar8;
+  char *pcVar9;
+  char *pcVar10;
+  undefined *puVar11;
+  undefined *puVar12;
+  char *pcVar13;
+  undefined4 uVar14;
+  char *pcVar15;
+  undefined4 uVar16;
+  char *pcVar17;
+  undefined2 uVar18;
+  char *pcVar19;
+  char *pcVar20;
+  undefined4 uVar21;
+  undefined4 uVar22;
+  undefined4 uVar23;
+  undefined4 uVar24;
+  undefined4 uVar25;
+  undefined4 uVar26;
+  undefined4 uVar27;
+  undefined4 uVar28;
+  undefined4 uVar29;
+  undefined4 uVar30;
+  undefined4 uVar31;
+  undefined4 uVar32;
+  undefined4 uVar33;
+  undefined4 uVar34;
+  undefined4 uVar35;
+  undefined4 uVar36;
+  undefined4 uVar37;
+  undefined4 uVar38;
+  undefined4 uVar39;
+  undefined4 uVar40;
+  undefined4 uVar41;
+  undefined4 uVar42;
+  undefined4 uVar43;
+  undefined4 uVar44;
+  undefined4 uVar45;
+  undefined4 uVar46;
+  undefined4 uVar47;
+  undefined4 uVar48;
+  undefined4 uVar49;
+  undefined4 uVar50;
+  undefined4 uVar51;
+  undefined4 uVar52;
+  undefined4 uVar53;
+  undefined4 uVar54;
+  undefined4 uVar55;
+  undefined4 uVar56;
+  undefined4 uVar57;
+  undefined4 uVar58;
+  undefined4 uVar59;
+  undefined4 uVar60;
+  undefined4 uVar61;
+  undefined4 uVar62;
+  undefined4 uVar63;
+  undefined4 uVar64;
+  undefined4 uVar65;
+  undefined4 uVar66;
+  undefined4 uVar67;
+  undefined4 uVar68;
+  undefined4 uVar69;
+  undefined4 uVar70;
+  undefined4 uVar71;
+  undefined4 uVar72;
+  undefined4 uVar73;
+  undefined4 uVar74;
+  undefined4 uVar75;
+  undefined4 uVar76;
+  undefined4 uVar77;
+  undefined4 uVar78;
+  undefined4 uVar79;
+  undefined4 uVar80;
+  undefined4 uVar81;
+  undefined4 local_80;
+  undefined4 local_7c;
+  undefined4 local_78;
+  undefined4 local_74;
+  undefined4 local_70;
+  undefined4 local_6c;
+  undefined4 local_68;
+  undefined4 local_64;
+  undefined4 local_60;
+  undefined4 local_5c;
+  undefined4 local_58;
+  undefined4 local_54;
+  undefined4 local_50;
+  undefined4 local_4c;
+  undefined4 local_48;
+  undefined4 local_44;
+  undefined4 local_40;
+  undefined4 local_3c;
+  undefined4 local_38;
+  undefined4 local_34;
+  undefined4 local_30;
+  int local_2c;
+  undefined4 uStack_28;
+  undefined4 uStack_24;
+  float local_20;
+  float local_1c;
+  undefined1 *local_18;
+  undefined1 *local_14;
+  int local_10;
+  int local_c;
+  undefined4 local_8;
+  
+  local_14 = &stack0xfffffffc;
+  local_10 = 0xf;
+  do {
+    local_10 = local_10 + -1;
+  } while (local_10 != 0);
+  local_18 = &LAB_006a8feb;
+  local_1c = *in_FS_OFFSET;
+  *in_FS_OFFSET = (float)&local_1c;
+  local_20 = 9.782205e-39;
+  local_c = param_2;
+  local_8 = param_1;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),&DAT_006a9000);
+  local_20 = 9.782212e-39;
+  (**(code **)(*piVar3 + 0x54))();
+  local_1c = (float)(in_ST0 / (float10)_DAT_006a9008);
+  if (local_1c == _DAT_006a900c) {
+    local_1c = 3.3333334e-05;
+  }
+  if (*(char *)(local_c + 0xa1) == '\0') {
+    local_1c = 0.0;
+  }
+  local_20 = (float)DAT_008d6e34;
+  uStack_24 = DAT_008d6e38;
+  uStack_28 = DAT_008d6e3c;
+  local_2c = DAT_008d6e40;
+  local_30 = DAT_008d6e44;
+  local_34 = DAT_008d6e48;
+  local_38 = DAT_008d6e4c;
+  local_3c = DAT_008d6e50;
+  local_40 = DAT_008d6e54;
+  local_44 = DAT_008d6e58;
+  local_48 = DAT_008d6e60;
+  local_4c = DAT_008d6e64;
+  local_50 = DAT_008d6e68;
+  local_54 = DAT_008d6e6c;
+  local_58 = DAT_008d6e70;
+  local_5c = DAT_008d6e74;
+  local_60 = DAT_008d6e78;
+  local_64 = DAT_008d6e7c;
+  local_68 = DAT_008d6e80;
+  local_6c = DAT_008d6e84;
+  local_70 = DAT_008d6e8c;
+  local_74 = DAT_008d6e90;
+  local_78 = DAT_008d6e94;
+  local_7c = DAT_008d6e98;
+  local_80 = DAT_008d6e9c;
+  uVar27 = DAT_008d6f8c;
+  uVar28 = DAT_008d6f88;
+  uVar29 = DAT_008d6f84;
+  uVar30 = DAT_008d6f80;
+  uVar31 = DAT_008d6f7c;
+  uVar32 = DAT_008d6f78;
+  uVar33 = DAT_008d6f74;
+  uVar34 = DAT_008d6f70;
+  uVar35 = DAT_008d6f6c;
+  uVar36 = DAT_008d6f68;
+  uVar37 = DAT_008d6f60;
+  uVar38 = DAT_008d6f5c;
+  uVar39 = DAT_008d6f58;
+  uVar40 = DAT_008d6f54;
+  uVar41 = DAT_008d6f50;
+  uVar42 = DAT_008d6f4c;
+  uVar43 = DAT_008d6f48;
+  uVar44 = DAT_008d6f44;
+  uVar45 = DAT_008d6f40;
+  uVar46 = DAT_008d6f3c;
+  uVar47 = DAT_008d6f34;
+  uVar48 = DAT_008d6f30;
+  uVar49 = DAT_008d6f2c;
+  uVar50 = DAT_008d6f28;
+  uVar51 = DAT_008d6f24;
+  uVar52 = DAT_008d6f20;
+  uVar53 = DAT_008d6f1c;
+  uVar54 = DAT_008d6f18;
+  uVar55 = DAT_008d6f14;
+  uVar56 = DAT_008d6f10;
+  uVar57 = DAT_008d6f08;
+  uVar58 = DAT_008d6f04;
+  uVar59 = DAT_008d6f00;
+  uVar60 = DAT_008d6efc;
+  uVar61 = DAT_008d6ef8;
+  uVar62 = DAT_008d6ef4;
+  uVar63 = DAT_008d6ef0;
+  uVar64 = DAT_008d6eec;
+  uVar65 = DAT_008d6ee8;
+  uVar66 = DAT_008d6ee4;
+  uVar67 = DAT_008d6edc;
+  uVar68 = DAT_008d6ed8;
+  uVar69 = DAT_008d6ed4;
+  uVar70 = DAT_008d6ed0;
+  uVar71 = DAT_008d6ecc;
+  uVar72 = DAT_008d6ec8;
+  uVar73 = DAT_008d6ec4;
+  uVar74 = DAT_008d6ec0;
+  uVar75 = DAT_008d6ebc;
+  uVar76 = DAT_008d6eb8;
+  uVar77 = DAT_008d6eb0;
+  uVar78 = DAT_008d6eac;
+  uVar79 = DAT_008d6ea8;
+  uVar80 = DAT_008d6ea4;
+  uVar81 = DAT_008d6ea0;
+  FUN_0065f990(local_8,local_c);
+  fVar2 = DAT_008d6f90;
+  local_20 = (float)in_ST1;
+  uVar21 = DAT_008d6f38;
+  uVar22 = DAT_008d6f0c;
+  uVar23 = DAT_008d6ee0;
+  uVar24 = DAT_008d6eb4;
+  uVar25 = DAT_008d6e88;
+  uVar26 = DAT_008d6e5c;
+  FUN_00660284(local_8,local_c);
+  local_18 = (undefined1 *)(float)in_ST2;
+  if (*(char *)(local_c + 0xba) == '\0') {
+    if (*(char *)(local_c + 0xbb) == '\0') {
+      local_1c = local_1c * _DAT_006a9020;
+    }
+    else {
+      local_1c = (float)(_DAT_006a9014 * (float10)local_1c);
+    }
+  }
+  else {
+    local_1c = local_1c * _DAT_006a9010;
+  }
+  if ((local_1c != _DAT_006a900c) || (*(char *)(local_c + 0x5ec) != '\0')) {
+    if (*(int *)PTR_DAT_008de32c == local_c) {
+      FUN_00404c0c(&local_10,"You have ");
+      FUN_00404c0c(&local_14,"I have ");
+    }
+    else {
+      FUN_00404f10(&local_10,3);
+      FUN_00404f10(&local_14,3);
+    }
+    if (*(char *)(local_c + 0x5ec) == '\0') {
+      FUN_00403384();
+      if (in_ST3 < (float10)local_1c) {
+        DAT_008e0e04 = *(int *)(local_c + 0x618);
+        DAT_008e0e08 = *(int *)(local_c + 0x72c);
+        iVar4 = FUN_00402dbc();
+        if (iVar4 >> 0x1f != extraout_EDX_03) {
+          iVar4 = thunk_FUN_00402974();
+        }
+        *(int *)(local_c + 0x618) = iVar4;
+        fVar7 = (float10)*(int *)(local_c + 0x72c) / _DAT_006a9080;
+        iVar4 = FUN_00402dbc();
+        if (iVar4 >> 0x1f != extraout_EDX_04) {
+          iVar4 = thunk_FUN_00402974();
+        }
+        *(int *)(local_c + 0x72c) = iVar4;
+        uVar5 = DAT_008e0e04 - *(int *)(*(int *)PTR_DAT_008de32c + 0x618);
+        if (SBORROW4(DAT_008e0e04,*(int *)(*(int *)PTR_DAT_008de32c + 0x618))) {
+          uVar5 = thunk_FUN_00402974();
+        }
+        uVar6 = (int)uVar5 >> 0x1f;
+        iVar4 = (uVar5 ^ uVar6) - uVar6;
+        if (SBORROW4(uVar5 ^ uVar6,uVar6)) {
+          iVar4 = thunk_FUN_00402974();
+        }
+        piVar3 = (int *)(local_c + 0xac);
+        iVar1 = *piVar3;
+        *piVar3 = *piVar3 + iVar4;
+        if (SCARRY4(iVar1,iVar4)) {
+          thunk_FUN_00402974();
+        }
+        uVar5 = DAT_008e0e08 - *(int *)(*(int *)PTR_DAT_008de32c + 0x72c);
+        if (SBORROW4(DAT_008e0e08,*(int *)(*(int *)PTR_DAT_008de32c + 0x72c))) {
+          uVar5 = thunk_FUN_00402974();
+        }
+        uVar6 = (int)uVar5 >> 0x1f;
+        iVar4 = (uVar5 ^ uVar6) - uVar6;
+        if (SBORROW4(uVar5 ^ uVar6,uVar6)) {
+          iVar4 = thunk_FUN_00402974();
+        }
+        piVar3 = (int *)(local_c + 0xb0);
+        iVar1 = *piVar3;
+        *piVar3 = *piVar3 + iVar4;
+        if (SCARRY4(iVar1,iVar4)) {
+          thunk_FUN_00402974();
+        }
+        FUN_00403384();
+        if ((float10)local_20 / (_DAT_006a9600 + (float10)local_1c * (float10)_DAT_008d6e30) <=
+            fVar7) {
+          if (*(char *)(local_c + 0xc) == '\0') {
+            FUN_0040c0a0("###,###,##0",&local_78);
+            FUN_00404f10(&local_74,0xb);
+            uVar16 = local_74;
+            FUN_00404e9c(&local_7c,local_10,&DAT_006a9614);
+            FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_7c,uVar16);
+            if (*(int *)PTR_DAT_008de32c == local_c) {
+              FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"I have HIV.");
+            }
+            else {
+              FUN_00404e9c(&local_80,local_14,&DAT_006a9614);
+              FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_80);
+            }
+          }
+          *(undefined1 *)(local_c + 0x5ec) = 1;
+        }
+        else {
+          *(undefined4 *)(local_c + 0x618) = 0;
+          if (*(char *)(local_c + 0xc) == '\0') {
+            pcVar20 = "www.mayoclinic.com/invoke.cfm?id=DS00005";
+            pcVar19 = 
+            "AIDS is the acronym of Acquired Immunodeficiency Syndrome. This disease is caused by the human immunodeficiency virus (HIV), which destroys the cells of the immune system. As the disease slowly progresses the body has increasing difficulty in warding off infections, like pneumonia and meningitis, and certain types of cancer. In the final phases of AIDS, which usually occur about 10 or 11 years after infection, serious complications usually begin. HIV is spread through sexual contact or by the transmission of infected blood. The virus can also be passed from infected mothers to their unborn children and to babies through breast milk. Three million people died worldwide from AIDS in 2000, 500,000 of them children. Combinations of retroviral drugs have been successful in reducing complications and prolonging the lives of AIDS sufferers. However, these drugs are expensive and not within reach of most infected people in poorer countries.\r\rAbout 1 in every "
+            ;
+            FUN_0040c0a0("###,###,##0",&local_5c);
+            uVar18 = (undefined2)local_5c;
+            pcVar17 = " adults in ";
+            uVar16 = *(undefined4 *)(local_c + 0xe0);
+            pcVar15 = "\'s age group, sex, and socio-economic class in ";
+            uVar14 = *(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x888);
+            pcVar13 = " is infected with the HIV virus.";
+            puVar12 = &DAT_006a952c;
+            puVar11 = &DAT_006a952c;
+            pcVar10 = "Calculated estimate based on sources: World Factbook 2007 ";
+            pcVar9 = "and the Mayo Clinic, ";
+            FUN_00404f10(&local_58,0xb);
+            uVar8 = local_58;
+            FUN_00404e9c(&local_60,local_10,"died of AIDS.",local_58,pcVar9,pcVar10,puVar11,puVar12,
+                         pcVar13,uVar14,pcVar15,uVar16,pcVar17,uVar18,pcVar19,pcVar20);
+            FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_60,uVar8);
+            if (*(int *)PTR_DAT_008de32c == local_c) {
+              FUN_0040a09c(*(undefined4 *)(local_c + 8),&local_68);
+              FUN_00404f10(&local_64,3);
+              FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_64);
+            }
+            else {
+              FUN_0040a09c(*(undefined4 *)(local_c + 8),&local_70);
+              FUN_00404f10(&local_6c,4);
+              FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_6c);
+            }
+          }
+          FUN_00793c54(local_c);
+        }
+      }
+    }
+    else {
+      if (*(char *)(local_c + 0x620) == '\0') {
+        DAT_008e0e04 = *(int *)(local_c + 0x618);
+        DAT_008e0e08 = *(int *)(local_c + 0x72c);
+        iVar4 = *(int *)(local_c + 0x618) + -0xf;
+        if (SBORROW4(*(int *)(local_c + 0x618),0xf)) {
+          iVar4 = thunk_FUN_00402974();
+        }
+        local_2c = iVar4;
+        iVar4 = FUN_00402dbc();
+        if (iVar4 >> 0x1f != extraout_EDX_01) {
+          iVar4 = thunk_FUN_00402974();
+        }
+        *(int *)(local_c + 0x618) = iVar4;
+        iVar4 = *(int *)(local_c + 0x72c) + -0x1e;
+        if (SBORROW4(*(int *)(local_c + 0x72c),0x1e)) {
+          iVar4 = thunk_FUN_00402974();
+        }
+        local_2c = iVar4;
+        iVar4 = FUN_00402dbc();
+        if (iVar4 >> 0x1f != extraout_EDX_02) {
+          iVar4 = thunk_FUN_00402974();
+        }
+        *(int *)(local_c + 0x72c) = iVar4;
+        uVar5 = DAT_008e0e04 - *(int *)(*(int *)PTR_DAT_008de32c + 0x618);
+        if (SBORROW4(DAT_008e0e04,*(int *)(*(int *)PTR_DAT_008de32c + 0x618))) {
+          uVar5 = thunk_FUN_00402974();
+        }
+        uVar6 = (int)uVar5 >> 0x1f;
+        iVar4 = (uVar5 ^ uVar6) - uVar6;
+        if (SBORROW4(uVar5 ^ uVar6,uVar6)) {
+          iVar4 = thunk_FUN_00402974();
+        }
+        piVar3 = (int *)(local_c + 0xac);
+        iVar1 = *piVar3;
+        *piVar3 = *piVar3 + iVar4;
+        if (SCARRY4(iVar1,iVar4)) {
+          thunk_FUN_00402974();
+        }
+        uVar5 = DAT_008e0e08 - *(int *)(*(int *)PTR_DAT_008de32c + 0x72c);
+        if (SBORROW4(DAT_008e0e08,*(int *)(*(int *)PTR_DAT_008de32c + 0x72c))) {
+          uVar5 = thunk_FUN_00402974();
+        }
+        uVar6 = (int)uVar5 >> 0x1f;
+        iVar4 = (uVar5 ^ uVar6) - uVar6;
+        if (SBORROW4(uVar5 ^ uVar6,uVar6)) {
+          iVar4 = thunk_FUN_00402974();
+        }
+        piVar3 = (int *)(local_c + 0xb0);
+        iVar1 = *piVar3;
+        *piVar3 = *piVar3 + iVar4;
+        if (SCARRY4(iVar1,iVar4)) {
+          thunk_FUN_00402974();
+        }
+      }
+      else {
+        DAT_008e0e04 = *(int *)(local_c + 0x618);
+        DAT_008e0e08 = *(int *)(local_c + 0x72c);
+        iVar4 = FUN_00402dbc();
+        if (iVar4 >> 0x1f != extraout_EDX) {
+          iVar4 = thunk_FUN_00402974();
+        }
+        *(int *)(local_c + 0x618) = iVar4;
+        iVar4 = FUN_00402dbc();
+        if (iVar4 >> 0x1f != extraout_EDX_00) {
+          iVar4 = thunk_FUN_00402974();
+        }
+        *(int *)(local_c + 0x72c) = iVar4;
+        uVar5 = DAT_008e0e04 - *(int *)(*(int *)PTR_DAT_008de32c + 0x618);
+        if (SBORROW4(DAT_008e0e04,*(int *)(*(int *)PTR_DAT_008de32c + 0x618))) {
+          uVar5 = thunk_FUN_00402974();
+        }
+        uVar6 = (int)uVar5 >> 0x1f;
+        iVar4 = (uVar5 ^ uVar6) - uVar6;
+        if (SBORROW4(uVar5 ^ uVar6,uVar6)) {
+          iVar4 = thunk_FUN_00402974();
+        }
+        piVar3 = (int *)(local_c + 0xac);
+        iVar1 = *piVar3;
+        *piVar3 = *piVar3 + iVar4;
+        if (SCARRY4(iVar1,iVar4)) {
+          thunk_FUN_00402974();
+        }
+        uVar5 = DAT_008e0e08 - *(int *)(*(int *)PTR_DAT_008de32c + 0x72c);
+        if (SBORROW4(DAT_008e0e08,*(int *)(*(int *)PTR_DAT_008de32c + 0x72c))) {
+          uVar5 = thunk_FUN_00402974();
+        }
+        uVar6 = (int)uVar5 >> 0x1f;
+        iVar4 = (uVar5 ^ uVar6) - uVar6;
+        if (SBORROW4(uVar5 ^ uVar6,uVar6)) {
+          iVar4 = thunk_FUN_00402974();
+        }
+        piVar3 = (int *)(local_c + 0xb0);
+        iVar1 = *piVar3;
+        *piVar3 = *piVar3 + iVar4;
+        if (SCARRY4(iVar1,iVar4)) {
+          thunk_FUN_00402974();
+        }
+      }
+      if (*(int *)(local_c + 0x618) < 10) {
+        *(undefined4 *)(local_c + 0x618) = 0;
+        if (*(char *)(local_c + 0xc) == '\0') {
+          pcVar20 = "www.mayoclinic.com/invoke.cfm?id=DS00005";
+          pcVar19 = 
+          "AIDS is the acronym of Acquired Immunodeficiency Syndrome. This disease is caused by the human immunodeficiency virus (HIV), which destroys the cells of the immune system. As the disease slowly progresses the body has increasing difficulty in warding off infections, like pneumonia and meningitis, and certain types of cancer. In the final phases of AIDS, which usually occur about 10 or 11 years after infection, serious complications usually begin. HIV is spread through sexual contact or by the transmission of infected blood. The virus can also be passed from infected mothers to their unborn children and to babies through breast milk. Three million people died worldwide from AIDS in 2000, 500,000 of them children. Combinations of retroviral drugs have been successful in reducing complications and prolonging the lives of AIDS sufferers. However, these drugs are expensive and not within reach of most infected people in poorer countries.\r\rAbout 1 in every "
+          ;
+          FUN_0040c0a0("###,###,##0",&local_34);
+          uVar18 = (undefined2)local_34;
+          pcVar17 = " adults in ";
+          uVar16 = *(undefined4 *)(local_c + 0xe0);
+          pcVar15 = "\'s age group, sex, and socio-economic class in ";
+          uVar14 = *(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x888);
+          pcVar13 = " is infected with the HIV virus.";
+          puVar12 = &DAT_006a952c;
+          puVar11 = &DAT_006a952c;
+          pcVar10 = "Calculated estimate based on sources: World Factbook 2007 ";
+          pcVar9 = "and the Mayo Clinic, ";
+          FUN_00404f10(&local_30,0xb);
+          uVar8 = local_30;
+          FUN_00404e9c(&local_38,local_10,"died of AIDS.",local_30,pcVar9,pcVar10,puVar11,puVar12,
+                       pcVar13,uVar14,pcVar15,uVar16,pcVar17,uVar18,pcVar19,pcVar20);
+          FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_38,uVar8);
+          if (*(int *)PTR_DAT_008de32c == local_c) {
+            FUN_0040a09c(*(undefined4 *)(local_c + 8),&local_40);
+            FUN_00404f10(&local_3c,3);
+            FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_3c);
+          }
+          else {
+            FUN_0040a09c(*(undefined4 *)(local_c + 8),&local_48);
+            FUN_00404f10(&local_44,4);
+            FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_44);
+          }
+        }
+        FUN_00793c54(local_c);
+      }
+      if (((*(int *)(local_c + 0x618) < 0x1e) && (*(char *)(local_c + 0x5b1) == '\0')) &&
+         (*(undefined1 *)(local_c + 0x5b1) = 1, *(char *)(local_c + 0xc) == '\0')) {
+        FUN_0040c0a0("###,###,##0",&local_50);
+        FUN_00404f10(&local_4c,0xb);
+        uVar16 = local_4c;
+        FUN_00404e9c(&local_54,local_10,"AIDS.");
+        FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_54,uVar16);
+      }
+    }
+    if (100 < *(int *)(local_c + 0x618)) {
+      *(undefined4 *)(local_c + 0x618) = 100;
+    }
+    if (*(int *)(local_c + 0x618) < 0) {
+      *(undefined4 *)(local_c + 0x618) = 0;
+    }
+    if (100 < *(int *)(local_c + 0x72c)) {
+      *(undefined4 *)(local_c + 0x72c) = 100;
+    }
+    if (*(int *)(local_c + 0x72c) < 0) {
+      *(undefined4 *)(local_c + 0x72c) = 0;
+    }
+  }
+  *in_FS_OFFSET = fVar2;
+  FUN_00404b98(&local_80,0x15,uVar21,&LAB_006a8ff2,uVar22,uVar23,uVar24,uVar25,uVar26,uVar27,uVar28,
+               uVar29,uVar30,uVar31,uVar32,uVar33,uVar34,uVar35,uVar36,uVar37,uVar38,uVar39,uVar40,
+               uVar41,uVar42,uVar43,uVar44,uVar45,uVar46,uVar47,uVar48,uVar49,uVar50,uVar51,uVar52,
+               uVar53,uVar54,uVar55,uVar56,uVar57,uVar58,uVar59,uVar60,uVar61,uVar62,uVar63,uVar64,
+               uVar65,uVar66,uVar67,uVar68,uVar69,uVar70,uVar71,uVar72,uVar73,uVar74,uVar75,uVar76,
+               uVar77,uVar78,uVar79,uVar80,uVar81);
+  FUN_00404b98(&local_14,2);
+  return;
+}
+

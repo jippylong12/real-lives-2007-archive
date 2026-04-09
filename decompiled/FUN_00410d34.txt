@@ -1,0 +1,43 @@
+
+undefined1 FUN_00410d34(int param_1)
+
+{
+  int iVar1;
+  DWORD DVar2;
+  int iVar3;
+  bool bVar4;
+  int local_10;
+  undefined1 local_9;
+  int local_8;
+  
+  local_9 = 1;
+  local_8 = param_1;
+  DVar2 = GetCurrentThreadId();
+  if (*(DWORD *)(local_8 + 0x24) != DVar2) {
+    FUN_00410cac(local_8);
+    iVar1 = *(int *)(local_8 + 0x28);
+    FUN_00410a88(*(undefined4 *)(local_8 + 0x20),&local_10);
+    bVar4 = *(int *)(local_10 + 0xc) != 0;
+    if (bVar4) {
+      FUN_004109c0(local_8 + 0xc);
+    }
+    while( true ) {
+      iVar3 = FUN_004109e0(local_8 + 0xc,0xffff0001);
+      if (iVar3 == 0xffff) break;
+      iVar3 = FUN_004109e0(local_8 + 0xc,0xffff);
+      if (iVar3 != 0) {
+        FUN_00410d14(local_8);
+      }
+    }
+    FUN_00410cac(local_8);
+    if (bVar4) {
+      FUN_004109cc(local_8 + 0xc);
+    }
+    *(DWORD *)(local_8 + 0x24) = DVar2;
+    iVar3 = FUN_004109c0(local_8 + 0x28);
+    local_9 = iVar3 + -1 == iVar1;
+  }
+  *(int *)(local_8 + 0x1c) = *(int *)(local_8 + 0x1c) + 1;
+  return local_9;
+}
+

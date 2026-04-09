@@ -1,0 +1,31 @@
+
+void FUN_00561c98(int param_1,int param_2,int param_3)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  iVar1 = *(int *)(param_1 + 0xb50 + param_3 * 4);
+  while (iVar2 = param_3 * 2, iVar2 <= *(int *)(param_1 + 0x1444)) {
+    if ((iVar2 < *(int *)(param_1 + 0x1444)) &&
+       ((*(ushort *)(param_2 + *(int *)(param_1 + 0xb54 + param_3 * 8) * 4) <
+         *(ushort *)(param_2 + *(int *)(param_1 + 0xb50 + param_3 * 8) * 4) ||
+        ((*(short *)(param_2 + *(int *)(param_1 + 0xb54 + param_3 * 8) * 4) ==
+          *(short *)(param_2 + *(int *)(param_1 + 0xb50 + param_3 * 8) * 4) &&
+         (*(byte *)(param_1 + 0x144c + *(int *)(param_1 + 0xb54 + param_3 * 8)) <=
+          *(byte *)(param_1 + 0x144c + *(int *)(param_1 + 0xb50 + param_3 * 8)))))))) {
+      iVar2 = iVar2 + 1;
+    }
+    if ((*(ushort *)(param_2 + iVar1 * 4) <
+         *(ushort *)(param_2 + *(int *)(param_1 + 0xb50 + iVar2 * 4) * 4)) ||
+       ((*(short *)(param_2 + iVar1 * 4) ==
+         *(short *)(param_2 + *(int *)(param_1 + 0xb50 + iVar2 * 4) * 4) &&
+        (*(byte *)(param_1 + 0x144c + iVar1) <=
+         *(byte *)(param_1 + 0x144c + *(int *)(param_1 + 0xb50 + iVar2 * 4)))))) break;
+    *(undefined4 *)(param_1 + 0xb50 + param_3 * 4) = *(undefined4 *)(param_1 + 0xb50 + iVar2 * 4);
+    param_3 = iVar2;
+  }
+  *(int *)(param_1 + 0xb50 + param_3 * 4) = iVar1;
+  return;
+}
+

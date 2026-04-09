@@ -1,0 +1,20 @@
+
+undefined4 FUN_0049d554(undefined4 param_1)
+
+{
+  char cVar1;
+  undefined3 uVar2;
+  
+  cVar1 = (char)param_1;
+  uVar2 = (undefined3)((uint)param_1 >> 8);
+  if (cVar1 == '/') {
+    cVar1 = *PTR_DAT_008de4ec;
+    uVar2 = (undefined3)((uint)PTR_DAT_008de4ec >> 8);
+  }
+  else if (cVar1 == ':') {
+    cVar1 = *PTR_DAT_008de2ac;
+    uVar2 = (undefined3)((uint)PTR_DAT_008de2ac >> 8);
+  }
+  return CONCAT31(uVar2,cVar1);
+}
+

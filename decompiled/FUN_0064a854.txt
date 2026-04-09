@@ -1,0 +1,88 @@
+
+void FUN_0064a854(int param_1,int param_2)
+
+{
+  char cVar1;
+  int iVar2;
+  undefined4 uVar3;
+  HWND hwnd;
+  int iVar4;
+  tagSCROLLINFO *lpsi;
+  tagSCROLLINFO tStack_2c;
+  int *local_10;
+  int local_c;
+  int local_8;
+  
+  local_c = param_2;
+  local_8 = param_1;
+  cVar1 = FUN_00645fc4(param_1);
+  if ((cVar1 != '\0') && (*(char *)(*(int *)(local_8 + 700) + 0x15) != '\0')) {
+    local_10 = (int *)FUN_004b62ac(*(undefined4 *)(local_8 + 700));
+    switch(*(undefined2 *)(local_c + 4)) {
+    case 0:
+      iVar4 = (**(code **)(**(int **)(local_8 + 700) + 0x28))();
+      (**(code **)(**(int **)(local_8 + 700) + 0x40))(*(int **)(local_8 + 700),-1 - iVar4);
+      break;
+    case 1:
+      iVar4 = (**(code **)(**(int **)(local_8 + 700) + 0x38))();
+      iVar2 = (**(code **)(**(int **)(local_8 + 700) + 0x28))();
+      (**(code **)(**(int **)(local_8 + 700) + 0x40))(*(int **)(local_8 + 700),iVar4 - iVar2);
+      break;
+    case 2:
+      iVar4 = FUN_004dc774(local_8);
+      (**(code **)(**(int **)(local_8 + 700) + 0x40))(*(int **)(local_8 + 700),-iVar4);
+      break;
+    case 3:
+      uVar3 = FUN_004dc774(local_8);
+      (**(code **)(**(int **)(local_8 + 700) + 0x40))(*(int **)(local_8 + 700),uVar3);
+      break;
+    case 4:
+      cVar1 = (**(code **)(*local_10 + 0x240))();
+      if (cVar1 == '\0') {
+        switch(*(undefined2 *)(local_c + 6)) {
+        case 0:
+          FUN_004bb2e8(local_10);
+          break;
+        case 1:
+          iVar4 = FUN_004dc774(local_8);
+          (**(code **)(**(int **)(local_8 + 700) + 0x40))(*(int **)(local_8 + 700),-iVar4);
+          break;
+        case 3:
+          uVar3 = FUN_004dc774(local_8);
+          (**(code **)(**(int **)(local_8 + 700) + 0x40))(*(int **)(local_8 + 700),uVar3);
+          break;
+        case 4:
+          FUN_004bb3d8(local_10);
+        }
+      }
+      else {
+        tStack_2c.cbSize = 0x1c;
+        tStack_2c.fMask = 0x17;
+        lpsi = &tStack_2c;
+        iVar4 = 1;
+        hwnd = (HWND)FUN_00496bd0(local_8);
+        GetScrollInfo(hwnd,iVar4,lpsi);
+        if (tStack_2c.nTrackPos < 2) {
+          FUN_004bb2e8(local_10);
+        }
+        else {
+          iVar4 = (**(code **)(*local_10 + 0x14c))();
+          if (tStack_2c.nTrackPos < iVar4) {
+            (**(code **)(*local_10 + 0x1a0))(local_10,tStack_2c.nTrackPos);
+          }
+          else {
+            FUN_004bb3d8(local_10);
+          }
+        }
+      }
+      break;
+    case 6:
+      FUN_004bb2e8(local_10);
+      break;
+    case 7:
+      FUN_004bb3d8(local_10);
+    }
+  }
+  return;
+}
+

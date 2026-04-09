@@ -1,0 +1,39 @@
+
+void FUN_00524dbc(int param_1)
+
+{
+  undefined4 uVar1;
+  char cVar2;
+  undefined2 extraout_var;
+  undefined *puStack_128;
+  undefined *puStack_124;
+  char *pcStack_120;
+  undefined *puStack_11c;
+  undefined *puStack_118;
+  undefined *puStack_114;
+  undefined *puStack_110;
+  undefined *puStack_10c;
+  
+  uVar1 = *(undefined4 *)(*(int *)(param_1 + 4) + 0x10c);
+  puStack_10c = (undefined *)0x524ddb;
+  cVar2 = FUN_00582c18(uVar1,&DAT_00524e58);
+  if (cVar2 != '\0') {
+    if (param_1 != *(int *)(*(int *)(param_1 + 4) + 0x110)) {
+      puStack_10c = &DAT_00524e60;
+      puStack_110 = &DAT_00524e60;
+      puStack_114 = &DAT_00524e60;
+      puStack_118 = &DAT_00524e60;
+      puStack_11c = &DAT_00524e60;
+      pcStack_120 = "6The INTO clause can only be used with the parent query";
+      puStack_124 = &DAT_00524e60;
+      puStack_128 = &DAT_00524e60;
+      FUN_00594f8c(*(undefined4 *)PTR_DAT_008de2c4,CONCAT22(extraout_var,0x2ead),&DAT_00524e60);
+    }
+    FUN_0058261c(uVar1);
+    *(undefined1 *)(param_1 + 0x28) = 0;
+    FUN_0052cdf8(param_1,&puStack_128);
+    FUN_0040322c(param_1 + 0x59,&puStack_128);
+  }
+  return;
+}
+

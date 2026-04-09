@@ -1,0 +1,15 @@
+
+void FUN_00404b28(LPSECURITY_ATTRIBUTES param_1,SIZE_T param_2,undefined4 param_3,LPDWORD param_4,
+                 DWORD param_5,undefined4 param_6)
+
+{
+  undefined4 *lpParameter;
+  
+  lpParameter = (undefined4 *)FUN_00402818(8);
+  *lpParameter = param_3;
+  lpParameter[1] = param_6;
+  DAT_008df04d = 1;
+  CreateThread(param_1,param_2,FUN_00404af0,lpParameter,param_5,param_4);
+  return;
+}
+

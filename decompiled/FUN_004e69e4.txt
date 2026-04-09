@@ -1,0 +1,19 @@
+
+void FUN_004e69e4(void)
+
+{
+  int iVar1;
+  uint extraout_EDX;
+  
+  iVar1 = FUN_0040412c();
+  FUN_00410f88(iVar1 + 0x288);
+  FUN_00403d60(*(undefined4 *)(iVar1 + 0x27c));
+  FUN_00403d60(*(undefined4 *)(iVar1 + 0x284));
+  FUN_00403d60(*(undefined4 *)(iVar1 + 0x26c));
+  FUN_00499048(iVar1,extraout_EDX & 0xfffffffc);
+  if ('\0' < (char)extraout_EDX) {
+    FUN_00404114(iVar1);
+  }
+  return;
+}
+

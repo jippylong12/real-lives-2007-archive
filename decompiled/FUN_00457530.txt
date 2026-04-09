@@ -1,0 +1,31 @@
+
+undefined4 FUN_00457530(undefined4 param_1)
+
+{
+  char cVar1;
+  undefined4 uVar2;
+  uint uVar3;
+  undefined1 local_48 [25];
+  undefined1 local_2f;
+  undefined1 local_9;
+  undefined4 local_8;
+  
+  local_8 = param_1;
+  uVar2 = FUN_00457208(param_1,local_48);
+  uVar3 = CONCAT31((int3)((uint)uVar2 >> 8),local_2f) & 0xffffff03;
+  cVar1 = (char)uVar3;
+  if (cVar1 == '\0') {
+    local_9 = 0;
+  }
+  else if (cVar1 == '\x01') {
+    local_9 = 2;
+  }
+  else if (cVar1 == '\x02') {
+    local_9 = 1;
+  }
+  else {
+    local_9 = 0;
+  }
+  return CONCAT31((int3)(uVar3 >> 8),local_9);
+}
+

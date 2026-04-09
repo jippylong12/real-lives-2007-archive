@@ -1,0 +1,52 @@
+
+/* WARNING: Type propagation algorithm not settling */
+
+void FUN_00419ac8(void)
+
+{
+  char cVar1;
+  undefined4 *in_FS_OFFSET;
+  undefined4 in_stack_00000004;
+  undefined4 in_stack_00000008;
+  uint in_stack_0000000c;
+  undefined4 uStack_30;
+  undefined1 *puStack_2c;
+  undefined1 *puVar2;
+  undefined1 *puVar3;
+  void *local_20;
+  SAFEARRAY *local_1c;
+  ushort local_16;
+  undefined1 local_14 [16];
+  
+  puVar2 = &stack0xfffffffc;
+  puVar3 = &stack0xfffffffc;
+  cVar1 = FUN_00419880(in_stack_00000008,&local_16,&local_1c);
+  if (cVar1 == '\0') {
+    FUN_00412e40(0x80070057);
+  }
+  if (local_1c->cDims != in_stack_0000000c) {
+    FUN_00412e40(0x8002000b);
+  }
+  puStack_2c = (undefined1 *)0x419b09;
+  VariantInit((VARIANTARG *)&((_union_2683 *)local_14)->n2);
+  puStack_2c = &LAB_00419b88;
+  uStack_30 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_30;
+  if ((local_16 & 0xfff) == 0xc) {
+    SafeArrayPtrOfIndex(local_1c,(LONG *)&stack0x00000010,&local_20);
+    FUN_00412e40();
+    FUN_00413518((_union_2683 *)local_14,local_20);
+    puVar3 = puVar2;
+  }
+  else {
+    SafeArrayGetElement(local_1c,(LONG *)&stack0x00000010,&(((_union_2683 *)local_14)->n2).n3);
+    FUN_00412e40();
+    local_14._0_2_ = local_16 & 0xfff;
+  }
+  FUN_00413518(in_stack_00000004,(_union_2683 *)local_14);
+  *in_FS_OFFSET = uStack_30;
+  puStack_2c = (undefined1 *)0x419b87;
+  FUN_004131f0((_union_2683 *)local_14,uStack_30,puVar3);
+  return;
+}
+

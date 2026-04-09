@@ -1,0 +1,36 @@
+
+void FUN_00485eb4(int *param_1)
+
+{
+  char cVar1;
+  BOOL BVar2;
+  uint uVar3;
+  CHAR local_8c [80];
+  tagMENUITEMINFOA local_3c;
+  HMENU local_c;
+  int *local_8;
+  
+  if ((PTR_DAT_008dedd8[0xd] != '\0') && (param_1[0xe] != 0)) {
+    local_8 = param_1;
+    local_c = (HMENU)(**(code **)(*param_1 + 0x34))();
+    local_3c.cbSize = 0x2c;
+    local_3c.fMask = 0x10;
+    local_3c.dwTypeData = local_8c;
+    local_3c.cch = 0x50;
+    BVar2 = GetMenuItemInfoA(local_c,0,-1,&local_3c);
+    if (BVar2 != 0) {
+      cVar1 = FUN_00486350(local_8);
+      if ((bool)cVar1 != ((local_3c.fType & 0x6000) != 0)) {
+        uVar3 = FUN_00486350(local_8);
+        local_3c.fType = (uVar3 & 0x7f) * 0x6000 | local_3c.fType & 0xffff9fff;
+        local_3c.fMask = 0x10;
+        BVar2 = SetMenuItemInfoA(local_c,0,-1,&local_3c);
+        if (BVar2 != 0) {
+          DrawMenuBar((HWND)local_8[0xe]);
+        }
+      }
+    }
+  }
+  return;
+}
+

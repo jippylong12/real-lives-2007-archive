@@ -1,0 +1,37 @@
+
+int FUN_0041f200(undefined4 param_1,int param_2,int param_3,undefined4 param_4)
+
+{
+  char cVar1;
+  int local_1c;
+  int local_18;
+  int local_14;
+  
+  if (param_2 == 0) {
+    local_18 = 0;
+  }
+  else {
+    local_18 = FUN_0041f18c(param_2,param_4);
+  }
+  if (param_3 == 0) {
+    local_1c = 0;
+  }
+  else {
+    local_1c = FUN_0041f18c(param_3,param_4);
+  }
+  if (local_18 == 0) {
+    local_14 = param_3;
+    if (local_1c == 0) {
+      local_14 = 0;
+    }
+  }
+  else {
+    local_14 = param_2;
+    if ((local_1c != 0) &&
+       (cVar1 = thunk_FUN_00403f90(local_18,local_1c), local_14 = param_3, cVar1 != '\0')) {
+      local_14 = param_2;
+    }
+  }
+  return local_14;
+}
+

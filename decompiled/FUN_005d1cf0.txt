@@ -1,0 +1,13 @@
+
+void FUN_005d1cf0(undefined4 param_1,uint param_2)
+
+{
+  int iVar1;
+  
+  iVar1 = (*(int *)(DAT_008cc4d4 + 0x954) - ((int)param_2 >> 0x1f)) -
+          (uint)(*(uint *)(DAT_008cc4d4 + 0x950) < param_2);
+  FUN_0059b56c(param_1,CONCAT31((int3)((uint)iVar1 >> 8),1),param_1,1,0,
+               *(uint *)(DAT_008cc4d4 + 0x950) - param_2,iVar1);
+  return;
+}
+

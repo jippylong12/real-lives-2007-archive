@@ -1,0 +1,74 @@
+
+char FUN_0047ca44(int param_1,undefined4 param_2,LPARAM param_3)
+
+{
+  int iVar1;
+  char cVar2;
+  short sVar3;
+  undefined4 uVar4;
+  undefined4 local_18;
+  char local_12;
+  char local_11;
+  LPARAM local_10;
+  ushort local_a;
+  int local_8;
+  
+  local_a = (ushort)param_2;
+  local_11 = '\0';
+  local_12 = '\x01';
+  iVar1 = *(int *)(DAT_008dfb78 + 0x68);
+  local_10 = param_3;
+  local_8 = param_1;
+  if ((iVar1 == 0) || (*(short *)(iVar1 + 0x2aa) == 0)) {
+    if (*(short *)(param_1 + 0xf2) != 0) {
+      local_11 = (**(code **)(param_1 + 0xf0))
+                           (*(undefined4 *)(param_1 + 0xf4),param_2,param_3,&local_12);
+    }
+  }
+  else {
+    local_11 = (**(code **)(iVar1 + 0x2a8))
+                         (*(undefined4 *)(iVar1 + 0x2ac),param_2,param_3,&local_12);
+  }
+  if (iVar1 != 0) {
+    if ((*(byte *)(iVar1 + 0x1c) & 0x10) != 0) {
+      local_12 = '\0';
+    }
+    sVar3 = FUN_00496e90(iVar1);
+    if (((sVar3 == -1) && (*(char *)(iVar1 + 0x57) == '\0')) && (*(int *)(iVar1 + 0x220) == 0)) {
+      local_12 = '\0';
+    }
+  }
+  if ((local_12 != '\0') && (local_11 == '\0')) {
+    if ((iVar1 != 0) &&
+       ((cVar2 = FUN_004970a0(iVar1), cVar2 != '\0' && (*(int *)(iVar1 + 0x23c) != 0)))) {
+      uVar4 = FUN_00496bd0(iVar1);
+      cVar2 = FUN_0047d2c8(local_8);
+      if (cVar2 == '\0') {
+        return local_11;
+      }
+      cVar2 = (**(code **)(**(int **)(local_8 + 0x4c) + 0x20))
+                        (*(int **)(local_8 + 0x4c),uVar4,*(undefined4 *)(iVar1 + 0x23c),local_10,
+                         local_a);
+      return cVar2;
+    }
+    if (*(int *)(local_8 + 0x50) == 0) {
+      if (*(char *)(local_8 + 0xa4) == '\0') {
+        PostMessageA(*(HWND *)(local_8 + 0x30),0xb01f,(uint)local_a,local_10);
+      }
+    }
+    else {
+      local_18 = *(undefined4 *)(local_8 + 0x30);
+      if (*(int *)(local_8 + 0x44) != 0) {
+        local_18 = FUN_00496bd0(*(undefined4 *)(local_8 + 0x44));
+      }
+      cVar2 = FUN_0047d2c8(local_8);
+      if (cVar2 != '\0') {
+        local_11 = (**(code **)(**(int **)(local_8 + 0x4c) + 0x20))
+                             (*(int **)(local_8 + 0x4c),local_18,*(undefined4 *)(local_8 + 0x50),
+                              local_10,local_a);
+      }
+    }
+  }
+  return local_11;
+}
+

@@ -1,0 +1,296 @@
+
+void FUN_00528a70(int param_1)
+
+{
+  undefined1 *puVar1;
+  char cVar2;
+  int iVar3;
+  undefined4 uVar4;
+  int iVar5;
+  undefined2 extraout_var;
+  undefined2 extraout_var_00;
+  undefined2 extraout_var_01;
+  undefined2 extraout_var_02;
+  undefined2 extraout_var_03;
+  undefined4 *in_FS_OFFSET;
+  undefined4 local_238;
+  undefined4 local_234;
+  undefined4 local_230;
+  undefined4 local_22c;
+  undefined4 local_228;
+  undefined4 local_224;
+  undefined4 local_220;
+  undefined4 local_21c;
+  undefined4 local_218;
+  undefined4 local_214;
+  undefined4 local_210;
+  undefined1 local_20c [256];
+  undefined1 local_10c [196];
+  undefined4 uStack_48;
+  undefined *puStack_44;
+  undefined4 uStack_40;
+  char *pcStack_3c;
+  undefined *puStack_38;
+  undefined *puStack_34;
+  undefined *puStack_30;
+  undefined *puStack_2c;
+  undefined *puStack_28;
+  undefined *puStack_24;
+  undefined1 *puStack_20;
+  undefined1 *puStack_1c;
+  
+  puStack_1c = &stack0xfffffffc;
+  iVar5 = 0x46;
+  do {
+    iVar5 = iVar5 + -1;
+  } while (iVar5 != 0);
+  puStack_20 = &LAB_00529034;
+  puStack_24 = (undefined *)*in_FS_OFFSET;
+  *in_FS_OFFSET = &puStack_24;
+  iVar5 = *(int *)(*(int *)(param_1 + 4) + 0x10c);
+  *(undefined1 *)(param_1 + 0x28) = 1;
+  puStack_28 = (undefined *)0x528ab1;
+  FUN_0058261c(iVar5);
+  puStack_28 = (undefined *)0x528abe;
+  cVar2 = FUN_00582c18(iVar5,&DAT_0052904c);
+  if (cVar2 == '\0') {
+    puStack_28 = &DAT_00529054;
+    puStack_2c = &DAT_00529054;
+    puStack_30 = &DAT_00529054;
+    puStack_34 = &DAT_00529054;
+    puStack_38 = &DAT_00529054;
+    pcStack_3c = "INTO keyword expected, instead found \'";
+    uStack_40 = 0x528af2;
+    FUN_00582b20(iVar5,&local_214);
+    uStack_40 = local_214;
+    puStack_44 = &DAT_00529090;
+    uStack_48 = 0x528b0d;
+    FUN_00404f10(&local_210,3);
+    puStack_1c = (undefined1 *)0x528b23;
+    FUN_00404e2c(local_20c,local_210,0xff);
+    puStack_1c = local_20c;
+    puStack_20 = &DAT_00529054;
+    puStack_24 = &DAT_00529054;
+    puStack_28 = (undefined *)0x528b49;
+    FUN_00594f8c(*(undefined4 *)PTR_DAT_008de2c4,CONCAT22(extraout_var,0x2ead),&DAT_00529054);
+  }
+  puStack_28 = (undefined *)0x528b51;
+  FUN_0058261c(iVar5);
+  puStack_28 = (undefined *)0x528b63;
+  FUN_0052cdf8(param_1,local_10c);
+  puStack_28 = (undefined *)0x528b72;
+  iVar3 = FUN_00521508(PTR_PTR_00520980,1,param_1);
+  puStack_28 = (undefined *)0x528b84;
+  FUN_00420964(*(undefined4 *)(param_1 + 0x66c),iVar3);
+  *(undefined2 *)(iVar3 + 0x12) = 1;
+  puStack_28 = (undefined *)0x528b95;
+  FUN_00521778(iVar3,local_10c);
+  puStack_28 = (undefined *)0x528b9d;
+  cVar2 = FUN_00582bf0(iVar5);
+  if (cVar2 != '\0') {
+    puStack_28 = (undefined *)0x528bae;
+    cVar2 = FUN_00582c18(iVar5,"VALUES");
+    if (cVar2 == '\0') {
+      puStack_28 = (undefined *)0x528bbf;
+      cVar2 = FUN_00582c18(iVar5,"SELECT");
+      if (cVar2 == '\0') {
+        puStack_28 = (undefined *)0x528bcd;
+        cVar2 = FUN_00582c80(iVar5,0x28);
+        if (cVar2 == '\0') {
+          puStack_28 = (undefined *)0x528bdf;
+          FUN_00582b20(iVar5,&local_218);
+          puStack_28 = (undefined *)0x528bf5;
+          FUN_00404e2c(local_20c,local_218,0xff);
+          puStack_28 = (undefined *)0x528c02;
+          FUN_00521a6c(iVar3,local_20c);
+          puStack_28 = (undefined *)0x528c0a;
+          FUN_0058261c(iVar5);
+        }
+      }
+    }
+  }
+  puStack_28 = (undefined *)0x528c14;
+  cVar2 = FUN_00582c80(iVar5,0x28);
+  if (cVar2 == '\0') {
+    puStack_28 = (undefined *)0x528d53;
+    iVar3 = FUN_00520bfc(PTR_PTR_005207a8,1,param_1);
+    puStack_28 = (undefined *)0x528d65;
+    FUN_00420964(*(undefined4 *)(param_1 + 0x67c),iVar3);
+    *(undefined2 *)(iVar3 + 0xc) = 0x2a01;
+  }
+  else {
+    puStack_28 = (undefined *)0x528c24;
+    FUN_0058261c(iVar5);
+    puStack_28 = (undefined *)0x528c31;
+    cVar2 = FUN_00582c18(iVar5,"SELECT");
+    if (cVar2 == '\0') {
+      while( true ) {
+        puStack_28 = (undefined *)0x528c48;
+        uVar4 = FUN_00520bfc(PTR_PTR_005207a8,1,param_1);
+        puStack_28 = (undefined *)0x528c5a;
+        FUN_00420964(*(undefined4 *)(param_1 + 0x67c),uVar4);
+        puStack_28 = (undefined *)0x528c64;
+        FUN_00541398(param_1,uVar4);
+        puStack_28 = (undefined *)0x528c6e;
+        cVar2 = FUN_00582c80(iVar5,0x2c);
+        if (cVar2 == '\0') break;
+        puStack_28 = (undefined *)0x528c7a;
+        FUN_0058261c(iVar5);
+      }
+      puStack_28 = (undefined *)0x528c86;
+      cVar2 = FUN_00582c80(iVar5,0x29);
+      if (cVar2 == '\0') {
+        puStack_28 = &DAT_00529054;
+        puStack_2c = &DAT_00529054;
+        puStack_30 = &DAT_00529054;
+        puStack_34 = &DAT_00529054;
+        puStack_38 = &DAT_00529054;
+        pcStack_3c = "Right parentheses expected after list of table columns, instead found \'";
+        uStack_40 = 0x528cba;
+        FUN_00582b20(iVar5,&local_220);
+        uStack_40 = local_220;
+        puStack_44 = &DAT_00529090;
+        uStack_48 = 0x528cd5;
+        FUN_00404f10(&local_21c,3);
+        puStack_1c = (undefined1 *)0x528ceb;
+        FUN_00404e2c(local_20c,local_21c,0xff);
+        puStack_1c = local_20c;
+        puStack_20 = &DAT_00529054;
+        puStack_24 = &DAT_00529054;
+        puStack_28 = (undefined *)0x528d11;
+        FUN_00594f8c(*(undefined4 *)PTR_DAT_008de2c4,CONCAT22(extraout_var_00,0x2ead),&DAT_00529054)
+        ;
+      }
+      puStack_28 = (undefined *)0x528d19;
+      FUN_0058261c(iVar5);
+    }
+    else {
+      puStack_28 = (undefined *)0x528d2a;
+      iVar3 = FUN_00520bfc(PTR_PTR_005207a8,1,param_1);
+      puStack_28 = (undefined *)0x528d3c;
+      FUN_00420964(*(undefined4 *)(param_1 + 0x67c),iVar3);
+      *(undefined2 *)(iVar3 + 0xc) = 0x2a01;
+    }
+  }
+  puStack_28 = (undefined *)0x528d78;
+  cVar2 = FUN_00582c18(iVar5,"VALUES");
+  if (cVar2 == '\0') {
+    puStack_28 = (undefined *)0x528f17;
+    cVar2 = FUN_00582c18(iVar5,"SELECT");
+    if (cVar2 != '\0') {
+      puStack_28 = (undefined *)0x528f2d;
+      iVar3 = FUN_005232d8(PTR_PTR_00520a40,1,*(undefined4 *)(param_1 + 4));
+      puStack_28 = (undefined *)0x528f39;
+      FUN_00523634(param_1,iVar3);
+      *(undefined1 *)(iVar3 + 0x28) = 1;
+      *(undefined1 *)(iVar3 + 0x57) = 1;
+      *(int *)(iVar5 + 0x30c) = iVar3;
+      puStack_2c = &LAB_00528f7c;
+      puStack_30 = (undefined *)*in_FS_OFFSET;
+      *in_FS_OFFSET = &puStack_30;
+      puStack_34 = (undefined *)0x528f62;
+      puStack_28 = &stack0xfffffffc;
+      FUN_00523b48(iVar3,param_1);
+      *in_FS_OFFSET = puStack_30;
+      *(int *)(iVar5 + 0x30c) = param_1;
+      return;
+    }
+    puStack_28 = &DAT_00529054;
+    puStack_2c = &DAT_00529054;
+    puStack_30 = &DAT_00529054;
+    puStack_34 = &DAT_00529054;
+    puStack_38 = &DAT_00529054;
+    pcStack_3c = "VALUES or SELECT  keyword expected, instead found \'";
+    uStack_40 = 0x528faf;
+    FUN_00582b20(iVar5,&local_238);
+    uStack_40 = local_238;
+    puStack_44 = &DAT_00529090;
+    uStack_48 = 0x528fca;
+    FUN_00404f10(&local_234,3);
+    puStack_1c = (undefined1 *)0x528fe0;
+    FUN_00404e2c(local_20c,local_234,0xff);
+    puStack_1c = local_20c;
+    puStack_20 = &DAT_00529054;
+    puStack_24 = &DAT_00529054;
+    puStack_28 = (undefined *)0x529006;
+    FUN_00594f8c(*(undefined4 *)PTR_DAT_008de2c4,CONCAT22(extraout_var_03,0x2ead),&DAT_00529054);
+  }
+  else {
+    puStack_28 = (undefined *)0x528d88;
+    FUN_0058261c(iVar5);
+    puStack_28 = (undefined *)0x528d92;
+    cVar2 = FUN_00582c80(iVar5,0x28);
+    if (cVar2 == '\0') {
+      puStack_28 = &DAT_00529054;
+      puStack_2c = &DAT_00529054;
+      puStack_30 = &DAT_00529054;
+      puStack_34 = &DAT_00529054;
+      puStack_38 = &DAT_00529054;
+      pcStack_3c = "Left parentheses expected after VALUES keyword, instead found \'";
+      uStack_40 = 0x528dc6;
+      FUN_00582b20(iVar5,&local_228);
+      uStack_40 = local_228;
+      puStack_44 = &DAT_00529090;
+      uStack_48 = 0x528de1;
+      FUN_00404f10(&local_224,3);
+      puStack_1c = (undefined1 *)0x528df7;
+      FUN_00404e2c(local_20c,local_224,0xff);
+      puStack_1c = local_20c;
+      puStack_20 = &DAT_00529054;
+      puStack_24 = &DAT_00529054;
+      puStack_28 = (undefined *)0x528e1d;
+      FUN_00594f8c(*(undefined4 *)PTR_DAT_008de2c4,CONCAT22(extraout_var_01,0x2ead),&DAT_00529054);
+    }
+    puStack_28 = (undefined *)0x528e25;
+    FUN_0058261c(iVar5);
+    while( true ) {
+      puStack_28 = (undefined *)0x528e34;
+      uVar4 = FUN_00520c50(PTR_PTR_00520808,1,param_1);
+      puStack_28 = (undefined *)0x528e46;
+      FUN_00420964(*(undefined4 *)(param_1 + 0x680),uVar4);
+      puStack_28 = (undefined *)0x528e50;
+      FUN_005416b4(param_1,uVar4);
+      puStack_28 = (undefined *)0x528e5a;
+      cVar2 = FUN_00582c80(iVar5,0x2c);
+      if (cVar2 == '\0') break;
+      puStack_28 = (undefined *)0x528e66;
+      FUN_0058261c(iVar5);
+    }
+    puStack_28 = (undefined *)0x528e72;
+    cVar2 = FUN_00582c80(iVar5,0x29);
+    if (cVar2 == '\0') {
+      puStack_28 = &DAT_00529054;
+      puStack_2c = &DAT_00529054;
+      puStack_30 = &DAT_00529054;
+      puStack_34 = &DAT_00529054;
+      puStack_38 = &DAT_00529054;
+      pcStack_3c = "Right parentheses expected after list of values, instead found \'";
+      uStack_40 = 0x528ea6;
+      FUN_00582b20(iVar5,&local_230);
+      uStack_40 = local_230;
+      puStack_44 = &DAT_00529090;
+      uStack_48 = 0x528ec1;
+      FUN_00404f10(&local_22c,3);
+      puStack_1c = (undefined1 *)0x528ed7;
+      FUN_00404e2c(local_20c,local_22c,0xff);
+      puStack_1c = local_20c;
+      puStack_20 = &DAT_00529054;
+      puStack_24 = &DAT_00529054;
+      puStack_28 = (undefined *)0x528efd;
+      FUN_00594f8c(*(undefined4 *)PTR_DAT_008de2c4,CONCAT22(extraout_var_02,0x2ead),&DAT_00529054);
+    }
+    puStack_28 = (undefined *)0x528f05;
+    FUN_0058261c(iVar5);
+  }
+  puStack_28 = (undefined *)0x52900e;
+  FUN_00528a40(param_1);
+  puStack_28 = (undefined *)0x529016;
+  FUN_00524e9c(param_1);
+  puVar1 = puStack_1c;
+  *in_FS_OFFSET = puStack_24;
+  puStack_1c = &LAB_0052903b;
+  puStack_20 = (undefined1 *)0x529033;
+  FUN_00404b98(&local_238,0xb,puVar1);
+  return;
+}
+

@@ -1,0 +1,38 @@
+
+void FUN_005e8990(undefined4 param_1,undefined2 *param_2,undefined4 param_3,undefined2 param_4,
+                 undefined1 param_5,undefined1 param_6,undefined4 param_7,undefined4 param_8,
+                 undefined4 param_9,undefined4 param_10,undefined1 param_11,undefined2 param_12,
+                 byte param_13)
+
+{
+  undefined1 local_104 [256];
+  
+  FUN_00403348(param_2,0x300,0);
+  FUN_00404e2c(local_104,param_3,0xff);
+  FUN_00403238(param_2 + 1,local_104,0x3c);
+  *param_2 = param_4;
+  *(undefined *)(param_2 + 0x52) = (&DAT_008cc4d8)[param_13];
+  *(undefined *)((int)param_2 + 0xa5) = (&DAT_008cc500)[(uint)param_13 * 2];
+  if (((param_13 == 1) || ((byte)(param_13 - 0xc) < 2)) || ((byte)(param_13 - 0x17) < 2)) {
+    param_2[0x53] = param_12;
+  }
+  else if (param_13 == 0x23) {
+    param_2[0x53] = 0x26;
+  }
+  else if (param_13 == 8) {
+    *(undefined1 *)(param_2 + 0x54) = (undefined1)param_12;
+  }
+  *(undefined1 *)(param_2 + 0x57) = param_11;
+  FUN_00404e2c(local_104,param_10,0xff);
+  FUN_00403238(param_2 + 0xbd,local_104,100);
+  FUN_00404e2c(local_104,param_9,0xff);
+  FUN_00403238(param_2 + 0x58,local_104,100);
+  FUN_00404e2c(local_104,param_8,0xff);
+  FUN_00403238((int)param_2 + 0x115,local_104,100);
+  FUN_00404e2c(local_104,param_7,0xff);
+  FUN_00403238((int)param_2 + 0x3f,local_104,100);
+  *(undefined1 *)((int)param_2 + 0xaf) = param_6;
+  *(undefined1 *)((int)param_2 + 0x1df) = param_5;
+  return;
+}
+

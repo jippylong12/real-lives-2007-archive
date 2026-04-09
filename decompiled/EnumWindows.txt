@@ -1,0 +1,12 @@
+
+BOOL __stdcall EnumWindows(WNDENUMPROC lpEnumFunc,LPARAM lParam)
+
+{
+  BOOL BVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x00407d3c. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  BVar1 = EnumWindows(lpEnumFunc,lParam);
+  return BVar1;
+}
+

@@ -1,0 +1,69 @@
+
+void FUN_0048dd1c(int *param_1,int param_2,int param_3)
+
+{
+  int iVar1;
+  byte local_21;
+  int local_20;
+  int local_1c;
+  int local_18;
+  int local_14;
+  
+  if (param_2 != param_3) {
+    if ((*(byte *)(param_1 + 7) & 1) == 0) {
+      local_21 = DAT_0048df24;
+    }
+    else {
+      local_21 = *(byte *)(param_1 + 0x26);
+    }
+    if ((local_21 & 1) == 0) {
+      local_14 = param_1[0x10];
+    }
+    else {
+      local_14 = MulDiv(param_1[0x10],param_2,param_3);
+    }
+    if ((local_21 & 2) == 0) {
+      local_18 = param_1[0x11];
+    }
+    else {
+      local_18 = MulDiv(param_1[0x11],param_2,param_3);
+    }
+    if (((local_21 & 4) == 0) || ((*(byte *)((int)param_1 + 0x51) & 1) != 0)) {
+      local_1c = param_1[0x12];
+    }
+    else if ((local_21 & 1) == 0) {
+      local_1c = MulDiv(param_1[0x12],param_2,param_3);
+    }
+    else {
+      local_1c = MulDiv(param_1[0x10] + param_1[0x12],param_2,param_3);
+      local_1c = local_1c - local_14;
+    }
+    if (((local_21 & 8) == 0) || ((*(byte *)((int)param_1 + 0x51) & 2) != 0)) {
+      local_20 = param_1[0x13];
+    }
+    else if ((local_21 & 8) == 0) {
+      local_20 = MulDiv(param_1[0x11],param_2,param_3);
+    }
+    else {
+      local_20 = MulDiv(param_1[0x11] + param_1[0x13],param_2,param_3);
+      local_20 = local_20 - local_18;
+    }
+    (**(code **)(*param_1 + 0x84))(param_1,local_14,local_18,local_20,local_1c);
+    if (DAT_0048df2c != (local_21 & DAT_0048df28)) {
+      iVar1 = MulDiv(param_1[0x24],param_2,param_3);
+      param_1[0x24] = iVar1;
+    }
+    if (DAT_0048df2c != (local_21 & DAT_0048df30)) {
+      iVar1 = MulDiv(param_1[0x25],param_2,param_3);
+      param_1[0x25] = iVar1;
+    }
+    if ((*(char *)((int)param_1 + 0x59) == '\0') && ((local_21 & 0x10) != 0)) {
+      iVar1 = FUN_0042f03c(param_1[0x1a]);
+      iVar1 = MulDiv(iVar1,param_2,param_3);
+      FUN_0042f068(param_1[0x1a],iVar1);
+    }
+  }
+  *(byte *)(param_1 + 0x26) = DAT_0048df2c;
+  return;
+}
+

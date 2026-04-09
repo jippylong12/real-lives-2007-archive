@@ -1,0 +1,20 @@
+
+void FUN_00403de4(int *param_1,code *UNRECOVERED_JUMPTABLE,undefined4 param_3)
+
+{
+  if ((code *)0xfeffffff < UNRECOVERED_JUMPTABLE) {
+    FUN_00406a34(param_3,*(undefined4 *)(((uint)UNRECOVERED_JUMPTABLE & 0xffffff) + (int)param_1));
+    return;
+  }
+  if ((code *)0xfdffffff < UNRECOVERED_JUMPTABLE) {
+                    /* WARNING: Could not recover jumptable at 0x00403dfb. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+    (**(code **)((int)(short)UNRECOVERED_JUMPTABLE + *param_1))();
+    return;
+  }
+                    /* WARNING: Could not recover jumptable at 0x00403dfd. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (*UNRECOVERED_JUMPTABLE)();
+  return;
+}
+

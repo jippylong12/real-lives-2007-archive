@@ -1,0 +1,10 @@
+
+void FUN_004c1870(uint param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  DAT_008c662c = param_1 & 0xffff;
+  DAT_008c6630 = (uint)*(ushort *)(&DAT_004c2a2a + DAT_008c662c * 2);
+  FUN_004c50a5(&PTR_DAT_008c6628,param_2,param_3,&PTR_DAT_008c6628);
+  return;
+}
+

@@ -1,0 +1,13 @@
+
+void FUN_004e245c(int param_1,int param_2,int param_3)
+
+{
+  HDC hdc;
+  LPPOINT lppt;
+  
+  lppt = (LPPOINT)0x0;
+  hdc = (HDC)FUN_00430358(*(undefined4 *)(param_1 + 4));
+  MoveToEx(hdc,param_2,param_3,lppt);
+  return;
+}
+

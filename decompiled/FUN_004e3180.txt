@@ -1,0 +1,24 @@
+
+void FUN_004e3180(int param_1,int param_2,int param_3,undefined4 param_4)
+
+{
+  HDC hdcSrc;
+  int cy;
+  int cx;
+  HDC hdc;
+  int x1;
+  int y1;
+  DWORD rop;
+  
+  rop = 0xcc0020;
+  y1 = 0;
+  x1 = 0;
+  FUN_00435ef4(*(undefined4 *)(param_1 + 0x94));
+  hdcSrc = (HDC)FUN_00430358();
+  cy = (**(code **)(**(int **)(param_1 + 0x94) + 0x20))();
+  cx = (**(code **)(**(int **)(param_1 + 0x94) + 0x2c))();
+  hdc = (HDC)FUN_00430358(param_4);
+  BitBlt(hdc,param_2,param_3,cx,cy,hdcSrc,x1,y1,rop);
+  return;
+}
+

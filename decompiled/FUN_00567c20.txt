@@ -1,0 +1,29 @@
+
+void FUN_00567c20(undefined4 param_1)
+
+{
+  undefined1 *puVar1;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_120;
+  undefined1 *puStack_11c;
+  undefined1 *puStack_118;
+  undefined4 local_110;
+  CHAR local_109 [261];
+  
+  puStack_118 = &stack0xfffffffc;
+  local_110 = 0;
+  puStack_11c = &LAB_00567ca1;
+  uStack_120 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_120;
+  FUN_00403348(local_109,0x105,0);
+  GetTempPathA(0x105,local_109);
+  FUN_0040afc4(local_109,&local_110);
+  FUN_00404e2c(param_1,local_110,0xff);
+  puVar1 = puStack_118;
+  *in_FS_OFFSET = uStack_120;
+  puStack_118 = &LAB_00567ca8;
+  puStack_11c = (undefined1 *)0x567ca0;
+  FUN_00404b74(&local_110,uStack_120,puVar1);
+  return;
+}
+

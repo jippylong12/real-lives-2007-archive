@@ -1,0 +1,24 @@
+
+void FUN_0056683c(byte *param_1)
+
+{
+  byte bVar1;
+  byte *pbVar2;
+  
+  bVar1 = 0;
+  pbVar2 = &stack0x00000004;
+  do {
+    param_1[7 - (uint)bVar1] = *pbVar2;
+    bVar1 = bVar1 + 1;
+    pbVar2 = pbVar2 + 1;
+  } while (bVar1 != 8);
+  bVar1 = *param_1;
+  if ((bVar1 & 0x80) == 0) {
+    *param_1 = bVar1 | 0x80;
+  }
+  else {
+    *param_1 = bVar1 ^ 0x80;
+  }
+  return;
+}
+

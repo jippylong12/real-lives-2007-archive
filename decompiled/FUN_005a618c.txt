@@ -1,0 +1,10 @@
+
+void FUN_005a618c(int param_1)
+
+{
+  if (*(short *)(param_1 + 8) != 0) {
+    *(short *)(param_1 + 8) = *(short *)(param_1 + 8) + -1;
+  }
+  return;
+}
+

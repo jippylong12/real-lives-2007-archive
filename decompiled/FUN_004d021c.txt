@@ -1,0 +1,20 @@
+
+void FUN_004d021c(int param_1,char param_2)
+
+{
+  undefined4 uVar1;
+  
+  if (param_2 == '\0') {
+    if (*(int *)(param_1 + 0x1cc) != 0) {
+      FUN_00403d60(*(undefined4 *)(param_1 + 0x1cc));
+      *(undefined4 *)(param_1 + 0x1cc) = 0;
+    }
+  }
+  else if (((*(byte *)(param_1 + 0x1c) & 0x10) == 0) && (*(int *)(param_1 + 0x1cc) == 0)) {
+    uVar1 = FUN_004c7914(PTR_DAT_004c57d4,1,param_1,1,FUN_004d0304,param_1,0x10,
+                         *(undefined4 *)(param_1 + 0x1c8),0x19,*(undefined4 *)(param_1 + 0x178));
+    *(undefined4 *)(param_1 + 0x1cc) = uVar1;
+  }
+  return;
+}
+

@@ -1,0 +1,12 @@
+
+UINT __stdcall GetEnhMetaFileDescriptionA(HENHMETAFILE hemf,UINT cchBuffer,LPSTR lpDescription)
+
+{
+  UINT UVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x004079f4. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  UVar1 = GetEnhMetaFileDescriptionA(hemf,cchBuffer,lpDescription);
+  return UVar1;
+}
+

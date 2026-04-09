@@ -1,0 +1,20 @@
+
+void FUN_0047a87c(void)
+
+{
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_1c;
+  undefined1 *puStack_18;
+  undefined1 *puStack_14;
+  
+  puStack_14 = &stack0xfffffffc;
+  if (DAT_008dfb74 != 0) {
+    puStack_18 = &LAB_0047a8ad;
+    uStack_1c = *in_FS_OFFSET;
+    *in_FS_OFFSET = &uStack_1c;
+    FUN_0047d4cc(DAT_008dfb74);
+    *in_FS_OFFSET = uStack_1c;
+  }
+  return;
+}
+

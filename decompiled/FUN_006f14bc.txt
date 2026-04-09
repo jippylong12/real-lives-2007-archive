@@ -1,0 +1,222 @@
+
+void FUN_006f14bc(undefined4 param_1)
+
+{
+  undefined1 *puVar1;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_218;
+  undefined1 *puStack_214;
+  undefined1 *puStack_210;
+  undefined1 local_20c [4];
+  undefined1 local_208 [8];
+  undefined1 local_200 [4];
+  undefined1 local_1fc [8];
+  undefined1 local_1f4 [4];
+  undefined1 local_1f0 [8];
+  undefined1 local_1e8 [4];
+  undefined1 local_1e4 [8];
+  undefined1 local_1dc [4];
+  undefined1 local_1d8 [8];
+  undefined1 local_1d0 [4];
+  undefined1 local_1cc [8];
+  undefined1 local_1c4 [4];
+  undefined1 local_1c0 [8];
+  undefined1 local_1b8 [4];
+  undefined1 local_1b4 [8];
+  undefined1 local_1ac [4];
+  undefined1 local_1a8 [8];
+  undefined1 local_1a0 [4];
+  undefined1 local_19c [8];
+  undefined1 local_194 [4];
+  undefined1 local_190 [8];
+  undefined1 local_188 [4];
+  undefined1 local_184 [8];
+  undefined1 local_17c [4];
+  undefined1 local_178 [8];
+  undefined1 local_170 [4];
+  undefined1 local_16c [8];
+  undefined1 local_164 [4];
+  undefined1 local_160 [8];
+  undefined1 local_158 [4];
+  undefined1 local_154 [8];
+  undefined1 local_14c [4];
+  undefined1 local_148 [4];
+  undefined1 local_144 [4];
+  undefined1 local_140 [4];
+  undefined1 local_13c [8];
+  undefined1 local_134 [4];
+  undefined1 local_130 [8];
+  undefined1 local_128 [4];
+  undefined1 local_124 [8];
+  undefined1 local_11c [4];
+  undefined1 local_118 [8];
+  undefined1 local_110 [12];
+  undefined1 local_104 [4];
+  undefined1 local_100 [8];
+  undefined1 local_f8 [4];
+  undefined1 local_f4 [8];
+  undefined1 local_ec [4];
+  undefined1 local_e8 [8];
+  undefined1 local_e0 [4];
+  undefined1 local_dc [8];
+  undefined1 local_d4 [4];
+  undefined1 local_d0 [8];
+  undefined1 local_c8 [4];
+  undefined1 local_c4 [8];
+  undefined1 local_bc [4];
+  undefined1 local_b8 [8];
+  undefined1 local_b0 [4];
+  undefined1 local_ac [8];
+  undefined1 local_a4 [4];
+  undefined1 local_a0 [8];
+  undefined1 local_98 [4];
+  undefined1 local_94 [8];
+  undefined1 local_8c [4];
+  undefined1 local_88 [8];
+  undefined1 local_80 [4];
+  undefined1 local_7c [8];
+  undefined1 local_74 [4];
+  undefined1 local_70 [8];
+  undefined1 local_68 [4];
+  undefined1 local_64 [4];
+  undefined1 local_60 [4];
+  undefined1 local_5c [4];
+  undefined1 local_58 [8];
+  undefined1 local_50 [4];
+  undefined1 local_4c [8];
+  undefined1 local_44 [4];
+  undefined1 local_40 [8];
+  undefined1 local_38 [4];
+  undefined1 local_34 [8];
+  undefined1 local_2c [4];
+  undefined1 local_28 [8];
+  undefined1 local_20 [4];
+  undefined1 local_1c [8];
+  undefined1 local_14 [4];
+  undefined1 local_10 [8];
+  undefined4 local_8;
+  
+  puStack_210 = (undefined1 *)0x6f14d9;
+  local_8 = param_1;
+  FUN_004055d0(local_20c,PTR_DAT_006eadd8);
+  puStack_214 = &LAB_006f18ec;
+  uStack_218 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_218;
+  puStack_210 = &stack0xfffffffc;
+  FUN_00404b74(local_20c);
+  FUN_00404b74(local_208);
+  FUN_00404b74(local_200);
+  FUN_00404b74(local_1fc);
+  FUN_00404b74(local_1f4);
+  FUN_00404b74(local_1f0);
+  FUN_00404b74(local_1e8);
+  FUN_00404b74(local_1e4);
+  FUN_00404b74(local_1dc);
+  FUN_00404b74(local_1d8);
+  FUN_00404b74(local_1d0);
+  FUN_00404b74(local_1cc);
+  FUN_00404b74(local_1c4);
+  FUN_00404b74(local_1c0);
+  FUN_00404b74(local_1b8);
+  FUN_00404b74(local_1b4);
+  FUN_00404b74(local_1ac);
+  FUN_00404b74(local_1a8);
+  FUN_00404b74(local_1a0);
+  FUN_00404b74(local_19c);
+  FUN_00404b74(local_194);
+  FUN_00404b74(local_190);
+  FUN_00404b74(local_188);
+  FUN_00404b74(local_184);
+  FUN_00404b74(local_17c);
+  FUN_00404b74(local_178);
+  FUN_00404b74(local_170);
+  FUN_00404b74(local_16c);
+  FUN_00404b74(local_164);
+  FUN_00404b74(local_160);
+  FUN_00404c0c(local_158,"Many urban Algerians wear Western-style clothing.");
+  FUN_00404c0c(local_154,
+               "Traditional Algerian clothing includes the haik, a white cotton outer garment that covers the head and part of the face and extends to the feet. Traditional men\'s clothing includes a burnoose, a long, hooded cloak.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_14c,
+               "Hundreds of Algerian civilians are killed each year in indiscriminate attacks by armed Islamic groups."
+              );
+  FUN_00404c0c(local_148,
+               "The government has attempted to ease the hostility with Islamic groups by granting amnesty to prisoners from those groups who were not guilty of murder or rape. Some 4,000 people have disappeared after arrest by Algerian security forces or paramilitary groups since 1993. Detainees have been tortured in while in custody of Algerian authorities. Those guilty of killing, torture, abductions and disappearances are very seldom brought to justice.\r\rSource: Amnesty International, "
+              );
+  FUN_00404c0c(local_144,"web.amnesty.org/report2006");
+  FUN_00404b74(local_140);
+  FUN_00404b74(local_13c);
+  FUN_00404b74(local_134);
+  FUN_00404b74(local_130);
+  FUN_00404b74(local_128);
+  FUN_00404b74(local_124);
+  FUN_00404b74(local_11c);
+  FUN_00404b74(local_118);
+  FUN_00404b74(local_110);
+  FUN_00404b74(local_104);
+  FUN_00404b74(local_100);
+  FUN_00404b74(local_f8);
+  FUN_00404b74(local_f4);
+  FUN_00404b74(local_ec);
+  FUN_00404b74(local_e8);
+  FUN_00404b74(local_e0);
+  FUN_00404b74(local_dc);
+  FUN_00404b74(local_d4);
+  FUN_00404b74(local_d0);
+  FUN_00404b74(local_c8);
+  FUN_00404b74(local_c4);
+  FUN_00404b74(local_bc);
+  FUN_00404b74(local_b8);
+  FUN_00404b74(local_b0);
+  FUN_00404b74(local_ac);
+  FUN_00404c0c(local_a4,"Algeria\'s climate is generally dry, especially in the south.");
+  FUN_00404c0c(local_a0,
+               "The areas along the Mediterranean seacoast have typical Mediterranean climate with cool, rainy winters and hot, dry summers. Scirocco winds blow from the Sahara in the summertime. To the south of Algeria becomes increasingly dry. Sandstorms are common in the Sahara.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_98,"Housing in Algerian cities reflects both Western and Islamic influences.");
+  FUN_00404c0c(local_94,
+               "Older sections of cities, called casbahs, contain mazes of small streets and houses with high walls and internal courtyards. Rural Algerians live in homes of mud brick, concrete, or stone.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_8c,
+               "Wheat, barley, and a small pasta called couscous are the national staples of Algeria."
+              );
+  FUN_00404c0c(local_88,
+               "Couscous is served with a vegetable and meat based soup poured over the top. Family members typically share from the same large dish of couscous. Western-style dishes are common in the cities.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_80);
+  FUN_00404b74(local_7c);
+  FUN_00404c0c(local_74,"Football (soccer) is Algerian\'s most popular sport.");
+  FUN_00404c0c(local_70,
+               "Movie-going is a popular pastime in the cities.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_68,"After a century of rule by France, Algeria became independent in 1962.");
+  FUN_00404c0c(local_64,
+               "  The surprising first round success of the fundamentalist FIS (Islamic Salvation Front) party in December 1991 balloting caused the army to intervene, crack down on the FIS, and postpone the subsequent elections. The FIS response has resulted in a continuous low-grade civil conflict with the secular state apparatus, which nonetheless has allowed elections featuring pro-government and moderate religious-based parties. FIS\'s armed wing, the Islamic Salvation Army, dissolved itself in January 2000 and many armed insurgents surrendered under an amnesty program designed to promote national reconciliation. Nevertheless, some residual fighting continues. Other concerns include large-scale unemployment and the need to diversify the petroleum-based economy.\r\rQuote from: World Factbook 2007, "
+              );
+  FUN_00404c0c(local_60,"education.yahoo.com/reference/factbook/ag/");
+  FUN_00404c0c(local_5c,
+               "Algeria has four main geographical regions that run east-west across the country.");
+  FUN_00404c0c(local_58,
+               "In the far north, along the Mediterranean Sea, is the Tell, a narrow coastal plain that is blocked here and there by the Tell Atlas Mountains. Most of Algeria\'s arable land lies in the valleys of this region. To the south is the High Plateau, a relatively dry, level region of intermittent lakes, called chotts. Next are the Saharan Atlas Mountains. South of the Saharan Atlas lies the Sahara Desert, which has both gravelly and sandy areas. The Sahara makes up about 90% of Algeria\'s total area. Algeria\'s biggest cities, including Algiers, the capital, are located in the Tell along the seacoast or in the High Plateau.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_50);
+  FUN_00404b74(local_4c);
+  FUN_00404b74(local_44);
+  FUN_00404b74(local_40);
+  FUN_00404b74(local_38);
+  FUN_00404b74(local_34);
+  FUN_00404b74(local_2c);
+  FUN_00404b74(local_28);
+  FUN_00404b74(local_20);
+  FUN_00404b74(local_1c);
+  FUN_00404b74(local_14);
+  FUN_00404b74(local_10);
+  FUN_006eb200(local_8,local_20c);
+  puVar1 = puStack_210;
+  *in_FS_OFFSET = uStack_218;
+  puStack_210 = &LAB_006f18f3;
+  puStack_214 = (undefined1 *)0x6f18eb;
+  FUN_004056a0(local_20c,PTR_DAT_006eadd8,puVar1);
+  return;
+}
+

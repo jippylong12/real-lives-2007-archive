@@ -1,0 +1,32 @@
+
+HMODULE FUN_004c4e7d(void)
+
+{
+  short sVar1;
+  UINT uMode;
+  int iVar2;
+  HMODULE pHVar3;
+  DWORD DVar4;
+  int in_stack_00000004;
+  LPCSTR in_stack_00000008;
+  CHAR local_314 [260];
+  CHAR local_210 [520];
+  LPSTR local_8;
+  
+  uMode = SetErrorMode(0x8000);
+  if (in_stack_00000004 == 0) {
+    FUN_004c4c98();
+  }
+  FUN_004c4cc0();
+  iVar2 = FUN_004c4d2d();
+  if ((((iVar2 == 0) || (pHVar3 = LoadLibraryA(local_314), pHVar3 == (HMODULE)0x0)) &&
+      ((sVar1 = FUN_004c4d5f(), sVar1 != 0 ||
+       ((DVar4 = SearchPathA(local_210,in_stack_00000008,(LPCSTR)0x0,0x104,local_314,&local_8),
+        DVar4 == 0 || (pHVar3 = LoadLibraryA(local_314), pHVar3 == (HMODULE)0x0)))))) &&
+     (pHVar3 = LoadLibraryA(in_stack_00000008), pHVar3 == (HMODULE)0x0)) {
+    GetLastError();
+  }
+  SetErrorMode(uMode);
+  return pHVar3;
+}
+

@@ -1,0 +1,246 @@
+
+void FUN_00538d18(int param_1,undefined1 param_2,undefined1 param_3,char param_4,double *param_5,
+                 undefined4 param_6,double *param_7,undefined1 param_8)
+
+{
+  uint uVar1;
+  uint uVar2;
+  short sVar3;
+  int iVar4;
+  int extraout_EDX;
+  int extraout_EDX_00;
+  int *piVar5;
+  byte bVar6;
+  float10 in_ST0;
+  int local_2c [9];
+  undefined1 local_5;
+  
+  bVar6 = 0;
+  local_5 = param_3;
+  switch(param_2) {
+  case 1:
+  case 2:
+    switch(param_3) {
+    case 2:
+    case 10:
+      *(int *)param_5 = *(int *)param_5 + *(int *)param_7;
+      break;
+    case 5:
+      *(int *)param_5 = *(int *)param_5 + (int)*(short *)param_7;
+      break;
+    case 6:
+      uVar1 = *(uint *)param_7;
+      uVar2 = *(uint *)param_5;
+      *(uint *)param_5 = uVar1 + *(int *)param_5;
+      *(uint *)((int)param_5 + 4) =
+           ((int)uVar1 >> 0x1f) + *(int *)((int)param_5 + 4) + (uint)CARRY4(uVar1,uVar2);
+      break;
+    case 7:
+      *param_5 = *param_5 + *param_7;
+      break;
+    case 8:
+      FUN_00567004(param_5);
+      FUN_00567004(param_7);
+      FUN_00566fe4(param_8,local_2c);
+      piVar5 = local_2c;
+      for (iVar4 = 8; iVar4 != 0; iVar4 = iVar4 + -1) {
+        *(int *)param_5 = *piVar5;
+        piVar5 = piVar5 + (uint)bVar6 * -2 + 1;
+        param_5 = (double *)((int)param_5 + (uint)bVar6 * -8 + 4);
+      }
+      *(short *)param_5 = (short)*piVar5;
+      break;
+    case 0xb:
+      *param_5 = *param_5 + *param_7;
+      break;
+    case 0xc:
+      *(uint *)param_5 = *(int *)param_5 + (uint)*(ushort *)param_7;
+      break;
+    case 0x12:
+      uVar1 = *(uint *)param_5;
+      uVar2 = *(uint *)param_7;
+      iVar4 = *(int *)((int)param_7 + 4);
+      *(uint *)param_5 = uVar1 + *(int *)param_7;
+      *(uint *)((int)param_5 + 4) = *(int *)((int)param_5 + 4) + iVar4 + (uint)CARRY4(uVar1,uVar2);
+    }
+    break;
+  case 3:
+    if (param_4 == '\0') {
+      switch(param_3) {
+      case 1:
+        iVar4 = FUN_00568514(*(undefined4 *)(param_1 + 0x7ac),param_7,param_5,0,0);
+        if (iVar4 == -1) {
+          FUN_0040ad78(param_5,param_7);
+        }
+        break;
+      case 2:
+      case 6:
+      case 10:
+        iVar4 = FUN_00567898(*(int *)param_5,*(int *)param_7);
+        *(int *)param_5 = iVar4;
+        break;
+      case 5:
+        sVar3 = FUN_00567948(*(short *)param_5,*(short *)param_7);
+        *(short *)param_5 = sVar3;
+        break;
+      case 7:
+        FUN_00567a00();
+        *param_5 = (double)in_ST0;
+        break;
+      case 8:
+        FUN_00567004(param_5);
+        FUN_00567004(param_7);
+        FUN_00567988();
+        FUN_00566fe4(param_8,local_2c);
+        piVar5 = local_2c;
+        for (iVar4 = 8; iVar4 != 0; iVar4 = iVar4 + -1) {
+          *(int *)param_5 = *piVar5;
+          piVar5 = piVar5 + (uint)bVar6 * -2 + 1;
+          param_5 = (double *)((int)param_5 + (uint)bVar6 * -8 + 4);
+        }
+        *(short *)param_5 = (short)*piVar5;
+        break;
+      case 0xb:
+        FUN_00567a00();
+        *param_5 = (double)in_ST0;
+        break;
+      case 0xc:
+        sVar3 = FUN_00567930(*(short *)param_5,*(short *)param_7);
+        *(short *)param_5 = sVar3;
+        break;
+      case 0x12:
+        iVar4 = FUN_005678e4();
+        *(int *)param_5 = iVar4;
+        *(int *)((int)param_5 + 4) = extraout_EDX;
+      }
+    }
+    else {
+      switch(param_3) {
+      case 1:
+        FUN_0040ad78(param_5,param_7);
+        break;
+      case 2:
+      case 6:
+      case 10:
+        *(int *)param_5 = *(int *)param_7;
+        break;
+      case 5:
+        *(short *)param_5 = *(short *)param_7;
+        break;
+      case 7:
+        *(int *)param_5 = *(int *)param_7;
+        *(int *)((int)param_5 + 4) = *(int *)((int)param_7 + 4);
+        break;
+      case 8:
+        for (iVar4 = 8; iVar4 != 0; iVar4 = iVar4 + -1) {
+          *(int *)param_5 = *(int *)param_7;
+          param_7 = (double *)((int)param_7 + 4);
+          param_5 = (double *)((int)param_5 + 4);
+        }
+        *(short *)param_5 = *(short *)param_7;
+        break;
+      case 0xb:
+        *(int *)param_5 = *(int *)param_7;
+        *(int *)((int)param_5 + 4) = *(int *)((int)param_7 + 4);
+        break;
+      case 0xc:
+        *(short *)param_5 = *(short *)param_7;
+        break;
+      case 0x12:
+        *(int *)param_5 = *(int *)param_7;
+        *(int *)((int)param_5 + 4) = *(int *)((int)param_7 + 4);
+      }
+    }
+    break;
+  case 4:
+    switch(param_3) {
+    case 1:
+      iVar4 = FUN_00568514(*(undefined4 *)(param_1 + 0x7ac),param_7,param_5,0,0);
+      if (iVar4 == 1) {
+        FUN_0040ad78(param_5,param_7);
+      }
+      break;
+    case 2:
+    case 6:
+    case 10:
+      iVar4 = FUN_0056788c(*(int *)param_5,*(int *)param_7);
+      *(int *)param_5 = iVar4;
+      break;
+    case 5:
+      sVar3 = FUN_0056793c(*(short *)param_5,*(short *)param_7);
+      *(short *)param_5 = sVar3;
+      break;
+    case 7:
+      FUN_005679bc();
+      *param_5 = (double)in_ST0;
+      break;
+    case 8:
+      FUN_00567004(param_5);
+      FUN_00567004(param_7);
+      FUN_00567954();
+      FUN_00566fe4(param_8,local_2c);
+      piVar5 = local_2c;
+      for (iVar4 = 8; iVar4 != 0; iVar4 = iVar4 + -1) {
+        *(int *)param_5 = *piVar5;
+        piVar5 = piVar5 + (uint)bVar6 * -2 + 1;
+        param_5 = (double *)((int)param_5 + (uint)bVar6 * -8 + 4);
+      }
+      *(short *)param_5 = (short)*piVar5;
+      break;
+    case 0xb:
+      FUN_005679bc();
+      *param_5 = (double)in_ST0;
+      break;
+    case 0xc:
+      sVar3 = FUN_00567924(*(short *)param_5,*(short *)param_7);
+      *(short *)param_5 = sVar3;
+      break;
+    case 0x12:
+      iVar4 = FUN_005678a4();
+      *(int *)param_5 = iVar4;
+      *(int *)((int)param_5 + 4) = extraout_EDX_00;
+    }
+    break;
+  case 5:
+    switch(param_3) {
+    case 2:
+    case 10:
+      *(int *)param_5 = *(int *)param_5 + *(int *)param_7;
+      break;
+    case 5:
+      *param_5 = (double)*(short *)param_7 + *param_5;
+      break;
+    case 6:
+      *param_5 = (double)*(int *)param_7 + *param_5;
+      break;
+    case 7:
+      *param_5 = *param_5 + *param_7;
+      break;
+    case 8:
+      FUN_00567004(param_5);
+      FUN_00567004(param_7);
+      FUN_00566fe4(param_8,local_2c);
+      piVar5 = local_2c;
+      for (iVar4 = 8; iVar4 != 0; iVar4 = iVar4 + -1) {
+        *(int *)param_5 = *piVar5;
+        piVar5 = piVar5 + (uint)bVar6 * -2 + 1;
+        param_5 = (double *)((int)param_5 + (uint)bVar6 * -8 + 4);
+      }
+      *(short *)param_5 = (short)*piVar5;
+      break;
+    case 0xb:
+      *param_5 = *param_5 + *param_7;
+      break;
+    case 0xc:
+      *param_5 = (double)*(ushort *)param_7 + *param_5;
+      break;
+    case 0x12:
+      *param_5 = (double)(longlong)*param_7 + *param_5;
+    }
+    break;
+  case 6:
+    *(int *)param_5 = *(int *)param_5 + 1;
+  }
+  return;
+}
+

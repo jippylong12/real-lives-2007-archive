@@ -1,0 +1,19 @@
+
+bool FUN_00424d50(int param_1)
+
+{
+  char cVar1;
+  char *pcVar2;
+  char *local_14;
+  
+  pcVar2 = *(char **)(param_1 + 0x14);
+  for (local_14 = pcVar2; (*local_14 != '\0' && (*local_14 != '.')); local_14 = local_14 + 1) {
+  }
+  cVar1 = *local_14;
+  if (cVar1 != '\0') {
+    FUN_00404c64(param_1 + 0x10,pcVar2,(int)local_14 - (int)pcVar2);
+    FUN_004050f0(param_1 + 0x14,1,local_14 + (1 - (int)pcVar2));
+  }
+  return cVar1 != '\0';
+}
+

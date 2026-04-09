@@ -1,0 +1,32 @@
+
+LRESULT FUN_00456e28(int param_1)
+
+{
+  char cVar1;
+  HWND pHVar2;
+  UINT UVar3;
+  WPARAM WVar4;
+  LPARAM LVar5;
+  undefined4 local_c;
+  
+  cVar1 = FUN_004970a0(param_1);
+  if (cVar1 == '\0') {
+    local_c = *(LRESULT *)(param_1 + 0x214);
+  }
+  else if (*(char *)(param_1 + 0x208) == '\0') {
+    LVar5 = 0;
+    WVar4 = 0;
+    UVar3 = 0x403;
+    pHVar2 = (HWND)FUN_00496bd0(param_1);
+    local_c = SendMessageA(pHVar2,UVar3,WVar4,LVar5);
+  }
+  else {
+    LVar5 = 0;
+    WVar4 = 0;
+    UVar3 = 0x408;
+    pHVar2 = (HWND)FUN_00496bd0(param_1);
+    local_c = SendMessageA(pHVar2,UVar3,WVar4,LVar5);
+  }
+  return local_c;
+}
+

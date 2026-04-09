@@ -1,0 +1,290 @@
+
+void FUN_00724888(undefined4 param_1)
+
+{
+  undefined1 *puVar1;
+  undefined4 *in_FS_OFFSET;
+  undefined1 uVar2;
+  bool bVar3;
+  undefined4 uVar4;
+  undefined4 uStack_21c;
+  undefined4 uStack_218;
+  undefined1 *puStack_214;
+  undefined1 *puStack_210;
+  undefined1 local_20c [4];
+  undefined1 local_208 [8];
+  undefined1 local_200 [4];
+  undefined1 local_1fc [8];
+  undefined1 local_1f4 [4];
+  undefined1 local_1f0 [8];
+  undefined1 local_1e8 [4];
+  undefined1 local_1e4 [8];
+  undefined1 local_1dc [4];
+  undefined1 local_1d8 [8];
+  undefined1 local_1d0 [4];
+  undefined1 local_1cc [8];
+  undefined1 local_1c4 [4];
+  undefined1 local_1c0 [8];
+  undefined1 local_1b8 [4];
+  undefined1 local_1b4 [8];
+  undefined1 local_1ac [4];
+  undefined1 local_1a8 [8];
+  undefined1 local_1a0 [4];
+  undefined1 local_19c [8];
+  undefined1 local_194 [4];
+  undefined1 local_190 [8];
+  undefined1 local_188 [4];
+  undefined1 local_184 [8];
+  undefined1 local_17c [4];
+  undefined1 local_178 [8];
+  undefined1 local_170 [4];
+  undefined1 local_16c [8];
+  undefined1 local_164 [4];
+  undefined1 local_160 [8];
+  undefined1 local_158 [4];
+  undefined1 local_154 [8];
+  undefined1 local_14c [4];
+  undefined1 local_148 [8];
+  undefined1 local_140 [4];
+  undefined1 local_13c [8];
+  undefined1 local_134 [4];
+  undefined1 local_130 [4];
+  undefined1 local_12c [4];
+  undefined1 local_128 [4];
+  undefined1 local_124 [4];
+  undefined1 local_120 [4];
+  undefined1 local_11c [4];
+  undefined1 local_118 [8];
+  undefined1 local_110 [4];
+  undefined1 local_10c [8];
+  undefined1 local_104 [4];
+  undefined1 local_100 [8];
+  undefined1 local_f8 [4];
+  undefined1 local_f4 [8];
+  undefined1 local_ec [4];
+  undefined1 local_e8 [8];
+  undefined1 local_e0 [4];
+  undefined1 local_dc [8];
+  undefined1 local_d4 [4];
+  undefined1 local_d0 [8];
+  undefined1 local_c8 [4];
+  undefined1 local_c4 [8];
+  undefined1 local_bc [4];
+  undefined1 local_b8 [8];
+  undefined1 local_b0 [4];
+  undefined1 local_ac [8];
+  undefined1 local_a4 [4];
+  undefined1 local_a0 [8];
+  undefined1 local_98 [4];
+  undefined1 local_94 [8];
+  undefined1 local_8c [4];
+  undefined1 local_88 [8];
+  undefined1 local_80 [4];
+  undefined1 local_7c [8];
+  undefined1 local_74 [4];
+  undefined1 local_70 [8];
+  undefined1 local_68 [4];
+  undefined1 local_64 [4];
+  undefined1 local_60 [4];
+  undefined1 local_5c [4];
+  undefined1 local_58 [80];
+  undefined4 local_8;
+  
+  puStack_210 = (undefined1 *)0x7248a5;
+  local_8 = param_1;
+  FUN_004055d0(local_20c,PTR_DAT_006eadd8);
+  uVar2 = 1;
+  puStack_214 = &LAB_00724ebe;
+  uStack_218 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_218;
+  puStack_210 = &stack0xfffffffc;
+  FUN_00404b74(local_20c);
+  FUN_00404b74(local_208);
+  FUN_00404b74(local_200);
+  FUN_00404b74(local_1fc);
+  FUN_00404b74(local_1f4);
+  FUN_00404b74(local_1f0);
+  FUN_00404b74(local_1e8);
+  FUN_00404b74(local_1e4);
+  FUN_00404b74(local_1dc);
+  FUN_00404b74(local_1d8);
+  FUN_00404b74(local_1d0);
+  FUN_00404b74(local_1cc);
+  FUN_00404b74(local_1c4);
+  FUN_00404b74(local_1c0);
+  FUN_00404b74(local_1b8);
+  FUN_00404b74(local_1b4);
+  FUN_00404b74(local_1ac);
+  FUN_00404b74(local_1a8);
+  FUN_00404b74(local_1a0);
+  FUN_00404b74(local_19c);
+  FUN_00404b74(local_194);
+  FUN_00404b74(local_190);
+  FUN_00404b74(local_188);
+  FUN_00404b74(local_184);
+  FUN_00404b74(local_17c);
+  FUN_00404b74(local_178);
+  FUN_00404b74(local_170);
+  FUN_00404b74(local_16c);
+  FUN_00404b74(local_164);
+  FUN_00404b74(local_160);
+  FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x71c),"Hindu");
+  if ((bool)uVar2) {
+    FUN_00404c0c(local_158,
+                 "Hindu Indians have traditionally been organized into castes that indicated their status and role in society. Once born into a caste one remains a part of that caste."
+                );
+    FUN_00404c0c(local_154,
+                 "There are four main castes, or varnas: the Brahmans are the highest caste and traditionally include priests and scholars; the Kshatriyas are the next caste and comprise rulers and warriors; Vaishyas are traditionally merchants and professionals; and Shudras are artisans, laborers and servants. In addition, about 15% of the Hindu population is outside of the caste system and considered lower than the four major castes. These people are traditionally known as \"untouchables\". They have typically have had the dirtiest, most distasteful jobs. The caste system is not as strong as it once was, and untouchables may not be discriminated against according to the Indian constitution. Still, old ways die hard. The life of untouchables is often especially difficult, particularly in the villages.\r\rSources: Encarta 2007 and Worldbook Online."
+                );
+    FUN_00404c0c(local_ec,
+                 "Hindu women make a daily puja (offering) of fruit or flowers at a small shrine in the home."
+                );
+    FUN_00404c0c(local_e8,
+                 "Women are thought to have more power to intercede with the gods. Pujas are also made to local snakes or trees or obscure spirits.\r\rSource: Microsoft Encarta 2007"
+                );
+    FUN_00404b74(local_e0);
+    FUN_00404b74(local_dc);
+  }
+  FUN_00404c0c(local_14c,"Many Indians live together in extended families.");
+  FUN_00404c0c(local_148,
+               "Often three or more generations will share a dwelling. When a woman is married she typically joins her husband\'s family.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_140);
+  FUN_00404b74(local_13c);
+  FUN_00404c0c(local_134,
+               "Human rights violations are fairly common in India, especially toward socially and economically disadvantaged people."
+              );
+  FUN_00404c0c(local_130,
+               "Attacks on \"dalit\" communities (lower castes and untouchables) occur regularly, with apparent support or connivance from government officials. Women are particularly vulnerable. Attacks also occur on people involved in helping those trying to protect the dalit communities. Attacks on Christians and Muslims have occurred and are attributed to groups close to the Bharatiya Janata Party, a nationalist Hindu political party.\r\rSource: Amnesty International, "
+              );
+  FUN_00404c0c(local_12c,"web.amnesty.org/report2006");
+  if (*(char *)(*(int *)PTR_DAT_008de32c + 0x7d5) == '\0') {
+    FUN_00404c0c(local_128,"Indian villages are typically fairly small - 100 to 200 families.");
+    FUN_00404c0c(local_124,
+                 "Village families do not usually live on their farms, except in the states of Kerala and Bengal. Instead, homes are grouped together and farmworkers walk to their fields each day. Whereas in the past Indian villages were often isolated, nowadays they are typically served by paved roads and electricity. Village men work primarily in the fields and women in the home, except during harvest, when the entire family is needed in the fields. Women fetch water, prepare meals, clean, and take care of animals.\r\rSources: Encarta 2007 and Worldbook Online, "
+                );
+    FUN_00404b74(local_120);
+  }
+  FUN_00404c0c(local_11c,
+               "Traditional clothing for most Indians consists of a simple draped cloth, a sari for women and a dhoti for men, along with a shirt or blouse, though most Indian men now where western-style clothing."
+              );
+  FUN_00404c0c(local_118,
+               "Women\'s saris are usually made from a single rectangular piece of cloth 5 or 6 meters long. The loose end is draped over the shoulder or worn over the head. Young, unmarried girls typically wear a shalwar - long flowing trousers. Men\'s dhotis are usually white, among Hindus, or colored, among Muslims. The dhoti is either drawn up and tucked in to form loose trousers, or worn like a long skirt.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_110,
+               "Life can be extremely difficult for India\'s poor and lower castes and untouchables. Improving one\'s lot can be difficult or impossible."
+              );
+  FUN_00404c0c(local_10c,
+               "Social movement remains very difficult in India. Lower castes and marginal groups, such as tribal people and Muslims, are usually poor. The poor in India find it more difficult to obtain an education, are more susceptible to disease, and are often exploited and physically abused by those who control their livelihoods.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_104,
+               "Despite the fact that India has had a female prime minister (Indira Gandhi), India\'s women face considerable discrimination."
+              );
+  FUN_00404c0c(local_100,
+               "Women are rare in senior business positions in India. There are also few female professionals. The percentage of women in political or administrative positions remains low. The traditional prejudice against girls and their comparative lack of educational opportunities contributes to this problem.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_f8,"Most Indians are Hindu, with Muslims the second largest group.");
+  FUN_00404c0c(local_f4,
+               "82% of Indians are Hindu. Muslims make up about 12% of the population and are concentrated in cities. Christians are 2.3% of the population, concentrated in southern India. Sikhs are 2%, primarily in rural portions of the Punjab. Buddhists are 0.7% of the population and Jains 0.4%. Zoroastrians (Parsis) and Jews are also found in smaller numbers in India.\r\rSource: Microsoft Encarta 2007"
+              );
+  FUN_00404b74(local_d4);
+  FUN_00404b74(local_d0);
+  FUN_00404b74(local_c8);
+  FUN_00404b74(local_c4);
+  FUN_00404b74(local_bc);
+  FUN_00404b74(local_b8);
+  FUN_00404b74(local_b0);
+  FUN_00404b74(local_ac);
+  FUN_00404c0c(local_a4,"India has three seasons, the cool, the hot, and the rainy season.");
+  FUN_00404c0c(local_a0,
+               "India\'s cool season lasts from October until February. The foothills of the Himalayas receive snow during this time. In other parts of India, daytime temperatures might be pleasantly warm, but night-time temperatures sometimes drop below freezing. The hot season lasts from March until June. During this time many parts of India become dry and dusty. Daytime temperatures can reach 115 degrees Fahrenheit. During the rainy season, from June until September, the monsoon brings much welcome rain. If the monsoon is delayed, many Indian peasants have difficulty growing adequate food.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_98,
+               "Most village homes in India are made from mud and straw and have earthen floors. Wealthy villagers sometimes have more elaborate dwellings of brick or concrete. Houses vary in the cities, from elaborate, richly appointed dwellings to shanties. "
+              );
+  FUN_00404c0c(local_94,
+               "While larger villages and cities have running water, most rural Indians and shanty-town dwellers have to collect water from a local stream, pond, or well. In areas without electricity, kerosene lanterns are used to provide lighting. Many Indians sleep out of doors. Beds are typically cots of woven rope or string. Poorer Indians cook on a chula, a clay oven that burns coal.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_8c,"Rice and lentils are India\'s staple foods.");
+  FUN_00404c0c(local_88,
+               "In southern India rice is the staple grain while in the north rice is supplemented and sometimes replaced by various flat breads, such as Pooris, Chapatis, and Nan. Dal (lentil soup) is common throughout India often mixed with various vegetables and flavored with combinations of spices. Various curries are also common, often served with yogurt. Many Indians are vegetarians. Hindus avoid eating beef and Muslims avoid pork.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_80);
+  FUN_00404b74(local_7c);
+  FUN_00404c0c(local_74,"India\'s most popular sport is cricket.");
+  FUN_00404c0c(local_70,
+               "Following cricket in popularity among Indians are field hockey and soccer. Chess and backgammon are popular board games in India.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_68,
+               "Nonviolent resistance to British colonialism under Mohandas Gandhi and Jawaharlal Nehru led to independence in 1947."
+              );
+  FUN_00404c0c(local_64,
+               "The subcontinent was divided into the secular state of India and the smaller Muslim state of Pakistan. A third war between the two countries in 1971 resulted in East Pakistan becoming the separate nation of Bangladesh. Fundamental concerns in India include the ongoing dispute with Pakistan over Kashmir, massive overpopulation, environmental degradation, extensive poverty, and ethnic strife, all this despite impressive gains in economic investment and output.\r\rQuote from: World Factbook 2007, "
+              );
+  FUN_00404c0c(local_60,"education.yahoo.com/reference/factbook/in/");
+  FUN_00404c0c(local_5c,
+               "India is a country of great geographical contrasts and includes high mountains, jungles, great rivers and their flood plains, and deserts."
+              );
+  FUN_00404c0c(local_58,
+               "The Himalaya mountains form India\'s northern border with China and Pakistan. In the western states of Gujarat and Rajasthan there is a vast desert. Parts of eastern India receive the highest rainfall in the world (at Charapunji). Central India consists of a vast plain and includes the great Ganges, and parts of the Indus and Brahmaputra rivers, while southern India is dominated by the Deccan plateau, guarded on either side by the Eastern and Western Ghats mountains.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  uStack_21c = 0x724cbe;
+  FUN_006eb200(local_8,local_20c);
+  if ((*(char *)(*(int *)PTR_DAT_008de32c + 0x6c5) != '\0') &&
+     (bVar3 = *(int *)(*(int *)PTR_DAT_008de32c + 8) == 2, bVar3)) {
+    uStack_21c = 0x724cf2;
+    FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x71c),"Hindu");
+    if ((bVar3) && (*(char *)(*(int *)PTR_DAT_008de32c + 0x97) == '\0')) {
+      uStack_21c = 0;
+      FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,
+                   "A right of passage (samskara) ceremony occurs when a young Hindu boy\'s hair is first cut."
+                   ,"Source: Microsoft Encarta 2007");
+      *(undefined1 *)(*(int *)PTR_DAT_008de32c + 0x97) = 1;
+    }
+  }
+  if ((*(char *)(*(int *)PTR_DAT_008de32c + 0x6c5) == '\0') &&
+     (bVar3 = *(int *)(*(int *)PTR_DAT_008de32c + 8) == 0xc, bVar3)) {
+    FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x71c),"Hindu");
+    if ((bVar3) && (*(char *)(*(int *)PTR_DAT_008de32c + 0x98) == '\0')) {
+      FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,
+                   "A right of passage (samskara) ceremony occurs to purify Hindu girls after their first menstruation."
+                   ,"Source: Microsoft Encarta 2007",0);
+      *(undefined1 *)(*(int *)PTR_DAT_008de32c + 0x98) = 1;
+    }
+  }
+  if ((((*(int *)(*(int *)PTR_DAT_008de32c + 0xd4) != 0) &&
+       (*(int *)(*(int *)(*(int *)PTR_DAT_008de32c + 0xd4) + 0x618) == 0)) ||
+      ((*(int *)(*(int *)PTR_DAT_008de32c + 0x6c8) != 0 &&
+       (*(int *)(*(int *)(*(int *)PTR_DAT_008de32c + 0x6c8) + 0x618) == 0)))) &&
+     (*(char *)(*(int *)PTR_DAT_008de32c + 0x9b) == '\0')) {
+    FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,"Hindus are generally cremated at death.",
+                 "If possible, the ashes of the deceased are sprinkled over a holy river.",0);
+    *(undefined1 *)(*(int *)PTR_DAT_008de32c + 0x9b) = 1;
+  }
+  if (((*(char *)(*(int *)PTR_DAT_008de32c + 0xbc) != '\0') &&
+      (*(char *)(*(int *)PTR_DAT_008de32c + 0x6c6) == '\0')) &&
+     (bVar3 = *(char *)(*(int *)PTR_DAT_008de32c + 0x9d) == '\0', bVar3)) {
+    uVar4 = 0x724e5f;
+    FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x71c),"Hindu");
+    if (bVar3) {
+      uVar4 = 0;
+      FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,
+                   "Hindu weddings are typically very elaborate and often quite expensive.",
+                   "The first step once the families and the couple agree to an engagement is to go to a priest. The priest consults horoscopes to determine if the couple is compatible. The priest will also select an appropriate day for the wedding. Next there is a \"thaka\" in which the bride\'s family visits the groom\'s to give sweets. There rings are exchanged and the wedding day is announced. In the days preceding the wedding, bride and groom take part in several ceremonies separate from each other, during which they each receive \"kangans\" (bracelets) and take part in rituals involving \"mendhi\" (henna) decorations. The formal engagement actually takes place on the wedding day morning. Gifts are given to the groom\'s family by the bride\'s family. In the evening the groom gets a turban and crown and garlands of flowers and money. The groom and his entourage then proceed to the wedding with the groom typically riding a mare. The bride\'s brothers and uncles accompany the groom to a thrown-like chair. The bride appears with a garland of flowers and she and the groom exchange garlands. The final wedding ceremony takes place very late at night when bride and groom circle a fire seven time. After the seven rounds the couple is married."
+                   ,0);
+    }
+    uStack_21c = 0;
+    FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,
+                 "Most Indian marriages are arranged by the parents.",
+                 "Love marriages do occur in India, but marriage is seen more as an alliance between families than as a relationship of love between two people. Although dowries are illegal in India, it is still common for the bride\'s family to make a large payment in money or goods to the groom\'s family. This is often quite a burden to the family of the bride. Elaborate weddings and traditional dowries contribute to the poverty of poor Indians and contribute to prejudice and sometimes the murder or abortion of female babies or family neglect of girls.\r\rSources: Encarta 2007 and Worldbook Online."
+                 ,uVar4);
+    *(undefined1 *)(*(int *)PTR_DAT_008de32c + 0x9d) = 1;
+  }
+  puVar1 = puStack_214;
+  *in_FS_OFFSET = uStack_21c;
+  puStack_214 = &LAB_00724ec5;
+  uStack_218 = 0x724ebd;
+  FUN_004056a0(local_20c,PTR_DAT_006eadd8,puVar1);
+  return;
+}
+

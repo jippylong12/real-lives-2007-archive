@@ -1,0 +1,12 @@
+
+HWND __stdcall GetLastActivePopup(HWND hWnd)
+
+{
+  HWND pHVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x00407e14. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  pHVar1 = GetLastActivePopup(hWnd);
+  return pHVar1;
+}
+

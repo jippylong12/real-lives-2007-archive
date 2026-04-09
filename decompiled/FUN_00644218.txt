@@ -1,0 +1,30 @@
+
+undefined4 FUN_00644218(int param_1)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  int iVar3;
+  int iVar4;
+  undefined4 uVar5;
+  
+  if ((*(byte *)(param_1 + 0x3b) & 4) == 0) {
+    iVar3 = FUN_0042ed94(*(undefined4 *)(param_1 + 0x20));
+    FUN_00643df8(param_1);
+    iVar4 = FUN_0042ed94();
+    if (iVar3 != iVar4) {
+      uVar1 = *(undefined4 *)(*(int *)(param_1 + 0x20) + 8);
+      uVar2 = *(undefined4 *)(*(int *)(param_1 + 0x20) + 0xc);
+      iVar3 = *(int *)(param_1 + 0x20);
+      *(undefined4 *)(iVar3 + 8) = 0;
+      *(undefined4 *)(iVar3 + 0xc) = 0;
+      uVar5 = FUN_00643df8(param_1);
+      (**(code **)(**(int **)(param_1 + 0x20) + 8))(*(int **)(param_1 + 0x20),uVar5);
+      iVar3 = *(int *)(param_1 + 0x20);
+      *(undefined4 *)(iVar3 + 8) = uVar1;
+      *(undefined4 *)(iVar3 + 0xc) = uVar2;
+    }
+  }
+  return *(undefined4 *)(param_1 + 0x20);
+}
+

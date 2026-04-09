@@ -1,0 +1,13 @@
+
+void FUN_004a5cb4(void)
+
+{
+  int in_stack_0000000c;
+  
+  FUN_004a5bd0();
+                    /* WARNING: Could not recover jumptable at 0x004a5cde. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (**(code **)(&DAT_004a5ce5 + (uint)*(byte *)(in_stack_0000000c + 4) * 4))();
+  return;
+}
+

@@ -1,0 +1,7 @@
+
+bool FUN_004aeaa0(int param_1,byte param_2)
+
+{
+  return (*(byte *)(param_1 + 0x9c + ((int)(uint)param_2 >> 3)) >> (param_2 & 7) & 1) != 0;
+}
+

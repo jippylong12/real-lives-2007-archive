@@ -1,0 +1,35 @@
+
+void FUN_0056809c(undefined4 param_1,undefined4 param_2)
+
+{
+  undefined1 *puVar1;
+  LPCSTR lpNewFileName;
+  LPCSTR lpExistingFileName;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_22c;
+  undefined1 *puStack_228;
+  undefined1 *puStack_224;
+  undefined4 local_218;
+  undefined4 local_214;
+  undefined1 local_20e [261];
+  undefined1 local_109 [261];
+  
+  puStack_224 = &stack0xfffffffc;
+  local_218 = 0;
+  local_214 = 0;
+  puStack_228 = &LAB_00568130;
+  uStack_22c = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_22c;
+  FUN_00404dd8(&local_214,param_2);
+  lpNewFileName = (LPCSTR)FUN_0040ae00(local_20e,local_214);
+  FUN_00404dd8(&local_218,param_1);
+  lpExistingFileName = (LPCSTR)FUN_0040ae00(local_109,local_218);
+  MoveFileA(lpExistingFileName,lpNewFileName);
+  puVar1 = puStack_224;
+  *in_FS_OFFSET = uStack_22c;
+  puStack_224 = &LAB_00568137;
+  puStack_228 = (undefined1 *)0x56812f;
+  FUN_00404b98(&local_218,2,puVar1);
+  return;
+}
+

@@ -1,0 +1,23 @@
+
+int FUN_00436154(int param_1,int param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 local_c;
+  
+  FUN_00435a88(param_1,param_1);
+  iVar1 = *(int *)(param_1 + 0x28);
+  if ((param_2 < 0) || (*(int *)(iVar1 + 0x20) <= param_2)) {
+    FUN_00430728(PTR_PTR_008deb4c);
+  }
+  FUN_00436274(param_1);
+  GdiFlush();
+  local_c = param_2;
+  if (0 < *(int *)(iVar1 + 0x38)) {
+    local_c = (*(int *)(iVar1 + 0x38) - param_2) + -1;
+  }
+  iVar2 = FUN_00430a58(*(undefined4 *)(iVar1 + 0x34),*(undefined2 *)(iVar1 + 0x3e),0x20);
+  return iVar2 * local_c + *(int *)(iVar1 + 0x2c);
+}
+

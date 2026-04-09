@@ -1,0 +1,13 @@
+
+bool FUN_00545af4(int param_1)
+
+{
+  char cVar1;
+  
+  cVar1 = FUN_00580dec(*(undefined4 *)(param_1 + 0x4c));
+  if (cVar1 == '\0') {
+    FUN_00545b34(param_1);
+  }
+  return cVar1 != '\0';
+}
+

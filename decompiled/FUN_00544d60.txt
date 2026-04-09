@@ -1,0 +1,24 @@
+
+void FUN_00544d60(int param_1)
+
+{
+  int *piVar1;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_1c;
+  undefined1 *puStack_18;
+  undefined1 *puStack_14;
+  
+  puStack_14 = &stack0xfffffffc;
+  piVar1 = *(int **)(param_1 + 0x40);
+  if ((piVar1 != (int *)0x0) && ((char)piVar1[0x20] != '\0')) {
+    piVar1[0x17] = param_1;
+    piVar1[0x16] = (int)&DAT_00544cb4;
+    puStack_18 = &LAB_00544d9f;
+    uStack_1c = *in_FS_OFFSET;
+    *in_FS_OFFSET = &uStack_1c;
+    (**(code **)(*piVar1 + 0x40))();
+    *in_FS_OFFSET = uStack_1c;
+  }
+  return;
+}
+

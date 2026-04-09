@@ -1,0 +1,37 @@
+
+void FUN_004945d8(int *param_1,int param_2)
+
+{
+  char cVar1;
+  undefined4 uVar2;
+  HBRUSH hbr;
+  undefined4 uVar3;
+  undefined4 uVar4;
+  undefined4 uVar5;
+  RECT local_20;
+  undefined4 local_10;
+  int local_c;
+  int *local_8;
+  
+  local_c = param_2;
+  local_8 = param_1;
+  local_10 = FUN_00460524();
+  cVar1 = FUN_00460650(local_10);
+  if (((cVar1 == '\0') || (local_8[0xc] == 0)) || ((*(byte *)((int)local_8 + 0x52) & 4) == 0)) {
+    if (((char)local_8[0x7e] == '\0') || (*(int *)(local_c + 4) == *(int *)(local_c + 8))) {
+      hbr = (HBRUSH)FUN_0042f778(local_8[0x5c]);
+      (**(code **)(*local_8 + 0x44))(local_8,&local_20);
+      FillRect(*(HDC *)(local_c + 4),&local_20,hbr);
+    }
+  }
+  else {
+    uVar5 = 0;
+    uVar4 = 0;
+    uVar3 = 0;
+    uVar2 = FUN_00496bd0(local_8);
+    FUN_0046084c(local_10,uVar2,*(undefined4 *)(local_c + 4),uVar3,uVar4,uVar5);
+  }
+  *(undefined4 *)(local_c + 0xc) = 1;
+  return;
+}
+

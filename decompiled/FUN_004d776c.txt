@@ -1,0 +1,30 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+undefined4 FUN_004d776c(int param_1)
+
+{
+  char cVar1;
+  undefined1 uVar2;
+  undefined3 uVar3;
+  
+  if (((DAT_004d77e0 == (*(ushort *)(param_1 + 0x248) & _DAT_004d77dc)) &&
+      (*(char *)(param_1 + 0x28d) != '\0')) && ((*(byte *)(param_1 + 0x1c) & 0x10) == 0)) {
+    cVar1 = FUN_004970a0(param_1);
+    if (cVar1 != '\0') {
+      if ((*(byte *)(param_1 + 0x249) & 0x20) == 0) {
+        param_1 = FUN_004d77e4(param_1);
+        if ((char)param_1 == '\0') goto LAB_004d77cb;
+      }
+      uVar3 = (undefined3)((uint)param_1 >> 8);
+      uVar2 = 1;
+      goto LAB_004d77d1;
+    }
+  }
+LAB_004d77cb:
+  uVar2 = 0;
+  uVar3 = 0;
+LAB_004d77d1:
+  return CONCAT31(uVar3,uVar2);
+}
+

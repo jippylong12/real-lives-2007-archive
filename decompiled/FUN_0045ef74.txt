@@ -1,0 +1,23 @@
+
+undefined1 FUN_0045ef74(int param_1,undefined4 param_2,char param_3)
+
+{
+  undefined1 local_e;
+  char local_d;
+  undefined4 local_c;
+  int local_8;
+  
+  local_e = 1;
+  local_d = param_3;
+  local_c = param_2;
+  local_8 = param_1;
+  if ((param_3 == '\0') && (*(short *)(param_1 + 0x27a) != 0)) {
+    (**(code **)(param_1 + 0x278))(*(undefined4 *)(param_1 + 0x27c),param_1,param_2,&local_e);
+  }
+  if (*(short *)(local_8 + 0x26a) != 0) {
+    (**(code **)(local_8 + 0x268))
+              (*(undefined4 *)(local_8 + 0x26c),local_8,local_c,&local_e,local_d);
+  }
+  return local_e;
+}
+

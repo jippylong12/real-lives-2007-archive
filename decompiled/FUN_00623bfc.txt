@@ -1,0 +1,218 @@
+
+void FUN_00623bfc(undefined4 param_1,char param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  uint uVar3;
+  
+  DAT_008e0d90 = 0x3a;
+  DAT_008e0d94 = 0x33;
+  DAT_008e0d8c = 0x3e;
+  FUN_00404bc8(&DAT_008e042c,"Alfred");
+  FUN_00404bc8(&DAT_008e0430,"Anders");
+  FUN_00404bc8(&DAT_008e0434,"Anton");
+  FUN_00404bc8(&DAT_008e0438,&DAT_006246fc);
+  FUN_00404bc8(&DAT_008e043c,&DAT_0062470c);
+  FUN_00404bc8(&DAT_008e0440,"Arvid");
+  FUN_00404bc8(&DAT_008e0444,"Bernt");
+  FUN_00404bc8(&DAT_008e0448,"Bjorn");
+  FUN_00404bc8(&DAT_008e044c,&DAT_0062474c);
+  FUN_00404bc8(&DAT_008e0450,"Edvard");
+  FUN_00404bc8(&DAT_008e0454,"Einar");
+  FUN_00404bc8(&DAT_008e0458,&DAT_00624778);
+  FUN_00404bc8(&DAT_008e045c,"Espen");
+  FUN_00404bc8(&DAT_008e0460,"Fritjof");
+  FUN_00404bc8(&DAT_008e0464,"Frode");
+  FUN_00404bc8(&DAT_008e0468,"Georg");
+  FUN_00404bc8(&DAT_008e046c,&DAT_006247c8);
+  FUN_00404bc8(&DAT_008e0470,"Gunnar");
+  FUN_00404bc8(&DAT_008e0474,"Hakon");
+  FUN_00404bc8(&DAT_008e0478,"Halvard");
+  FUN_00404bc8(&DAT_008e047c,&DAT_00624808);
+  FUN_00404bc8(&DAT_008e0480,&DAT_00624808);
+  FUN_00404bc8(&DAT_008e0484,"Harald");
+  FUN_00404bc8(&DAT_008e0488,"Henrik");
+  FUN_00404bc8(&DAT_008e048c,&DAT_00624838);
+  FUN_00404bc8(&DAT_008e0490,"Jakob");
+  FUN_00404bc8(&DAT_008e0494,&DAT_00624858);
+  FUN_00404bc8(&DAT_008e0498,"Joakim");
+  FUN_00404bc8(&DAT_008e049c,&DAT_00624874);
+  FUN_00404bc8(&DAT_008e04a0,"Kjell");
+  FUN_00404bc8(&DAT_008e04a4,&DAT_00624894);
+  FUN_00404bc8(&DAT_008e04a8,"Kristen");
+  FUN_00404bc8(&DAT_008e04ac,&DAT_006248b4);
+  FUN_00404bc8(&DAT_008e04b0,&DAT_006248c4);
+  FUN_00404bc8(&DAT_008e04b4,"Lennart");
+  FUN_00404bc8(&DAT_008e04b8,"Ludvik");
+  FUN_00404bc8(&DAT_008e04bc,"Mikkel");
+  FUN_00404bc8(&DAT_008e04c0,"Morten");
+  FUN_00404bc8(&DAT_008e04c4,"Niels");
+  FUN_00404bc8(&DAT_008e04c8,&DAT_00624924);
+  FUN_00404bc8(&DAT_008e04cc,"Osvald");
+  FUN_00404bc8(&DAT_008e04d0,"Oyvind");
+  FUN_00404bc8(&DAT_008e04d4,&DAT_00624954);
+  FUN_00404bc8(&DAT_008e04d8,"Peder");
+  FUN_00404bc8(&DAT_008e04dc,&DAT_00624974);
+  FUN_00404bc8(&DAT_008e04e0,"Reder");
+  FUN_00404bc8(&DAT_008e04e4,"Rikard");
+  FUN_00404bc8(&DAT_008e04e8,"Roald");
+  FUN_00404bc8(&DAT_008e04ec,&DAT_006249b0);
+  FUN_00404bc8(&DAT_008e04f0,"Sigurd");
+  FUN_00404bc8(&DAT_008e04f4,"Stein");
+  FUN_00404bc8(&DAT_008e04f8,&DAT_006249e0);
+  FUN_00404bc8(&DAT_008e04fc,"Thomas");
+  FUN_00404bc8(&DAT_008e0500,&DAT_00624a00);
+  FUN_00404bc8(&DAT_008e0504,"Torstein");
+  FUN_00404bc8(&DAT_008e0508,"Torvald");
+  FUN_00404bc8(&DAT_008e050c,&DAT_00624a30);
+  FUN_00404bc8(&DAT_008e0510,"Valdemer");
+  FUN_00404bc8(&DAT_008dff7c,"Agata");
+  FUN_00404bc8(&DAT_008dff80,&DAT_00624a60);
+  FUN_00404bc8(&DAT_008dff84,"Anna-Maria");
+  FUN_00404bc8(&DAT_008dff88,"Anne-Lise");
+  FUN_00404bc8(&DAT_008dff8c,"Astrid");
+  FUN_00404bc8(&DAT_008dff90,"Bente");
+  FUN_00404bc8(&DAT_008dff94,"Berte");
+  FUN_00404bc8(&DAT_008dff98,"Birgitte");
+  FUN_00404bc8(&DAT_008dff9c,"Borghild");
+  FUN_00404bc8(&DAT_008dffa0,&DAT_00624af0);
+  FUN_00404bc8(&DAT_008dffa4,&DAT_00624b00);
+  FUN_00404bc8(&DAT_008dffa8,"Elisabet");
+  FUN_00404bc8(&DAT_008dffac,&DAT_00624b24);
+  FUN_00404bc8(&DAT_008dffb0,&DAT_006247c8);
+  FUN_00404bc8(&DAT_008dffb4,&DAT_00624b34);
+  FUN_00404bc8(&DAT_008dffb8,"Gudrun");
+  FUN_00404bc8(&DAT_008dffbc,"Haldis");
+  FUN_00404bc8(&DAT_008dffc0,"Helge");
+  FUN_00404bc8(&DAT_008dffc4,"Hilda");
+  FUN_00404bc8(&DAT_008dffc8,"Inger");
+  FUN_00404bc8(&DAT_008dffcc,"Johanna");
+  FUN_00404bc8(&DAT_008dffd0,"Jorun");
+  FUN_00404bc8(&DAT_008dffd4,"Juliane");
+  FUN_00404bc8(&DAT_008dffd8,&DAT_00624bc0);
+  FUN_00404bc8(&DAT_008dffdc,"Karolina");
+  FUN_00404bc8(&DAT_008dffe0,"Katrine");
+  FUN_00404bc8(&DAT_008dffe4,"Kirsten");
+  FUN_00404bc8(&DAT_008dffe8,"Kristianna");
+  FUN_00404bc8(&DAT_008dffec,"Lillian");
+  FUN_00404bc8(&DAT_008dfff0,&DAT_00624c28);
+  FUN_00404bc8(&DAT_008dfff4,"Maren");
+  FUN_00404bc8(&DAT_008dfff8,"Maria");
+  FUN_00404bc8(&DAT_008dfffc,"Marianne");
+  FUN_00404bc8(&DAT_008e0000,"Marta");
+  FUN_00404bc8(&DAT_008e0004,"Matilda");
+  FUN_00404bc8(&DAT_008e0008,&DAT_00624c88);
+  FUN_00404bc8(&DAT_008e000c,&DAT_00624c94);
+  FUN_00404bc8(&DAT_008e0010,"Petra");
+  FUN_00404bc8(&DAT_008e0014,"Rakel");
+  FUN_00404bc8(&DAT_008e0018,"Randi");
+  FUN_00404bc8(&DAT_008e001c,"Rebekka");
+  FUN_00404bc8(&DAT_008e0020,&DAT_00624ce4);
+  FUN_00404bc8(&DAT_008e0024,"Signe");
+  FUN_00404bc8(&DAT_008e0028,"Sigrid");
+  FUN_00404bc8(&DAT_008e002c,"Sigrun");
+  FUN_00404bc8(&DAT_008e0030,"Sofia");
+  FUN_00404bc8(&DAT_008e0034,&DAT_00624d34);
+  FUN_00404bc8(&DAT_008e0038,&DAT_00624d44);
+  FUN_00404bc8(&DAT_008e003c,"Ulrika");
+  FUN_00404bc8(&DAT_008e0040,"Veronika");
+  FUN_00404bc8(&DAT_008e0044,"Vilhelmina");
+  FUN_00404bc8(&DAT_008e08dc,&DAT_00624d8c);
+  FUN_00404bc8(&DAT_008e08e0,"Aasgaard");
+  FUN_00404bc8(&DAT_008e08e4,"Abrahamsen");
+  FUN_00404bc8(&DAT_008e08e8,"Amundsen");
+  FUN_00404bc8(&DAT_008e08ec,"Andersen");
+  FUN_00404bc8(&DAT_008e08f0,"Andreassen");
+  FUN_00404bc8(&DAT_008e08f4,"Arnesen");
+  FUN_00404bc8(&DAT_008e08f8,"Bakken");
+  FUN_00404bc8(&DAT_008e08fc,&DAT_00624e1c);
+  FUN_00404bc8(&DAT_008e0900,"Birkeland");
+  FUN_00404bc8(&DAT_008e0908,"Bjornstad");
+  FUN_00404bc8(&DAT_008e090c,"Brovik");
+  FUN_00404bc8(&DAT_008e0910,"Christiansen");
+  FUN_00404bc8(&DAT_008e0914,&DAT_00624e7c);
+  FUN_00404bc8(&DAT_008e0918,"Danielsen");
+  FUN_00404bc8(&DAT_008e091c,"Eggen");
+  FUN_00404bc8(&DAT_008e0920,"Elvsted");
+  FUN_00404bc8(&DAT_008e0924,"Eriksen");
+  FUN_00404bc8(&DAT_008e0928,&DAT_00624ed0);
+  FUN_00404bc8(&DAT_008e092c,"Fredricksen");
+  FUN_00404bc8(&DAT_008e0930,"Grieg");
+  FUN_00404bc8(&DAT_008e0934,"Grodas");
+  FUN_00404bc8(&DAT_008e0938,"Groenvold");
+  FUN_00404bc8(&DAT_008e093c,"Gundersen");
+  FUN_00404bc8(&DAT_008e0940,"Hagen");
+  FUN_00404bc8(&DAT_008e0944,"Halvorsen");
+  FUN_00404bc8(&DAT_008e0948,"Hansen");
+  FUN_00404bc8(&DAT_008e094c,"Helgeland");
+  FUN_00404bc8(&DAT_008e0950,"Henriksen");
+  FUN_00404bc8(&DAT_008e0954,"Heyerdahl");
+  FUN_00404bc8(&DAT_008e0958,"Ibsen");
+  FUN_00404bc8(&DAT_008e095c,"Isaksen");
+  FUN_00404bc8(&DAT_008e0960,"Jorgensen");
+  FUN_00404bc8(&DAT_008e0964,"Jakobsen");
+  FUN_00404bc8(&DAT_008e0968,"Jensen");
+  FUN_00404bc8(&DAT_008e096c,"Karlsen");
+  FUN_00404bc8(&DAT_008e0970,"Knudsen");
+  FUN_00404bc8(&DAT_008e0974,"Kristensen");
+  FUN_00404bc8(&DAT_008e0978,"Larsen");
+  FUN_00404bc8(&DAT_008e097c,"Leonhardsen");
+  FUN_00404bc8(&DAT_008e0980,&DAT_00625058);
+  FUN_00404bc8(&DAT_008e0984,"Lindahl");
+  FUN_00404bc8(&DAT_008e0988,&DAT_00625078);
+  FUN_00404bc8(&DAT_008e098c,"Malmstrom");
+  FUN_00404bc8(&DAT_008e0990,"Manders");
+  FUN_00404bc8(&DAT_008e0994,"Martinsen");
+  FUN_00404bc8(&DAT_008e0998,"Mathiesen");
+  FUN_00404bc8(&DAT_008e099c,"Mikkelsen");
+  FUN_00404bc8(&DAT_008e09a0,"Neilsen");
+  FUN_00404bc8(&DAT_008e09a4,"Nilsen");
+  FUN_00404bc8(&DAT_008e09a8,"Nyberg");
+  FUN_00404bc8(&DAT_008e09ac,"Olsen");
+  FUN_00404bc8(&DAT_008e09b0,"Paulsen");
+  FUN_00404bc8(&DAT_008e09b4,"Pedersen");
+  FUN_00404bc8(&DAT_008e09b8,"Rasmussen");
+  FUN_00404bc8(&DAT_008e09bc,"Rodahl");
+  FUN_00404bc8(&DAT_008e09c0,"Simonsen");
+  FUN_00404bc8(&DAT_008e09c4,"Slovgaard");
+  FUN_00404bc8(&DAT_008e09c8,"Solskaer");
+  FUN_00404bc8(&DAT_008e09cc,"Strand");
+  FUN_00404bc8(&DAT_008e09d0,"Svensen");
+  if (param_2 == '\0') {
+    iVar1 = FUN_00403368(DAT_008e0d94);
+    iVar2 = iVar1 + 1;
+    if (SCARRY4(iVar1,1)) {
+      iVar2 = thunk_FUN_00402974();
+    }
+    uVar3 = iVar2 - 1;
+    if (299 < uVar3) {
+      uVar3 = thunk_FUN_00402974();
+    }
+    FUN_00404bc8(&DAT_008e0d98,(&DAT_008dff78)[uVar3 + 1]);
+  }
+  else {
+    iVar1 = FUN_00403368(DAT_008e0d90);
+    iVar2 = iVar1 + 1;
+    if (SCARRY4(iVar1,1)) {
+      iVar2 = thunk_FUN_00402974();
+    }
+    uVar3 = iVar2 - 1;
+    if (299 < uVar3) {
+      uVar3 = thunk_FUN_00402974();
+    }
+    FUN_00404bc8(&DAT_008e0d98,*(undefined4 *)(&DAT_008e0428 + (uVar3 + 1) * 4));
+  }
+  iVar1 = FUN_00403368(DAT_008e0d8c);
+  iVar2 = iVar1 + 1;
+  if (SCARRY4(iVar1,1)) {
+    iVar2 = thunk_FUN_00402974();
+  }
+  uVar3 = iVar2 - 1;
+  if (299 < uVar3) {
+    uVar3 = thunk_FUN_00402974();
+  }
+  FUN_00404bc8(&DAT_008e0d9c,*(undefined4 *)(&DAT_008e08d8 + (uVar3 + 1) * 4));
+  return;
+}
+

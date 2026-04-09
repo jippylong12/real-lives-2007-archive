@@ -1,0 +1,52 @@
+
+void FUN_004d6ee4(int *param_1,RECT *param_2,char param_3)
+
+{
+  bool bVar1;
+  char cVar2;
+  BOOL BVar3;
+  HWND pHVar4;
+  int cy;
+  int cx;
+  HWND hWndInsertAfter;
+  LONG X;
+  LONG Y;
+  UINT uFlags;
+  
+  BVar3 = IsRectEmpty(param_2);
+  if (BVar3 != 0) {
+    FUN_004d6e70(param_1);
+    return;
+  }
+  (**(code **)(*param_1 + 0x94))();
+  if (param_3 == '\0') {
+    pHVar4 = (HWND)FUN_00496bd0(param_1);
+    BVar3 = IsWindowVisible(pHVar4);
+    if (BVar3 != 0) {
+      bVar1 = false;
+      goto LAB_004d6f37;
+    }
+  }
+  bVar1 = true;
+LAB_004d6f37:
+  FUN_004d6dd8(param_1);
+  uFlags = 0x48;
+  cy = param_2->bottom - param_2->top;
+  cx = param_2->right - param_2->left;
+  Y = param_2->top;
+  X = param_2->left;
+  hWndInsertAfter = (HWND)0x0;
+  pHVar4 = (HWND)FUN_00496bd0(param_1);
+  SetWindowPos(pHVar4,hWndInsertAfter,X,Y,cx,cy,uFlags);
+  (**(code **)(*param_1 + 0xfc))();
+  if (bVar1) {
+    FUN_004d6dd8(param_1);
+  }
+  cVar2 = FUN_00403f5c(param_1[0x90]);
+  if (cVar2 != '\0') {
+    pHVar4 = (HWND)FUN_00496bd0(param_1);
+    SetFocus(pHVar4);
+  }
+  return;
+}
+

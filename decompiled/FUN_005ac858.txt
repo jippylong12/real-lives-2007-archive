@@ -1,0 +1,54 @@
+
+undefined4 FUN_005ac858(int param_1,undefined4 param_2,int *param_3)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int iVar3;
+  int iVar4;
+  undefined1 local_1020;
+  undefined1 local_101f [15];
+  int iStack_1010;
+  int local_15;
+  
+  local_1020 = 0;
+  *param_3 = 0;
+  iVar1 = *(int *)(param_1 + 0x2928);
+  if (*(int *)(iVar1 + 8) != 0) {
+    iStack_1010 = param_1;
+    local_15 = param_1;
+    FUN_00402b24(param_2,local_101f,*(undefined2 *)(param_1 + 0x566));
+    iVar1 = 0;
+    iVar3 = 0;
+    iVar4 = *(int *)(*(int *)(param_1 + 0x2928) + 8) + -1;
+    if (-1 < iVar4) {
+      do {
+        iVar1 = iVar4 + iVar3 >> 1;
+        if (iVar1 < 0) {
+          iVar1 = iVar1 + (uint)((iVar4 + iVar3 & 1U) != 0);
+        }
+        *param_3 = iVar1;
+        uVar2 = FUN_00420bf8(*(undefined4 *)(param_1 + 0x2928),*param_3);
+        iVar1 = FUN_0058efdc(uVar2,local_101f);
+        if (iVar1 == -1) {
+          iVar3 = *param_3 + 1;
+        }
+        else {
+          if (iVar1 == 0) {
+            local_1020 = 1;
+            break;
+          }
+          if (iVar1 == 1) {
+            iVar4 = *param_3 + -1;
+          }
+        }
+      } while (iVar3 <= iVar4);
+    }
+    iVar1 = iVar1 + 1;
+    if ((iVar1 == 0) && (iVar1 = *param_3, iVar1 < *(int *)(*(int *)(param_1 + 0x2928) + 8))) {
+      *param_3 = *param_3 + 1;
+    }
+  }
+  return CONCAT31((int3)((uint)iVar1 >> 8),local_1020);
+}
+

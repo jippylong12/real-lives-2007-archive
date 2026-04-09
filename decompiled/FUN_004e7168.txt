@@ -1,0 +1,41 @@
+
+void FUN_004e7168(int param_1,int param_2)
+
+{
+  char cVar1;
+  undefined4 uVar2;
+  undefined4 *puVar3;
+  undefined4 *puVar4;
+  undefined4 *puVar5;
+  undefined4 *puVar6;
+  byte bVar7;
+  
+  bVar7 = 0;
+  cVar1 = FUN_00403eec(param_2,PTR_PTR_004e5f58);
+  if (cVar1 == '\0') {
+    FUN_004215bc(param_1,param_2);
+  }
+  else {
+    uVar2 = FUN_004e7010(param_2);
+    FUN_004e701c(param_1,uVar2);
+    *(undefined1 *)(param_1 + 0x271) = *(undefined1 *)(param_2 + 0x271);
+    *(undefined4 *)(param_1 + 0x274) = *(undefined4 *)(param_2 + 0x274);
+    puVar5 = (undefined4 *)(param_1 + 0x25c + (uint)bVar7 * -8);
+    puVar3 = (undefined4 *)(param_2 + 0x25c + (uint)bVar7 * -8);
+    *(undefined4 *)(param_1 + 600) = *(undefined4 *)(param_2 + 600);
+    puVar6 = puVar5 + (uint)bVar7 * -2 + 1;
+    puVar4 = puVar3 + (uint)bVar7 * -2 + 1;
+    *puVar5 = *puVar3;
+    *puVar6 = *puVar4;
+    puVar6[(uint)bVar7 * -2 + 1] = puVar4[(uint)bVar7 * -2 + 1];
+    uVar2 = FUN_004e7150(param_2);
+    FUN_004e715c(param_1,uVar2);
+    *(undefined1 *)(param_1 + 0x278) = *(undefined1 *)(param_2 + 0x278);
+    (**(code **)(**(int **)(param_1 + 0x27c) + 8))
+              (*(int **)(param_1 + 0x27c),*(undefined4 *)(param_2 + 0x27c));
+    *(undefined4 *)(param_1 + 0x228) = *(undefined4 *)(param_2 + 0x228);
+    FUN_0048e554(param_1,*(undefined4 *)(param_2 + 0x70));
+  }
+  return;
+}
+

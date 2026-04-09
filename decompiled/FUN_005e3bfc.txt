@@ -1,0 +1,15 @@
+
+void FUN_005e3bfc(void)
+
+{
+  undefined4 uVar1;
+  uint extraout_EDX;
+  
+  uVar1 = FUN_0040412c();
+  FUN_004b7f70(uVar1,extraout_EDX & 0xfffffffc);
+  if ('\0' < (char)extraout_EDX) {
+    FUN_00404114(uVar1);
+  }
+  return;
+}
+

@@ -1,0 +1,81 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_0043c37c(void)
+
+{
+  undefined1 *puVar1;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_10;
+  undefined1 *puStack_c;
+  undefined1 *puStack_8;
+  
+  puStack_8 = (undefined1 *)0x43c389;
+  FUN_0043c31c(DAT_008dfa50);
+  puStack_c = &LAB_0043c533;
+  uStack_10 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_10;
+  if (0 < DAT_008dfa4c) {
+    DAT_008dfa4c = DAT_008dfa4c + -1;
+  }
+  puStack_8 = &stack0xfffffffc;
+  if ((DAT_008dfa48 != (HMODULE)0x0) && (puStack_8 = &stack0xfffffffc, DAT_008dfa4c == 0)) {
+    puStack_8 = &stack0xfffffffc;
+    FreeLibrary(DAT_008dfa48);
+    DAT_008dfa48 = (HMODULE)0x0;
+    DAT_008df988 = 0;
+    DAT_008df98c = 0;
+    DAT_008df990 = 0;
+    DAT_008df994 = 0;
+    DAT_008df998 = 0;
+    _DAT_008df99c = 0;
+    _DAT_008df9a0 = 0;
+    _DAT_008df9a4 = 0;
+    _DAT_008df9a8 = 0;
+    _DAT_008df9ac = 0;
+    _DAT_008df9b0 = 0;
+    DAT_008df9b4 = 0;
+    DAT_008df9b8 = 0;
+    _DAT_008df9bc = 0;
+    DAT_008df9c0 = 0;
+    _DAT_008df9c4 = 0;
+    _DAT_008df9c8 = 0;
+    _DAT_008df9cc = 0;
+    _DAT_008df9d0 = 0;
+    _DAT_008df9d4 = 0;
+    _DAT_008df9d8 = 0;
+    _DAT_008df9dc = 0;
+    _DAT_008df9e0 = 0;
+    _DAT_008df9e4 = 0;
+    _DAT_008df9e8 = 0;
+    _DAT_008df9ec = 0;
+    _DAT_008df9f0 = 0;
+    _DAT_008df9f4 = 0;
+    _DAT_008df9f8 = 0;
+    _DAT_008df9fc = 0;
+    _DAT_008dfa00 = 0;
+    _DAT_008dfa04 = 0;
+    _DAT_008dfa08 = 0;
+    _DAT_008dfa0c = 0;
+    _DAT_008dfa10 = 0;
+    _DAT_008dfa14 = 0;
+    DAT_008dfa18 = 0;
+    DAT_008dfa1c = 0;
+    _DAT_008dfa20 = 0;
+    _DAT_008dfa24 = 0;
+    _DAT_008dfa28 = 0;
+    _DAT_008dfa2c = 0;
+    _DAT_008dfa30 = 0;
+    _DAT_008dfa34 = 0;
+    _DAT_008dfa38 = 0;
+    DAT_008dfa3c = 0;
+    _DAT_008dfa40 = 0;
+  }
+  puVar1 = puStack_8;
+  *in_FS_OFFSET = uStack_10;
+  puStack_8 = &LAB_0043c53a;
+  puStack_c = (undefined1 *)0x43c532;
+  FUN_0043c330(DAT_008dfa50,uStack_10,puVar1);
+  return;
+}
+

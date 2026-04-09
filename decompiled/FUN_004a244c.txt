@@ -1,0 +1,15 @@
+
+byte FUN_004a244c(byte param_1)
+
+{
+  undefined1 local_6;
+  
+  if ((param_1 & 0x80) == 0) {
+    local_6 = param_1 & 0x3f | 0x80;
+  }
+  else {
+    local_6 = param_1 & 0x3f;
+  }
+  return local_6;
+}
+

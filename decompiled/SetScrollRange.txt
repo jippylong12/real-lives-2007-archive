@@ -1,0 +1,12 @@
+
+BOOL __stdcall SetScrollRange(HWND hWnd,int nBar,int nMinPos,int nMaxPos,BOOL bRedraw)
+
+{
+  BOOL BVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x004080ec. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  BVar1 = SetScrollRange(hWnd,nBar,nMinPos,nMaxPos,bRedraw);
+  return BVar1;
+}
+

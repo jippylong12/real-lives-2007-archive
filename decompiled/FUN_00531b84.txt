@@ -1,0 +1,58 @@
+
+void FUN_00531b84(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  undefined2 extraout_var;
+  undefined2 extraout_var_00;
+  undefined2 extraout_var_01;
+  undefined2 extraout_var_02;
+  int iVar2;
+  int iVar3;
+  undefined1 auStackY_500 [208];
+  char local_414;
+  undefined1 local_413;
+  undefined1 local_412 [513];
+  undefined1 local_211 [513];
+  
+  FUN_00403348(local_412,0x201,0);
+  FUN_00403348(local_211,0x201,0);
+  iVar3 = *(int *)(*(int *)(param_1 + 0x678) + 8);
+  if (-1 < iVar3 + -1) {
+    iVar2 = 0;
+    do {
+      iVar1 = FUN_00420bf8(*(undefined4 *)(param_1 + 0x678),iVar2);
+      if (*(char *)(iVar1 + 0x31c) != '\0') {
+        FUN_005c4314(*(undefined4 *)(param_1 + 0x664),
+                     CONCAT22(extraout_var,*(undefined2 *)(iVar1 + 0x314)),param_2,&local_414,
+                     local_412);
+        FUN_005c4314(*(undefined4 *)(param_1 + 0x664),
+                     CONCAT22(extraout_var_00,*(undefined2 *)(iVar1 + 0x314)),param_3,&local_413,
+                     local_211);
+        if (local_414 == '\0') {
+          FUN_00538d18(param_1,*(undefined1 *)(iVar1 + 0x31c),*(undefined1 *)(iVar1 + 0x316),
+                       CONCAT31((int3)((uint)local_211 >> 8),local_413),local_211,auStackY_500,
+                       local_412,*(undefined1 *)(iVar1 + 0x31a));
+          FUN_005c4344(*(undefined4 *)(param_1 + 0x664),
+                       CONCAT22(extraout_var_01,*(undefined2 *)(iVar1 + 0x314)),param_3,0,1,
+                       local_211);
+        }
+        if (*(char *)(iVar1 + 0x31c) == '\x05') {
+          FUN_005c4314(*(undefined4 *)(param_1 + 0x664),*(undefined2 *)(iVar1 + 0x31e),param_3,
+                       &local_413,local_211);
+          if (local_414 == '\0') {
+            FUN_00538d18(param_1,6,6,CONCAT31((int3)((uint)local_211 >> 8),local_413),local_211,
+                         auStackY_500,local_412,0);
+            FUN_005c4344(*(undefined4 *)(param_1 + 0x664),
+                         CONCAT22(extraout_var_02,*(undefined2 *)(iVar1 + 0x31e)),param_3,0,1,
+                         local_211);
+          }
+        }
+      }
+      iVar2 = iVar2 + 1;
+      iVar3 = iVar3 + -1;
+    } while (iVar3 != 0);
+  }
+  return;
+}
+

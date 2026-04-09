@@ -1,0 +1,10 @@
+
+undefined4 FUN_00503964(int param_1)
+
+{
+  if (*(int *)(param_1 + 0x28) != 0) {
+    (**(code **)(**(int **)(param_1 + 0x28) + 0x18))();
+  }
+  return 0;
+}
+

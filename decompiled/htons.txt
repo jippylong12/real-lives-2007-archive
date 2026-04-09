@@ -1,0 +1,12 @@
+
+u_short __stdcall htons(u_short hostshort)
+
+{
+  u_short uVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x0051e2b0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  uVar1 = htons(hostshort);
+  return uVar1;
+}
+

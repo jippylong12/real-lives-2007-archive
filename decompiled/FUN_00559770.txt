@@ -1,0 +1,10 @@
+
+bool FUN_00559770(int param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = FUN_0055851c(param_1);
+  return iVar1 <= (int)(uint)*(ushort *)(*(int *)(param_1 + 0x404) + 0x14a);
+}
+

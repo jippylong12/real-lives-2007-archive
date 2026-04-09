@@ -1,0 +1,10 @@
+
+void FUN_004ef47c(int param_1)
+
+{
+  if ((*(char *)(param_1 + 0x40) == '\0') && (*(int *)(param_1 + 0x3c) != 0)) {
+    FUN_004f0378(*(int *)(param_1 + 0x3c));
+  }
+  return;
+}
+

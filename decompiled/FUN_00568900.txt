@@ -1,0 +1,12 @@
+
+DWORD FUN_00568900(void)
+
+{
+  _OSVERSIONINFOA local_94;
+  
+  FUN_00403348(&local_94,0x94,0);
+  local_94.dwOSVersionInfoSize = 0x94;
+  GetVersionExA(&local_94);
+  return local_94.dwPlatformId;
+}
+

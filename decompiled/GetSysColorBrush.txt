@@ -1,0 +1,12 @@
+
+HBRUSH __stdcall GetSysColorBrush(int nIndex)
+
+{
+  HBRUSH pHVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x00407e94. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  pHVar1 = GetSysColorBrush(nIndex);
+  return pHVar1;
+}
+

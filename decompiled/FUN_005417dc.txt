@@ -1,0 +1,86 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_005417dc(int param_1,int param_2)
+
+{
+  int iVar1;
+  undefined1 *puVar2;
+  int iVar3;
+  undefined2 extraout_var;
+  undefined2 extraout_var_00;
+  undefined2 extraout_var_01;
+  undefined4 *puVar4;
+  undefined4 *puVar5;
+  undefined4 *in_FS_OFFSET;
+  byte bVar6;
+  undefined1 *puStack_12c;
+  undefined1 *puStack_128;
+  undefined1 *puStack_124;
+  undefined4 local_114;
+  undefined4 local_110;
+  undefined4 local_10c;
+  undefined4 local_108;
+  undefined1 local_104 [256];
+  
+  bVar6 = 0;
+  puStack_124 = &stack0xfffffffc;
+  local_114 = 0;
+  local_10c = 0;
+  local_110 = 0;
+  local_108 = 0;
+  puStack_128 = &LAB_00541a24;
+  puStack_12c = (undefined1 *)*in_FS_OFFSET;
+  *in_FS_OFFSET = &puStack_12c;
+  iVar1 = *(int *)(*(int *)(param_1 + 4) + 0x10c);
+  *(undefined4 *)(iVar1 + 0x20a) = _DAT_00541a34;
+  *(undefined4 *)(iVar1 + 0x20e) = s_table_column_00541a35._3_4_;
+  *(undefined4 *)(iVar1 + 0x212) = s_table_column_00541a35._7_4_;
+  *(char *)(iVar1 + 0x216) = s_table_column_00541a35[0xb];
+  FUN_00582440(iVar1);
+  iVar3 = FUN_00583ee0(iVar1,DAT_00541a44);
+  *(int *)(param_2 + 0x314) = iVar3;
+  if (iVar3 == 0) {
+    FUN_00594f8c(*(undefined4 *)PTR_DAT_008de2c4,CONCAT22(extraout_var,0x2ead),&DAT_00541a44,
+                 &DAT_00541a44,&DAT_00541a44,&DAT_00541a48,&DAT_00541a44,&DAT_00541a44,&DAT_00541a44
+                 ,&DAT_00541a44,&DAT_00541a44);
+  }
+  if (*(char *)(*(int *)(param_2 + 0x314) + 0x1c) == '\0') {
+    FUN_00404f10(&local_108,3);
+    puStack_124 = (undefined1 *)0x5418e1;
+    FUN_00404e2c(local_104,local_108,0xff);
+    puStack_124 = local_104;
+    puStack_128 = &DAT_00541a44;
+    puStack_12c = &DAT_00541a44;
+    FUN_00594f8c(*(undefined4 *)PTR_DAT_008de2c4,CONCAT22(extraout_var_00,0x2ead),&DAT_00541a44);
+  }
+  if (*(char *)(*(int *)(param_2 + 0x314) + 0x11e) != '\0') {
+    FUN_00404dd8(&local_110,*(int *)(param_2 + 0x314) + 0x11e);
+    FUN_00404f10(&local_10c,4);
+    puStack_124 = (undefined1 *)0x541985;
+    FUN_00404e2c(local_104,local_10c,0xff);
+    puStack_124 = local_104;
+    puStack_128 = &DAT_00541a44;
+    puStack_12c = &DAT_00541a44;
+    FUN_00594f8c(*(undefined4 *)PTR_DAT_008de2c4,CONCAT22(extraout_var_01,0x2ead),&DAT_00541a44);
+  }
+  FUN_00582c8c(iVar1,&local_114);
+  FUN_00404e2c(param_2 + 0x213,local_114,0xff);
+  FUN_0040322c(param_2 + 0x10e,*(int *)(param_2 + 0x314) + 0x11e);
+  FUN_0040322c(param_2 + 0xc,*(int *)(param_2 + 0x314) + 0x1c);
+  puVar2 = puStack_124;
+  puVar4 = (undefined4 *)(iVar1 + 0x20e + (uint)bVar6 * -8);
+  *(undefined4 *)(iVar1 + 0x20a) = s_SQL_statement_00541ae8._0_4_;
+  puVar5 = puVar4 + (uint)bVar6 * -2 + 1;
+  *puVar4 = *(undefined4 *)("\rSQL statement" + (uint)bVar6 * -8 + 4);
+  *puVar5 = *(undefined4 *)("\rSQL statement" + (uint)bVar6 * -8 + (uint)bVar6 * -8 + 8);
+  *(undefined2 *)(puVar5 + (uint)bVar6 * -2 + 1) =
+       *(undefined2 *)
+        ("\rSQL statement" + (uint)bVar6 * -8 + (uint)bVar6 * -8 + 8 + ((uint)bVar6 * -2 + 1) * 4);
+  *in_FS_OFFSET = puStack_12c;
+  puStack_124 = &LAB_00541a2b;
+  puStack_128 = (undefined1 *)0x541a23;
+  FUN_00404b98(&local_114,4,puVar2);
+  return;
+}
+

@@ -1,0 +1,54 @@
+
+void FUN_00649380(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
+                 undefined4 param_5)
+
+{
+  POINT pt;
+  char cVar1;
+  BOOL BVar2;
+  undefined4 uVar3;
+  RECT local_30;
+  LONG local_20;
+  LONG local_1c;
+  char local_15;
+  int local_14;
+  int local_10;
+  undefined1 local_a;
+  char local_9;
+  int local_8;
+  
+  local_a = (undefined1)param_3;
+  local_9 = (char)param_2;
+  local_15 = *(char *)(param_1 + 0x28e);
+  local_8 = param_1;
+  FUN_004dc1d0(param_1,param_2,param_3,param_4,param_5);
+  if ((local_15 != '\x02') && (local_15 != '\x03')) {
+    if ((*(int *)(local_8 + 0x27c) != 0) &&
+       (cVar1 = FUN_004d703c(*(undefined4 *)(local_8 + 0x27c)), cVar1 != '\0')) {
+      FUN_0041efec(param_5,param_4,&local_20);
+      FUN_0048d9b0(*(undefined4 *)(local_8 + 0x27c),&local_30);
+      pt.y = local_1c;
+      pt.x = local_20;
+      BVar2 = PtInRect(&local_30,pt);
+      if (BVar2 != 0) {
+        return;
+      }
+    }
+    FUN_004d7e20(local_8,param_5,param_4,&local_14);
+    if (((local_9 == '\0') && ((int)(uint)*(byte *)(local_8 + 0x2af) <= local_14)) &&
+       (-1 < local_10)) {
+      if (local_10 < (int)(uint)*(byte *)(local_8 + 0x2ae)) {
+        uVar3 = FUN_00646048(local_8,local_14);
+        uVar3 = FUN_0064511c(*(undefined4 *)(local_8 + 0x2e4),uVar3);
+        FUN_00403f5c(local_8,uVar3);
+      }
+      else {
+        uVar3 = FUN_00647a5c(local_8);
+        uVar3 = FUN_0064511c(*(undefined4 *)(local_8 + 0x2e4),uVar3);
+        FUN_00403f5c(local_8,uVar3);
+      }
+    }
+  }
+  return;
+}
+

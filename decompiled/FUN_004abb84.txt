@@ -1,0 +1,37 @@
+
+void FUN_004abb84(int *param_1,byte param_2)
+
+{
+  byte bVar1;
+  
+  if (((*(byte *)(param_1 + 7) & 2) != 0 & param_2) == 0) {
+    bVar1 = (**(code **)(*param_1 + 0x38))();
+    if (bVar1 != param_2) {
+      if (param_2 == 0) {
+        if (*(short *)((int)param_1 + 0x5a) != 0) {
+          (*(code *)param_1[0x16])(param_1[0x17],param_1);
+        }
+        FUN_004abc74(param_1,0);
+        (**(code **)(*param_1 + 0x34))();
+        if (*(short *)((int)param_1 + 0x4a) != 0) {
+          (*(code *)param_1[0x12])(param_1[0x13],param_1);
+        }
+      }
+      else {
+        if (*(short *)((int)param_1 + 0x52) != 0) {
+          (*(code *)param_1[0x14])(param_1[0x15],param_1);
+        }
+        (**(code **)(*param_1 + 0x30))();
+        FUN_004abc74(param_1,1);
+        if (*(short *)((int)param_1 + 0x42) != 0) {
+          (*(code *)param_1[0x10])(param_1[0x11],param_1);
+        }
+      }
+    }
+  }
+  else {
+    *(undefined1 *)((int)param_1 + 0x3d) = 1;
+  }
+  return;
+}
+

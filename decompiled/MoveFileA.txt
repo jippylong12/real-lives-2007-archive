@@ -1,0 +1,12 @@
+
+BOOL __stdcall MoveFileA(LPCSTR lpExistingFileName,LPCSTR lpNewFileName)
+
+{
+  BOOL BVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x004077ac. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  BVar1 = MoveFileA(lpExistingFileName,lpNewFileName);
+  return BVar1;
+}
+

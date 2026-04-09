@@ -1,0 +1,211 @@
+
+HPALETTE FUN_00434ed4(HBITMAP param_1,HPALETTE param_2,HPALETTE param_3,int param_4,int param_5)
+
+{
+  int iVar1;
+  int iVar2;
+  UINT UVar3;
+  HBRUSH hbr;
+  COLORREF CVar4;
+  HPALETTE pHVar5;
+  uint uVar6;
+  DWORD *pDVar7;
+  LPBITMAPINFO ptVar8;
+  undefined4 *in_FS_OFFSET;
+  byte bVar9;
+  undefined4 uVar10;
+  undefined1 *puVar11;
+  undefined1 *puVar12;
+  RECT local_a4;
+  undefined1 local_94 [4];
+  int local_90;
+  int local_8c;
+  int local_80;
+  int local_7c;
+  HPALETTE local_40;
+  HPALETTE local_3c;
+  RGBQUAD local_38;
+  undefined4 local_34;
+  LPVOID local_30;
+  LPBITMAPINFO local_2c;
+  HDC local_28;
+  HDC local_24;
+  HDC local_20;
+  HGDIOBJ local_1c;
+  HGDIOBJ local_18;
+  HPALETTE local_14;
+  HPALETTE local_10;
+  HPALETTE local_c;
+  HBITMAP local_8;
+  
+  bVar9 = 0;
+  puVar11 = &stack0xfffffffc;
+  local_14 = (HPALETTE)0x0;
+  if (((*(int *)(param_5 + 0x18) == 0) ||
+      ((*(int *)(param_5 + 0x1c) != 0 && (*(int *)(param_5 + 0x20) != 0)))) &&
+     ((*(int *)(param_5 + 0x18) != 0 ||
+      ((*(int *)(param_5 + 4) != 0 && (*(int *)(param_5 + 8) != 0)))))) {
+    local_10 = param_3;
+    local_c = param_2;
+    local_8 = param_1;
+    FUN_00434974(param_1);
+    local_7c = 0;
+    if (local_8 != (HBITMAP)0x0) {
+      iVar1 = GetObjectA(local_8,0x54,local_94);
+      if (iVar1 < 0x18) {
+        FUN_00430768();
+      }
+    }
+    GetDC((HWND)0x0);
+    local_20 = (HDC)FUN_0043088c();
+    CreateCompatibleDC(local_20);
+    local_24 = (HDC)FUN_0043088c();
+    *in_FS_OFFSET = &stack0xffffff44;
+    if (*(uint *)(param_5 + 0x18) < 0x28) {
+      if ((*(ushort *)(param_5 + 0x10) | *(ushort *)(param_5 + 0x12)) == 1) {
+        CreateBitmap(*(int *)(param_5 + 4),*(int *)(param_5 + 8),1,1,(void *)0x0);
+        local_14 = (HPALETTE)FUN_0043088c();
+      }
+      else {
+        CreateCompatibleBitmap(local_20,*(int *)(param_5 + 4),*(int *)(param_5 + 8));
+        local_14 = (HPALETTE)FUN_0043088c();
+      }
+      FUN_0043088c(local_14);
+      SelectObject(local_24,local_14);
+      local_1c = (HGDIOBJ)FUN_0043088c();
+      *in_FS_OFFSET = &stack0xffffff38;
+      *in_FS_OFFSET = &stack0xffffff2c;
+      local_3c = (HPALETTE)0x0;
+      local_40 = (HPALETTE)0x0;
+      if (local_10 != (HPALETTE)0x0) {
+        local_3c = SelectPalette(local_24,local_10,0);
+        RealizePalette(local_24);
+      }
+      uVar10 = *in_FS_OFFSET;
+      *in_FS_OFFSET = &stack0xffffff20;
+      if (param_4 == 0) {
+        PatBlt(local_24,0,0,*(int *)(param_5 + 4),*(int *)(param_5 + 8),0xff0062);
+      }
+      else {
+        hbr = (HBRUSH)FUN_0042f778(*(undefined4 *)(param_4 + 0x14));
+        FUN_0041f038(0,0,*(undefined4 *)(param_5 + 4));
+        FillRect(local_24,&local_a4,hbr);
+        CVar4 = FUN_0042e774(*(undefined4 *)(*(int *)(param_4 + 0xc) + 0x18));
+        SetTextColor(local_24,CVar4);
+        FUN_0042f724(*(undefined4 *)(param_4 + 0x14));
+        CVar4 = FUN_0042e774();
+        SetBkColor(local_24,CVar4);
+        if ((*(short *)(param_5 + 0x26) == 1) && (*(int *)(param_5 + 0x14) != 0)) {
+          local_38 = (RGBQUAD)FUN_0042e774(*(undefined4 *)(*(int *)(param_4 + 0xc) + 0x18));
+          FUN_0042f724(*(undefined4 *)(param_4 + 0x14));
+          local_34 = FUN_0042e774();
+          SetDIBColorTable(local_24,0,2,&local_38);
+        }
+      }
+      if (local_8 != (HBITMAP)0x0) {
+        CreateCompatibleDC(local_20);
+        local_28 = (HDC)FUN_0043088c();
+        uVar10 = *in_FS_OFFSET;
+        *in_FS_OFFSET = &stack0xffffff14;
+        SelectObject(local_28,local_8);
+        local_18 = (HGDIOBJ)FUN_0043088c();
+        if (local_c != (HPALETTE)0x0) {
+          local_40 = SelectPalette(local_28,local_c,0);
+          RealizePalette(local_28);
+        }
+        if (param_4 != 0) {
+          CVar4 = FUN_0042e774(*(undefined4 *)(*(int *)(param_4 + 0xc) + 0x18));
+          SetTextColor(local_28,CVar4);
+          FUN_0042f724(*(undefined4 *)(param_4 + 0x14));
+          CVar4 = FUN_0042e774();
+          SetBkColor(local_28,CVar4);
+        }
+        BitBlt(local_24,0,0,*(int *)(param_5 + 4),*(int *)(param_5 + 8),local_28,0,0,0xcc0020);
+        if (local_c != (HPALETTE)0x0) {
+          SelectPalette(local_28,local_40,-1);
+        }
+        SelectObject(local_28,local_18);
+        FUN_0043088c();
+        *in_FS_OFFSET = uVar10;
+        pHVar5 = (HPALETTE)DeleteDC(local_28);
+        return pHVar5;
+      }
+      pHVar5 = (HPALETTE)0x0;
+      *in_FS_OFFSET = uVar10;
+      if (local_10 != (HPALETTE)0x0) {
+        pHVar5 = SelectPalette(local_24,local_3c,-1);
+      }
+      return pHVar5;
+    }
+    local_2c = (LPBITMAPINFO)FUN_00402818(0x42c);
+    uVar10 = *in_FS_OFFSET;
+    *in_FS_OFFSET = &stack0xffffff38;
+    *(undefined4 *)(param_5 + 0x18) = 0x28;
+    *(undefined2 *)(param_5 + 0x24) = 1;
+    puVar12 = &stack0xfffffffc;
+    if (*(short *)(param_5 + 0x26) == 0) {
+      iVar1 = GetDeviceCaps(local_20,0xc);
+      iVar2 = GetDeviceCaps(local_20,0xe);
+      *(short *)(param_5 + 0x26) = (short)iVar1 * (short)iVar2;
+      puVar12 = puVar11;
+    }
+    pDVar7 = (DWORD *)(param_5 + 0x18);
+    ptVar8 = local_2c;
+    for (iVar1 = 10; iVar1 != 0; iVar1 = iVar1 + -1) {
+      (ptVar8->bmiHeader).biSize = *pDVar7;
+      pDVar7 = pDVar7 + (uint)bVar9 * -2 + 1;
+      ptVar8 = (LPBITMAPINFO)((int)ptVar8 + (uint)bVar9 * -8 + 4);
+    }
+    *(undefined4 *)(param_5 + 4) = *(undefined4 *)(param_5 + 0x1c);
+    *(undefined4 *)(param_5 + 8) = *(undefined4 *)(param_5 + 0x20);
+    if (*(ushort *)(param_5 + 0x26) < 9) {
+      if ((*(short *)(param_5 + 0x26) == 1) && ((local_8 == (HBITMAP)0x0 || (local_80 == 0)))) {
+        local_2c->bmiColors[0].rgbBlue = '\0';
+        local_2c->bmiColors[0].rgbGreen = '\0';
+        local_2c->bmiColors[0].rgbRed = '\0';
+        local_2c->bmiColors[0].rgbReserved = '\0';
+        local_2c[1].bmiHeader.biSize = 0xffffff;
+      }
+      else if (local_10 == (HPALETTE)0x0) {
+        if (local_8 != (HBITMAP)0x0) {
+          local_1c = SelectObject(local_24,local_8);
+          if ((local_7c == 0) || (local_80 == 0)) {
+            uVar6 = (int)*(uint *)(param_5 + 0x20) >> 0x1f;
+            GetDIBits(local_24,local_8,0,(*(uint *)(param_5 + 0x20) ^ uVar6) - uVar6,(LPVOID)0x0,
+                      local_2c,0);
+          }
+          else {
+            UVar3 = GetDIBColorTable(local_24,0,0x100,local_2c->bmiColors);
+            *(UINT *)(param_5 + 0x38) = UVar3;
+          }
+          SelectObject(local_24,local_1c);
+        }
+      }
+      else {
+        FUN_00431190(local_10,local_2c->bmiColors,0xff);
+      }
+    }
+    else if (((*(short *)(param_5 + 0x26) == 0x10) || (*(short *)(param_5 + 0x26) == 0x20)) &&
+            ((*(byte *)(param_5 + 0x28) & 3) != 0)) {
+      FUN_00434e64(param_5);
+      FUN_00402b24(param_5 + 0x40,local_2c->bmiColors,0xc);
+    }
+    CreateDIBSection(local_20,local_2c,0,&local_30,(HANDLE)0x0,0);
+    local_14 = (HPALETTE)FUN_0043088c();
+    if (local_30 == (LPVOID)0x0) {
+      FUN_004307e0();
+    }
+    if ((((local_8 == (HBITMAP)0x0) || (*(int *)(param_5 + 0x1c) != local_90)) ||
+        (*(int *)(param_5 + 0x20) != local_8c)) || (*(ushort *)(param_5 + 0x26) < 9)) {
+      *in_FS_OFFSET = uVar10;
+      pHVar5 = (HPALETTE)FUN_00402838(local_2c,uVar10,puVar12);
+      return pHVar5;
+    }
+    uVar6 = (int)*(uint *)(param_5 + 0x20) >> 0x1f;
+    GetDIBits(local_24,local_8,0,(*(uint *)(param_5 + 0x20) ^ uVar6) - uVar6,local_30,local_2c,0);
+    FUN_004045d8();
+    FUN_004045d8();
+  }
+  return local_14;
+}
+

@@ -1,0 +1,242 @@
+
+void FUN_00712104(undefined4 param_1)
+
+{
+  undefined1 *puVar1;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_218;
+  undefined1 *puStack_214;
+  undefined1 *puStack_210;
+  undefined1 local_20c [4];
+  undefined1 local_208 [8];
+  undefined1 local_200 [4];
+  undefined1 local_1fc [8];
+  undefined1 local_1f4 [4];
+  undefined1 local_1f0 [8];
+  undefined1 local_1e8 [4];
+  undefined1 local_1e4 [8];
+  undefined1 local_1dc [4];
+  undefined1 local_1d8 [8];
+  undefined1 local_1d0 [4];
+  undefined1 local_1cc [8];
+  undefined1 local_1c4 [12];
+  undefined1 local_1b8 [4];
+  undefined1 local_1b4 [8];
+  undefined1 local_1ac [4];
+  undefined1 local_1a8 [8];
+  undefined1 local_1a0 [4];
+  undefined1 local_19c [8];
+  undefined1 local_194 [4];
+  undefined1 local_190 [8];
+  undefined1 local_188 [4];
+  undefined1 local_184 [8];
+  undefined1 local_17c [4];
+  undefined1 local_178 [8];
+  undefined1 local_170 [4];
+  undefined1 local_16c [8];
+  undefined1 local_164 [4];
+  undefined1 local_160 [8];
+  undefined1 local_158 [4];
+  undefined1 local_154 [4];
+  undefined1 local_150 [4];
+  undefined1 local_14c [4];
+  undefined1 local_148 [8];
+  undefined1 local_140 [4];
+  undefined1 local_13c [8];
+  undefined1 local_134 [4];
+  undefined1 local_130 [8];
+  undefined1 local_128 [4];
+  undefined1 local_124 [8];
+  undefined1 local_11c [4];
+  undefined1 local_118 [8];
+  undefined1 local_110 [12];
+  undefined1 local_104 [4];
+  undefined1 local_100 [8];
+  undefined1 local_f8 [4];
+  undefined1 local_f4 [8];
+  undefined1 local_ec [4];
+  undefined1 local_e8 [8];
+  undefined1 local_e0 [4];
+  undefined1 local_dc [8];
+  undefined1 local_d4 [4];
+  undefined1 local_d0 [8];
+  undefined1 local_c8 [4];
+  undefined1 local_c4 [8];
+  undefined1 local_bc [4];
+  undefined1 local_b8 [8];
+  undefined1 local_b0 [4];
+  undefined1 local_ac [8];
+  undefined1 local_a4 [4];
+  undefined1 local_a0 [8];
+  undefined1 local_98 [4];
+  undefined1 local_94 [8];
+  undefined1 local_8c [4];
+  undefined1 local_88 [8];
+  undefined1 local_80 [4];
+  undefined1 local_7c [8];
+  undefined1 local_74 [4];
+  undefined1 local_70 [8];
+  undefined1 local_68 [4];
+  undefined1 local_64 [4];
+  undefined1 local_60 [4];
+  undefined1 local_5c [4];
+  undefined1 local_58 [8];
+  undefined1 local_50 [4];
+  undefined1 local_4c [8];
+  undefined1 local_44 [4];
+  undefined1 local_40 [8];
+  undefined1 local_38 [4];
+  undefined1 local_34 [8];
+  undefined1 local_2c [4];
+  undefined1 local_28 [8];
+  undefined1 local_20 [4];
+  undefined1 local_1c [8];
+  undefined1 local_14 [4];
+  undefined1 local_10 [8];
+  undefined4 local_8;
+  
+  puStack_210 = (undefined1 *)0x712121;
+  local_8 = param_1;
+  FUN_004055d0(local_20c,PTR_DAT_006eadd8);
+  puStack_214 = &LAB_0071258f;
+  uStack_218 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_218;
+  puStack_210 = &stack0xfffffffc;
+  FUN_00404b74(local_20c);
+  FUN_00404b74(local_208);
+  FUN_00404b74(local_200);
+  FUN_00404b74(local_1fc);
+  FUN_00404b74(local_1f4);
+  FUN_00404b74(local_1f0);
+  FUN_00404b74(local_1e8);
+  FUN_00404b74(local_1e4);
+  FUN_00404b74(local_1dc);
+  FUN_00404b74(local_1d8);
+  FUN_00404b74(local_1d0);
+  FUN_00404b74(local_1cc);
+  FUN_00404b74(local_1c4);
+  FUN_00404b74(local_1b8);
+  FUN_00404b74(local_1b4);
+  FUN_00404b74(local_1ac);
+  FUN_00404b74(local_1a8);
+  FUN_00404b74(local_1a0);
+  FUN_00404b74(local_19c);
+  FUN_00404b74(local_194);
+  FUN_00404b74(local_190);
+  FUN_00404b74(local_188);
+  FUN_00404b74(local_184);
+  FUN_00404b74(local_17c);
+  FUN_00404b74(local_178);
+  FUN_00404b74(local_170);
+  FUN_00404b74(local_16c);
+  FUN_00404b74(local_164);
+  FUN_00404b74(local_160);
+  FUN_00404c0c(local_158,"Prison conditions in Egypt are cruel, degrading, and inhuman.");
+  FUN_00404c0c(local_154,
+               "Prisoners are sometimes held for years without charge or trial. Torture and ill-treatment of detainees are systematic.Source: Amnesty International, "
+              );
+  FUN_00404c0c(local_150,"web.amnesty.org/report2006");
+  if (*(char *)(*(int *)PTR_DAT_008de32c + 0x7d5) == '\0') {
+    FUN_00404c0c(local_14c,
+                 "In Egyptian villages, most people live lives little different than the lives of people hundreds of years ago."
+                );
+    FUN_00404c0c(local_148,
+                 "Most villager raise crops for their own or for local consumption and tend animals. Many villagers do not own their own land but instead rent it or work on large farms of the wealthy.\r\rSources: Encarta 2007 and Worldbook Online."
+                );
+    FUN_00404c0c(local_140,
+                 "Poor villagers in Egypt generally live in small homes made of mud or stones and covered with straw."
+                );
+    FUN_00404c0c(local_13c,
+                 "Homes typically have one to three rooms with a courtyard. Furnishings might include only mats or rugs and a few benches and low tables.\r\rSources: Encarta 2007 and Worldbook Online."
+                );
+    FUN_00404c0c(local_134,
+                 "In rural Egyptian families, men usually work in the field and women usually take care of domestic chores."
+                );
+    FUN_00404c0c(local_130,
+                 "Men generally take care of planting, irrigating, and weeding of crops. Women help in the fields, especially during harvest time. Women are responsible for child rearing, cooking, carrying water, and other household chores. Children usually take care of the animals and help carry water.\r\rSources: Encarta 2007 and Worldbook Online."
+                );
+  }
+  else {
+    FUN_00404c0c(local_14c,"Egypt\'s cities are overcrowded.");
+    FUN_00404c0c(local_148,
+                 "Congestion causes traffic to move slowly in the cities. Public transportation is often overloaded."
+                );
+    FUN_00404c0c(local_140,
+                 "Egypts\'s cities have appalling differences between the living conditions of the wealthy and the poor.\r\rSources: Encarta 2007 and Worldbook Online."
+                );
+    FUN_00404c0c(local_13c,
+                 "Egypt has wealthy neighborhoods of large houses and yards alongside vast slums. Small Apartments are often crowded with people and many people live in makeshift huts. One of the poorest areas of Cairo is an ancient network of tombs on the outskirts of Cairo known as the \"City of the Dead.\"\r\rSources: Encarta 2007 and Worldbook Online."
+                );
+  }
+  FUN_00404c0c(local_128,
+               "Many Egyptian villagers and poorer city dwellers wear traditional clothing.");
+  FUN_00404c0c(local_124,
+               "Men typically wear long trousers and a long, loose shirt called a galabiyah. Women wear long, dark or brightly colored gowns. Those Egyptian men who follow Islamic customs more closely might wear beards and all white clothing with a white skull cap. Women in stict Islamic families often wear veils.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_11c,"Muslims are more than 90 percent of Egypt\'s population.");
+  FUN_00404c0c(local_118,
+               "Almost all of Egypt\'s Muslims are from the Sunni branch. The largest minority religious group is Coptic Christians. Religious freedom is guaranteed by the Egyptian constitution. However, some Coptic Christians have suffered attacks.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_110);
+  FUN_00404b74(local_104);
+  FUN_00404b74(local_100);
+  FUN_00404b74(local_f8);
+  FUN_00404b74(local_f4);
+  FUN_00404b74(local_ec);
+  FUN_00404b74(local_e8);
+  FUN_00404b74(local_e0);
+  FUN_00404b74(local_dc);
+  FUN_00404b74(local_d4);
+  FUN_00404b74(local_d0);
+  FUN_00404b74(local_c8);
+  FUN_00404b74(local_c4);
+  FUN_00404b74(local_bc);
+  FUN_00404b74(local_b8);
+  FUN_00404b74(local_b0);
+  FUN_00404b74(local_ac);
+  FUN_00404c0c(local_a4,"Egypt\'s climate is dry and hot.");
+  FUN_00404c0c(local_a0,
+               "Rainfall is greatest along the Mediterranean coast and decreases to the south. In some parts of southern Egypt there is no rain at all some years. It is only because of the Nile River that Egypt is able to support a large population. Without the Nile, Egypt would be just desert with a few scattered oases.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_98);
+  FUN_00404b74(local_94);
+  FUN_00404c0c(local_8c,"The staple foods of Egypt are bread and broad bean (ful or fool).");
+  FUN_00404c0c(local_88,
+               "As in other North African countries, stews are popular. Family members typically dip their bread into a common bowl of vegetable stew. The wealthy can afford and typically consume more meat than poorer Egyptians. Imported fruits and vegetables are also available to those who can afford them. Sweetened tea and coffee are the favorite drinks.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_80);
+  FUN_00404b74(local_7c);
+  FUN_00404b74(local_74);
+  FUN_00404b74(local_70);
+  FUN_00404c0c(local_68,
+               "Nominally independent from the UK in 1922, Egypt acquired full sovereignty following World War II."
+              );
+  FUN_00404c0c(local_64,
+               "The completion of the Aswan High Dam in 1971 and the resultant Lake Nasser have altered the time-honored place of the Nile River in the agriculture and ecology of Egypt. A rapidly growing population (the largest in the Arab world) will continue to stress Egyptian society and overtax resources as the country enters the new millennium.\r\rQuote from: World Factbook 2007, "
+              );
+  FUN_00404c0c(local_60,"education.yahoo.com/reference/factbook/eg/");
+  FUN_00404c0c(local_5c,"Egypt is located in the northeast corner of Africa.");
+  FUN_00404c0c(local_58,
+               "The Nile River flows from south to north, emptying into the Mediterranean through the Nile Delta. The Nile Valley and the Nile Delta are fertile and support millions of people. Away from the Nile, Egypt is primarily inhospitable desert. Cairo and Alexandria are the most importantcities.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_50);
+  FUN_00404b74(local_4c);
+  FUN_00404b74(local_44);
+  FUN_00404b74(local_40);
+  FUN_00404b74(local_38);
+  FUN_00404b74(local_34);
+  FUN_00404b74(local_2c);
+  FUN_00404b74(local_28);
+  FUN_00404b74(local_20);
+  FUN_00404b74(local_1c);
+  FUN_00404b74(local_14);
+  FUN_00404b74(local_10);
+  FUN_006eb200(local_8,local_20c);
+  puVar1 = puStack_210;
+  *in_FS_OFFSET = uStack_218;
+  puStack_210 = &LAB_00712596;
+  puStack_214 = (undefined1 *)0x71258e;
+  FUN_004056a0(local_20c,PTR_DAT_006eadd8,puVar1);
+  return;
+}
+

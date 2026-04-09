@@ -1,0 +1,50 @@
+
+int FUN_004a2964(int param_1,int param_2)
+
+{
+  undefined1 local_5f [2];
+  undefined1 local_5d [32];
+  undefined1 local_3d [2];
+  undefined1 local_3b [32];
+  char local_1b;
+  char local_1a;
+  char local_19;
+  undefined1 *local_18;
+  undefined1 *local_14;
+  int local_10;
+  int local_c;
+  int local_8;
+  
+  if ((*(byte *)(param_1 + 1) & 0x80) == (*(byte *)(param_2 + 1) & 0x80)) {
+    local_1b = (*(byte *)(param_1 + 1) & 0x80) != 0;
+    local_14 = (undefined1 *)(param_1 + 2);
+    local_18 = (undefined1 *)(param_2 + 2);
+    local_c = param_2;
+    local_8 = param_1;
+    local_19 = FUN_004a21f0();
+    local_1a = FUN_004a21f0();
+    if (local_19 == local_1a) {
+      FUN_004a27dc(local_8,local_c,local_3d,0,local_5f);
+      local_14 = local_3b;
+      local_18 = local_5d;
+      local_10 = FUN_004a23a4();
+    }
+    else if (local_1a < local_19) {
+      local_10 = 1;
+    }
+    else {
+      local_10 = -1;
+    }
+    if (local_1b != '\0') {
+      local_10 = -local_10;
+    }
+  }
+  else if ((*(byte *)(param_1 + 1) & 0x80) == 0) {
+    local_10 = 1;
+  }
+  else {
+    local_10 = -1;
+  }
+  return local_10;
+}
+

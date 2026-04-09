@@ -1,0 +1,31 @@
+
+LONG FUN_00640e1c(DWORD param_1,DWORD param_2,DWORD param_3)
+
+{
+  LONG LVar1;
+  DEVMODEA local_b0;
+  DWORD local_10;
+  DWORD local_c;
+  DWORD local_8;
+  
+  local_b0.dmSize = 0x9c;
+  local_10 = param_3;
+  local_c = param_2;
+  local_8 = param_1;
+  if ((int)param_1 < 0) {
+    param_1 = thunk_FUN_00402974();
+  }
+  local_b0.dmPelsHeight = local_c;
+  local_b0.dmPelsWidth = param_1;
+  if ((int)local_c < 0) {
+    local_b0.dmPelsHeight = thunk_FUN_00402974();
+  }
+  local_b0.dmFields = 0x180000;
+  local_b0.dmDisplayFrequency = local_10;
+  if ((int)local_10 < 0) {
+    local_b0.dmDisplayFrequency = thunk_FUN_00402974();
+  }
+  LVar1 = ChangeDisplaySettingsA(&local_b0,1);
+  return LVar1;
+}
+

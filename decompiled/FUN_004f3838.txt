@@ -1,0 +1,13 @@
+
+void FUN_004f3838(void)
+
+{
+  int in_stack_00000004;
+  
+  if (*(char *)(in_stack_00000004 + -1) != '\0') {
+    (**(code **)(**(int **)(*(int *)(*(int *)(in_stack_00000004 + 8) + -4) + 0x288) + 0x90))();
+    *(undefined1 *)(in_stack_00000004 + -1) = 0;
+  }
+  return;
+}
+

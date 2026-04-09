@@ -1,0 +1,15 @@
+
+void FUN_004f7930(undefined4 param_1,undefined1 param_2,undefined4 param_3,undefined4 *param_4)
+
+{
+  undefined4 local_d;
+  undefined4 uStack_9;
+  undefined1 local_5;
+  
+  local_d = *param_4;
+  uStack_9 = param_4[1];
+  local_5 = param_2;
+  FUN_0048f0f8(param_1,CONCAT31((int3)((uint)&local_d >> 8),param_2),param_3,&local_d);
+  return;
+}
+

@@ -1,0 +1,101 @@
+
+void FUN_004e8120(char param_1,char param_2,double *param_3,byte param_4,double param_5)
+
+{
+  undefined2 uVar1;
+  undefined2 extraout_var;
+  undefined2 uVar2;
+  undefined2 extraout_var_00;
+  undefined2 extraout_var_01;
+  undefined2 extraout_var_02;
+  undefined2 extraout_var_03;
+  undefined2 extraout_var_04;
+  undefined2 extraout_var_05;
+  undefined2 extraout_var_06;
+  undefined2 uVar3;
+  float10 in_ST0;
+  short local_a;
+  undefined2 local_8;
+  ushort local_6;
+  
+  uVar2 = (undefined2)((uint)&stack0xfffffffc >> 0x10);
+  if (param_1 == '\0') {
+    if (param_2 == '\0') {
+      *param_3 = *param_3 - param_5;
+    }
+    else {
+      *param_3 = *param_3 + param_5;
+    }
+  }
+  else {
+    FUN_0040c7b8(&local_a,&local_8,&local_6,*(undefined4 *)param_3,*(undefined4 *)((int)param_3 + 4)
+                );
+    uVar1 = (undefined2)(param_4 - 0x12 >> 0x10);
+    uVar3 = extraout_var_00;
+    switch(param_4 - 0x12) {
+    case 0:
+      if (local_6 < 0x10) {
+        if (local_6 < 2) {
+          FUN_004e80fc(CONCAT22(uVar1,1));
+          local_6 = 0xf;
+          uVar3 = extraout_var_01;
+        }
+        else {
+          local_6 = 1;
+          uVar2 = extraout_var;
+        }
+      }
+      else {
+        local_6 = 0xf;
+        uVar2 = extraout_var;
+      }
+      break;
+    case 1:
+      uVar2 = (short)((uint)&stack0xfffffffc >> 0x10);
+      FUN_004e80fc(CONCAT22(uVar1,1));
+      uVar3 = extraout_var_02;
+      break;
+    case 2:
+      uVar2 = (short)((uint)&stack0xfffffffc >> 0x10);
+      FUN_004e80fc(CONCAT22(uVar1,2));
+      uVar3 = extraout_var_03;
+      break;
+    case 3:
+      uVar2 = (short)((uint)&stack0xfffffffc >> 0x10);
+      FUN_004e80fc(CONCAT22(uVar1,3));
+      uVar3 = extraout_var_04;
+      break;
+    case 4:
+      uVar2 = (short)((uint)&stack0xfffffffc >> 0x10);
+      FUN_004e80fc(CONCAT22(uVar1,4));
+      uVar3 = extraout_var_05;
+      break;
+    case 5:
+      uVar2 = (short)((uint)&stack0xfffffffc >> 0x10);
+      FUN_004e80fc(CONCAT22(uVar1,6));
+      uVar3 = extraout_var_06;
+      break;
+    case 6:
+      if (param_2 == '\0') {
+        local_a = local_a + -1;
+        uVar2 = extraout_var;
+      }
+      else {
+        local_a = local_a + 1;
+        uVar2 = extraout_var;
+      }
+      break;
+    default:
+      if (param_2 != '\0') {
+        *param_3 = *param_3 + param_5;
+        return;
+      }
+      *param_3 = *param_3 - param_5;
+      return;
+    }
+    FUN_0040c600(local_a,CONCAT22(uVar3,local_8),CONCAT22(uVar2,local_6));
+    *param_3 = (double)in_ST0;
+  }
+  return;
+}
+

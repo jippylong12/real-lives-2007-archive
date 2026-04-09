@@ -1,0 +1,21 @@
+
+undefined4 FUN_006440f0(int param_1)
+
+{
+  undefined1 extraout_AL;
+  undefined3 uVar1;
+  undefined3 extraout_var;
+  undefined1 local_9;
+  
+  if ((*(byte *)(param_1 + 0x3b) & 8) == 0) {
+    FUN_00643d94(param_1);
+    uVar1 = extraout_var;
+    local_9 = extraout_AL;
+  }
+  else {
+    local_9 = *(undefined1 *)(param_1 + 0x39);
+    uVar1 = (undefined3)((uint)param_1 >> 8);
+  }
+  return CONCAT31(uVar1,local_9);
+}
+

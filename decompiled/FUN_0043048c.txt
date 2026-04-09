@@ -1,0 +1,27 @@
+
+void FUN_0043048c(int *param_1,byte param_2)
+
+{
+  param_2 = ~*(byte *)(param_1 + 2) & param_2;
+  if (DAT_0043051c != param_2) {
+    if ((param_2 & 1) != 0) {
+      (**(code **)(*param_1 + 0x14))();
+      if (param_1[1] == 0) {
+        FUN_0040eb98(PTR_DAT_0041dd3c,1,PTR_PTR_008de66c);
+        FUN_0040452c();
+      }
+    }
+    if ((param_2 & 2) != 0) {
+      FUN_00430568(param_1);
+    }
+    if ((param_2 & 4) != 0) {
+      FUN_004305a8(param_1);
+    }
+    if ((param_2 & 8) != 0) {
+      FUN_004305ec(param_1);
+    }
+    *(byte *)(param_1 + 2) = param_2 | *(byte *)(param_1 + 2);
+  }
+  return;
+}
+

@@ -1,0 +1,49 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+int FUN_00542be4(int param_1,char param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 uVar3;
+  undefined2 extraout_var;
+  undefined2 extraout_var_00;
+  undefined2 uVar4;
+  undefined4 *puVar5;
+  undefined4 *puVar6;
+  byte bVar7;
+  
+  bVar7 = 0;
+  iVar1 = *(int *)(*(int *)(param_1 + 4) + 0x10c);
+  *(undefined4 *)(iVar1 + 0x20a) = _DAT_00542c90;
+  *(undefined4 *)(iVar1 + 0x20e) = s_WHERE_clause_00542c91._3_4_;
+  *(undefined4 *)(iVar1 + 0x212) = s_WHERE_clause_00542c91._7_4_;
+  *(char *)(iVar1 + 0x216) = s_WHERE_clause_00542c91[0xb];
+  if (param_2 == '\0') {
+    uVar3 = FUN_0058c578(iVar1,DAT_00542ca4);
+    *(undefined4 *)(param_1 + 0x690) = uVar3;
+    uVar4 = extraout_var_00;
+  }
+  else {
+    uVar3 = FUN_0058c578(iVar1,DAT_00542ca0);
+    *(undefined4 *)(param_1 + 0x690) = uVar3;
+    uVar4 = extraout_var;
+  }
+  iVar2 = *(int *)(param_1 + 0x690);
+  puVar5 = (undefined4 *)(iVar1 + 0x20e + (uint)bVar7 * -8);
+  *(undefined4 *)(iVar1 + 0x20a) = s_SQL_statement_00542ca8._0_4_;
+  puVar6 = puVar5 + (uint)bVar7 * -2 + 1;
+  *puVar5 = *(undefined4 *)("\rSQL statement" + (uint)bVar7 * -8 + 4);
+  *puVar6 = *(undefined4 *)("\rSQL statement" + (uint)bVar7 * -8 + (uint)bVar7 * -8 + 8);
+  *(undefined2 *)(puVar6 + (uint)bVar7 * -2 + 1) =
+       *(undefined2 *)
+        ("\rSQL statement" + (uint)bVar7 * -8 + (uint)bVar7 * -8 + 8 + ((uint)bVar7 * -2 + 1) * 4);
+  if (iVar2 == 0) {
+    FUN_00594f8c(*(undefined4 *)PTR_DAT_008de2c4,CONCAT22(uVar4,0x2ead),&DAT_00542cb8,&DAT_00542cb8,
+                 &DAT_00542cb8,&DAT_00542cbc,&DAT_00542cb8,&DAT_00542cb8,&DAT_00542cb8,&DAT_00542cb8
+                 ,&DAT_00542cb8);
+  }
+  return iVar2;
+}
+

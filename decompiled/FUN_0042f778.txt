@@ -1,0 +1,61 @@
+
+undefined4 FUN_0042f778(int param_1)
+
+{
+  undefined1 *puVar1;
+  HBRUSH pHVar2;
+  undefined4 uVar3;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_28;
+  undefined1 *puStack_24;
+  undefined1 *puStack_20;
+  LOGBRUSH local_1c;
+  int local_10;
+  int local_8;
+  
+  local_10 = *(int *)(param_1 + 0x10);
+  if (*(int *)(local_10 + 8) == 0) {
+    puStack_20 = (undefined1 *)0x42f7a1;
+    local_8 = param_1;
+    FUN_0042dee8(DAT_008df8e8);
+    puStack_24 = &LAB_0042f855;
+    uStack_28 = *in_FS_OFFSET;
+    *in_FS_OFFSET = &uStack_28;
+    puStack_20 = &stack0xfffffffc;
+    if (*(int *)(local_10 + 8) == 0) {
+      if (*(int *)(local_10 + 0x18) == 0) {
+        local_1c.lbHatch = 0;
+        if (*(char *)(local_10 + 0x1c) == '\0') {
+          local_1c.lbStyle = 0;
+          puStack_20 = &stack0xfffffffc;
+        }
+        else if (*(char *)(local_10 + 0x1c) == '\x01') {
+          local_1c.lbStyle = 1;
+          puStack_20 = &stack0xfffffffc;
+        }
+        else {
+          local_1c.lbStyle = 2;
+          local_1c.lbHatch = *(byte *)(local_10 + 0x1c) - 2;
+          puStack_20 = &stack0xfffffffc;
+        }
+      }
+      else {
+        local_1c.lbStyle = 3;
+        puStack_20 = &stack0xfffffffc;
+        (**(code **)(**(int **)(local_10 + 0x18) + 0x6c))(*(int **)(local_10 + 0x18),1);
+        local_1c.lbHatch = (**(code **)(**(int **)(local_10 + 0x18) + 100))();
+      }
+      local_1c.lbColor = FUN_0042e774(*(undefined4 *)(local_10 + 0x14));
+      pHVar2 = CreateBrushIndirect(&local_1c);
+      *(HBRUSH *)(local_10 + 8) = pHVar2;
+    }
+    puVar1 = puStack_20;
+    *in_FS_OFFSET = uStack_28;
+    puStack_20 = (undefined1 *)0x42f85c;
+    puStack_24 = (undefined1 *)0x42f854;
+    uVar3 = FUN_0042df00(DAT_008df8e8,uStack_28,puVar1);
+    return uVar3;
+  }
+  return *(undefined4 *)(local_10 + 8);
+}
+

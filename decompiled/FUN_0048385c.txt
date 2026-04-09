@@ -1,0 +1,24 @@
+
+undefined4 FUN_0048385c(int param_1)
+
+{
+  int iVar1;
+  undefined4 local_10;
+  undefined4 local_c;
+  
+  local_c = 0;
+  for (local_10 = *(int *)(param_1 + 100); (local_10 != 0 && (*(int *)(local_10 + 0x7c) == 0));
+      local_10 = *(int *)(local_10 + 100)) {
+  }
+  if (local_10 == 0) {
+    iVar1 = FUN_004846b0(param_1);
+    if (iVar1 != 0) {
+      local_c = *(undefined4 *)(iVar1 + 0x48);
+    }
+  }
+  else {
+    local_c = *(undefined4 *)(local_10 + 0x7c);
+  }
+  return local_c;
+}
+

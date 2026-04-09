@@ -1,0 +1,18 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_00564edc(undefined4 param_1)
+
+{
+  char cVar1;
+  undefined2 extraout_var;
+  undefined2 extraout_var_00;
+  
+  FUN_0040c600(param_1,1,1);
+  do {
+    cVar1 = FUN_00564e50();
+  } while (cVar1 != '\x01');
+  FUN_0040c600(param_1,CONCAT22(extraout_var_00,1),CONCAT22(extraout_var,4));
+  return;
+}
+

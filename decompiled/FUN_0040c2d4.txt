@@ -1,0 +1,21 @@
+
+void FUN_0040c2d4(int *param_1)
+
+{
+  int local_18;
+  undefined1 local_14;
+  int local_10;
+  undefined1 local_c;
+  int *local_8;
+  
+  if ((*param_1 < 0) || (param_1[1] < 1)) {
+    local_18 = param_1[1];
+    local_14 = 0;
+    local_10 = *param_1;
+    local_c = 0;
+    local_8 = param_1;
+    FUN_004096d8(PTR_PTR_008dedf0,&local_18,1);
+  }
+  return;
+}
+

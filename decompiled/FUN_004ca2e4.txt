@@ -1,0 +1,29 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+undefined4 FUN_004ca2e4(int param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  char cVar2;
+  DWORD DVar3;
+  UINT_PTR UVar4;
+  
+  DVar3 = GetCurrentThreadId();
+  if ((DVar3 == *(DWORD *)PTR_DAT_008dedd4) && (*(int *)(param_1 + 100) == 1)) {
+    if (DAT_008c7328 == 0) {
+      UVar4 = SetTimer((HWND)0x0,0,DAT_008c732c,FUN_004c78b4);
+      DAT_008c7328 = (short)UVar4;
+    }
+    if (*(int *)PTR_DAT_008de9fc != 0) {
+      cVar2 = (**(code **)(**(int **)PTR_DAT_008de9fc + 0xc))();
+      if (cVar2 != '\x02') {
+        iVar1 = **(int **)PTR_DAT_008de9fc;
+        (**(code **)(iVar1 + 0x10))(*(int **)PTR_DAT_008de9fc,2,iVar1,param_2);
+      }
+    }
+    _DAT_008c7330 = GetTickCount();
+  }
+  return 0;
+}
+

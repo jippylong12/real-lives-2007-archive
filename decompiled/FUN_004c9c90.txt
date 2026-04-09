@@ -1,0 +1,11 @@
+
+void FUN_004c9c90(int param_1)
+
+{
+  *(int *)(param_1 + 0x68) = *(int *)(param_1 + 0x68) + -1;
+  if (*(int *)(param_1 + 0x68) == 0) {
+    LeaveCriticalSection((LPCRITICAL_SECTION)&DAT_008dfcb4);
+  }
+  return;
+}
+

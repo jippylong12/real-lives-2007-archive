@@ -1,0 +1,12 @@
+
+HWND __stdcall GetParent(HWND hWnd)
+
+{
+  HWND pHVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x00407e5c. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  pHVar1 = GetParent(hWnd);
+  return pHVar1;
+}
+

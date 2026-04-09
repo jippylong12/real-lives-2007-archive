@@ -1,0 +1,31 @@
+
+void FUN_00401acc(int param_1,int param_2,undefined4 *param_3)
+
+{
+  uint uVar1;
+  uint uVar2;
+  int local_1c;
+  undefined4 local_18;
+  int local_14;
+  undefined4 local_10;
+  
+  uVar1 = param_1 + 0x3fffU & 0xffffc000;
+  uVar2 = param_2 + param_1 & 0xffffc000;
+  if (uVar1 < uVar2) {
+    FUN_00401898(uVar1,uVar2 - uVar1,param_3);
+    FUN_0040156c(&DAT_008df5fc,param_3,&local_1c);
+    if (local_1c != 0) {
+      FUN_0040174c(local_1c,local_18,&local_14);
+      local_1c = local_14;
+      local_18 = local_10;
+    }
+    if (local_1c != 0) {
+      FUN_004015dc(&DAT_008df5fc,&local_1c);
+    }
+  }
+  else {
+    *param_3 = 0;
+  }
+  return;
+}
+

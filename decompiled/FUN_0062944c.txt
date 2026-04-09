@@ -1,0 +1,214 @@
+
+void FUN_0062944c(undefined4 param_1,char param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  uint uVar3;
+  
+  DAT_008e0d90 = 0x4b;
+  DAT_008e0d94 = 0x1b;
+  DAT_008e0d8c = 0x40;
+  FUN_00404bc8(&DAT_008e042c,"Acawarman");
+  FUN_00404bc8(&DAT_008e0430,"Agung");
+  FUN_00404bc8(&DAT_008e0434,"Ahmad");
+  FUN_00404bc8(&DAT_008e0438,"Ajisaka");
+  FUN_00404bc8(&DAT_008e043c,&DAT_00629f24);
+  FUN_00404bc8(&DAT_008e0440,"Amangku");
+  FUN_00404bc8(&DAT_008e0444,"Amien");
+  FUN_00404bc8(&DAT_008e0448,&DAT_00629f54);
+  FUN_00404bc8(&DAT_008e044c,"Ardharaja");
+  FUN_00404bc8(&DAT_008e0450,"Badaruddin");
+  FUN_00404bc8(&DAT_008e0454,"Balaputra");
+  FUN_00404bc8(&DAT_008e0458,"Batara");
+  FUN_00404bc8(&DAT_008e045c,"Batuta");
+  FUN_00404bc8(&DAT_008e0460,"Boleife");
+  FUN_00404bc8(&DAT_008e0464,&DAT_00629fd0);
+  FUN_00404bc8(&DAT_008e0468,"Chairul");
+  FUN_00404bc8(&DAT_008e046c,"Daksa");
+  FUN_00404bc8(&DAT_008e0470,"Debata");
+  FUN_00404bc8(&DAT_008e0474,&DAT_0062a010);
+  FUN_00404bc8(&DAT_008e0478,"Entji");
+  FUN_00404bc8(&DAT_008e047c,"Hadjar");
+  FUN_00404bc8(&DAT_008e0480,"Hairun");
+  FUN_00404bc8(&DAT_008e0484,"Hamzah");
+  FUN_00404bc8(&DAT_008e0488,"Hasnuddin");
+  FUN_00404bc8(&DAT_008e048c,"Hatta");
+  FUN_00404bc8(&DAT_008e0490,&DAT_0062a080);
+  FUN_00404bc8(&DAT_008e0494,&DAT_0062a090);
+  FUN_00404bc8(&DAT_008e0498,"Jayakatong");
+  FUN_00404bc8(&DAT_008e049c,"Jusuf");
+  FUN_00404bc8(&DAT_008e04a0,"Jutawaman");
+  FUN_00404bc8(&DAT_008e04a4,"Kartanegara");
+  FUN_00404bc8(&DAT_008e04a8,"Kasan");
+  FUN_00404bc8(&DAT_008e04ac,"Ken-Arok");
+  FUN_00404bc8(&DAT_008e04b0,"Ken-Dedes");
+  FUN_00404bc8(&DAT_008e04b4,"Khurram");
+  FUN_00404bc8(&DAT_008e04b8,"Kraeng-Samarluka");
+  FUN_00404bc8(&DAT_008e04bc,&DAT_0062a150);
+  FUN_00404bc8(&DAT_008e04c0,"Madja");
+  FUN_00404bc8(&DAT_008e04c4,"Mahisa-Campaka");
+  FUN_00404bc8(&DAT_008e04c8,"Manusama");
+  FUN_00404bc8(&DAT_008e04cc,"Mauliwarmadewa");
+  FUN_00404bc8(&DAT_008e04d0,"Mughayat");
+  FUN_00404bc8(&DAT_008e04d4,"Mukhtar");
+  FUN_00404bc8(&DAT_008e04d8,"Mukmin");
+  FUN_00404bc8(&DAT_008e04dc,"Muzaffer");
+  FUN_00404bc8(&DAT_008e04e0,"Najamuddin");
+  FUN_00404bc8(&DAT_008e04e4,"Nanggroe");
+  FUN_00404bc8(&DAT_008e04e8,"Natsir");
+  FUN_00404bc8(&DAT_008e04ec,"Natzar");
+  FUN_00404bc8(&DAT_008e04f0,&DAT_0062a244);
+  FUN_00404bc8(&DAT_008e04f4,"Pangeran-Puger");
+  FUN_00404bc8(&DAT_008e04f8,"Prawira-Dirdja");
+  FUN_00404bc8(&DAT_008e04fc,"Purnadi");
+  FUN_00404bc8(&DAT_008e0500,&DAT_0062a294);
+  FUN_00404bc8(&DAT_008e0504,&DAT_0062a2a4);
+  FUN_00404bc8(&DAT_008e0508,"Sahid");
+  FUN_00404bc8(&DAT_008e050c,"Saleh");
+  FUN_00404bc8(&DAT_008e0510,"Sang-Kulputih");
+  FUN_00404bc8(&DAT_008e0514,"Sartoro");
+  FUN_00404bc8(&DAT_008e0518,"Sarwono");
+  FUN_00404bc8(&DAT_008e051c,"Sinduk");
+  FUN_00404bc8(&DAT_008e0520,"Somoukil");
+  FUN_00404bc8(&DAT_008e0524,&DAT_0062a330);
+  FUN_00404bc8(&DAT_008e0528,"Sri-Jayanaka");
+  FUN_00404bc8(&DAT_008e052c,"Sukarno");
+  FUN_00404bc8(&DAT_008e0530,"Sukiman");
+  FUN_00404bc8(&DAT_008e0534,"Sumitro");
+  FUN_00404bc8(&DAT_008e0538,"Surapati");
+  FUN_00404bc8(&DAT_008e053c,"Syarifuddin");
+  FUN_00404bc8(&DAT_008e0540,"Takdir");
+  FUN_00404bc8(&DAT_008e0544,"Tan-Malaka");
+  FUN_00404bc8(&DAT_008e0548,"Tjipto");
+  FUN_00404bc8(&DAT_008e054c,"Triago");
+  FUN_00404bc8(&DAT_008e0550,"Trunajaya");
+  FUN_00404bc8(&DAT_008e0554,"Wirapandya");
+  FUN_00404bc8(&DAT_008dff7c,&DAT_0062a418);
+  FUN_00404bc8(&DAT_008dff80,"Anggaratri");
+  FUN_00404bc8(&DAT_008dff84,"Arintha");
+  FUN_00404bc8(&DAT_008dff88,"Chut-Nja-Din");
+  FUN_00404bc8(&DAT_008dff8c,"Dara-Jingga");
+  FUN_00404bc8(&DAT_008dff90,"Dara-Petak");
+  FUN_00404bc8(&DAT_008dff94,&DAT_0062a488);
+  FUN_00404bc8(&DAT_008dff98,"Dwiana");
+  FUN_00404bc8(&DAT_008dff9c,&DAT_0062a4a8);
+  FUN_00404bc8(&DAT_008dffa0,"Eliani");
+  FUN_00404bc8(&DAT_008dffa4,&DAT_0062a4c8);
+  FUN_00404bc8(&DAT_008dffa8,"Harsiwi");
+  FUN_00404bc8(&DAT_008dffac,"Hartini");
+  FUN_00404bc8(&DAT_008dffb0,&DAT_0062a4f8);
+  FUN_00404bc8(&DAT_008dffb4,&DAT_0062a508);
+  FUN_00404bc8(&DAT_008dffb8,"Maria");
+  FUN_00404bc8(&DAT_008dffbc,"Marina");
+  FUN_00404bc8(&DAT_008dffc0,"Meuthia");
+  FUN_00404bc8(&DAT_008dffc4,&DAT_0062a548);
+  FUN_00404bc8(&DAT_008dffc8,"Nining");
+  FUN_00404bc8(&DAT_008dffcc,"Raden");
+  FUN_00404bc8(&DAT_008dffd0,"Rahayu");
+  FUN_00404bc8(&DAT_008dffd4,"Rasuna");
+  FUN_00404bc8(&DAT_008dffd8,"Ridwan");
+  FUN_00404bc8(&DAT_008dffdc,"Soewarsih");
+  FUN_00404bc8(&DAT_008dffe0,"Tumanniranga");
+  FUN_00404bc8(&DAT_008dffe4,"Ulfah");
+  FUN_00404bc8(&DAT_008e08dc,"Abdurrachman");
+  FUN_00404bc8(&DAT_008e08e0,"Adhiwidjaja");
+  FUN_00404bc8(&DAT_008e08e4,"Adjeng");
+  FUN_00404bc8(&DAT_008e08e8,"Alatas");
+  FUN_00404bc8(&DAT_008e08ec,"Alijahbana");
+  FUN_00404bc8(&DAT_008e08f0,"Anwar");
+  FUN_00404bc8(&DAT_008e08f4,&DAT_0062a654);
+  FUN_00404bc8(&DAT_008e08f8,"Arditigo");
+  FUN_00404bc8(&DAT_008e08fc,"Bintang");
+  FUN_00404bc8(&DAT_008e0900,"Cahyono");
+  FUN_00404bc8(&DAT_008e0904,"Djajadiningrat");
+  FUN_00404bc8(&DAT_008e0908,"Djambek");
+  FUN_00404bc8(&DAT_008e090c,"Djojohadiksumo");
+  FUN_00404bc8(&DAT_008e0910,"Djojopoespito");
+  FUN_00404bc8(&DAT_008e0914,"Ernalia");
+  FUN_00404bc8(&DAT_008e0918,"Febrianto");
+  FUN_00404bc8(&DAT_008e091c,"Gafur");
+  FUN_00404bc8(&DAT_008e0920,"Gassa");
+  FUN_00404bc8(&DAT_008e0924,"Habibie");
+  FUN_00404bc8(&DAT_008e0928,"Hafnan");
+  FUN_00404bc8(&DAT_008e092c,"Hendrayanto");
+  FUN_00404bc8(&DAT_008e0930,"Herdiwijaya");
+  FUN_00404bc8(&DAT_008e0934,"Hermawan");
+  FUN_00404bc8(&DAT_008e0938,"Irawan");
+  FUN_00404bc8(&DAT_008e093c,"Ismuha");
+  FUN_00404bc8(&DAT_008e0940,"Iswantini");
+  FUN_00404bc8(&DAT_008e0944,"Karsumaatmaja");
+  FUN_00404bc8(&DAT_008e0948,"Kartini");
+  FUN_00404bc8(&DAT_008e094c,"Kartodirdjo");
+  FUN_00404bc8(&DAT_008e0950,"Kartosiwiryo");
+  FUN_00404bc8(&DAT_008e0954,"Kathirithamby");
+  FUN_00404bc8(&DAT_008e0958,"Kawilarang");
+  FUN_00404bc8(&DAT_008e095c,"Kusuma");
+  FUN_00404bc8(&DAT_008e0960,"Lubis");
+  FUN_00404bc8(&DAT_008e0964,"Mainaky");
+  FUN_00404bc8(&DAT_008e0968,"Maryadi");
+  FUN_00404bc8(&DAT_008e096c,"Mollema");
+  FUN_00404bc8(&DAT_008e0970,"Muljana");
+  FUN_00404bc8(&DAT_008e0974,"Nitisastro");
+  FUN_00404bc8(&DAT_008e0978,"Pakpahan");
+  FUN_00404bc8(&DAT_008e097c,"Pamungkas");
+  FUN_00404bc8(&DAT_008e0980,&DAT_0062a8e0);
+  FUN_00404bc8(&DAT_008e0984,"Paramita");
+  FUN_00404bc8(&DAT_008e0988,"Prawiranega");
+  FUN_00404bc8(&DAT_008e098c,"Prayitno");
+  FUN_00404bc8(&DAT_008e0990,"Pulunggono");
+  FUN_00404bc8(&DAT_008e0994,"Purbacaraka");
+  FUN_00404bc8(&DAT_008e0998,&DAT_0062a954);
+  FUN_00404bc8(&DAT_008e099c,"Ramli");
+  FUN_00404bc8(&DAT_008e09a0,"Sariningsih");
+  FUN_00404bc8(&DAT_008e09a4,"Sartika");
+  FUN_00404bc8(&DAT_008e09a8,"Sarwadi");
+  FUN_00404bc8(&DAT_008e09ac,"Sembiring");
+  FUN_00404bc8(&DAT_008e09b0,"Setiaji");
+  FUN_00404bc8(&DAT_008e09b4,"Simbolon");
+  FUN_00404bc8(&DAT_008e09b8,"Soedjakmoko");
+  FUN_00404bc8(&DAT_008e09bc,"Subadio");
+  FUN_00404bc8(&DAT_008e09c0,"Subagja");
+  FUN_00404bc8(&DAT_008e09c4,"Subandrio");
+  FUN_00404bc8(&DAT_008e09c8,"Suharjo");
+  FUN_00404bc8(&DAT_008e09cc,"Suharto");
+  FUN_00404bc8(&DAT_008e09d0,"Sukarno");
+  FUN_00404bc8(&DAT_008e09d4,"Sumual");
+  FUN_00404bc8(&DAT_008e09d8,"Susanti");
+  if (param_2 == '\0') {
+    iVar1 = FUN_00403368(DAT_008e0d94);
+    iVar2 = iVar1 + 1;
+    if (SCARRY4(iVar1,1)) {
+      iVar2 = thunk_FUN_00402974();
+    }
+    uVar3 = iVar2 - 1;
+    if (299 < uVar3) {
+      uVar3 = thunk_FUN_00402974();
+    }
+    FUN_00404bc8(&DAT_008e0d98,(&DAT_008dff78)[uVar3 + 1]);
+  }
+  else {
+    iVar1 = FUN_00403368(DAT_008e0d90);
+    iVar2 = iVar1 + 1;
+    if (SCARRY4(iVar1,1)) {
+      iVar2 = thunk_FUN_00402974();
+    }
+    uVar3 = iVar2 - 1;
+    if (299 < uVar3) {
+      uVar3 = thunk_FUN_00402974();
+    }
+    FUN_00404bc8(&DAT_008e0d98,*(undefined4 *)(&DAT_008e0428 + (uVar3 + 1) * 4));
+  }
+  iVar1 = FUN_00403368(DAT_008e0d8c);
+  iVar2 = iVar1 + 1;
+  if (SCARRY4(iVar1,1)) {
+    iVar2 = thunk_FUN_00402974();
+  }
+  uVar3 = iVar2 - 1;
+  if (299 < uVar3) {
+    uVar3 = thunk_FUN_00402974();
+  }
+  FUN_00404bc8(&DAT_008e0d9c,*(undefined4 *)(&DAT_008e08d8 + (uVar3 + 1) * 4));
+  return;
+}
+

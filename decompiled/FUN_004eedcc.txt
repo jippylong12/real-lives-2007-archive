@@ -1,0 +1,38 @@
+
+int FUN_004eedcc(int param_1,char param_2,undefined4 param_3)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  undefined4 extraout_ECX;
+  char extraout_DL;
+  char cVar3;
+  undefined4 *in_FS_OFFSET;
+  
+  cVar3 = '\0';
+  if (param_2 != '\0') {
+    param_1 = FUN_004040c4();
+    param_3 = extraout_ECX;
+    cVar3 = extraout_DL;
+  }
+  FUN_00403d30(param_1,0);
+  *(undefined4 *)(param_1 + 0x20) = param_3;
+  *(undefined1 *)(param_1 + 0x1c) = 2;
+  uVar1 = FUN_004f0360(*(undefined4 *)(param_1 + 0x20));
+  *(undefined4 *)(param_1 + 0x14) = uVar1;
+  *(undefined **)(param_1 + 0xc) = &DAT_0080ffff;
+  uVar1 = FUN_004e1ed4(PTR_PTR_004e14cc,1);
+  *(undefined4 *)(param_1 + 4) = uVar1;
+  *(undefined4 *)(param_1 + 8) = 8;
+  uVar1 = *(undefined4 *)(**(int **)(param_1 + 0x20) + 0x144);
+  uVar2 = FUN_004e673c();
+  *(undefined4 *)(param_1 + 0x18) = uVar2;
+  uVar2 = FUN_00403d30(PTR_PTR_004e9a30,1);
+  *(undefined4 *)(param_1 + 0x24) = uVar2;
+  if (cVar3 != '\0') {
+    FUN_0040411c(param_1);
+    *in_FS_OFFSET = uVar1;
+  }
+  return param_1;
+}
+

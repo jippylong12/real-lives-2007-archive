@@ -1,0 +1,21 @@
+
+void FUN_004e0ba4(int param_1)
+
+{
+  undefined1 uVar1;
+  undefined4 uVar2;
+  
+  *(undefined4 *)(param_1 + 0x250) = 0;
+  *(undefined1 *)(param_1 + 0x25f) = 0;
+  uVar1 = FUN_00403f5c(*(undefined4 *)(param_1 + 0x240),
+                       *(undefined4 *)(*(int *)(param_1 + 0x240) + 0x228),
+                       *(undefined4 *)(*(int *)(param_1 + 0x240) + 0x22c));
+  *(undefined1 *)(param_1 + 0x254) = uVar1;
+  if (*(char *)(param_1 + 0x254) == '\x02') {
+    uVar2 = FUN_004e024c(param_1);
+    *(undefined4 *)(param_1 + 0x250) = uVar2;
+  }
+  FUN_004d7084(param_1);
+  return;
+}
+

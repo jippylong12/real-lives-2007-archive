@@ -1,0 +1,28 @@
+
+byte FUN_0047132c(int param_1)
+
+{
+  undefined1 local_9;
+  
+  local_9 = DAT_00471394;
+  if ((*(byte *)(param_1 + 0x10) & 0x80) != 0) {
+    local_9 = DAT_00471394 | 1;
+  }
+  if ((*(byte *)(param_1 + 0x11) & 0x80) != 0) {
+    local_9 = local_9 | 4;
+  }
+  if ((*(byte *)(param_1 + 0x12) & 0x80) != 0) {
+    local_9 = local_9 | 2;
+  }
+  if ((*(byte *)(param_1 + 1) & 0x80) != 0) {
+    local_9 = local_9 | 8;
+  }
+  if ((*(byte *)(param_1 + 2) & 0x80) != 0) {
+    local_9 = local_9 | 0x10;
+  }
+  if ((*(byte *)(param_1 + 4) & 0x80) != 0) {
+    local_9 = local_9 | 0x20;
+  }
+  return local_9;
+}
+

@@ -1,0 +1,12 @@
+
+HRESULT __stdcall CoCreateGuid(GUID *pguid)
+
+{
+  HRESULT HVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x00409708. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  HVar1 = CoCreateGuid(pguid);
+  return HVar1;
+}
+

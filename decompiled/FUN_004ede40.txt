@@ -1,0 +1,17 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_004ede40(void)
+
+{
+  int in_stack_00000004;
+  
+  if ((*(char *)(*(int *)(in_stack_00000004 + -4) + 0x20) != '\0') &&
+     (*(double *)(*(int *)(in_stack_00000004 + -4) + 8) == (double)_DAT_004ede7c)) {
+    FUN_004edbe0();
+    return;
+  }
+  FUN_004edcec();
+  return;
+}
+

@@ -1,0 +1,71 @@
+
+void FUN_0059ea2c(int param_1,int param_2,char param_3)
+
+{
+  undefined1 *puVar1;
+  int iVar2;
+  int iVar3;
+  undefined2 extraout_var;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_34;
+  undefined1 *puStack_30;
+  undefined1 *puStack_2c;
+  undefined4 uStack_28;
+  undefined1 *puStack_24;
+  undefined1 *puStack_20;
+  int local_c;
+  
+  if ((param_2 != 0) && (iVar3 = *(int *)(*(int *)(param_1 + 8) + 8), -1 < iVar3 + -1)) {
+    local_c = 0;
+    do {
+      puStack_20 = (undefined1 *)0x59ea6c;
+      iVar2 = FUN_00420bf8(*(undefined4 *)(param_1 + 8),local_c);
+      if (param_2 == iVar2) {
+        puStack_20 = (undefined1 *)0x59ea82;
+        iVar3 = FUN_00420bf8(*(undefined4 *)(param_1 + 8),local_c);
+        if (*(short *)(iVar3 + 800) == 0) {
+          return;
+        }
+        puStack_20 = (undefined1 *)0x59ea9e;
+        FUN_005a2434(iVar3);
+        if (*(short *)(iVar3 + 800) != 0) {
+          return;
+        }
+        if ((*(char *)(param_1 + 0x11b) != '\0') && (param_3 == '\0')) {
+          puStack_24 = &LAB_0059eb5c;
+          uStack_28 = *in_FS_OFFSET;
+          *in_FS_OFFSET = &uStack_28;
+          puStack_2c = (undefined1 *)0x59eadd;
+          puStack_20 = &stack0xfffffffc;
+          FUN_005a23bc(iVar3);
+          puStack_30 = &LAB_0059eb4b;
+          uStack_34 = *in_FS_OFFSET;
+          *in_FS_OFFSET = &uStack_34;
+          puStack_2c = &stack0xfffffffc;
+          FUN_005a2414(iVar3);
+          FUN_005a2298(iVar3,CONCAT22(extraout_var,0x46));
+          FUN_005a23d4(iVar3);
+          FUN_005a23e0(iVar3,iVar3 + 0x108,4);
+          FUN_005a23ec(iVar3);
+          FUN_005a22a4(iVar3);
+          FUN_005a2420(iVar3);
+          puVar1 = puStack_2c;
+          *in_FS_OFFSET = uStack_34;
+          puStack_2c = &DAT_0059eb52;
+          puStack_30 = (undefined1 *)0x59eb4a;
+          FUN_005a23c8(iVar3,uStack_34,puVar1);
+          return;
+        }
+        puStack_20 = (undefined1 *)0x59eb6e;
+        FUN_00403d60(iVar3);
+        puStack_20 = (undefined1 *)0x59eb7c;
+        FUN_004209dc(*(undefined4 *)(param_1 + 8),local_c);
+        return;
+      }
+      local_c = local_c + 1;
+      iVar3 = iVar3 + -1;
+    } while (iVar3 != 0);
+  }
+  return;
+}
+

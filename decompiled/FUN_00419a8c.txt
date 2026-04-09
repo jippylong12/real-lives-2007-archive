@@ -1,0 +1,16 @@
+
+undefined4 FUN_00419a8c(uint param_1)
+
+{
+  char cVar1;
+  
+  if (((param_1 & 0xbfff) < 0x16) && (PTR_DAT_008dea84[(param_1 & 0xbfff) * 0xc + 1] != '\0')) {
+    return 1;
+  }
+  cVar1 = FUN_0041969c(param_1);
+  if (cVar1 != '\0') {
+    return 1;
+  }
+  return 0;
+}
+

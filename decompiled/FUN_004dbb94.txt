@@ -1,0 +1,17 @@
+
+void FUN_004dbb94(int param_1,char *param_2)
+
+{
+  FUN_00495538(param_1,param_2);
+  if (((*(byte *)(param_1 + 0x249) & 0x20) == 0) && (*param_2 == '\r')) {
+    if (*(char *)(param_1 + 0x28d) == '\0') {
+      FUN_004d7904(param_1);
+    }
+    else {
+      FUN_004d78e8(param_1);
+    }
+    *param_2 = '\0';
+  }
+  return;
+}
+

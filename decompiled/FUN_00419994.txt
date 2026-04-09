@@ -1,0 +1,19 @@
+
+undefined2 FUN_00419994(undefined4 param_1)
+
+{
+  char cVar1;
+  undefined2 uVar2;
+  undefined1 auStack_c [4];
+  undefined2 *local_8;
+  
+  cVar1 = FUN_00419880(param_1,auStack_c,&local_8);
+  if (cVar1 == '\0') {
+    uVar2 = 0;
+  }
+  else {
+    uVar2 = *local_8;
+  }
+  return uVar2;
+}
+

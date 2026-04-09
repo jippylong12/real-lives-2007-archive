@@ -1,0 +1,69 @@
+
+void FUN_0049d004(void)
+
+{
+  undefined1 *puVar1;
+  LPCSTR pCVar2;
+  undefined4 uVar3;
+  undefined4 *in_FS_OFFSET;
+  undefined4 *puVar4;
+  undefined4 uStack_34;
+  undefined1 *puStack_30;
+  undefined1 *puStack_2c;
+  undefined4 local_28;
+  undefined1 local_24;
+  DWORD local_20;
+  undefined1 local_1c;
+  undefined4 local_18;
+  DWORD local_14;
+  undefined1 local_10;
+  undefined4 local_c;
+  HMODULE local_8;
+  
+  puStack_2c = &stack0xfffffffc;
+  local_18 = 0;
+  local_c = 0;
+  puStack_30 = &LAB_0049d181;
+  uStack_34 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_34;
+  puVar4 = &local_c;
+  local_14 = GetCurrentProcessId();
+  local_10 = 0;
+  FUN_0040b578("Delphi%.8X",&local_14,0,puVar4);
+  FUN_00404bc8(&DAT_008dfbc0,local_c);
+  pCVar2 = (LPCSTR)FUN_00405050(DAT_008dfbc0);
+  DAT_008dfbbc = GlobalAddAtomA(pCVar2);
+  puVar4 = &local_18;
+  local_28 = DAT_008df668;
+  local_24 = 0;
+  local_20 = GetCurrentThreadId();
+  local_1c = 0;
+  FUN_0040b578("ControlOfs%.8X%.8X",&local_28,1,puVar4);
+  FUN_00404bc8(&DAT_008dfbc4,local_18);
+  pCVar2 = (LPCSTR)FUN_00405050(DAT_008dfbc4);
+  DAT_008dfbbe = GlobalAddAtomA(pCVar2);
+  pCVar2 = (LPCSTR)FUN_00405050(DAT_008dfbc4);
+  DAT_008dfbc8 = RegisterWindowMessageA(pCVar2);
+  DAT_008dfc00 = FUN_00421124(PTR_DAT_0041de00,1);
+  FUN_0049ca30();
+  DAT_008dfbb0 = FUN_0049c7b4(PTR_DAT_00489df8,1);
+  uVar3 = FUN_00479434(PTR_DAT_00470c6c,1,0);
+  *(undefined4 *)PTR_DAT_008ded74 = uVar3;
+  uVar3 = FUN_0047ab48(PTR_DAT_00470d44,1,0);
+  *(undefined4 *)PTR_DAT_008de9dc = uVar3;
+  FUN_0047cd88(*(undefined4 *)PTR_DAT_008de9dc,1);
+  FUN_00420158(PTR_DAT_00487a5c,&LAB_0048a50c,&LAB_0048a4e4);
+  local_8 = GetModuleHandleA("USER32");
+  if (local_8 != (HMODULE)0x0) {
+    DAT_008c61d0 = GetProcAddress(local_8,"AnimateWindow");
+  }
+  puVar1 = puStack_2c;
+  *in_FS_OFFSET = uStack_34;
+  puStack_2c = &LAB_0049d188;
+  puStack_30 = (undefined1 *)0x49d178;
+  FUN_00404b74(&local_18,uStack_34,puVar1);
+  puStack_30 = (undefined1 *)0x49d180;
+  FUN_00404b74(&local_c);
+  return;
+}
+

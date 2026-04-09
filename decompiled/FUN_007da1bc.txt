@@ -1,0 +1,122 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_007da1bc(int param_1)
+
+{
+  float10 fVar1;
+  char cVar2;
+  int *piVar3;
+  float10 in_ST0;
+  float10 fVar4;
+  float10 fVar5;
+  float10 fVar6;
+  float10 fVar7;
+  float10 fVar8;
+  float10 fVar9;
+  float10 fVar10;
+  float10 fVar11;
+  float10 fVar12;
+  float10 fVar13;
+  float10 in_ST1;
+  float10 in_ST2;
+  float10 in_ST3;
+  float10 in_ST4;
+  float10 in_ST5;
+  float10 in_ST6;
+  float10 in_ST7;
+  
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"AvalancheEvents");
+  (**(code **)(*piVar3 + 0x54))();
+  fVar4 = in_ST7;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"FamineEvents");
+  (**(code **)(*piVar3 + 0x54))();
+  fVar5 = fVar4;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"EarthquakeEvents")
+  ;
+  (**(code **)(*piVar3 + 0x54))();
+  fVar6 = fVar5;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"FloodEvents");
+  (**(code **)(*piVar3 + 0x54))();
+  fVar7 = fVar6;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"FireEvents");
+  (**(code **)(*piVar3 + 0x54))();
+  fVar8 = fVar7;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"HurricaneEvents");
+  (**(code **)(*piVar3 + 0x54))();
+  fVar9 = fVar8;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"VolcanoEvents");
+  (**(code **)(*piVar3 + 0x54))();
+  fVar10 = fVar9;
+  FUN_00403384();
+  fVar1 = (float10)_DAT_007da528;
+  FUN_00403384();
+  fVar11 = fVar10;
+  fVar12 = fVar10;
+  if (in_ST7 * fVar1 < fVar4 * (float10)(float)in_ST0) {
+    cVar2 = (**(code **)(**(int **)(*(int *)PTR_DAT_008de3fc + 0x304) + 200))();
+    if (cVar2 != '\0') {
+      FUN_007da52c(param_1);
+    }
+  }
+  FUN_00403384();
+  fVar1 = (float10)_DAT_007da528;
+  FUN_00403384();
+  fVar4 = fVar12;
+  fVar13 = fVar12;
+  if (fVar5 * fVar1 < fVar6 * (float10)(float)in_ST1) {
+    cVar2 = (**(code **)(**(int **)(*(int *)PTR_DAT_008de3fc + 0x334) + 200))();
+    if (cVar2 != '\0') {
+      FUN_007db024(param_1);
+    }
+  }
+  FUN_00403384();
+  fVar1 = (float10)_DAT_007da528;
+  FUN_00403384();
+  fVar5 = fVar13;
+  fVar6 = fVar13;
+  if (fVar7 * fVar1 < fVar8 * (float10)(float)in_ST2) {
+    cVar2 = (**(code **)(**(int **)(*(int *)PTR_DAT_008de3fc + 0x300) + 200))();
+    if (cVar2 != '\0') {
+      FUN_007dbae4(param_1);
+    }
+  }
+  FUN_00403384();
+  fVar1 = (float10)_DAT_007da528;
+  FUN_00403384();
+  if (fVar9 * fVar1 < fVar10 * (float10)(float)in_ST3) {
+    cVar2 = (**(code **)(**(int **)(*(int *)PTR_DAT_008de3fc + 0x308) + 200))();
+    if (cVar2 != '\0') {
+      FUN_007dc5b8(param_1);
+    }
+  }
+  FUN_00403384();
+  fVar1 = (float10)_DAT_007da528;
+  FUN_00403384();
+  if (fVar11 * fVar1 < fVar12 * (float10)(float)in_ST4) {
+    cVar2 = (**(code **)(**(int **)(*(int *)PTR_DAT_008de3fc + 0x310) + 200))();
+    if (cVar2 != '\0') {
+      FUN_007dd050(param_1);
+    }
+  }
+  FUN_00403384();
+  fVar1 = (float10)_DAT_007da528;
+  FUN_00403384();
+  if ((fVar4 * fVar1 < fVar13 * (float10)(float)in_ST5) && (*(char *)(param_1 + 0x738) != '\0')) {
+    cVar2 = (**(code **)(**(int **)(*(int *)PTR_DAT_008de3fc + 0x30c) + 200))();
+    if (cVar2 != '\0') {
+      FUN_007ddae0(param_1);
+    }
+  }
+  FUN_00403384();
+  fVar1 = (float10)_DAT_007da528;
+  FUN_00403384();
+  if (fVar5 * fVar1 < fVar6 * (float10)(float)in_ST6) {
+    cVar2 = (**(code **)(**(int **)(*(int *)PTR_DAT_008de3fc + 0x314) + 200))();
+    if (cVar2 != '\0') {
+      FUN_007de5bc(param_1);
+    }
+  }
+  return;
+}
+

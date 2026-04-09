@@ -1,0 +1,12 @@
+
+undefined4 FUN_004347fc(int param_1)
+
+{
+  undefined4 uVar1;
+  
+  FUN_004343a4(param_1);
+  uVar1 = *(undefined4 *)(*(int *)(param_1 + 0x28) + 8);
+  *(undefined4 *)(*(int *)(param_1 + 0x28) + 8) = 0;
+  return uVar1;
+}
+

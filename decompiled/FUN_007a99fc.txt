@@ -1,0 +1,57 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+int FUN_007a99fc(int param_1)
+
+{
+  float fVar1;
+  int iVar2;
+  uint uVar3;
+  
+  iVar2 = param_1;
+  if ((param_1 == DAT_008e0e74) && (iVar2 = DAT_008e0e74, *(char *)(DAT_008e0e74 + 0x617) != '\0'))
+  {
+    fVar1 = *(float *)(DAT_008e0e74 + 0x63c);
+    iVar2 = CONCAT22((short)((uint)DAT_008e0e74 >> 0x10),
+                     (ushort)(fVar1 < _DAT_007a9b8c) << 8 |
+                     (ushort)(NAN(fVar1) || NAN(_DAT_007a9b8c)) << 10 |
+                     (ushort)(fVar1 == _DAT_007a9b8c) << 0xe);
+    if (((fVar1 == _DAT_007a9b8c) != 0) &&
+       (iVar2 = *(int *)(param_1 + 8) / 5, *(int *)(param_1 + 8) % 5 == 0)) {
+      uVar3 = FUN_006dc398(*(undefined4 *)PTR_DAT_008de48c,
+                           "You are not making any contributions to charity. Would you like to do so now?"
+                           ,
+                           "Charitable contributions can make a huge difference to people in need. They will also affect your conscience favorably."
+                           ,0);
+      if (0xffff < uVar3) {
+        uVar3 = thunk_FUN_00402974();
+      }
+      if ((short)uVar3 == 6) {
+        FUN_0045578c(*(undefined4 *)(*(int *)PTR_DAT_008de350 + 0x30c),
+                     *(undefined4 *)(*(int *)PTR_DAT_008de350 + 800));
+        FUN_008a79ec(*(undefined4 *)PTR_DAT_008de520,0);
+        if (0 < *(int *)(*(int *)(*(int *)PTR_DAT_008de350 + 0x324) + 0x218)) {
+          FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Decided to give some money to charity.");
+        }
+      }
+      else if ((short)uVar3 == 7) {
+        FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Decided not to give money to charity.");
+      }
+      if (*(int *)(*(int *)(*(int *)PTR_DAT_008de350 + 0x324) + 0x218) == 0) {
+        iVar2 = FUN_00796830(param_1,param_1 + 0x794,0);
+      }
+      else if (*(int *)(*(int *)(*(int *)PTR_DAT_008de350 + 0x324) + 0x218) == 2) {
+        iVar2 = FUN_00796830(param_1,param_1 + 0x794,1);
+      }
+      else {
+        iVar2 = *(int *)(*(int *)PTR_DAT_008de350 + 0x324);
+        if (2 < *(int *)(iVar2 + 0x218)) {
+          FUN_00796830(param_1,param_1 + 0x794,1);
+          iVar2 = FUN_00796830(param_1,param_1 + 0x794,1);
+        }
+      }
+    }
+  }
+  return iVar2;
+}
+

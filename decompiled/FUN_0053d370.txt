@@ -1,0 +1,18 @@
+
+bool FUN_0053d370(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  short sVar1;
+  int iStack_14;
+  undefined1 *puStack_10;
+  undefined4 uStack_c;
+  
+  puStack_10 = &LAB_0053d5dc;
+  iStack_14 = *(int *)(param_1 + 0x7ac);
+  uStack_c = param_3;
+  iStack_14 = FUN_0057d658(*(undefined4 *)(param_1 + 0x694),param_2,param_1);
+  sVar1 = **(short **)(iStack_14 + 0x228);
+  FUN_00591f7c(*(undefined4 *)PTR_DAT_008de2c4,&iStack_14);
+  return sVar1 != 0;
+}
+

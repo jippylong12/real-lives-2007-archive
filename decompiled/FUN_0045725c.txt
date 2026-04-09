@@ -1,0 +1,19 @@
+
+void FUN_0045725c(int param_1,LPARAM param_2)
+
+{
+  char cVar1;
+  HWND hWnd;
+  UINT Msg;
+  uint local_10;
+  
+  local_10 = (uint)(*(char *)(param_1 + 8) == '\0');
+  cVar1 = FUN_004970a0(*(undefined4 *)(param_1 + 4));
+  if (cVar1 != '\0') {
+    Msg = 0x444;
+    hWnd = (HWND)FUN_00496bd0(*(undefined4 *)(param_1 + 4));
+    SendMessageA(hWnd,Msg,local_10,param_2);
+  }
+  return;
+}
+

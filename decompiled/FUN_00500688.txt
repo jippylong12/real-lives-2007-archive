@@ -1,0 +1,37 @@
+
+void FUN_00500688(void)
+
+{
+  int *piVar1;
+  int *piVar2;
+  int iVar3;
+  int iVar4;
+  int iVar5;
+  int in_stack_00000004;
+  
+  iVar3 = *(int *)(*(int *)(in_stack_00000004 + -4) + 100);
+  iVar5 = *(int *)(iVar3 + 8);
+  iVar3 = *(int *)(iVar3 + 0x14);
+  if (*(char *)(iVar3 + 0x21) != '\0') {
+    iVar3 = FUN_0042f4d0(iVar3,in_stack_00000004);
+    iVar5 = iVar5 + iVar3 * 2;
+  }
+  piVar2 = *(int **)(*(int *)(in_stack_00000004 + -4) + 0x68);
+  (**(code **)(*piVar2 + 0xdc))
+            (piVar2,*(undefined4 *)(*(int *)(*(int *)(in_stack_00000004 + -4) + 100) + 0x18));
+  iVar3 = FUN_004e224c(piVar2[0xa2]);
+  piVar1 = (int *)(*(int *)(in_stack_00000004 + -4) + 0x144);
+  *piVar1 = *piVar1 + iVar3 + iVar5;
+  piVar1 = (int *)(*(int *)(in_stack_00000004 + -4) + 0x14c);
+  *piVar1 = *piVar1 - (iVar3 + iVar5);
+  iVar3 = (**(code **)(*(int *)piVar2[0xa2] + 0x60))((int *)piVar2[0xa2],&DAT_00500744);
+  iVar4 = FUN_004f36a4(piVar2);
+  iVar5 = iVar3 + iVar4 + iVar5;
+  piVar1 = (int *)(*(int *)(in_stack_00000004 + -4) + 0x140);
+  *piVar1 = *piVar1 + iVar5;
+  piVar1 = (int *)(*(int *)(in_stack_00000004 + -4) + 0x148);
+  *piVar1 = *piVar1 - iVar5;
+  FUN_005004cc(*(undefined4 *)(in_stack_00000004 + -4));
+  return;
+}
+

@@ -1,0 +1,10 @@
+
+undefined1 FUN_005b9d84(undefined4 param_1,undefined4 param_2)
+
+{
+  int iVar1;
+  
+  iVar1 = FUN_005c4fec(param_1,param_2);
+  return *(undefined1 *)(iVar1 + 0x80);
+}
+

@@ -1,0 +1,30 @@
+
+void FUN_004b52c8(undefined4 param_1,int *param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int *piVar3;
+  undefined4 local_14;
+  undefined4 local_10;
+  
+  iVar1 = FUN_004ad824(param_1);
+  *param_2 = *param_2 + iVar1;
+  local_14 = FUN_004ad824(param_1);
+  if (-1 < local_14 + -1) {
+    local_10 = 0;
+    do {
+      iVar1 = FUN_004ad7c0(param_1,local_10);
+      if (*(char *)(iVar1 + 0x40) == '\x1a') {
+        uVar2 = FUN_004ad7c0(param_1,local_10);
+        piVar3 = (int *)FUN_00403f10(uVar2,PTR_PTR_004a9ab0);
+        uVar2 = (**(code **)(*piVar3 + 0xe0))();
+        FUN_004b52c8(uVar2,param_2);
+      }
+      local_10 = local_10 + 1;
+      local_14 = local_14 + -1;
+    } while (local_14 != 0);
+  }
+  return;
+}
+

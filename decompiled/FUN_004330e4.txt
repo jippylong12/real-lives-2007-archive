@@ -1,0 +1,33 @@
+
+bool FUN_004330e4(void)
+
+{
+  int iVar1;
+  int *piVar2;
+  char cVar3;
+  int in_stack_00000004;
+  bool local_5;
+  
+  if (*(int *)(*(int *)(in_stack_00000004 + -4) + 0x20) == 0) {
+    local_5 = *(int *)(*(int *)(in_stack_00000004 + -8) + 0xc) != 0;
+  }
+  else {
+    local_5 = true;
+    cVar3 = FUN_00403eec(*(undefined4 *)(*(int *)(in_stack_00000004 + -4) + 0x20),PTR_PTR_0042d864);
+    if (cVar3 != '\0') {
+      iVar1 = *(int *)(*(int *)(in_stack_00000004 + -4) + 0x20);
+      if ((*(int *)(*(int *)(in_stack_00000004 + -8) + 0xc) == *(int *)(iVar1 + 0xc)) ||
+         (((*(int *)(*(int *)(in_stack_00000004 + -8) + 0xc) != 0 && (*(int *)(iVar1 + 0xc) != 0))
+          && (piVar2 = *(int **)(*(int *)(in_stack_00000004 + -8) + 0xc),
+             cVar3 = (**(code **)(*piVar2 + 0x18))(piVar2,*(undefined4 *)(iVar1 + 0xc)),
+             cVar3 != '\0')))) {
+        local_5 = false;
+      }
+      else {
+        local_5 = true;
+      }
+    }
+  }
+  return local_5;
+}
+

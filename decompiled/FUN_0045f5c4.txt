@@ -1,0 +1,13 @@
+
+void FUN_0045f5c4(void)
+
+{
+  DWORD dwThreadId;
+  
+  if (DAT_008dfb48 == (HHOOK)0x0) {
+    dwThreadId = GetCurrentThreadId();
+    DAT_008dfb48 = SetWindowsHookExA(3,FUN_0045f50c,(HINSTANCE)0x0,dwThreadId);
+  }
+  return;
+}
+

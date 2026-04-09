@@ -1,0 +1,23 @@
+
+bool FUN_004e0db8(undefined4 param_1,LONG *param_2)
+
+{
+  POINT pt;
+  BOOL BVar1;
+  LONG LVar2;
+  LONG LVar3;
+  RECT local_20;
+  LONG *local_c;
+  undefined4 local_8;
+  
+  LVar3 = param_2[1];
+  LVar2 = *param_2;
+  local_c = param_2;
+  local_8 = param_1;
+  FUN_004e0d48(param_1,&local_20);
+  pt.y = LVar3;
+  pt.x = LVar2;
+  BVar1 = PtInRect(&local_20,pt);
+  return BVar1 != 0;
+}
+

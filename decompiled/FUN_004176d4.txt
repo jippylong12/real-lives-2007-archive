@@ -1,0 +1,12 @@
+
+void FUN_004176d4(ushort *param_1,undefined1 param_2)
+
+{
+  if ((*param_1 & 0xbfe8) != 0) {
+    FUN_00413174(param_1);
+  }
+  *param_1 = 0x10;
+  *(undefined1 *)(param_1 + 4) = param_2;
+  return;
+}
+

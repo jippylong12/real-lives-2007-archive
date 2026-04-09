@@ -1,0 +1,47 @@
+
+void FUN_0047f224(int param_1,int param_2)
+
+{
+  char cVar1;
+  undefined4 uVar2;
+  HIMAGELIST p_Var3;
+  int cx;
+  int cy;
+  
+  if (param_2 == 0) {
+    FUN_0047e6d8(param_1);
+  }
+  else {
+    cVar1 = FUN_00403eec(param_2,PTR_LAB_0047e024);
+    if (cVar1 == '\0') {
+      FUN_004215bc(param_1,param_2);
+    }
+    else {
+      FUN_0047eccc(param_1);
+      *(undefined1 *)(param_1 + 0x41) = *(undefined1 *)(param_2 + 0x41);
+      *(undefined1 *)(param_1 + 0x43) = *(undefined1 *)(param_2 + 0x43);
+      FUN_0047f498(param_1,*(undefined1 *)(param_2 + 0x40));
+      *(undefined1 *)(param_1 + 0x42) = *(undefined1 *)(param_2 + 0x42);
+      uVar2 = FUN_0047e644(param_2);
+      FUN_0047e4b4(param_1,uVar2);
+      cVar1 = FUN_0047e3ac(param_1);
+      if (cVar1 == '\0') {
+        FUN_0047e3c8(param_1);
+      }
+      else {
+        cy = *(int *)(param_1 + 0x30);
+        cx = *(int *)(param_1 + 0x34);
+        p_Var3 = (HIMAGELIST)FUN_0047e644(param_1);
+        ImageList_SetIconSize(p_Var3,cx,cy);
+      }
+      p_Var3 = (HIMAGELIST)FUN_0047e644(param_2);
+      ImageList_GetBkColor(p_Var3);
+      uVar2 = FUN_0047e138();
+      FUN_0047ece4(param_1,uVar2);
+      *(undefined4 *)(param_1 + 0x48) = *(undefined4 *)(param_2 + 0x48);
+      FUN_0047f1f8(param_1,param_2);
+    }
+  }
+  return;
+}
+

@@ -1,0 +1,725 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_007d3ccc(int param_1)
+
+{
+  char *pcVar1;
+  undefined1 *puVar2;
+  int *piVar3;
+  uint uVar4;
+  undefined4 uVar5;
+  int iVar6;
+  undefined4 *in_FS_OFFSET;
+  float10 in_ST0;
+  float10 fVar7;
+  float10 in_ST1;
+  float10 in_ST2;
+  float10 in_ST3;
+  float10 in_ST4;
+  float10 in_ST5;
+  float10 in_ST6;
+  float10 in_ST7;
+  undefined4 local_c8;
+  undefined1 local_c4 [4];
+  undefined4 local_c0;
+  undefined4 local_bc;
+  undefined4 local_b8;
+  undefined1 local_b4 [4];
+  undefined4 local_b0;
+  undefined4 local_ac;
+  undefined4 local_a8;
+  undefined1 local_a4 [4];
+  undefined4 local_a0;
+  undefined4 local_9c;
+  undefined4 local_98;
+  undefined1 local_94 [4];
+  undefined4 local_90;
+  undefined4 local_8c;
+  undefined4 local_88;
+  undefined1 local_84 [4];
+  undefined *local_80;
+  undefined4 local_7c;
+  undefined4 local_78;
+  undefined1 local_74 [4];
+  undefined4 local_70;
+  undefined4 local_6c;
+  undefined4 local_68;
+  undefined *local_64;
+  undefined4 local_60;
+  char *local_5c;
+  undefined1 *local_58;
+  char *local_54;
+  char *local_50;
+  undefined1 *local_4c;
+  undefined *local_48;
+  char *local_44;
+  undefined *local_40;
+  char *local_3c;
+  undefined2 local_38;
+  undefined2 uStack_36;
+  char *local_34;
+  char *local_30;
+  undefined2 uStack_2c;
+  undefined2 uStack_2a;
+  char *local_28;
+  char *local_24;
+  undefined4 uStack_20;
+  undefined1 *local_1c;
+  undefined1 *local_18;
+  float fVar8;
+  float local_10;
+  
+  local_18 = &stack0xfffffffc;
+  iVar6 = 0x18;
+  do {
+    iVar6 = iVar6 + -1;
+  } while (iVar6 != 0);
+  local_1c = &LAB_007d4b5f;
+  uStack_20 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_20;
+  if (param_1 == DAT_008e0e74) {
+    local_24 = (char *)0x7d3d06;
+    local_18 = &stack0xfffffffc;
+    FUN_00404c0c(&local_1c,"You have ");
+  }
+  else {
+    local_24 = "Your ";
+    local_28 = *(char **)(param_1 + 0x660);
+    uStack_2c = 0x4b98;
+    uStack_2a = 0x7d;
+    local_30 = (char *)0x7d3d28;
+    FUN_00404f10(&local_1c,3);
+  }
+  local_24 = (char *)0x7d3d3f;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"PrimaryStudents");
+  local_24 = (char *)0x7d3d44;
+  (**(code **)(*piVar3 + 0x54))();
+  local_24 = (char *)0x7d3d5f;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"SecondaryStudents"
+                              );
+  local_24 = (char *)0x7d3d64;
+  (**(code **)(*piVar3 + 0x54))();
+  local_10 = (float)in_ST1;
+  local_24 = (char *)0x7d3d7f;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                               "VocationalStudents");
+  local_24 = (char *)0x7d3d84;
+  (**(code **)(*piVar3 + 0x54))();
+  fVar8 = (float)in_ST2;
+  local_24 = (char *)0x7d3d9f;
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"CollegeStudents");
+  local_24 = (char *)0x7d3da4;
+  (**(code **)(*piVar3 + 0x54))();
+  local_18 = (undefined1 *)(float)in_ST3;
+  if ((float)local_18 < _DAT_007d4c08) {
+    local_18 = (undefined1 *)(fVar8 / _DAT_007d4c0c);
+    fVar8 = fVar8 / _DAT_007d4c0c;
+  }
+  if (_DAT_007d4c08 <= local_10) {
+    if (fVar8 < _DAT_007d4c08) {
+      local_18 = (undefined1 *)(float)(_DAT_007d4c14 * (float10)(float)local_18);
+    }
+  }
+  else if (_DAT_007d4c08 <= fVar8) {
+    local_10 = fVar8 / _DAT_007d4c0c;
+  }
+  else {
+    local_10 = (float)in_ST0 / _DAT_007d4c0c;
+  }
+  if (local_10 < _DAT_007d4c08) {
+    local_10 = 1000.0;
+  }
+  if ((*(int *)(param_1 + 0x288) < 4) || (*(char *)(param_1 + 0x27c) != '\0')) {
+    if ((*(char *)(param_1 + 0x689) == '\0') &&
+       ((((*(char *)(param_1 + 0xcb) == '\0' && (*(char *)(param_1 + 0x7dc) == '\0')) &&
+         (*(char *)(param_1 + 0x7dc) == '\0')) && (*(char *)(param_1 + 0x27c) == '\0')))) {
+      *(undefined1 *)(param_1 + 0x285) = 1;
+      if (*(int *)(param_1 + 0x784) < 0x42) {
+        *(undefined1 *)(param_1 + 0x689) = 0;
+        *(undefined1 *)(param_1 + 0xcb) = 1;
+        if (*(char *)(param_1 + 0xc) == '\0') {
+          if (DAT_008e0e74 == param_1) {
+            local_24 = (char *)0x7d424e;
+            FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,
+                         "Failed the graduate school entrance examination.");
+          }
+          else {
+            local_24 = "My ";
+            local_28 = *(char **)(param_1 + 0x660);
+            uStack_2c = 0x4f24;
+            uStack_2a = 0x7d;
+            local_30 = (char *)0x7d4270;
+            FUN_00404f10(&local_5c,3);
+            local_24 = (char *)0x7d427f;
+            FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_5c);
+          }
+          local_24 = "www.unicef.org/sowc07/statistics/tables.php";
+          local_28 = "There are about ";
+          fVar7 = ((float10)(float)local_18 / (float10)local_10) * (float10)_DAT_007d4d14;
+          local_34 = SUB104(fVar7,0);
+          local_30 = (char *)((unkuint10)fVar7 >> 0x20);
+          uStack_2c = (undefined2)((unkuint10)fVar7 >> 0x40);
+          local_38 = 0x42a9;
+          uStack_36 = 0x7d;
+          FUN_0040c0a0(&DAT_007d4d20,&local_64);
+          uStack_2c = SUB42(local_64,0);
+          uStack_2a = (undefined2)((uint)local_64 >> 0x10);
+          local_30 = "% as many college students in ";
+          local_34 = *(char **)(*(int *)PTR_DAT_008de520 + 0x888);
+          local_38 = 0x4d54;
+          uStack_36 = 0x7d;
+          local_3c = "\r";
+          local_40 = &DAT_007d4d78;
+          local_44 = "Source: UNICEF, State of the World\'s Children 2007";
+          local_48 = (undefined *)0x7d42df;
+          FUN_00404f10(&local_60,8);
+          local_24 = (char *)local_60;
+          local_28 = (char *)0x7d42f3;
+          FUN_00404e9c(&local_68,local_1c,
+                       "not done well enough on examinations to qualify for graduate school.");
+          pcVar1 = local_24;
+          local_24 = (char *)0x7d4303;
+          FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_68,pcVar1);
+          *(undefined1 *)(param_1 + 0x285) = 1;
+          if (param_1 == DAT_008e0e74) {
+            local_24 = (char *)0x7d4325;
+            FUN_007a797c(param_1,"drop out");
+          }
+        }
+      }
+      else {
+        if (param_1 == DAT_008e0e74) {
+          local_24 = "www.unicef.org/sowc07/statistics/tables.php";
+          local_28 = "There are about ";
+          fVar7 = ((float10)(float)local_18 / (float10)local_10) * (float10)_DAT_007d4d14;
+          local_34 = SUB104(fVar7,0);
+          local_30 = (char *)((unkuint10)fVar7 >> 0x20);
+          uStack_2c = (undefined2)((unkuint10)fVar7 >> 0x40);
+          local_38 = 0x405e;
+          uStack_36 = 0x7d;
+          FUN_0040c0a0(&DAT_007d4d20,&local_48);
+          uStack_2c = SUB42(local_48,0);
+          uStack_2a = (undefined2)((uint)local_48 >> 0x10);
+          local_30 = "% as many college students in ";
+          local_34 = *(char **)(*(int *)PTR_DAT_008de520 + 0x888);
+          local_38 = 0x4d54;
+          uStack_36 = 0x7d;
+          local_3c = "\r";
+          local_40 = &DAT_007d4d78;
+          local_44 = "Source: UNICEF, State of the World\'s Children 2007";
+          local_48 = (undefined *)0x7d4094;
+          FUN_00404f10(&local_44,8);
+          local_24 = (char *)0x7d40a8;
+          uVar4 = FUN_006dc398(*(undefined4 *)PTR_DAT_008de48c,
+                               "You seem to be a good candidate for graduate school. Will you apply?"
+                               ,local_44);
+          if (0xffff < uVar4) {
+            local_24 = (char *)0x7d40b4;
+            uVar4 = thunk_FUN_00402974();
+          }
+          uStack_20 = CONCAT22((short)uVar4,(undefined2)uStack_20);
+        }
+        else {
+          local_24 = (char *)0x7d40bf;
+          FUN_00403384();
+          if (_DAT_007d4e58 <= in_ST4) {
+            uStack_20 = CONCAT22(6,(undefined2)uStack_20);
+            in_ST4 = in_ST5;
+            in_ST5 = in_ST6;
+            in_ST6 = in_ST7;
+          }
+          else {
+            uStack_20 = CONCAT22(7,(undefined2)uStack_20);
+            in_ST4 = in_ST5;
+            in_ST5 = in_ST6;
+            in_ST6 = in_ST7;
+          }
+        }
+        if (uStack_20._2_2_ == 7) {
+          *(undefined1 *)(param_1 + 0x689) = 0;
+          local_24 = (char *)0x7d40f8;
+          FUN_00404b74(param_1 + 0x690);
+        }
+        else {
+          *(undefined1 *)(param_1 + 0x689) = 1;
+          if (*(char *)(param_1 + 0xc) == '\0') {
+            if (DAT_008e0e74 == param_1) {
+              local_24 = (char *)0x7d412f;
+              FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Began graduate school.");
+            }
+            else {
+              local_24 = "My ";
+              local_28 = *(char **)(param_1 + 0x660);
+              uStack_2c = 0x4e8c;
+              uStack_2a = 0x7d;
+              local_30 = (char *)0x7d4151;
+              FUN_00404f10(&local_4c,3);
+              local_24 = (char *)0x7d4160;
+              FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_4c);
+            }
+            local_24 = "www.unicef.org/sowc07/statistics/tables.php";
+            local_28 = "There are about ";
+            fVar7 = ((float10)(float)local_18 / (float10)local_10) * (float10)_DAT_007d4d14;
+            local_34 = SUB104(fVar7,0);
+            local_30 = (char *)((unkuint10)fVar7 >> 0x20);
+            uStack_2c = (undefined2)((unkuint10)fVar7 >> 0x40);
+            local_38 = 0x418a;
+            uStack_36 = 0x7d;
+            FUN_0040c0a0(&DAT_007d4d20,&local_54);
+            uStack_2c = SUB42(local_54,0);
+            uStack_2a = (undefined2)((uint)local_54 >> 0x10);
+            local_30 = "% as many college students in ";
+            local_34 = *(char **)(*(int *)PTR_DAT_008de520 + 0x888);
+            local_38 = 0x4d54;
+            uStack_36 = 0x7d;
+            local_3c = "\r";
+            local_40 = &DAT_007d4d78;
+            local_44 = "Source: UNICEF, State of the World\'s Children 2007";
+            local_48 = (undefined *)0x7d41c0;
+            FUN_00404f10(&local_50,8);
+            local_24 = local_50;
+            local_28 = (char *)0x7d41d4;
+            FUN_00404e9c(&local_58,local_1c,"begun graduate school.");
+            pcVar1 = local_24;
+            local_24 = (char *)0x7d41e4;
+            FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_58,pcVar1);
+            local_24 = (char *)0x7d41f1;
+            FUN_00404b74(param_1 + 0x280);
+            if (param_1 == DAT_008e0e74) {
+              local_24 = (char *)0x7d420d;
+              FUN_007a797c(param_1,"enroll in school");
+            }
+          }
+        }
+      }
+    }
+    if ((*(char *)(param_1 + 0x689) != '\0') && (*(int *)(param_1 + 0x618) < 0xf)) {
+      *(undefined1 *)(param_1 + 0xb9) = 1;
+      *(undefined1 *)(param_1 + 0x68d) = 0;
+      local_24 = (char *)0x7d436b;
+      FUN_00404bc8(param_1 + 0x690,"domestic chores");
+      if (*(char *)(param_1 + 0xc) == '\0') {
+        if (DAT_008e0e74 == param_1) {
+          local_24 = (char *)0x7d4393;
+          FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Too sick to attend school.");
+        }
+        else {
+          local_24 = "My ";
+          local_28 = *(char **)(param_1 + 0x660);
+          uStack_2c = 0x5004;
+          uStack_2a = 0x7d;
+          local_30 = (char *)0x7d43b5;
+          FUN_00404f10(&local_6c,3);
+          local_24 = (char *)0x7d43c4;
+          FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_6c);
+        }
+        local_24 = "www.unicef.org/sowc07/statistics/tables.php";
+        local_28 = "There are about ";
+        fVar7 = ((float10)(float)local_18 / (float10)local_10) * (float10)_DAT_007d4d14;
+        local_34 = SUB104(fVar7,0);
+        local_30 = (char *)((unkuint10)fVar7 >> 0x20);
+        uStack_2c = (undefined2)((unkuint10)fVar7 >> 0x40);
+        local_38 = 0x43ee;
+        uStack_36 = 0x7d;
+        FUN_0040c0a0(&DAT_007d4d20,local_74);
+        uStack_2c = local_74._0_2_;
+        uStack_2a = local_74._2_2_;
+        local_30 = "% as many college students in ";
+        local_34 = *(char **)(*(int *)PTR_DAT_008de520 + 0x888);
+        local_38 = 0x4d54;
+        uStack_36 = 0x7d;
+        local_3c = "\r";
+        local_40 = &DAT_007d4d78;
+        local_44 = "Source: UNICEF, State of the World\'s Children 2007";
+        local_48 = (undefined *)0x7d4424;
+        FUN_00404f10(&local_70,8);
+        local_24 = (char *)local_70;
+        local_28 = (char *)0x7d4438;
+        FUN_00404e9c(&local_78,local_1c,"become too weak to attend school.");
+        pcVar1 = local_24;
+        local_24 = (char *)0x7d4448;
+        FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_78,pcVar1);
+        if (param_1 == DAT_008e0e74) {
+          local_24 = (char *)0x7d4460;
+          FUN_007a797c(param_1,"drop out");
+        }
+      }
+    }
+    if ((*(char *)(param_1 + 0x689) != '\0') && (*(int *)(param_1 + 0x280) == 0)) {
+      if (param_1 == DAT_008e0e74) {
+        local_24 = (char *)0x7d44a6;
+        (**(code **)(**(int **)(*(int *)PTR_DAT_008dedb0 + 0x2fc) + 0xd0))
+                  (*(int **)(*(int *)PTR_DAT_008dedb0 + 0x2fc),0);
+        local_24 = (char *)0x7d44b5;
+        (**(code **)(**(int **)PTR_DAT_008dedb0 + 0xec))();
+        local_24 = (char *)0x7d44cd;
+        local_28 = (char *)(**(code **)(**(int **)(*(int *)PTR_DAT_008dedb0 + 0x2fc) + 0xcc))();
+        local_24 = (char *)0x7d44e5;
+        uVar5 = (**(code **)(**(int **)(*(int *)PTR_DAT_008dedb0 + 0x2fc) + 0xcc))();
+        piVar3 = *(int **)(*(int *)(*(int *)PTR_DAT_008dedb0 + 0x2fc) + 0x218);
+        local_24 = (char *)0x7d4502;
+        (**(code **)(*piVar3 + 0xc))(piVar3,uVar5,&local_7c);
+        local_24 = (char *)0x7d4512;
+        FUN_00404bc8(param_1 + 0x280,local_7c);
+      }
+      else {
+        local_24 = (char *)0x7d452a;
+        FUN_00404bc8(param_1 + 0x280,*(undefined4 *)(param_1 + 0xd8));
+      }
+    }
+    if (*(char *)(param_1 + 0x689) != '\0') {
+      local_24 = (char *)0x7d453f;
+      FUN_00403384();
+      if ((float10)*(int *)(param_1 + 0x784) + in_ST4 * (float10)_DAT_007d4d14 <
+          (float10)_DAT_007d4d14) {
+        if (param_1 == DAT_008e0e74) {
+          local_24 = "www.unicef.org/sowc07/statistics/tables.php";
+          local_28 = 
+          "An increase in study time will improve your school performance but reduce your advancement in extra-curricular pursuits and reduce the number of new friends you make. If you do not increase your study time you risk being being academic probation and eventual expulsion from graduate school. There are about "
+          ;
+          fVar7 = ((float10)(float)local_18 / (float10)local_10) * (float10)_DAT_007d4d14;
+          local_34 = SUB104(fVar7,0);
+          local_30 = (char *)((unkuint10)fVar7 >> 0x20);
+          uStack_2c = (undefined2)((unkuint10)fVar7 >> 0x40);
+          local_38 = 0x4598;
+          uStack_36 = 0x7d;
+          FUN_0040c0a0(&DAT_007d4d20,local_84);
+          uStack_2c = local_84._0_2_;
+          uStack_2a = local_84._2_2_;
+          local_30 = "% as many college students in ";
+          local_34 = *(char **)(*(int *)PTR_DAT_008de520 + 0x888);
+          local_38 = 0x4d54;
+          uStack_36 = 0x7d;
+          local_3c = "\r";
+          local_40 = &DAT_007d4d78;
+          local_44 = "Source: UNICEF, State of the World\'s Children 2007";
+          local_48 = (undefined *)0x7d45ce;
+          FUN_00404f10(&local_80,8);
+          local_48 = local_80;
+          local_4c = local_1c;
+          local_50 = "been having difficulty with graduate studies. ";
+          local_54 = "Would you like to increase your study time?";
+          local_58 = (undefined1 *)0x7d45ef;
+          FUN_00404f10(&local_88,3);
+          pcVar1 = local_24;
+          local_24 = (char *)0x7d4602;
+          uVar4 = FUN_006dc398(*(undefined4 *)PTR_DAT_008de48c,local_88,pcVar1);
+          if (0xffff < uVar4) {
+            local_24 = (char *)0x7d460e;
+            uVar4 = thunk_FUN_00402974();
+          }
+          uStack_20 = CONCAT22((short)uVar4,(undefined2)uStack_20);
+          in_ST6 = in_ST5;
+        }
+        else {
+          local_24 = (char *)0x7d4619;
+          FUN_00403384();
+          if ((float10)_DAT_007d5200 <= in_ST5) {
+            uStack_20 = CONCAT22(6,(undefined2)uStack_20);
+          }
+          else {
+            uStack_20 = CONCAT22(7,(undefined2)uStack_20);
+          }
+        }
+        if (uStack_20._2_2_ == 6) {
+          *(undefined1 *)(param_1 + 200) = 0;
+          local_24 = (char *)0x7d464c;
+          FUN_00403384();
+          if (_DAT_007d4e58 <= in_ST6) {
+            *(undefined1 *)(param_1 + 0x284) = 0;
+            piVar3 = (int *)(param_1 + 0x288);
+            iVar6 = *piVar3;
+            *piVar3 = *piVar3 + 1;
+            if (SCARRY4(iVar6,1)) {
+              local_24 = (char *)0x7d4889;
+              thunk_FUN_00402974();
+            }
+          }
+          else if (*(char *)(param_1 + 0x284) == '\0') {
+            *(undefined1 *)(param_1 + 0x284) = 1;
+            if (*(char *)(param_1 + 0xc) == '\0') {
+              local_24 = "In spite of spending extra hours studying, ";
+              local_28 = local_1c;
+              uStack_2c = 0x52ec;
+              uStack_2a = 0x7d;
+              local_30 = (char *)0x7d47c1;
+              FUN_00404f10(&local_9c,3);
+              local_30 = (char *)0x7d47d3;
+              FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_9c);
+              local_30 = "www.unicef.org/sowc07/statistics/tables.php";
+              local_34 = "There are about ";
+              fVar7 = ((float10)(float)local_18 / (float10)local_10) * (float10)_DAT_007d4d14;
+              local_40 = SUB104(fVar7,0);
+              local_3c = (char *)((unkuint10)fVar7 >> 0x20);
+              local_38 = (undefined2)((unkuint10)fVar7 >> 0x40);
+              local_44 = (char *)0x7d4800;
+              FUN_0040c0a0(&DAT_007d4d20,local_a4);
+              local_38 = local_a4._0_2_;
+              uStack_36 = local_a4._2_2_;
+              local_3c = "% as many college students in ";
+              local_40 = *(undefined **)(*(int *)PTR_DAT_008de520 + 0x888);
+              local_44 = " as secondary students. ";
+              local_48 = &DAT_007d4d78;
+              local_4c = &DAT_007d4d78;
+              local_50 = "Source: UNICEF, State of the World\'s Children 2007";
+              local_54 = (char *)0x7d483c;
+              FUN_00404f10(&local_a0,8);
+              local_24 = (char *)local_a0;
+              local_28 = (char *)0x7d4856;
+              FUN_00404e9c(&local_a8,local_1c,"been placed on academic probation.");
+              pcVar1 = local_24;
+              local_24 = (char *)0x7d4869;
+              FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_a8,pcVar1);
+            }
+          }
+          else {
+            *(undefined1 *)(param_1 + 0x689) = 0;
+            if (*(char *)(param_1 + 0xc) == '\0') {
+              if (DAT_008e0e74 == param_1) {
+                local_24 = (char *)0x7d469f;
+                FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Expelled from graduate school.");
+              }
+              else {
+                local_24 = "My ";
+                local_28 = *(char **)(param_1 + 0x660);
+                uStack_2c = 0x5234;
+                uStack_2a = 0x7d;
+                local_30 = (char *)0x7d46c4;
+                FUN_00404f10(&local_8c,3);
+                local_24 = (char *)0x7d46d6;
+                FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_8c);
+              }
+              local_24 = "www.unicef.org/sowc07/statistics/tables.php";
+              local_28 = "There are about ";
+              fVar7 = ((float10)(float)local_18 / (float10)local_10) * (float10)_DAT_007d4d14;
+              local_34 = SUB104(fVar7,0);
+              local_30 = (char *)((unkuint10)fVar7 >> 0x20);
+              uStack_2c = (undefined2)((unkuint10)fVar7 >> 0x40);
+              local_38 = 0x4703;
+              uStack_36 = 0x7d;
+              FUN_0040c0a0(&DAT_007d4d20,local_94);
+              uStack_2c = local_94._0_2_;
+              uStack_2a = local_94._2_2_;
+              local_30 = "% as many college students in ";
+              local_34 = *(char **)(*(int *)PTR_DAT_008de520 + 0x888);
+              local_38 = 0x4d54;
+              uStack_36 = 0x7d;
+              local_3c = "\r";
+              local_40 = &DAT_007d4d78;
+              local_44 = "Source: UNICEF, State of the World\'s Children 2007";
+              local_48 = (undefined *)0x7d473f;
+              FUN_00404f10(&local_90,8);
+              local_24 = (char *)local_90;
+              local_28 = (char *)0x7d4759;
+              FUN_00404e9c(&local_98,local_1c,
+                           "been expelled from graduate school because of poor academic performance"
+                          );
+              pcVar1 = local_24;
+              local_24 = (char *)0x7d476c;
+              FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_98,pcVar1);
+              if (param_1 == DAT_008e0e74) {
+                local_24 = (char *)0x7d4788;
+                FUN_007a797c(param_1,"drop out");
+              }
+            }
+          }
+        }
+        else {
+          *(undefined1 *)(param_1 + 200) = 0;
+          local_24 = (char *)0x7d489d;
+          FUN_00403384();
+          if (_DAT_007d5310 <= in_ST6) {
+            *(undefined1 *)(param_1 + 0x284) = 0;
+            piVar3 = (int *)(param_1 + 0x288);
+            iVar6 = *piVar3;
+            *piVar3 = *piVar3 + 1;
+            if (SCARRY4(iVar6,1)) {
+              local_24 = (char *)0x7d4afa;
+              thunk_FUN_00402974();
+            }
+          }
+          else if (*(char *)(param_1 + 0x284) == '\0') {
+            *(undefined1 *)(param_1 + 0x284) = 1;
+            if (*(char *)(param_1 + 0xc) == '\0') {
+              if (DAT_008e0e74 == param_1) {
+                local_24 = (char *)0x7d4a10;
+                FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Placed on academic probation.");
+              }
+              else {
+                local_24 = "My ";
+                local_28 = *(char **)(param_1 + 0x660);
+                uStack_2c = 0x5398;
+                uStack_2a = 0x7d;
+                local_30 = (char *)0x7d4a35;
+                FUN_00404f10(&local_bc,3);
+                local_24 = (char *)0x7d4a47;
+                FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_bc);
+              }
+              local_24 = "www.unicef.org/sowc07/statistics/tables.php";
+              local_28 = "There are about ";
+              fVar7 = ((float10)(float)local_18 / (float10)local_10) * (float10)_DAT_007d4d14;
+              local_34 = SUB104(fVar7,0);
+              local_30 = (char *)((unkuint10)fVar7 >> 0x20);
+              uStack_2c = (undefined2)((unkuint10)fVar7 >> 0x40);
+              local_38 = 0x4a74;
+              uStack_36 = 0x7d;
+              FUN_0040c0a0(&DAT_007d4d20,local_c4);
+              uStack_2c = local_c4._0_2_;
+              uStack_2a = local_c4._2_2_;
+              local_30 = "% as many college students in ";
+              local_34 = *(char **)(*(int *)PTR_DAT_008de520 + 0x888);
+              local_38 = 0x4d54;
+              uStack_36 = 0x7d;
+              local_3c = "\r";
+              local_40 = &DAT_007d4d78;
+              local_44 = "Source: UNICEF, State of the World\'s Children 2007";
+              local_48 = (undefined *)0x7d4ab0;
+              FUN_00404f10(&local_c0,8);
+              local_24 = (char *)local_c0;
+              local_28 = (char *)0x7d4aca;
+              FUN_00404e9c(&local_c8,local_1c,"been placed on academic probation.");
+              pcVar1 = local_24;
+              local_24 = (char *)0x7d4add;
+              FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_c8,pcVar1);
+            }
+          }
+          else {
+            *(undefined1 *)(param_1 + 0x689) = 0;
+            if (*(char *)(param_1 + 0xc) == '\0') {
+              if (DAT_008e0e74 == param_1) {
+                local_24 = (char *)0x7d48f0;
+                FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Expelled from graduate school.");
+              }
+              else {
+                local_24 = "My ";
+                local_28 = *(char **)(param_1 + 0x660);
+                uStack_2c = 0x5234;
+                uStack_2a = 0x7d;
+                local_30 = (char *)0x7d4915;
+                FUN_00404f10(&local_ac,3);
+                local_24 = (char *)0x7d4927;
+                FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_ac);
+              }
+              local_24 = "www.unicef.org/sowc07/statistics/tables.php";
+              local_28 = "There are about ";
+              fVar7 = ((float10)(float)local_18 / (float10)local_10) * (float10)_DAT_007d4d14;
+              local_34 = SUB104(fVar7,0);
+              local_30 = (char *)((unkuint10)fVar7 >> 0x20);
+              uStack_2c = (undefined2)((unkuint10)fVar7 >> 0x40);
+              local_38 = 0x4954;
+              uStack_36 = 0x7d;
+              FUN_0040c0a0(&DAT_007d4d20,local_b4);
+              uStack_2c = local_b4._0_2_;
+              uStack_2a = local_b4._2_2_;
+              local_30 = "% as many college students in ";
+              local_34 = *(char **)(*(int *)PTR_DAT_008de520 + 0x888);
+              local_38 = 0x4d54;
+              uStack_36 = 0x7d;
+              local_3c = "\r";
+              local_40 = &DAT_007d4d78;
+              local_44 = "Source: UNICEF, State of the World\'s Children 2007";
+              local_48 = (undefined *)0x7d4990;
+              FUN_00404f10(&local_b0,8);
+              local_24 = (char *)local_b0;
+              local_28 = (char *)0x7d49aa;
+              FUN_00404e9c(&local_b8,local_1c,
+                           "been expelled from graduate because of poor academic performance");
+              pcVar1 = local_24;
+              local_24 = (char *)0x7d49bd;
+              FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_b8,pcVar1);
+              if (param_1 == DAT_008e0e74) {
+                local_24 = (char *)0x7d49d9;
+                FUN_007a797c(param_1,"drop out");
+              }
+            }
+          }
+        }
+        goto LAB_007d4b2d;
+      }
+    }
+    if (*(char *)(param_1 + 0x689) != '\0') {
+      *(undefined1 *)(param_1 + 200) = 0;
+      *(undefined1 *)(param_1 + 0x284) = 0;
+      piVar3 = (int *)(param_1 + 0x288);
+      iVar6 = *piVar3;
+      *piVar3 = *piVar3 + 1;
+      if (SCARRY4(iVar6,1)) {
+        local_24 = (char *)0x7d4b2d;
+        thunk_FUN_00402974();
+      }
+    }
+  }
+  else {
+    *(undefined1 *)(param_1 + 0x27c) = 1;
+    *(undefined1 *)(param_1 + 0x689) = 0;
+    if (*(char *)(param_1 + 0xc) == '\0') {
+      if (DAT_008e0e74 == param_1) {
+        local_24 = "Graduated from graduate school with an advanced degree in ";
+        local_28 = *(char **)(param_1 + 0x280);
+        uStack_2c = 0x4c6c;
+        uStack_2a = 0x7d;
+        local_30 = (char *)0x7d3ebf;
+        FUN_00404f10(&local_30,3);
+        pcVar1 = local_30;
+        local_30 = (char *)0x7d3ece;
+        FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,pcVar1);
+      }
+      else {
+        local_24 = "My ";
+        local_28 = *(char **)(param_1 + 0x660);
+        uStack_2c = 0x4c84;
+        uStack_2a = 0x7d;
+        local_30 = *(char **)(param_1 + 0x280);
+        local_34 = ".";
+        local_38 = 0x3efe;
+        uStack_36 = 0x7d;
+        FUN_00404f10(&local_34,5);
+        local_30 = (char *)0x7d3f0d;
+        FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_34);
+      }
+      local_30 = "www.unicef.org/sowc07/statistics/tables.php";
+      local_34 = "There are about ";
+      fVar7 = ((float10)(float)local_18 / (float10)local_10) * (float10)_DAT_007d4d14;
+      local_40 = SUB104(fVar7,0);
+      local_3c = (char *)((unkuint10)fVar7 >> 0x20);
+      local_38 = (undefined2)((unkuint10)fVar7 >> 0x40);
+      local_44 = (char *)0x7d3f37;
+      FUN_0040c0a0(&DAT_007d4d20,&local_3c);
+      local_38 = SUB42(local_3c,0);
+      uStack_36 = (undefined2)((uint)local_3c >> 0x10);
+      local_3c = "% as many college students in ";
+      local_40 = *(undefined **)(*(int *)PTR_DAT_008de520 + 0x888);
+      local_44 = " as secondary students. ";
+      local_48 = &DAT_007d4d78;
+      local_4c = &DAT_007d4d78;
+      local_50 = "Source: UNICEF, State of the World\'s Children 2007";
+      local_54 = (char *)0x7d3f6d;
+      FUN_00404f10(&local_38,8);
+      local_54 = (char *)CONCAT22(uStack_36,local_38);
+      local_58 = local_1c;
+      local_5c = "graduated from graduate school with an advanced degree in ";
+      local_60 = *(undefined4 *)(param_1 + 0x280);
+      local_64 = &DAT_007d4c6c;
+      local_68 = 0x7d3f94;
+      FUN_00404f10(&local_40,4);
+      pcVar1 = local_24;
+      local_24 = (char *)0x7d3fa4;
+      FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_40,pcVar1);
+      local_24 = (char *)0x7d3fb6;
+      FUN_00404bc8(param_1 + 0x780,&DAT_007d4e04);
+    }
+  }
+LAB_007d4b2d:
+  local_24 = (char *)0x7d4b39;
+  FUN_008c01f8(*(undefined4 *)PTR_DAT_008de520);
+  puVar2 = local_18;
+  *in_FS_OFFSET = uStack_20;
+  local_18 = &LAB_007d4b66;
+  local_1c = (undefined1 *)0x7d4b56;
+  FUN_00404b98(&local_c8,0x28,puVar2);
+  local_1c = (undefined1 *)0x7d4b5e;
+  FUN_00404b74(&local_1c);
+  return;
+}
+

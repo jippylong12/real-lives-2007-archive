@@ -1,0 +1,13 @@
+
+int FUN_004e6594(void)
+
+{
+  HDC hdc;
+  int iVar1;
+  
+  hdc = GetDC((HWND)0x0);
+  iVar1 = GetDeviceCaps(hdc,0x5a);
+  ReleaseDC((HWND)0x0,hdc);
+  return iVar1;
+}
+

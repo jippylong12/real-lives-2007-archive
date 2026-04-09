@@ -1,0 +1,30 @@
+
+int FUN_004de16c(int param_1,char param_2,byte param_3)
+
+{
+  byte extraout_CL;
+  char extraout_DL;
+  char cVar1;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_1c;
+  
+  cVar1 = '\0';
+  if (param_2 != '\0') {
+    param_1 = FUN_004040c4();
+    param_3 = extraout_CL;
+    cVar1 = extraout_DL;
+  }
+  *(undefined4 *)(param_1 + 4) = 0;
+  *(undefined2 *)(param_1 + 8) = 0;
+  *(undefined4 *)(param_1 + 0x10) = 0xffffffff;
+  *(ushort *)(param_1 + 0x14) = (byte)(&DAT_008c7388)[param_3] + 1;
+  *(ushort *)(param_1 + 10) = (ushort)(byte)(&DAT_008c7388)[param_3];
+  *(ushort *)(param_1 + 0xc) = (ushort)(byte)(&DAT_008c738c)[param_3];
+  *(undefined4 *)(param_1 + 0x18) = 0xffffffff;
+  if (cVar1 != '\0') {
+    FUN_0040411c(param_1);
+    *in_FS_OFFSET = uStack_1c;
+  }
+  return param_1;
+}
+

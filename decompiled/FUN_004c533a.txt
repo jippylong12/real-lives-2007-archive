@@ -1,0 +1,66 @@
+
+int FUN_004c533a(void)
+
+{
+  bool bVar1;
+  bool bVar2;
+  bool bVar3;
+  HMODULE hModule;
+  int iVar4;
+  FARPROC pFVar5;
+  undefined4 *puVar6;
+  short *psVar7;
+  
+  bVar3 = false;
+  bVar2 = false;
+  bVar1 = false;
+  hModule = DAT_008c719c;
+  if (DAT_008c719c == (HMODULE)0x0) {
+    hModule = (HMODULE)FUN_004c4e7d();
+    if (hModule == (HMODULE)0x0) {
+      iVar4 = FUN_004c5305();
+      hModule = (HMODULE)0x0;
+      goto LAB_004c5406;
+    }
+    bVar2 = true;
+    iVar4 = FUN_004c510c();
+    if (iVar4 == 0) {
+      iVar4 = 0x2501;
+      goto LAB_004c5406;
+    }
+    bVar3 = true;
+  }
+  FUN_004c4dfc();
+  bVar1 = true;
+  pFVar5 = GetProcAddress(hModule,s_DbiInitFn_008c7264);
+  if (pFVar5 == (FARPROC)0x0) {
+    iVar4 = 0x2a06;
+  }
+  else {
+    iVar4 = (*pFVar5)();
+    if ((short)iVar4 == 0) {
+      if (DAT_008c71a0 == 0) {
+        puVar6 = (undefined4 *)FUN_004c4f57();
+        *puVar6 = hModule;
+        FUN_004c4f61();
+      }
+      psVar7 = (short *)FUN_004c4f57();
+      *psVar7 = *psVar7 + 1;
+      FUN_004c4f61();
+      FUN_004c4e65();
+      return 0;
+    }
+  }
+LAB_004c5406:
+  if ((hModule != (HMODULE)0x0) && (bVar2)) {
+    FreeLibrary(hModule);
+  }
+  if (bVar3) {
+    FUN_004c511b();
+  }
+  if (bVar1) {
+    FUN_004c4e65();
+  }
+  return iVar4;
+}
+

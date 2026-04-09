@@ -1,0 +1,72 @@
+
+void FUN_004eb7ac(void)
+
+{
+  int iVar1;
+  int *piVar2;
+  char cVar3;
+  undefined4 uVar4;
+  undefined4 *in_FS_OFFSET;
+  float10 in_ST0;
+  float10 fVar5;
+  int in_stack_00000004;
+  undefined4 uVar6;
+  undefined4 uVar7;
+  undefined4 uVar8;
+  undefined4 uStack_48;
+  undefined1 *puStack_44;
+  undefined1 *puStack_40;
+  undefined4 local_30;
+  undefined4 local_2c;
+  undefined1 local_28 [4];
+  undefined4 local_24;
+  undefined4 local_20;
+  undefined8 local_1c;
+  undefined8 local_14;
+  double local_c;
+  
+  puStack_40 = &stack0xfffffffc;
+  local_30 = 0;
+  local_2c = 0;
+  puStack_44 = &LAB_004eb923;
+  uStack_48 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_48;
+  cVar3 = FUN_004ea8a8(*(undefined4 *)(in_stack_00000004 + -4));
+  if (((cVar3 == '\0') || (*(char *)(*(int *)(in_stack_00000004 + -4) + 0x68) == '\0')) &&
+     (*(char *)(*(int *)(in_stack_00000004 + -4) + 0x69) == '\0')) {
+    local_14 = *(double *)(*(int *)(in_stack_00000004 + -4) + 0xb8);
+    local_1c = *(double *)(*(int *)(in_stack_00000004 + -4) + 0xb0);
+  }
+  else {
+    FUN_004eb154(*(undefined4 *)(in_stack_00000004 + -4));
+    local_c = (double)in_ST0;
+    fVar5 = (float10)*(double *)(*(int *)(in_stack_00000004 + -4) + 0xb8) / (float10)local_c;
+    FUN_00402d68();
+    local_14 = (double)(fVar5 * (float10)local_c);
+    fVar5 = (float10)*(double *)(*(int *)(in_stack_00000004 + -4) + 0xb0) / (float10)local_c;
+    FUN_00402d68();
+    local_1c = (double)(fVar5 * (float10)local_c);
+  }
+  iVar1 = *(int *)(*(int *)(in_stack_00000004 + -4) + 0x90);
+  local_24 = *(undefined4 *)(iVar1 + 0x308);
+  local_20 = *(undefined4 *)(iVar1 + 0x30c);
+  *(undefined4 *)(iVar1 + 0x308) = 0;
+  *(undefined4 *)(iVar1 + 0x30c) = 0;
+  piVar2 = *(int **)(iVar1 + 0x288);
+  uVar8 = (undefined4)local_1c;
+  uVar6 = local_1c._4_4_;
+  FUN_004eb574(*(undefined4 *)(in_stack_00000004 + -4),&local_2c);
+  uVar4 = FUN_004e6eb4(iVar1,local_2c,local_28,uVar8,uVar6);
+  uVar6 = (undefined4)local_14;
+  uVar7 = local_14._4_4_;
+  FUN_004eb574(*(undefined4 *)(in_stack_00000004 + -4),&local_30);
+  uVar4 = FUN_004e6eb4(iVar1,local_30,local_28,uVar6,uVar7,uVar4);
+  FUN_004e5c0c(uVar4,uVar6);
+  (**(code **)(*piVar2 + 0x60))(piVar2,&DAT_004eb93c);
+  *(undefined4 *)(iVar1 + 0x308) = local_24;
+  *(undefined4 *)(iVar1 + 0x30c) = local_20;
+  *in_FS_OFFSET = uVar7;
+  FUN_00404b98(&local_30,2,uVar8,&LAB_004eb92a);
+  return;
+}
+

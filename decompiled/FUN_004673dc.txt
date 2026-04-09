@@ -1,0 +1,13 @@
+
+void FUN_004673dc(int param_1)
+
+{
+  if ((*(char *)(param_1 + 0x20f) != '\0') && (*(char *)(param_1 + 0x20c) == '\x01')) {
+    *(uint *)(param_1 + 0x50) = DAT_00467430 | *(uint *)(param_1 + 0x50);
+    FUN_00467434(param_1);
+    return;
+  }
+  *(uint *)(param_1 + 0x50) = ~DAT_00467430 & *(uint *)(param_1 + 0x50);
+  return;
+}
+

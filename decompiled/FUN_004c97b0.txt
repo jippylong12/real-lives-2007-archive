@@ -1,0 +1,89 @@
+
+void FUN_004c97b0(undefined4 param_1)
+
+{
+  int iVar1;
+  char cVar2;
+  short sVar3;
+  DWORD DVar4;
+  undefined4 uVar5;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStackY_298;
+  undefined4 uVar6;
+  undefined4 uVar7;
+  undefined4 *puVar8;
+  undefined4 uStack_27c;
+  undefined1 *puStack_278;
+  undefined1 *puStack_274;
+  undefined4 uStack_270;
+  undefined1 *puStack_26c;
+  undefined1 *puStack_268;
+  undefined4 local_264;
+  undefined1 local_25d [524];
+  undefined1 local_51 [64];
+  char local_11;
+  undefined4 local_10;
+  short local_a;
+  undefined4 local_8;
+  
+  puStack_268 = &stack0xfffffffc;
+  local_264 = 0;
+  puStack_26c = &LAB_004c9920;
+  uStack_270 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_270;
+  puStack_274 = (undefined1 *)0x4c97d7;
+  local_8 = param_1;
+  DVar4 = GetCurrentThreadId();
+  if (DVar4 == *(DWORD *)PTR_DAT_008dedd4) {
+    puStack_274 = (undefined1 *)0x4c97ed;
+    cVar2 = (**(code **)(**(int **)PTR_DAT_008de9fc + 0xc))();
+    if (cVar2 == '\0') {
+      local_11 = '\x01';
+      goto LAB_004c97f7;
+    }
+  }
+  local_11 = '\0';
+LAB_004c97f7:
+  if (local_11 != '\0') {
+    puStack_274 = (undefined1 *)0x4c980e;
+    (**(code **)(**(int **)PTR_DAT_008de9fc + 0x10))(*(int **)PTR_DAT_008de9fc,1);
+  }
+  puStack_278 = &LAB_004c9900;
+  uStack_27c = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_27c;
+  puStack_274 = &stack0xfffffffc;
+  FUN_00403348(local_25d,0x24c,0);
+  FUN_00406ee0(PTR_PTR_008debf0,&local_264);
+  FUN_0040ae34(local_51,local_264,0x1f);
+  uVar5 = FUN_004c1850();
+  local_a = (short)uVar5;
+  if ((local_a != 0) && (local_a != 0x2a07)) {
+    FUN_004c7f7c(uVar5);
+  }
+  thunk_FUN_004c28b3();
+  FUN_004c7f7c();
+  puVar8 = &local_10;
+  uVar7 = 0;
+  uVar6 = 7;
+  uVar5 = 0x4c9897;
+  sVar3 = thunk_FUN_004c1d48();
+  if (sVar3 == 0) {
+    uVar5 = FUN_00410880();
+    uStackY_298 = local_10;
+    thunk_FUN_004c1d4e();
+  }
+  if (*PTR_DAT_008de2b0 != '\0') {
+    thunk_FUN_004c278f();
+  }
+  *in_FS_OFFSET = uStackY_298;
+  if (local_11 != '\0') {
+    iVar1 = **(int **)PTR_DAT_008de9fc;
+    cVar2 = (**(code **)(iVar1 + 0xc))
+                      (*(int **)PTR_DAT_008de9fc,iVar1,uVar5,&LAB_004c9907,uVar6,uVar7,puVar8);
+    if (cVar2 == '\x01') {
+      (**(code **)(**(int **)PTR_DAT_008de9fc + 0x10))(*(int **)PTR_DAT_008de9fc,0);
+    }
+  }
+  return;
+}
+

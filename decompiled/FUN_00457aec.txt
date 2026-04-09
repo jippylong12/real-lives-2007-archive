@@ -1,0 +1,19 @@
+
+void FUN_00457aec(undefined4 param_1,int param_2)
+
+{
+  undefined1 local_a8 [4];
+  undefined4 local_a4;
+  int local_9c;
+  int local_c;
+  undefined4 local_8;
+  
+  local_c = param_2;
+  local_8 = param_1;
+  FUN_004578b0(param_1,local_a8);
+  local_a4 = 1;
+  local_9c = local_c * 0x14;
+  FUN_00457920(local_8,local_a8);
+  return;
+}
+

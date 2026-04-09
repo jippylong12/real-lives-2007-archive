@@ -1,0 +1,69 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_008b5728(int param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  bool bVar1;
+  float10 in_ST0;
+  
+  FUN_00483cc4(*(undefined4 *)(param_1 + 0x434),0,param_3,param_2);
+  FUN_00483cc4(*(undefined4 *)(param_1 + 0x3dc),1);
+  FUN_00483cc4(*(undefined4 *)(param_1 + 0x3e0),1);
+  FUN_00483cc4(*(undefined4 *)(param_1 + 0x864),1);
+  (**(code **)(**(int **)(param_1 + 0x3e4) + 100))(*(int **)(param_1 + 0x3e4),1);
+  (**(code **)(**(int **)(param_1 + 0x428) + 100))(*(int **)(param_1 + 0x428),1);
+  FUN_00483cc4(*(undefined4 *)(param_1 + 0x4e8),1);
+  FUN_00483cc4(*(undefined4 *)(param_1 + 0x4ec),1);
+  FUN_00483cc4(*(undefined4 *)(param_1 + 0x4e4),1);
+  FUN_00404bc8(*(int *)(param_1 + 0x428) + 0x80,"View Borrow or Invest window");
+  FUN_00404bc8(*(int *)(param_1 + 0x3e4) + 0x80,"View Monthly Expenses window");
+  *(undefined1 *)(*(int *)PTR_DAT_008de32c + 0x6a8) = 0;
+  *(undefined1 *)(*(int *)PTR_DAT_008de32c + 0x617) = 1;
+  FUN_006e17e0(*(undefined4 *)PTR_DAT_008dea04);
+  if (*(float *)(*(int *)PTR_DAT_008de32c + 0x64c) <= _DAT_008b59f8) {
+    *(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x64c) = 0;
+  }
+  else {
+    FUN_00403384();
+    *(float *)(*(int *)PTR_DAT_008de32c + 0x64c) =
+         (float)(((float10)*(int *)(*(int *)PTR_DAT_008de32c + 8) *
+                 in_ST0 * (float10)*(float *)(*(int *)PTR_DAT_008de32c + 0x64c)) /
+                (float10)_DAT_008b59fc);
+  }
+  FUN_006de790(*(undefined4 *)PTR_DAT_008dea04,0);
+  FUN_0065dfcc(*(undefined4 *)PTR_DAT_008de688);
+  if (*(char *)(*(int *)PTR_DAT_008de32c + 0x6a8) != '\0') {
+    bVar1 = *(int *)(*(int *)PTR_DAT_008de32c + 0x690) == 0;
+    if (!bVar1) {
+      FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x690),"unemployed");
+      if (!bVar1) {
+        FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x690),"domestic chores");
+        if (!bVar1) {
+          FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Moved away from home.");
+          FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,"You have left your family home.",
+                       "Hit OK to display new household stats and activate financial items.",0);
+          goto LAB_008b5968;
+        }
+      }
+    }
+    if (*(char *)(*(int *)PTR_DAT_008de32c + 0x6c6) == '\0') {
+      FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Moved out on my own.");
+    }
+    else {
+      FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Moved out of my family\'s home.");
+    }
+    FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,
+                 "You have moved out on your own. You will need to choose a job",
+                 "Hit OK to select a job.",0);
+    FUN_008acaac(param_1,0);
+  }
+LAB_008b5968:
+  *(undefined1 *)(*(int *)PTR_DAT_008de32c + 0x6a8) = 0;
+  FUN_006513fc(*(undefined4 *)PTR_DAT_008de350);
+  FUN_0065bffc(*(undefined4 *)PTR_DAT_008de688);
+  FUN_008a79ec(param_1,0);
+  FUN_0065bffc(*(undefined4 *)PTR_DAT_008de688);
+  return;
+}
+

@@ -1,0 +1,13 @@
+
+void FUN_00466fe4(undefined4 param_1)
+
+{
+  HWND hWnd;
+  LPCSTR lpString;
+  
+  lpString = "";
+  hWnd = (HWND)FUN_00496bd0(param_1);
+  SetWindowTextA(hWnd,lpString);
+  return;
+}
+

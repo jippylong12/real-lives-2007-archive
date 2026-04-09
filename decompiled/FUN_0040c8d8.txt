@@ -1,0 +1,11 @@
+
+void FUN_0040c8d8(void)
+
+{
+  _SYSTEMTIME local_1c;
+  
+  GetLocalTime(&local_1c);
+  FUN_0040c414(local_1c.wHour,local_1c.wMinute,local_1c.wSecond,local_1c.wMilliseconds);
+  return;
+}
+

@@ -1,0 +1,7 @@
+
+bool FUN_0056527c(uint param_1,byte param_2)
+
+{
+  return (1 << (param_2 & 0x1f) & param_1) != 0;
+}
+

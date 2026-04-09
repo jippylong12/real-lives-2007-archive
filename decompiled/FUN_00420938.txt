@@ -1,0 +1,15 @@
+
+void FUN_00420938(void)
+
+{
+  int *piVar1;
+  char extraout_DL;
+  
+  piVar1 = (int *)FUN_0040412c();
+  (**(code **)(*piVar1 + 8))();
+  if ('\0' < extraout_DL) {
+    FUN_00404114(piVar1);
+  }
+  return;
+}
+

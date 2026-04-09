@@ -1,0 +1,66 @@
+
+void FUN_0045c2c8(int param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  longlong lVar1;
+  undefined1 *puVar2;
+  int iVar3;
+  int x;
+  HDC hdcDst;
+  HIMAGELIST himl;
+  undefined4 *in_FS_OFFSET;
+  int y;
+  UINT fStyle;
+  undefined4 uStack_38;
+  undefined1 *puStack_34;
+  undefined1 *puStack_30;
+  undefined1 local_2c [16];
+  int local_1c;
+  int local_18;
+  int *local_14;
+  int local_10;
+  undefined4 local_c;
+  int local_8;
+  
+  puStack_30 = (undefined1 *)0x45c2dd;
+  local_8 = param_1;
+  local_14 = (int *)FUN_004357e8(PTR_PTR_0042dbb0,1);
+  puStack_34 = &LAB_0045c3ca;
+  uStack_38 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_38;
+  puStack_30 = &stack0xfffffffc;
+  iVar3 = FUN_0047e9cc(local_8);
+  (**(code **)(*local_14 + 0x40))(local_14,iVar3 * *(int *)(local_8 + 0x34));
+  (**(code **)(*local_14 + 0x34))(local_14,*(undefined4 *)(local_8 + 0x30));
+  FUN_00407214(0,0,*(undefined4 *)(*(int *)(param_4 + -4) + 0x48),local_2c,
+               *(undefined4 *)(*(int *)(param_4 + -4) + 0x4c));
+  local_18 = FUN_00435ef4(local_14);
+  FUN_0042f740(*(undefined4 *)(local_18 + 0x14),0xff00000f);
+  FUN_0042fc58(local_18,local_2c);
+  iVar3 = FUN_0047e9cc(local_8);
+  if (-1 < iVar3 + -1) {
+    local_10 = 0;
+    local_1c = iVar3;
+    do {
+      fStyle = 1;
+      y = 0;
+      lVar1 = (longlong)*(int *)(local_8 + 0x34) * (longlong)local_10;
+      x = (int)lVar1;
+      FUN_00435ef4(local_14,(int)((ulonglong)lVar1 >> 0x20));
+      hdcDst = (HDC)FUN_00430358();
+      iVar3 = local_10;
+      himl = (HIMAGELIST)FUN_0047e644(local_8);
+      ImageList_Draw(himl,iVar3,hdcDst,x,y,fStyle);
+      local_10 = local_10 + 1;
+      local_1c = local_1c + -1;
+    } while (local_1c != 0);
+  }
+  local_c = FUN_00437930(local_14);
+  puVar2 = puStack_30;
+  *in_FS_OFFSET = uStack_38;
+  puStack_30 = &LAB_0045c3d1;
+  puStack_34 = (undefined1 *)0x45c3c9;
+  FUN_00403d60(local_14,uStack_38,puVar2);
+  return;
+}
+

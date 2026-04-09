@@ -1,0 +1,440 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_0066c9bc(undefined4 param_1,int param_2)
+
+{
+  int *piVar1;
+  int iVar2;
+  float fVar3;
+  int iVar4;
+  uint uVar5;
+  int extraout_EDX;
+  int extraout_EDX_00;
+  uint uVar6;
+  int extraout_EDX_01;
+  int extraout_EDX_02;
+  int extraout_EDX_03;
+  int extraout_EDX_04;
+  float *in_FS_OFFSET;
+  float10 in_ST0;
+  float10 in_ST1;
+  float10 fVar7;
+  float10 fVar8;
+  float10 in_ST2;
+  float10 in_ST3;
+  undefined4 uVar9;
+  char *pcVar10;
+  undefined4 uVar11;
+  char *pcVar12;
+  char *pcVar13;
+  undefined *puVar14;
+  undefined *puVar15;
+  char *pcVar16;
+  undefined4 uVar17;
+  char *pcVar18;
+  undefined4 uVar19;
+  char *pcVar20;
+  undefined2 uVar21;
+  char *pcVar22;
+  char *pcVar23;
+  undefined4 uVar24;
+  undefined4 local_88;
+  undefined4 local_84;
+  undefined4 local_80;
+  undefined4 local_7c;
+  undefined4 local_78;
+  undefined4 local_74;
+  undefined4 local_70;
+  undefined4 local_6c;
+  undefined4 local_68;
+  undefined4 local_64;
+  undefined4 local_60;
+  undefined4 local_5c;
+  undefined4 local_58;
+  undefined4 local_54;
+  undefined4 local_50;
+  undefined4 local_4c;
+  undefined4 local_48;
+  undefined4 local_44;
+  undefined4 local_40;
+  undefined4 local_3c;
+  undefined4 local_38;
+  undefined4 local_34;
+  undefined4 local_30;
+  undefined4 local_2c;
+  undefined4 uStack_28;
+  undefined4 uStack_24;
+  float local_20;
+  float local_1c;
+  undefined1 *local_18;
+  undefined1 *local_14;
+  int local_10;
+  int local_c;
+  undefined4 local_8;
+  
+  local_14 = &stack0xfffffffc;
+  local_10 = 0x10;
+  do {
+    local_10 = local_10 + -1;
+  } while (local_10 != 0);
+  local_18 = &LAB_0066d715;
+  local_1c = *in_FS_OFFSET;
+  *in_FS_OFFSET = (float)&local_1c;
+  local_20 = (float)DAT_008cddb8;
+  uStack_24 = DAT_008cddbc;
+  uStack_28 = DAT_008cddc0;
+  local_2c = DAT_008cddc4;
+  local_30 = DAT_008cddc8;
+  local_34 = DAT_008cddcc;
+  local_38 = DAT_008cddd0;
+  local_3c = DAT_008cddd4;
+  local_40 = DAT_008cddd8;
+  local_44 = DAT_008cdddc;
+  local_48 = DAT_008cde0c;
+  local_4c = DAT_008cde10;
+  local_50 = DAT_008cde14;
+  local_54 = DAT_008cde18;
+  local_58 = DAT_008cde1c;
+  local_5c = DAT_008cde20;
+  local_60 = DAT_008cde24;
+  local_64 = DAT_008cde28;
+  local_68 = DAT_008cde2c;
+  local_6c = DAT_008cde30;
+  local_70 = DAT_008cde60;
+  local_74 = DAT_008cde64;
+  local_78 = DAT_008cde68;
+  local_7c = DAT_008cde6c;
+  local_80 = DAT_008cde70;
+  local_84 = DAT_008cde74;
+  local_88 = DAT_008cde78;
+  local_c = param_2;
+  local_8 = param_1;
+  FUN_0065ee84(param_1,param_2,0,DAT_008ce028,DAT_008ce024,DAT_008ce020,DAT_008ce01c,DAT_008ce018,
+               DAT_008ce014,DAT_008ce010,DAT_008ce00c,DAT_008ce008,DAT_008ce004,DAT_008cdfd4,
+               DAT_008cdfd0,DAT_008cdfcc,DAT_008cdfc8,DAT_008cdfc4,DAT_008cdfc0,DAT_008cdfbc,
+               DAT_008cdfb8,DAT_008cdfb4,DAT_008cdfb0,DAT_008cdf80,DAT_008cdf7c,DAT_008cdf78,
+               DAT_008cdf74,DAT_008cdf70,DAT_008cdf6c,DAT_008cdf68,DAT_008cdf64,DAT_008cdf60,
+               DAT_008cdf5c,DAT_008cdf2c,DAT_008cdf28,DAT_008cdf24,DAT_008cdf20,DAT_008cdf1c,
+               DAT_008cdf18,DAT_008cdf14,DAT_008cdf10,DAT_008cdf0c,DAT_008cdf08,DAT_008cded8,
+               DAT_008cded4,DAT_008cded0,DAT_008cdecc,DAT_008cdec8,DAT_008cdec4,DAT_008cdec0,
+               DAT_008cdebc,DAT_008cdeb8,DAT_008cdeb4,DAT_008cde84,DAT_008cde80,DAT_008cde7c);
+  local_1c = (float)in_ST0;
+  FUN_0065f990(local_8,local_c);
+  fVar3 = DAT_008ce054;
+  local_20 = (float)in_ST1;
+  uVar24 = DAT_008cdfac;
+  FUN_00660284(local_8,local_c);
+  local_18 = (undefined1 *)(float)in_ST2;
+  if (*(int *)PTR_DAT_008de32c == local_c) {
+    FUN_00404c0c(&local_10,"You have ");
+    FUN_00404c0c(&local_14,"I have ");
+  }
+  else {
+    FUN_00404f10(&local_10,3);
+    FUN_00404f10(&local_14,3);
+  }
+  if (*(char *)(local_c + 0x5b8) == '\0') {
+    FUN_00403384();
+    if (in_ST3 < (float10)local_1c / (float10)_DAT_0066d9cc) {
+      DAT_008e0e04 = *(int *)(local_c + 0x618);
+      DAT_008e0e08 = *(int *)(local_c + 0x72c);
+      iVar4 = FUN_00402dbc();
+      if (iVar4 >> 0x1f != extraout_EDX_03) {
+        iVar4 = thunk_FUN_00402974();
+      }
+      *(int *)(local_c + 0x618) = iVar4;
+      fVar7 = (float10)*(int *)(local_c + 0x72c) / _DAT_0066dbdc;
+      iVar4 = FUN_00402dbc();
+      if (iVar4 >> 0x1f != extraout_EDX_04) {
+        iVar4 = thunk_FUN_00402974();
+      }
+      *(int *)(local_c + 0x72c) = iVar4;
+      uVar5 = DAT_008e0e04 - *(int *)(*(int *)PTR_DAT_008de32c + 0x618);
+      if (SBORROW4(DAT_008e0e04,*(int *)(*(int *)PTR_DAT_008de32c + 0x618))) {
+        uVar5 = thunk_FUN_00402974();
+      }
+      uVar6 = (int)uVar5 >> 0x1f;
+      iVar4 = (uVar5 ^ uVar6) - uVar6;
+      if (SBORROW4(uVar5 ^ uVar6,uVar6)) {
+        iVar4 = thunk_FUN_00402974();
+      }
+      piVar1 = (int *)(local_c + 0xac);
+      iVar2 = *piVar1;
+      *piVar1 = *piVar1 + iVar4;
+      if (SCARRY4(iVar2,iVar4)) {
+        thunk_FUN_00402974();
+      }
+      uVar5 = DAT_008e0e08 - *(int *)(*(int *)PTR_DAT_008de32c + 0x72c);
+      if (SBORROW4(DAT_008e0e08,*(int *)(*(int *)PTR_DAT_008de32c + 0x72c))) {
+        uVar5 = thunk_FUN_00402974();
+      }
+      uVar6 = (int)uVar5 >> 0x1f;
+      iVar4 = (uVar5 ^ uVar6) - uVar6;
+      if (SBORROW4(uVar5 ^ uVar6,uVar6)) {
+        iVar4 = thunk_FUN_00402974();
+      }
+      piVar1 = (int *)(local_c + 0xb0);
+      iVar2 = *piVar1;
+      *piVar1 = *piVar1 + iVar4;
+      if (SCARRY4(iVar2,iVar4)) {
+        thunk_FUN_00402974();
+      }
+      FUN_00403384();
+      if ((float10)local_20 / (_DAT_0066d788 + (float10)local_1c * (float10)_DAT_008cddb4) <= fVar7)
+      {
+        if (*(char *)(local_c + 0xc) == '\0') {
+          FUN_0040c0a0("###,###,##0",&local_80);
+          FUN_00404f10(&local_7c,0xb);
+          uVar19 = local_7c;
+          FUN_00404e9c(&local_84,local_10,"developed breast cancer.");
+          FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_84,uVar19);
+          if (*(int *)PTR_DAT_008de32c == local_c) {
+            FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"I have breast cancer.");
+          }
+          else {
+            FUN_00404e9c(&local_88,local_14,"breast cancer.");
+            FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_88);
+          }
+        }
+        *(undefined1 *)(local_c + 0x5b8) = 1;
+      }
+      else {
+        *(undefined4 *)(local_c + 0x618) = 0;
+        if (*(char *)(local_c + 0xc) == '\0') {
+          pcVar23 = 
+          "www.cancer.gov/cancer_information/doc_wyntk.aspx?viewid=41a364e8-6f7e-4c6c-981a-fce1c07f9c5d"
+          ;
+          pcVar22 = 
+          "Breast cancer is the most common form of cancer among women after skin cancer. It is rare among men. The chances of developing breast cancer are greatest after menopause and increase with age. Women who begin menstruation early in life are more prone to develop breast cancer. Surgery and radiation are used to eliminate tumors locally. Chemotherapy, hormonal therapy, and biological therapy are used to treat the cancer systemically.\r\rAbout 1 in every "
+          ;
+          FUN_0040c0a0("###,###,##0",&local_60);
+          uVar21 = (undefined2)local_60;
+          pcVar20 = " people in your ";
+          uVar19 = *(undefined4 *)(local_c + 0x660);
+          pcVar18 = "\'s age group, sex, and socio-economic class in ";
+          pcVar16 = " dies from breast cancer each year.";
+          puVar15 = &DAT_0066da6c;
+          puVar14 = &DAT_0066da6c;
+          pcVar13 = 
+          "Calculated estimate based on sources: Global Health Statistics by Christopher J. L. Murray and Alan D. Lopez, (c) 1996 World Health Organization "
+          ;
+          pcVar12 = "and National Cancer Institute";
+          uVar17 = DAT_008e0e0c;
+          FUN_00404f10(&local_5c,0xb);
+          pcVar10 = "died at age ";
+          iVar4 = local_10;
+          uVar11 = local_5c;
+          FUN_0040a09c(*(undefined4 *)(local_c + 8),&local_68);
+          uVar9 = local_68;
+          FUN_00404f10(&local_64,4);
+          FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_64," from breast cancer.",uVar9,pcVar10
+                       ,iVar4,uVar11,pcVar12,pcVar13,puVar14,puVar15,pcVar16,uVar17,pcVar18,uVar19,
+                       pcVar20,uVar21,pcVar22,pcVar23);
+          if (*(int *)PTR_DAT_008de32c == local_c) {
+            FUN_0040a09c(*(undefined4 *)(local_c + 8),&local_70);
+            FUN_00404f10(&local_6c,3);
+            FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_6c);
+          }
+          else {
+            FUN_0040a09c(*(undefined4 *)(local_c + 8),&local_78);
+            FUN_00404f10(&local_74,4);
+            FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_74);
+          }
+        }
+        FUN_00793c54(local_c);
+      }
+    }
+  }
+  else {
+    if (*(char *)(local_c + 0x620) == '\0') {
+      DAT_008e0e04 = *(int *)(local_c + 0x618);
+      DAT_008e0e08 = *(int *)(local_c + 0x72c);
+      fVar7 = (float10)*(int *)(local_c + 0x618) / _DAT_0066d77c;
+      iVar4 = FUN_00402dbc();
+      if (iVar4 >> 0x1f != extraout_EDX_01) {
+        iVar4 = thunk_FUN_00402974();
+      }
+      *(int *)(local_c + 0x618) = iVar4;
+      fVar8 = (float10)*(int *)(local_c + 0x72c) / _DAT_0066d77c;
+      iVar4 = FUN_00402dbc();
+      if (iVar4 >> 0x1f != extraout_EDX_02) {
+        iVar4 = thunk_FUN_00402974();
+      }
+      *(int *)(local_c + 0x72c) = iVar4;
+      uVar5 = DAT_008e0e04 - *(int *)(*(int *)PTR_DAT_008de32c + 0x618);
+      if (SBORROW4(DAT_008e0e04,*(int *)(*(int *)PTR_DAT_008de32c + 0x618))) {
+        uVar5 = thunk_FUN_00402974();
+      }
+      uVar6 = (int)uVar5 >> 0x1f;
+      iVar4 = (uVar5 ^ uVar6) - uVar6;
+      if (SBORROW4(uVar5 ^ uVar6,uVar6)) {
+        iVar4 = thunk_FUN_00402974();
+      }
+      piVar1 = (int *)(local_c + 0xac);
+      iVar2 = *piVar1;
+      *piVar1 = *piVar1 + iVar4;
+      if (SCARRY4(iVar2,iVar4)) {
+        thunk_FUN_00402974();
+      }
+      uVar5 = DAT_008e0e08 - *(int *)(*(int *)PTR_DAT_008de32c + 0x72c);
+      if (SBORROW4(DAT_008e0e08,*(int *)(*(int *)PTR_DAT_008de32c + 0x72c))) {
+        uVar5 = thunk_FUN_00402974();
+      }
+      uVar6 = (int)uVar5 >> 0x1f;
+      iVar4 = (uVar5 ^ uVar6) - uVar6;
+      if (SBORROW4(uVar5 ^ uVar6,uVar6)) {
+        iVar4 = thunk_FUN_00402974();
+      }
+      piVar1 = (int *)(local_c + 0xb0);
+      iVar2 = *piVar1;
+      *piVar1 = *piVar1 + iVar4;
+      if (SCARRY4(iVar2,iVar4)) {
+        thunk_FUN_00402974();
+      }
+    }
+    else {
+      DAT_008e0e04 = *(int *)(local_c + 0x618);
+      DAT_008e0e08 = *(int *)(local_c + 0x72c);
+      fVar7 = (float10)*(int *)(local_c + 0x618) / _DAT_0066d770;
+      iVar4 = FUN_00402dbc();
+      if (iVar4 >> 0x1f != extraout_EDX) {
+        iVar4 = thunk_FUN_00402974();
+      }
+      *(int *)(local_c + 0x618) = iVar4;
+      fVar8 = (float10)*(int *)(local_c + 0x72c) / _DAT_0066d77c;
+      iVar4 = FUN_00402dbc();
+      if (iVar4 >> 0x1f != extraout_EDX_00) {
+        iVar4 = thunk_FUN_00402974();
+      }
+      *(int *)(local_c + 0x72c) = iVar4;
+      uVar5 = DAT_008e0e04 - *(int *)(*(int *)PTR_DAT_008de32c + 0x618);
+      if (SBORROW4(DAT_008e0e04,*(int *)(*(int *)PTR_DAT_008de32c + 0x618))) {
+        uVar5 = thunk_FUN_00402974();
+      }
+      uVar6 = (int)uVar5 >> 0x1f;
+      iVar4 = (uVar5 ^ uVar6) - uVar6;
+      if (SBORROW4(uVar5 ^ uVar6,uVar6)) {
+        iVar4 = thunk_FUN_00402974();
+      }
+      piVar1 = (int *)(local_c + 0xac);
+      iVar2 = *piVar1;
+      *piVar1 = *piVar1 + iVar4;
+      if (SCARRY4(iVar2,iVar4)) {
+        thunk_FUN_00402974();
+      }
+      uVar5 = DAT_008e0e08 - *(int *)(*(int *)PTR_DAT_008de32c + 0x72c);
+      if (SBORROW4(DAT_008e0e08,*(int *)(*(int *)PTR_DAT_008de32c + 0x72c))) {
+        uVar5 = thunk_FUN_00402974();
+      }
+      uVar6 = (int)uVar5 >> 0x1f;
+      iVar4 = (uVar5 ^ uVar6) - uVar6;
+      if (SBORROW4(uVar5 ^ uVar6,uVar6)) {
+        iVar4 = thunk_FUN_00402974();
+      }
+      piVar1 = (int *)(local_c + 0xb0);
+      iVar2 = *piVar1;
+      *piVar1 = *piVar1 + iVar4;
+      if (SCARRY4(iVar2,iVar4)) {
+        thunk_FUN_00402974();
+      }
+    }
+    FUN_00403384();
+    if (fVar8 < (float10)local_20 / (_DAT_0066d788 + (float10)local_1c * (float10)_DAT_008cddb4)) {
+      *(undefined4 *)(local_c + 0x618) = 0;
+      if (*(char *)(local_c + 0xc) == '\0') {
+        pcVar23 = 
+        "www.cancer.gov/cancer_information/doc_wyntk.aspx?viewid=41a364e8-6f7e-4c6c-981a-fce1c07f9c5d"
+        ;
+        pcVar22 = 
+        "Breast cancer is the most common form of cancer among women after skin cancer. It is rare among men. The chances of developing breast cancer are greatest after menopause and increase with age. Women who begin menstruation early in life are more prone to develop breast cancer. Surgery and radiation are used to eliminate tumors locally. Chemotherapy, hormonal therapy, and biological therapy are used to treat the cancer systemically.\r\rAbout 1 in every "
+        ;
+        FUN_0040c0a0("###,###,##0",&local_30);
+        uVar21 = (undefined2)local_30;
+        pcVar20 = " people in your ";
+        uVar19 = *(undefined4 *)(local_c + 0x660);
+        pcVar18 = "\'s age group, sex, and socio-economic class in ";
+        pcVar16 = " dies from breast cancer each year.";
+        puVar15 = &DAT_0066da6c;
+        puVar14 = &DAT_0066da6c;
+        pcVar13 = 
+        "Calculated estimate based on sources: Global Health Statistics by Christopher J. L. Murray and Alan D. Lopez, (c) 1996 World Health Organization "
+        ;
+        pcVar12 = "and National Cancer Institute";
+        uVar17 = DAT_008e0e0c;
+        FUN_00404f10(&local_2c,0xb);
+        pcVar10 = "died at age ";
+        iVar4 = local_10;
+        uVar11 = local_2c;
+        FUN_0040a09c(*(undefined4 *)(local_c + 8),&local_38);
+        uVar9 = local_38;
+        FUN_00404f10(&local_34,4);
+        FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_34," from breast cancer.",uVar9,pcVar10,
+                     iVar4,uVar11,pcVar12,pcVar13,puVar14,puVar15,pcVar16,uVar17,pcVar18,uVar19,
+                     pcVar20,uVar21,pcVar22,pcVar23);
+        if (*(int *)PTR_DAT_008de32c == local_c) {
+          FUN_0040a09c(*(undefined4 *)(local_c + 8),&local_40);
+          FUN_00404f10(&local_3c,3);
+          FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_3c);
+        }
+        else {
+          FUN_0040a09c(*(undefined4 *)(local_c + 8),&local_48);
+          FUN_00404f10(&local_44,4);
+          FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_44);
+        }
+      }
+      FUN_00793c54(local_c);
+    }
+    else {
+      FUN_00403384();
+      if ((((float10)(float)local_18 < fVar7) && ((float)local_18 < _DAT_0066db84)) ||
+         ((FUN_00403384(), in_ST3 < (float10)_DAT_0066db84 / (float10)(float)local_18 &&
+          (_DAT_0066db84 < (float)local_18)))) {
+        *(undefined1 *)(local_c + 0x5b8) = 0;
+        piVar1 = (int *)(local_c + 0x618);
+        iVar4 = *piVar1;
+        *piVar1 = *piVar1 + *(int *)(local_c + 0xac);
+        if (SCARRY4(iVar4,*(int *)(local_c + 0xac))) {
+          thunk_FUN_00402974();
+        }
+        *(undefined4 *)(local_c + 0xac) = 0;
+        piVar1 = (int *)(local_c + 0x72c);
+        iVar4 = *piVar1;
+        *piVar1 = *piVar1 + *(int *)(local_c + 0xb0);
+        if (SCARRY4(iVar4,*(int *)(local_c + 0xb0))) {
+          thunk_FUN_00402974();
+        }
+        *(undefined4 *)(local_c + 0xb0) = 0;
+        if (100 < *(int *)(local_c + 0x618)) {
+          *(undefined4 *)(local_c + 0x618) = 100;
+        }
+        if (*(char *)(local_c + 0xc) == '\0') {
+          FUN_0040c0a0("###,###,##0",&local_50);
+          FUN_00404f10(&local_4c,0xb);
+          uVar19 = local_4c;
+          FUN_00404e9c(&local_54,local_10,"been cured of breast cancer.");
+          FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_54,uVar19);
+          FUN_00404e9c(&local_58,local_14,"been cured of breast cancer.");
+          FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_58);
+        }
+      }
+    }
+  }
+  if (100 < *(int *)(local_c + 0x618)) {
+    *(undefined4 *)(local_c + 0x618) = 100;
+  }
+  if (*(int *)(local_c + 0x618) < 0) {
+    *(undefined4 *)(local_c + 0x618) = 0;
+  }
+  if (100 < *(int *)(local_c + 0x72c)) {
+    *(undefined4 *)(local_c + 0x72c) = 100;
+  }
+  if (*(int *)(local_c + 0x72c) < 0) {
+    *(undefined4 *)(local_c + 0x72c) = 0;
+  }
+  *in_FS_OFFSET = fVar3;
+  FUN_00404b98(&local_88,0x18,uVar24,&LAB_0066d71c);
+  FUN_00404b98(&local_14,2);
+  return;
+}
+

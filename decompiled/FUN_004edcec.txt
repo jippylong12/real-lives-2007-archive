@@ -1,0 +1,46 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_004edcec(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  undefined4 uVar1;
+  undefined4 extraout_EDX;
+  int *piVar2;
+  double *pdVar3;
+  float10 in_ST0;
+  float10 fVar4;
+  
+  piVar2 = (int *)(param_4 + -4);
+  pdVar3 = (double *)(param_4 + -0x20);
+  *pdVar3 = *(double *)(*piVar2 + 0xb0) / *(double *)(param_4 + -0x28);
+  if (ABS(*(double *)(*piVar2 + 0xc0) / *(double *)(param_4 + -0x28)) < (double)_DAT_004ede24) {
+    if ((((*(char *)(*piVar2 + 200) == '\0') || (*(char *)(*piVar2 + 0x68) == '\0')) ||
+        (*(char *)(param_4 + -0x29) == '\x19')) || (*(byte *)(param_4 + -0x29) < 0xe)) {
+      if ((*(double *)(*piVar2 + 0xb8) == *(double *)(*piVar2 + 0xb0)) ||
+         (*(char *)(*piVar2 + 0x69) == '\0')) {
+        *(undefined4 *)pdVar3 = *(undefined4 *)(*piVar2 + 0xb0);
+        *(undefined4 *)(param_4 + -0x1c) = *(undefined4 *)(*piVar2 + 0xb4);
+      }
+      else {
+        uVar1 = FUN_00402dc8();
+        *pdVar3 = (double)CONCAT44(extraout_EDX,uVar1) * *(double *)(param_4 + -0x28);
+      }
+    }
+    else {
+      FUN_004e7ff0(*(undefined1 *)(param_4 + -0x29),param_2,param_3,*(undefined4 *)(*piVar2 + 0xb0),
+                   *(undefined4 *)(*piVar2 + 0xb4));
+      *pdVar3 = (double)in_ST0;
+    }
+    while (*(double *)(*piVar2 + 0xb0) < *pdVar3) {
+      FUN_004ea86c(*piVar2,0,pdVar3,*(undefined1 *)(param_4 + -0x29),
+                   *(undefined4 *)(param_4 + -0x28),*(undefined4 *)(param_4 + -0x24));
+    }
+    fVar4 = ((float10)*(double *)(*piVar2 + 0xb8) - _DAT_004ede28) / _DAT_004ede34;
+    while ((double)fVar4 <= *pdVar3) {
+      FUN_004edaac(1);
+    }
+  }
+  return;
+}
+

@@ -1,0 +1,10 @@
+
+bool FUN_004196bc(undefined4 param_1)
+
+{
+  short *psVar1;
+  
+  psVar1 = (short *)thunk_FUN_0041961d(param_1);
+  return *psVar1 == 0;
+}
+

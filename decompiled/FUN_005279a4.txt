@@ -1,0 +1,18 @@
+
+void FUN_005279a4(int param_1)
+
+{
+  undefined4 uVar1;
+  char cVar2;
+  
+  uVar1 = *(undefined4 *)(*(int *)(param_1 + 4) + 0x10c);
+  cVar2 = FUN_00582c18(uVar1,"HAVING");
+  if (cVar2 != '\0') {
+    FUN_0058261c(uVar1);
+    *(undefined1 *)(param_1 + 0x3e) = 1;
+    *(undefined1 *)(param_1 + 0x54) = 1;
+    FUN_00542cd4(param_1);
+  }
+  return;
+}
+

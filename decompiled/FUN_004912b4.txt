@@ -1,0 +1,22 @@
+
+uint FUN_004912b4(undefined4 param_1,uint param_2)
+
+{
+  char cVar1;
+  uint uVar2;
+  undefined4 local_10;
+  
+  cVar1 = FUN_00403f5c(param_1);
+  local_10 = param_2;
+  if (cVar1 != '\0') {
+    if ((param_2 & 2) == 2) {
+      local_10 = param_2 & 0xfffffffd;
+    }
+    else if ((param_2 & 1) != 1) {
+      local_10 = param_2 | 2;
+    }
+  }
+  uVar2 = FUN_00491308(param_1);
+  return local_10 | uVar2;
+}
+

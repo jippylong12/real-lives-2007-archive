@@ -1,0 +1,52 @@
+
+void FUN_0047e8ac(int param_1,undefined4 param_2,int param_3)
+
+{
+  undefined4 uVar1;
+  int *piVar2;
+  undefined4 uVar3;
+  HBITMAP pHVar4;
+  HBITMAP pHVar5;
+  HIMAGELIST himl;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uVar6;
+  undefined1 *puVar7;
+  undefined4 uStack_2c;
+  undefined1 *puStack_28;
+  undefined1 *puStack_24;
+  
+  puVar7 = &stack0xfffffffc;
+  puStack_24 = (undefined1 *)0x47e8c8;
+  uVar1 = FUN_004357e8(PTR_PTR_0042dbb0,1);
+  puStack_28 = &LAB_0047e9b1;
+  uStack_2c = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_2c;
+  if ((*(char *)(param_1 + 0x41) != '\0') && (param_3 != -1)) {
+    puStack_24 = &stack0xfffffffc;
+    piVar2 = (int *)FUN_004357e8(PTR_PTR_0042dbb0,1);
+    uVar6 = *in_FS_OFFSET;
+    *in_FS_OFFSET = &stack0xffffffc8;
+    (**(code **)(*piVar2 + 8))(piVar2,param_2);
+    FUN_004374e0(piVar2,param_3);
+    FUN_0047e3c8(param_1);
+    uVar3 = (**(code **)(*piVar2 + 0x68))();
+    pHVar4 = (HBITMAP)FUN_0047e614(param_1,uVar3);
+    pHVar5 = (HBITMAP)FUN_0047e668(param_1,param_2,uVar1);
+    ImageList_Add(*(HIMAGELIST *)(param_1 + 0x3c),pHVar5,pHVar4);
+    *in_FS_OFFSET = uVar6;
+    FUN_00403d60(piVar2,uVar6,puVar7);
+    return;
+  }
+  pHVar5 = (HBITMAP)0x0;
+  puStack_24 = &stack0xfffffffc;
+  pHVar4 = (HBITMAP)FUN_0047e668(param_1,param_2,uVar1);
+  himl = (HIMAGELIST)FUN_0047e644(param_1);
+  ImageList_Add(himl,pHVar4,pHVar5);
+  puVar7 = puStack_24;
+  *in_FS_OFFSET = uStack_2c;
+  puStack_24 = &LAB_0047e9b8;
+  puStack_28 = (undefined1 *)0x47e9b0;
+  FUN_00403d60(uVar1,uStack_2c,puVar7);
+  return;
+}
+

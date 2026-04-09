@@ -1,0 +1,12 @@
+
+LPSTR __stdcall CharUpperA(LPSTR lpsz)
+
+{
+  LPSTR pCVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x00407c34. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  pCVar1 = CharUpperA(lpsz);
+  return pCVar1;
+}
+

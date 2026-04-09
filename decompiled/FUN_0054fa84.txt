@@ -1,0 +1,86 @@
+
+void FUN_0054fa84(int param_1)
+
+{
+  char cVar1;
+  undefined2 extraout_var;
+  int *in_FS_OFFSET;
+  int *piVar2;
+  undefined4 uVar3;
+  int iStack_68;
+  undefined1 *puStack_64;
+  undefined1 *puStack_60;
+  undefined *puStack_5c;
+  undefined *puStack_58;
+  undefined *puStack_54;
+  undefined *puStack_50;
+  undefined *puStack_4c;
+  undefined *puStack_48;
+  undefined *puStack_44;
+  undefined *puStack_40;
+  int iStack_3c;
+  undefined1 *puStack_38;
+  undefined1 *puStack_34;
+  undefined1 local_21;
+  int local_20;
+  undefined1 local_1c;
+  undefined1 local_1b;
+  undefined1 local_1a;
+  undefined1 local_19;
+  undefined4 local_18;
+  undefined4 local_14;
+  undefined4 local_10;
+  undefined4 local_c;
+  int local_8;
+  
+  puStack_34 = &stack0xfffffffc;
+  puStack_38 = &LAB_0054fbf4;
+  iStack_3c = *in_FS_OFFSET;
+  *in_FS_OFFSET = (int)&iStack_3c;
+  puStack_40 = (undefined *)0x54faa9;
+  local_8 = param_1;
+  FUN_00545368(param_1,&local_c);
+  puStack_40 = (undefined *)0x54fab1;
+  cVar1 = FUN_00580dec(local_c);
+  if (cVar1 == '\0') {
+    puStack_40 = &DAT_0054fc1c;
+    puStack_44 = &DAT_0054fc1c;
+    puStack_48 = &DAT_0054fc1c;
+    puStack_4c = &DAT_0054fc1c;
+    puStack_50 = &DAT_0054fc1c;
+    puStack_54 = &DAT_0054fc1c;
+    puStack_58 = &DAT_0054fc1c;
+    puStack_5c = &DAT_0054fc1c;
+    puStack_60 = (undefined1 *)0x54faf2;
+    FUN_00594f8c(*(undefined4 *)PTR_DAT_008de2c4,CONCAT22(extraout_var,0x2c2c),&DAT_0054fc1c);
+  }
+  puStack_60 = (undefined1 *)0x54fafd;
+  FUN_00545368(local_8,&local_10);
+  puStack_60 = (undefined1 *)0x54fb05;
+  local_14 = FUN_0040977c(local_10);
+  puStack_64 = &LAB_0054fbe3;
+  iStack_68 = *in_FS_OFFSET;
+  *in_FS_OFFSET = (int)&iStack_68;
+  puStack_60 = &stack0xfffffffc;
+  FUN_00545368(local_8,local_14);
+  FUN_005808e8(local_14,&local_18);
+  FUN_00545368(local_8,&local_19);
+  FUN_00545368(local_8,&local_1a);
+  FUN_00545368(local_8,&local_1c);
+  FUN_00545368(local_8,&local_1b);
+  uVar3 = 0;
+  piVar2 = &local_20;
+  FUN_005c98d8(local_c,0,0,piVar2,0,0,local_1c,local_1b,local_1a,0,local_19,local_18);
+  *(undefined2 *)(local_8 + 0x2b1) = 0;
+  FUN_00545454(local_8);
+  FUN_00545478(local_8,&local_20,4);
+  if (local_20 != 0) {
+    local_21 = *(undefined1 *)(local_20 + 0x1e);
+  }
+  FUN_00545478(local_8,&local_21,1);
+  FUN_005454e8(local_8);
+  *in_FS_OFFSET = (int)piVar2;
+  FUN_0058cc34(&local_14,piVar2,uVar3,&LAB_0054fbea);
+  return;
+}
+

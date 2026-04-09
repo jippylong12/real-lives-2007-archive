@@ -1,0 +1,21 @@
+
+undefined4 FUN_00435eb4(int param_1)
+
+{
+  int iVar1;
+  undefined1 uVar2;
+  undefined3 uVar3;
+  
+  iVar1 = *(int *)(param_1 + 0x28);
+  if (((*(int *)(iVar1 + 8) == 0) && (*(int *)(iVar1 + 0x14) == 0)) && (*(int *)(iVar1 + 0x6c) == 0)
+     ) {
+    uVar3 = (undefined3)((uint)iVar1 >> 8);
+    uVar2 = 1;
+  }
+  else {
+    uVar2 = 0;
+    uVar3 = 0;
+  }
+  return CONCAT31(uVar3,uVar2);
+}
+

@@ -1,0 +1,81 @@
+
+uint FUN_00563398(int param_1,uint param_2)
+
+{
+  char *pcVar1;
+  uint uVar2;
+  char *pcVar3;
+  char *pcVar4;
+  char *pcVar5;
+  uint uVar6;
+  uint local_2c;
+  uint local_28;
+  uint local_24;
+  uint local_20;
+  char local_14;
+  char local_13;
+  
+  local_28 = *(uint *)(param_1 + 0x74);
+  uVar6 = *(uint *)(param_1 + 100);
+  pcVar4 = (char *)(*(int *)(param_1 + 0x30) + uVar6);
+  uVar2 = *(uint *)(param_1 + 0x70);
+  local_20 = *(int *)(param_1 + 0x24) - 0x106;
+  if (local_20 < uVar6) {
+    local_20 = uVar6 - local_20;
+  }
+  else {
+    local_20 = 0;
+  }
+  pcVar1 = (char *)(*(int *)(param_1 + 0x30) + 0x102 + uVar6);
+  local_14 = pcVar4[uVar2 - 1];
+  local_13 = pcVar4[uVar2];
+  if (*(uint *)(param_1 + 0x80) <= *(uint *)(param_1 + 0x70)) {
+    local_28 = local_28 >> 2;
+  }
+  local_2c = param_2;
+  local_24 = *(uint *)(param_1 + 0x84);
+  if (*(uint *)(param_1 + 0x6c) < *(uint *)(param_1 + 0x84)) {
+    local_24 = *(uint *)(param_1 + 0x6c);
+  }
+  do {
+    pcVar5 = (char *)(*(int *)(param_1 + 0x30) + local_2c);
+    if ((((pcVar5[uVar2] == local_13) && (pcVar5[uVar2 - 1] == local_14)) && (*pcVar5 == *pcVar4))
+       && (pcVar4[1] == pcVar5[1])) {
+      pcVar5 = pcVar5 + 2;
+      pcVar4 = pcVar4 + 2;
+      while (((((pcVar3 = pcVar4 + 1, *pcVar3 == pcVar5[1] &&
+                (pcVar3 = pcVar4 + 2, *pcVar3 == pcVar5[2])) &&
+               ((pcVar3 = pcVar4 + 3, *pcVar3 == pcVar5[3] &&
+                ((pcVar3 = pcVar4 + 4, *pcVar3 == pcVar5[4] &&
+                 (pcVar3 = pcVar4 + 5, *pcVar3 == pcVar5[5])))))) &&
+              (pcVar3 = pcVar4 + 6, *pcVar3 == pcVar5[6])) &&
+             (pcVar3 = pcVar4 + 7, *pcVar3 == pcVar5[7]))) {
+        pcVar3 = pcVar4 + 8;
+        pcVar5 = pcVar5 + 8;
+        if ((*pcVar3 != *pcVar5) || (pcVar4 = pcVar3, pcVar1 <= pcVar3)) break;
+      }
+      uVar6 = -((int)pcVar1 - (int)pcVar3) + 0x102;
+      pcVar4 = pcVar1 + -0x102;
+      if ((int)uVar2 < (int)uVar6) {
+        *(uint *)(param_1 + 0x68) = local_2c;
+        if ((int)local_24 <= (int)uVar6) {
+LAB_005634fe:
+          uVar2 = *(uint *)(param_1 + 0x6c);
+          if (uVar6 <= uVar2) {
+            uVar2 = uVar6;
+          }
+          return uVar2;
+        }
+        local_14 = pcVar1[-((int)pcVar1 - (int)pcVar3) + -1];
+        local_13 = pcVar4[uVar6];
+        uVar2 = uVar6;
+      }
+    }
+    uVar6 = uVar2;
+    local_2c = (uint)*(ushort *)
+                      (*(int *)(param_1 + 0x38) + (local_2c & *(uint *)(param_1 + 0x2c)) * 2);
+    local_28 = local_28 - 1;
+    if ((local_2c <= local_20) || (uVar2 = uVar6, local_28 == 0)) goto LAB_005634fe;
+  } while( true );
+}
+

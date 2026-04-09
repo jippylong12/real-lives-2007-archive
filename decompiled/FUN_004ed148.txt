@@ -1,0 +1,131 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_004ed148(void)
+
+{
+  double dVar1;
+  float fVar2;
+  int iVar3;
+  int iVar4;
+  int iVar5;
+  int iVar6;
+  int iVar7;
+  float10 in_ST0;
+  float10 fVar8;
+  float10 in_ST1;
+  float10 in_ST2;
+  float10 fVar9;
+  float10 in_ST3;
+  float10 in_ST4;
+  float10 fVar10;
+  float10 in_ST5;
+  float10 in_ST6;
+  int in_stack_00000004;
+  undefined1 *puVar11;
+  int local_20;
+  double local_1c;
+  
+  if ((1 < *(int *)(*(int *)(in_stack_00000004 + 8) + -8)) &&
+     (*(char *)(*(int *)(*(int *)(in_stack_00000004 + 8) + -4) + 0x20) == '\0')) {
+    local_20 = *(int *)(*(int *)(*(int *)(in_stack_00000004 + 8) + -4) + 0x70);
+    fVar2 = ((float)(*(int *)(*(int *)(*(int *)(in_stack_00000004 + 8) + -0xc) + 4) -
+                    **(int **)(*(int *)(in_stack_00000004 + 8) + -0xc)) * _DAT_004ed378) /
+            (float)(local_20 + 1);
+    in_ST6 = in_ST5;
+    if (0 < local_20) {
+      iVar7 = 1;
+      fVar8 = in_ST1;
+      fVar9 = in_ST4;
+      do {
+        in_ST1 = (float10)iVar7 * (float10)fVar2;
+        in_ST4 = in_ST2;
+        iVar3 = FUN_00402dbc();
+        in_ST2 = in_ST0;
+        FUN_004ed090(**(int **)(*(int *)(in_stack_00000004 + 8) + -0xc) - iVar3);
+        in_ST0 = (float10)iVar7 * (float10)fVar2;
+        in_ST5 = in_ST3;
+        puVar11 = &stack0xfffffffc;
+        FUN_00402dbc();
+        iVar6 = *(int *)(*(int *)(in_stack_00000004 + 8) + -8);
+        iVar5 = *(int *)(*(int *)(in_stack_00000004 + 8) + -0xc);
+        in_ST3 = fVar8;
+        in_ST6 = fVar9;
+        FUN_004ed090(iVar3 + *(int *)(iVar5 + -4 + iVar6 * 4),iVar6,iVar5,puVar11);
+        iVar7 = iVar7 + 1;
+        local_20 = local_20 + -1;
+        fVar8 = in_ST1;
+        fVar9 = in_ST4;
+      } while (local_20 != 0);
+    }
+  }
+  local_20 = *(int *)(*(int *)(in_stack_00000004 + 8) + -8) + -1;
+  if (0 < local_20) {
+    iVar7 = 1;
+    do {
+      if (*(char *)(*(int *)(*(int *)(in_stack_00000004 + 8) + -4) + 0x20) == '\0') {
+        fVar2 = (float)(*(int *)(*(int *)(*(int *)(in_stack_00000004 + 8) + -0xc) + iVar7 * 4) -
+                       *(int *)(*(int *)(*(int *)(in_stack_00000004 + 8) + -0xc) + -4 + iVar7 * 4))
+                * _DAT_004ed378;
+        iVar6 = *(int *)(*(int *)(*(int *)(in_stack_00000004 + 8) + -4) + 0x70);
+        iVar5 = iVar6 + 1;
+        fVar8 = in_ST0;
+        in_ST6 = in_ST5;
+        if (0 < iVar6) {
+          iVar3 = 1;
+          fVar9 = in_ST2;
+          fVar10 = in_ST4;
+          do {
+            fVar8 = (float10)iVar3 * (float10)(fVar2 / (float)iVar5);
+            in_ST2 = in_ST1;
+            in_ST4 = in_ST3;
+            in_ST6 = in_ST5;
+            iVar4 = FUN_00402dbc();
+            in_ST1 = in_ST0;
+            in_ST3 = fVar9;
+            in_ST5 = fVar10;
+            FUN_004ed090(*(int *)(*(int *)(*(int *)(in_stack_00000004 + 8) + -0xc) + iVar7 * 4) -
+                         iVar4);
+            iVar3 = iVar3 + 1;
+            iVar6 = iVar6 + -1;
+            in_ST0 = fVar8;
+            fVar9 = in_ST2;
+            fVar10 = in_ST4;
+          } while (iVar6 != 0);
+        }
+      }
+      else {
+        fVar8 = in_ST1;
+        in_ST1 = in_ST2;
+        in_ST2 = in_ST3;
+        in_ST3 = in_ST4;
+        in_ST4 = in_ST5;
+        in_ST5 = in_ST6;
+        FUN_004eaa9c(*(undefined4 *)(*(int *)(in_stack_00000004 + 8) + -4),
+                     *(undefined4 *)
+                      (*(int *)(*(int *)(in_stack_00000004 + 8) + -0xc) + -4 + iVar7 * 4));
+        local_1c = (double)in_ST0;
+        dVar1 = (double)*(int *)(*(int *)(*(int *)(in_stack_00000004 + 8) + -4) + 0x24) * local_1c -
+                local_1c;
+        iVar6 = *(int *)(*(int *)(*(int *)(in_stack_00000004 + 8) + -4) + 0x70);
+        iVar5 = iVar6 + 1;
+        in_ST6 = in_ST5;
+        if (0 < iVar6) {
+          do {
+            local_1c = local_1c + dVar1 / (double)iVar5;
+            if (*(double *)(*(int *)(*(int *)(in_stack_00000004 + 8) + -4) + 0xb0) < local_1c)
+            break;
+            FUN_004ec67c(*(undefined4 *)(*(int *)(in_stack_00000004 + 8) + -4));
+            FUN_004ed090();
+            iVar6 = iVar6 + -1;
+          } while (iVar6 != 0);
+        }
+      }
+      iVar7 = iVar7 + 1;
+      local_20 = local_20 + -1;
+      in_ST0 = fVar8;
+    } while (local_20 != 0);
+  }
+  return;
+}
+

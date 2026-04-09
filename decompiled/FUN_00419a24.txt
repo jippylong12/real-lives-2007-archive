@@ -1,0 +1,12 @@
+
+void FUN_00419a24(undefined4 param_1)
+
+{
+  SAFEARRAY *psa;
+  
+  psa = (SAFEARRAY *)FUN_0041996c(param_1);
+  SafeArrayUnaccessData(psa);
+  FUN_00412e40();
+  return;
+}
+

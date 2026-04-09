@@ -1,0 +1,12 @@
+
+BOOL __stdcall ImageList_SetIconSize(HIMAGELIST himl,int cx,int cy)
+
+{
+  BOOL BVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x0043980c. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  BVar1 = ImageList_SetIconSize(himl,cx,cy);
+  return BVar1;
+}
+

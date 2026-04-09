@@ -1,0 +1,48 @@
+
+undefined4 FUN_00403454(int param_1)
+
+{
+  char cVar1;
+  undefined2 uVar2;
+  undefined4 uVar3;
+  int extraout_EDX;
+  byte *pbVar4;
+  byte *pbVar5;
+  byte bVar6;
+  int iStack_34;
+  byte abStack_30 [36];
+  
+  bVar6 = 0;
+  iStack_34 = 0x403461;
+  cVar1 = FUN_004034dc();
+  if (cVar1 == '\x01') {
+    uVar3 = 0;
+  }
+  else {
+    cVar1 = ' ';
+    pbVar4 = abStack_30;
+    do {
+      iStack_34 = 0x403470;
+      uVar2 = FUN_004033e8(param_1);
+      if ((byte)uVar2 < 0x21) {
+        if ((char)((ushort)uVar2 >> 8) != '\x1a') {
+          *(int *)(param_1 + 0xc) = *(int *)(param_1 + 0xc) + -1;
+        }
+        break;
+      }
+      pbVar5 = pbVar4 + (uint)bVar6 * -2 + 1;
+      *pbVar4 = (byte)uVar2;
+      cVar1 = cVar1 + -1;
+      pbVar4 = pbVar5;
+    } while (cVar1 != '\0');
+    *pbVar4 = 0;
+    iStack_34 = extraout_EDX;
+    uVar3 = FUN_00403568(abStack_30,&iStack_34);
+    if (iStack_34 != 0) {
+      iStack_34 = 0x403495;
+      uVar3 = FUN_004029a0(0x6a);
+    }
+  }
+  return uVar3;
+}
+

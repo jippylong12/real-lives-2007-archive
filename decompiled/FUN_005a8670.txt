@@ -1,0 +1,31 @@
+
+void FUN_005a8670(int param_1,undefined4 param_2,undefined2 param_3,undefined4 param_4,
+                 undefined4 param_5,undefined4 param_6,undefined4 param_7,undefined4 param_8,
+                 undefined4 param_9,undefined2 param_10)
+
+{
+  undefined2 extraout_var;
+  undefined2 extraout_var_00;
+  undefined2 uVar1;
+  undefined2 extraout_var_01;
+  undefined2 extraout_var_02;
+  undefined2 uVar2;
+  undefined1 local_16 [16];
+  undefined2 local_6;
+  
+  local_6 = param_3;
+  if ((char)param_9 == '\0') {
+    FUN_00403348(local_16,0x10,0);
+    uVar1 = extraout_var_00;
+    uVar2 = extraout_var_02;
+  }
+  else {
+    FUN_005a84b0(param_1,param_8,local_16);
+    uVar1 = extraout_var;
+    uVar2 = extraout_var_01;
+  }
+  FUN_005d4970(*(undefined4 *)(param_1 + 0x128),param_2,CONCAT22(uVar2,local_6),param_4,param_5,
+               param_6,param_7,local_16,param_9,CONCAT22(uVar1,param_10));
+  return;
+}
+

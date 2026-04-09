@@ -1,0 +1,48 @@
+
+void FUN_00402a9c(byte *param_1,byte *param_2,uint param_3,int param_4)
+
+{
+  uint uVar1;
+  int iVar2;
+  byte *pbVar3;
+  byte *pbVar4;
+  byte abStack_210 [512];
+  uint local_10;
+  
+  local_10 = param_3;
+  iVar2 = *param_2 + 1;
+  if (param_4 < 1) {
+    param_4 = 1;
+  }
+  else if (iVar2 < param_4) {
+    param_4 = iVar2;
+  }
+  param_4 = param_4 + -1;
+  iVar2 = (uint)*param_2 - param_4;
+  pbVar4 = abStack_210;
+  pbVar3 = param_2;
+  for (; pbVar3 = pbVar3 + 1, param_4 != 0; param_4 = param_4 + -1) {
+    *pbVar4 = *pbVar3;
+    pbVar4 = pbVar4 + 1;
+  }
+  for (uVar1 = (uint)*param_1; param_1 = param_1 + 1, uVar1 != 0; uVar1 = uVar1 - 1) {
+    *pbVar4 = *param_1;
+    pbVar4 = pbVar4 + 1;
+  }
+  for (; iVar2 != 0; iVar2 = iVar2 + -1) {
+    *pbVar4 = *pbVar3;
+    pbVar3 = pbVar3 + 1;
+    pbVar4 = pbVar4 + 1;
+  }
+  if ((uint)((int)pbVar4 - (int)abStack_210) <= local_10) {
+    local_10 = (int)pbVar4 - (int)abStack_210;
+  }
+  *param_2 = (byte)local_10;
+  pbVar3 = abStack_210;
+  for (; param_2 = param_2 + 1, local_10 != 0; local_10 = local_10 - 1) {
+    *param_2 = *pbVar3;
+    pbVar3 = pbVar3 + 1;
+  }
+  return;
+}
+

@@ -1,0 +1,233 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_0086f150(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  longlong lVar1;
+  int iVar2;
+  int iVar3;
+  uint uVar4;
+  uint extraout_EDX;
+  int extraout_EDX_00;
+  uint extraout_EDX_01;
+  int extraout_EDX_02;
+  uint extraout_EDX_03;
+  int extraout_EDX_04;
+  uint extraout_EDX_05;
+  int extraout_EDX_06;
+  undefined1 uVar5;
+  
+  FUN_00404bc8(&DAT_008e0e80,"Kabwe",param_3,param_1);
+  FUN_00404bc8(&DAT_008e0e84,"Central");
+  DAT_008e0e88 = 0;
+  DAT_008e0e8c = 0xc02d0000;
+  DAT_008e0e90 = 0;
+  DAT_008e0e94 = 0x403c8000;
+  DAT_008e0e98 = 0;
+  DAT_008e0e99 = 1;
+  FUN_00404bc8(&DAT_008e0ea8,"Ndola");
+  FUN_00404bc8(&DAT_008e0eac,"Copperbelt");
+  _DAT_008e0eb0 = 0;
+  _DAT_008e0eb4 = 0xc02a0000;
+  _DAT_008e0eb8 = 0x9999999a;
+  _DAT_008e0ebc = 0x403c9999;
+  DAT_008e0ec0 = 0;
+  DAT_008e0ec1 = 1;
+  FUN_00404bc8(&DAT_008e0ed0,"Chipata");
+  FUN_00404bc8(&DAT_008e0ed4,"Eastern");
+  _DAT_008e0ed8 = 0x33333333;
+  _DAT_008e0edc = 0xc02b3333;
+  _DAT_008e0ee0 = 0x9999999a;
+  _DAT_008e0ee4 = 0x40405999;
+  DAT_008e0ee8 = 0;
+  DAT_008e0ee9 = 1;
+  FUN_00404bc8(&DAT_008e0ef8,"Mansa");
+  FUN_00404bc8(&DAT_008e0efc,"Luapula");
+  _DAT_008e0f00 = 0x66666666;
+  _DAT_008e0f04 = 0xc0266666;
+  _DAT_008e0f08 = 0x66666666;
+  _DAT_008e0f0c = 0x403ce666;
+  DAT_008e0f10 = 0;
+  DAT_008e0f11 = 1;
+  FUN_00404bc8(&DAT_008e0f20,"Lusaka");
+  FUN_00404bc8(&DAT_008e0f24,"Lusaka");
+  _DAT_008e0f28 = 0xcccccccd;
+  _DAT_008e0f2c = 0xc02ecccc;
+  _DAT_008e0f30 = 0xcccccccd;
+  _DAT_008e0f34 = 0x403c4ccc;
+  DAT_008e0f38 = 0;
+  DAT_008e0f39 = 1;
+  FUN_00404bc8(&DAT_008e0f48,"Kasama");
+  FUN_00404bc8(&DAT_008e0f4c,"Northern");
+  _DAT_008e0f50 = 0x66666666;
+  _DAT_008e0f54 = 0xc0246666;
+  _DAT_008e0f58 = 0x33333333;
+  _DAT_008e0f5c = 0x403f3333;
+  DAT_008e0f60 = 0;
+  DAT_008e0f61 = 1;
+  FUN_00404bc8(&DAT_008e0f70,"Solwezi");
+  FUN_00404bc8(&DAT_008e0f74,"North-Western");
+  _DAT_008e0f78 = 0x66666666;
+  _DAT_008e0f7c = 0xc0286666;
+  _DAT_008e0f80 = 0x66666666;
+  _DAT_008e0f84 = 0x403a6666;
+  DAT_008e0f88 = 0;
+  DAT_008e0f89 = 1;
+  FUN_00404bc8(&DAT_008e0f98,"Livingstone");
+  FUN_00404bc8(&DAT_008e0f9c,"Southern");
+  _DAT_008e0fa0 = 0x9999999a;
+  _DAT_008e0fa4 = 0xc0289999;
+  _DAT_008e0fa8 = 0xcccccccd;
+  _DAT_008e0fac = 0x403e4ccc;
+  DAT_008e0fb0 = 0;
+  DAT_008e0fb1 = 1;
+  FUN_00404bc8(&DAT_008e0fc0,"Mongu");
+  FUN_00404bc8(&DAT_008e0fc4,"Western");
+  _DAT_008e0fc8 = 0x9999999a;
+  _DAT_008e0fcc = 0xc02e9999;
+  _DAT_008e0fd0 = 0x9999999a;
+  _DAT_008e0fd4 = 0x40371999;
+  DAT_008e0fd8 = 0;
+  DAT_008e0fd9 = 1;
+  FUN_00404bc8(&DAT_008e0fe8,"Kitwe");
+  FUN_00404bc8(&DAT_008e0fec,"Copperbelt");
+  _DAT_008e0ff0 = 0x9999999a;
+  _DAT_008e0ff4 = 0xc0299999;
+  _DAT_008e0ff8 = 0x33333333;
+  _DAT_008e0ffc = 0x403c3333;
+  DAT_008e1000 = 0;
+  DAT_008e1001 = 1;
+  FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x708,"Province");
+  DAT_008e3d60 = 10;
+  iVar2 = FUN_00403368(10);
+  iVar3 = iVar2 + 1;
+  if (SCARRY4(iVar2,1)) {
+    iVar3 = thunk_FUN_00402974();
+  }
+  iVar2 = *(int *)PTR_DAT_008de32c + 0x54;
+  uVar4 = iVar3 - 1;
+  DAT_008e3d64 = iVar3;
+  if (299 < uVar4) {
+    iVar2 = thunk_FUN_00402974(iVar2);
+    uVar4 = extraout_EDX;
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar3 = (int)lVar1;
+  if (iVar3 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+    iVar3 = extraout_EDX_00;
+  }
+  FUN_00404bc8(iVar2,*(undefined4 *)(&DAT_008e0e58 + iVar3 * 8));
+  iVar2 = *(int *)PTR_DAT_008de32c + 0x718;
+  uVar4 = DAT_008e3d64 - 1;
+  if (299 < uVar4) {
+    iVar2 = thunk_FUN_00402974(iVar2);
+    uVar4 = extraout_EDX_01;
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar3 = (int)lVar1;
+  if (iVar3 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+    iVar3 = extraout_EDX_02;
+  }
+  FUN_00404bc8(iVar2,(&DAT_008e0e5c)[iVar3 * 2]);
+  iVar2 = *(int *)PTR_DAT_008de32c;
+  uVar4 = DAT_008e3d64 - 1;
+  if (299 < uVar4) {
+    iVar2 = thunk_FUN_00402974();
+    uVar4 = extraout_EDX_03;
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar3 = (int)lVar1;
+  if (iVar3 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+    iVar3 = extraout_EDX_04;
+  }
+  *(undefined4 *)(iVar2 + 0x6a0) = *(undefined4 *)(&DAT_008e0e60 + iVar3 * 8);
+  *(undefined4 *)(iVar2 + 0x6a4) = (&DAT_008e0e64)[iVar3 * 2];
+  iVar2 = *(int *)PTR_DAT_008de32c;
+  uVar4 = DAT_008e3d64 - 1;
+  if (299 < uVar4) {
+    iVar2 = thunk_FUN_00402974();
+    uVar4 = extraout_EDX_05;
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar3 = (int)lVar1;
+  if (iVar3 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+    iVar3 = extraout_EDX_06;
+  }
+  *(undefined4 *)(iVar2 + 0x6b8) = *(undefined4 *)(&DAT_008e0e68 + iVar3 * 8);
+  *(undefined4 *)(iVar2 + 0x6bc) = (&DAT_008e0e6c)[iVar3 * 2];
+  uVar4 = DAT_008e3d64 - 1;
+  if (299 < uVar4) {
+    uVar4 = thunk_FUN_00402974();
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar2 = (int)lVar1;
+  if (iVar2 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+  }
+  *(undefined *)(*(int *)PTR_DAT_008de32c + 0x738) = (&DAT_008e0e70)[iVar2 * 8];
+  uVar4 = DAT_008e3d64 - 1;
+  if (299 < uVar4) {
+    uVar4 = thunk_FUN_00402974();
+  }
+  uVar5 = uVar4 + 1 == 0;
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar2 = (int)lVar1;
+  if (iVar2 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+  }
+  *(undefined *)(*(int *)PTR_DAT_008de32c + 0xe4) = (&DAT_008e0e71)[iVar2 * 8];
+  FUN_0079bcdc(*(undefined4 *)PTR_DAT_008de32c);
+  FUN_007a0d64(*(undefined4 *)PTR_DAT_008de32c);
+  FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x718),"Northern");
+  if (!(bool)uVar5) {
+    FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x718),"Copperbelt");
+    if (!(bool)uVar5) {
+      FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x718),"Luapala");
+      if (!(bool)uVar5) {
+        FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x718),"North-Western");
+        if ((bool)uVar5) {
+          FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x698,"Kaonde");
+        }
+        else {
+          FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x718),"Eastern");
+          if ((bool)uVar5) {
+            FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x698,"Lala-Bisa");
+          }
+          else {
+            FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x718),"Central");
+            if ((bool)uVar5) {
+              FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x698,"Nyanja");
+            }
+            else {
+              FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x718),"Southern");
+              if ((bool)uVar5) {
+                FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x698,&DAT_0086f978);
+              }
+              else {
+                FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x718),"Western");
+                if ((bool)uVar5) {
+                  FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x698,"Tonga");
+                }
+                else {
+                  FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x718),"Lusaka");
+                  if ((bool)uVar5) {
+                    FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x698,"Nyanja");
+                  }
+                }
+              }
+            }
+          }
+        }
+        return;
+      }
+    }
+  }
+  FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x698,"Bemba");
+  return;
+}
+

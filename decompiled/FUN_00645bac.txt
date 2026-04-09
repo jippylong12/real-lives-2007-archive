@@ -1,0 +1,51 @@
+
+void FUN_00645bac(int param_1,char param_2,undefined4 param_3)
+
+{
+  undefined1 *puVar1;
+  int *piVar2;
+  undefined4 uVar3;
+  undefined4 uVar4;
+  undefined4 extraout_ECX;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_34;
+  undefined1 *puStack_30;
+  undefined1 *puStack_2c;
+  
+  if (param_2 != '\0') {
+    puStack_2c = (undefined1 *)0x645bbf;
+    param_1 = FUN_004040c4();
+    param_3 = extraout_ECX;
+  }
+  puStack_2c = (undefined1 *)0x645bd5;
+  FUN_004d716c(param_1,0,param_3);
+  *(undefined1 *)(param_1 + 0x28c) = 0;
+  *(undefined1 *)(param_1 + 0x31d) = 1;
+  puStack_2c = (undefined1 *)0x645bf5;
+  piVar2 = (int *)FUN_004357e8(PTR_PTR_0042dbb0,1);
+  puStack_30 = &LAB_00645d11;
+  uStack_34 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_34;
+  puStack_2c = &stack0xfffffffc;
+  FUN_0043669c(piVar2,DAT_008df668,"DBGARROW");
+  uVar3 = (**(code **)(*piVar2 + 0x20))();
+  uVar4 = (**(code **)(*piVar2 + 0x2c))();
+  uVar3 = FUN_0047e1d8(PTR_PTR_00489a08,1,uVar4,uVar3);
+  *(undefined4 *)(param_1 + 0x298) = uVar3;
+  FUN_0047e8ac(*(undefined4 *)(param_1 + 0x298),piVar2,0xffffff);
+  FUN_0043669c(piVar2,DAT_008df668,"DBEDIT");
+  FUN_0047e8ac(*(undefined4 *)(param_1 + 0x298),piVar2,0xffffff);
+  FUN_0043669c(piVar2,DAT_008df668,"DBINSERT");
+  FUN_0047e8ac(*(undefined4 *)(param_1 + 0x298),piVar2,0xffffff);
+  FUN_0043669c(piVar2,DAT_008df668,"DBMULTIDOT");
+  FUN_0047e8ac(*(undefined4 *)(param_1 + 0x298),piVar2,0xffffff);
+  FUN_0043669c(piVar2,DAT_008df668,"DBMULTIARROW");
+  FUN_0047e8ac(*(undefined4 *)(param_1 + 0x298),piVar2,0xffffff);
+  puVar1 = puStack_2c;
+  *in_FS_OFFSET = uStack_34;
+  puStack_2c = &LAB_00645d18;
+  puStack_30 = (undefined1 *)0x645d10;
+  FUN_00403d60(piVar2,uStack_34,puVar1);
+  return;
+}
+

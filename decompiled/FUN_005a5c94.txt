@@ -1,0 +1,130 @@
+
+void FUN_005a5c94(int param_1,undefined4 param_2)
+
+{
+  undefined1 *puVar1;
+  int iVar2;
+  undefined4 *in_FS_OFFSET;
+  undefined4 local_330;
+  undefined4 local_32c;
+  undefined4 local_328;
+  undefined4 local_324;
+  undefined4 local_320;
+  undefined4 local_31c;
+  undefined1 local_318 [256];
+  undefined4 local_218;
+  undefined4 local_214;
+  undefined4 local_210;
+  undefined1 local_20c [256];
+  undefined4 local_10c;
+  undefined4 local_108;
+  undefined1 local_104 [212];
+  undefined4 uStack_30;
+  undefined4 uStack_2c;
+  undefined4 uStack_28;
+  undefined1 *puStack_24;
+  undefined1 *puStack_20;
+  
+  puStack_20 = &stack0xfffffffc;
+  iVar2 = 0x65;
+  do {
+    iVar2 = iVar2 + -1;
+  } while (iVar2 != 0);
+  LOCK();
+  UNLOCK();
+  puStack_24 = &LAB_005a5f78;
+  uStack_28 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_28;
+  puVar1 = &stack0xfffffffc;
+  if (*(int *)(param_1 + 0x328) != 0) {
+    uStack_2c = 0x5a5cd8;
+    FUN_00404dd8(&local_10c,param_2);
+    uStack_2c = 0x5a5ce9;
+    FUN_0040ab50(local_10c,&local_108);
+    uStack_2c = 0x5a5cff;
+    FUN_00404e2c(local_104,local_108,0xff);
+    uStack_2c = 0x5a5d10;
+    FUN_00404dd8(&local_214,local_104);
+    uStack_2c = 0x5a5d21;
+    FUN_0040ab94(local_214,&local_210);
+    uStack_2c = 0x5a5d37;
+    FUN_00404e2c(local_20c,local_210,0xff);
+    uStack_2c = 0x5a5d4e;
+    iVar2 = FUN_00568408(local_20c,DAT_008cc4d4 + 0xad4);
+    if (iVar2 == 0) {
+      uStack_2c = 0;
+      uStack_30 = 0x5a5d6f;
+      FUN_00565be8(local_104,DAT_008cc4d4 + 0xad4,local_318);
+      uStack_30 = 0x5a5d80;
+      FUN_00404dd8(&local_218,local_318);
+      uStack_30 = 0x5a5d90;
+      FUN_00404e58(&local_218," (data)");
+      uStack_30 = 0x5a5da6;
+      FUN_00404e2c(local_20c,local_218,0xff);
+      uStack_30 = 0x5a5dba;
+      (**(code **)(param_1 + 0x328))(*(undefined4 *)(param_1 + 0x32c),param_1,local_20c);
+      puVar1 = puStack_20;
+    }
+    else {
+      uStack_2c = 0x5a5dd0;
+      FUN_00404dd8(&local_320,local_104);
+      uStack_2c = 0x5a5de1;
+      FUN_0040ab94(local_320,&local_31c);
+      uStack_2c = 0x5a5df7;
+      FUN_00404e2c(local_20c,local_31c,0xff);
+      uStack_2c = 0x5a5e0e;
+      iVar2 = FUN_00568408(local_20c,DAT_008cc4d4 + 0xbd4);
+      if (iVar2 == 0) {
+        uStack_2c = 0;
+        uStack_30 = 0x5a5e2f;
+        FUN_00565be8(local_104,DAT_008cc4d4 + 0xbd4,local_318);
+        uStack_30 = 0x5a5e40;
+        FUN_00404dd8(&local_324,local_318);
+        uStack_30 = 0x5a5e50;
+        FUN_00404e58(&local_324," (indexes)");
+        uStack_30 = 0x5a5e66;
+        FUN_00404e2c(local_20c,local_324,0xff);
+        uStack_30 = 0x5a5e7a;
+        (**(code **)(param_1 + 0x328))(*(undefined4 *)(param_1 + 0x32c),param_1,local_20c);
+        puVar1 = puStack_20;
+      }
+      else {
+        uStack_2c = 0x5a5e90;
+        FUN_00404dd8(&local_32c,local_104);
+        uStack_2c = 0x5a5ea1;
+        FUN_0040ab94(local_32c,&local_328);
+        uStack_2c = 0x5a5eb7;
+        FUN_00404e2c(local_20c,local_328,0xff);
+        uStack_2c = 0x5a5ece;
+        iVar2 = FUN_00568408(local_20c,DAT_008cc4d4 + 0xcd4);
+        puVar1 = puStack_20;
+        if (iVar2 == 0) {
+          uStack_2c = 0;
+          uStack_30 = 0x5a5eef;
+          FUN_00565be8(local_104,DAT_008cc4d4 + 0xcd4,local_318);
+          uStack_30 = 0x5a5f00;
+          FUN_00404dd8(&local_330,local_318);
+          uStack_30 = 0x5a5f10;
+          FUN_00404e58(&local_330," (BLOBs)");
+          uStack_30 = 0x5a5f26;
+          FUN_00404e2c(local_20c,local_330,0xff);
+          uStack_30 = 0x5a5f3a;
+          (**(code **)(param_1 + 0x328))(*(undefined4 *)(param_1 + 0x32c),param_1,local_20c);
+          puVar1 = puStack_20;
+        }
+      }
+    }
+  }
+  puStack_20 = puVar1;
+  puVar1 = puStack_20;
+  *in_FS_OFFSET = uStack_28;
+  puStack_20 = &LAB_005a5f7f;
+  puStack_24 = (undefined1 *)0x5a5f57;
+  FUN_00404b98(&local_330,6,puVar1);
+  puStack_24 = (undefined1 *)0x5a5f67;
+  FUN_00404b98(&local_218,3);
+  puStack_24 = (undefined1 *)0x5a5f77;
+  FUN_00404b98(&local_10c,2);
+  return;
+}
+

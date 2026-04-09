@@ -1,0 +1,1112 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_0079eb54(int param_1,byte param_2)
+
+{
+  undefined1 *puVar1;
+  undefined4 uVar2;
+  int iVar3;
+  int *piVar4;
+  undefined4 *in_FS_OFFSET;
+  bool bVar5;
+  undefined1 uVar6;
+  bool bVar7;
+  float10 in_ST0;
+  float10 in_ST1;
+  float10 in_ST2;
+  float10 fVar8;
+  float10 in_ST3;
+  float10 fVar9;
+  float10 in_ST4;
+  float10 in_ST5;
+  float10 in_ST6;
+  float10 fVar10;
+  undefined4 uStack_30;
+  undefined1 *puStack_2c;
+  undefined1 *puStack_28;
+  undefined4 local_24;
+  undefined4 local_20;
+  undefined4 local_1c;
+  undefined4 local_18;
+  int local_14;
+  undefined4 local_10;
+  int iStack_c;
+  int local_8;
+  
+  puStack_28 = &stack0xfffffffc;
+  local_10 = 0;
+  local_14 = 0;
+  local_18 = 0;
+  local_1c = 0;
+  local_20 = 0;
+  local_24 = 0;
+  iStack_c = (uint)param_2 << 0x18;
+  puStack_2c = &LAB_007a0240;
+  uStack_30 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_30;
+  puVar1 = &stack0xfffffffc;
+  local_8 = param_1;
+  if (param_2 == 0) {
+    local_14 = 0;
+    uVar2 = FUN_00403d30(PTR_LAB_005f0110,1);
+    *(undefined4 *)PTR_DAT_008deba8 = uVar2;
+LAB_0079eb98:
+    iVar3 = FUN_00405194("Azerbaijani",*(undefined4 *)(local_8 + 0x698));
+    if (iVar3 == 0) {
+      iVar3 = FUN_00405194("Malagasy",*(undefined4 *)(DAT_008e0e74 + 0x698));
+      if (iVar3 == 0) {
+        iVar3 = FUN_00405194("Russian",*(undefined4 *)(local_8 + 0x698));
+        if (iVar3 == 0) {
+          iVar3 = FUN_00405194("Bulgarian",*(undefined4 *)(local_8 + 0x698));
+          if (iVar3 == 0) {
+            iVar3 = FUN_00405194("Ukrainian",*(undefined4 *)(local_8 + 0x698));
+            if (iVar3 == 0) {
+              iVar3 = FUN_00405194("Belarusian",*(undefined4 *)(local_8 + 0x698));
+              if (iVar3 == 0) {
+                iVar3 = FUN_00405194("Belarusan",*(undefined4 *)(local_8 + 0x698));
+                bVar5 = iVar3 == 0;
+                if (bVar5) {
+                  FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x888),"Turkmenistan");
+                  if (!bVar5) {
+                    FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x888),"Uzbekistan");
+                    if (!bVar5) {
+                      FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x888),"Kazakhstan");
+                      if (!bVar5) {
+                        FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x888),"Tajikistan")
+                        ;
+                        if (!bVar5) {
+                          FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x888),
+                                       "Kirghizstan");
+                          if (!bVar5) {
+                            FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x888),
+                                         "Yugoslavia");
+                            if (!bVar5) {
+                              FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x888),
+                                           "Serbia and Montenegro");
+                              if (!bVar5) {
+                                FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x888),
+                                             "Croatia");
+                                if (!bVar5) {
+                                  FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x888),
+                                               "Bosnia and Herzegovina");
+                                  if (!bVar5) {
+                                    FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x888),
+                                                 "Bosnia");
+                                    if (!bVar5) {
+                                      FUN_00404f9c(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x888)
+                                                   ,"Slovenia");
+                                      if (!bVar5) {
+                                        FUN_00404f9c(*(undefined4 *)
+                                                      (*(int *)PTR_DAT_008de520 + 0x888),
+                                                     "Montenegro");
+                                        if (!bVar5) {
+                                          FUN_00404f9c(*(undefined4 *)
+                                                        (*(int *)PTR_DAT_008de520 + 0x888),
+                                                       "Macedonia");
+                                          if (!bVar5) {
+                                            iVar3 = FUN_00405194("German",*(undefined4 *)
+                                                                           (local_8 + 0x698));
+                                            if (iVar3 != 0) {
+                                              FUN_0060a8b8(*(undefined4 *)PTR_DAT_008deba8,
+                                                           *(undefined1 *)(local_8 + 0x6c5));
+                                              goto LAB_007a00e9;
+                                            }
+                                            iVar3 = FUN_00405194("Georgian",
+                                                                 *(undefined4 *)(local_8 + 0x698));
+                                            if (iVar3 == 0) {
+                                              iVar3 = FUN_00405194("Armenian",
+                                                                   *(undefined4 *)(local_8 + 0x698))
+                                              ;
+                                              if (iVar3 == 0) {
+                                                iVar3 = FUN_00405194("Hebrew",*(undefined4 *)
+                                                                               (local_8 + 0x698));
+                                                if (iVar3 == 0) {
+                                                  iVar3 = FUN_00405194("Hebrew and English",
+                                                                       *(undefined4 *)
+                                                                        (local_8 + 0x698));
+                                                  bVar5 = iVar3 == 0;
+                                                  if (bVar5) {
+                                                    FUN_00404f9c(*(undefined4 *)(local_8 + 0x71c),
+                                                                 "Jewish");
+                                                    if (!bVar5) {
+                                                      iVar3 = FUN_00405194("Dutch",*(undefined4 *)
+                                                                                    (local_8 + 0x698
+                                                                                    ));
+                                                      if (iVar3 == 0) {
+                                                        iVar3 = FUN_00405194("Flemish",
+                                                                             *(undefined4 *)
+                                                                              (local_8 + 0x698));
+                                                        if (iVar3 == 0) {
+                                                          iVar3 = FUN_00405194("Afrikaans",
+                                                                               *(undefined4 *)
+                                                                                (local_8 + 0x698));
+                                                          if (iVar3 == 0) {
+                                                            iVar3 = FUN_00405194("Greek",*(
+                                                  undefined4 *)(local_8 + 0x698));
+                                                  if (iVar3 != 0) {
+                                                    FUN_0060f720(*(undefined4 *)PTR_DAT_008deba8,
+                                                                 *(undefined1 *)(local_8 + 0x6c5));
+                                                    goto LAB_007a00e9;
+                                                  }
+                                                  iVar3 = FUN_00405194("Turkish",
+                                                                       *(undefined4 *)
+                                                                        (local_8 + 0x698));
+                                                  if (iVar3 == 0) {
+                                                    iVar3 = FUN_00405194("Kurdish",
+                                                                         *(undefined4 *)
+                                                                          (local_8 + 0x698));
+                                                    if (iVar3 == 0) {
+                                                      iVar3 = FUN_00405194("Spanish",
+                                                                           *(undefined4 *)
+                                                                            (local_8 + 0x698));
+                                                      if (iVar3 < 1) {
+                                                        iVar3 = FUN_00405194("Catalan",
+                                                                             *(undefined4 *)
+                                                                              (local_8 + 0x698));
+                                                        if (iVar3 == 0) {
+                                                          iVar3 = FUN_00405194("Quiche",*(undefined4
+                                                                                          *)(local_8
+                                                                                            + 0x698)
+                                                                              );
+                                                          if (iVar3 == 0) {
+                                                            iVar3 = FUN_00405194("Quichua",
+                                                                                 *(undefined4 *)
+                                                                                  (local_8 + 0x698))
+                                                            ;
+                                                            if (iVar3 == 0) {
+                                                              iVar3 = FUN_00405194("Quechua",
+                                                                                   *(undefined4 *)
+                                                                                    (local_8 + 0x698
+                                                                                    ));
+                                                              if (iVar3 == 0) {
+                                                                iVar3 = FUN_00405194("Guarani",
+                                                                                     *(undefined4 *)
+                                                                                      (local_8 +
+                                                                                      0x698));
+                                                                if (iVar3 == 0) {
+                                                                  iVar3 = FUN_00405194("Makuche",
+                                                                                       *(undefined4
+                                                                                         *)(local_8 
+                                                  + 0x698));
+                                                  if (iVar3 == 0) {
+                                                    iVar3 = FUN_00405194("Mayan",*(undefined4 *)
+                                                                                  (local_8 + 0x698))
+                                                    ;
+                                                    if (iVar3 == 0) {
+                                                      iVar3 = FUN_00405194("Basque",*(undefined4 *)
+                                                                                     (local_8 +
+                                                                                     0x698));
+                                                      if (iVar3 == 0) {
+                                                        iVar3 = FUN_00405194("Spanish and Quechua",
+                                                                             *(undefined4 *)
+                                                                              (local_8 + 0x698));
+                                                        bVar5 = iVar3 == 0;
+                                                        if (bVar5) {
+                                                          FUN_00404f9c(*(undefined4 *)
+                                                                        (*(int *)PTR_DAT_008de520 +
+                                                                        0x888),"the Philippines");
+                                                          if (bVar5) {
+                                                            FUN_0063ca0c(*(undefined4 *)
+                                                                          PTR_DAT_008deba8,
+                                                                         *(undefined1 *)
+                                                                          (local_8 + 0x6c5));
+                                                            goto LAB_007a00e9;
+                                                          }
+                                                          iVar3 = FUN_00405194("Portuguese",
+                                                                               *(undefined4 *)
+                                                                                (local_8 + 0x698));
+                                                          if (iVar3 == 0) {
+                                                            iVar3 = FUN_00405194("Crioulo",
+                                                                                 *(undefined4 *)
+                                                                                  (local_8 + 0x698))
+                                                            ;
+                                                            if (iVar3 < 1) {
+                                                              iVar3 = FUN_00405194("Italian",
+                                                                                   *(undefined4 *)
+                                                                                    (local_8 + 0x698
+                                                                                    ));
+                                                              if (iVar3 == 0) {
+                                                                iVar3 = FUN_00405194("Maltese",
+                                                                                     *(undefined4 *)
+                                                                                      (local_8 +
+                                                                                      0x698));
+                                                                if (iVar3 == 0) {
+                                                                  iVar3 = FUN_00405194("Hungarian",
+                                                                                       *(undefined4
+                                                                                         *)(local_8 
+                                                  + 0x698));
+                                                  bVar5 = iVar3 == 0;
+                                                  if (!bVar5) {
+                                                    FUN_005fd33c(*(undefined4 *)PTR_DAT_008deba8,
+                                                                 *(undefined1 *)(local_8 + 0x6c5));
+                                                    goto LAB_007a00e9;
+                                                  }
+                                                  FUN_00404f9c(*(undefined4 *)
+                                                                (*(int *)PTR_DAT_008de520 + 0x888),
+                                                               "Morocco");
+                                                  if (!bVar5) {
+                                                    FUN_00404f9c(*(undefined4 *)
+                                                                  (*(int *)PTR_DAT_008de520 + 0x888)
+                                                                 ,"Algeria");
+                                                    if (!bVar5) {
+                                                      FUN_00404f9c(*(undefined4 *)
+                                                                    (*(int *)PTR_DAT_008de520 +
+                                                                    0x888),"Tunisia");
+                                                      if (!bVar5) {
+                                                        FUN_00404f9c(*(undefined4 *)
+                                                                      (*(int *)PTR_DAT_008de520 +
+                                                                      0x888),"Egypt");
+                                                        if (!bVar5) {
+                                                          FUN_00404f9c(*(undefined4 *)
+                                                                        (*(int *)PTR_DAT_008de520 +
+                                                                        0x888),"Mauritania");
+                                                          if (!bVar5) {
+                                                            FUN_00404f9c(*(undefined4 *)
+                                                                          (*(int *)PTR_DAT_008de520
+                                                                          + 0x888),"Niger");
+                                                            if (!bVar5) {
+                                                              FUN_00404f9c(*(undefined4 *)
+                                                                            (*(int *)
+                                                  PTR_DAT_008de520 + 0x888),&DAT_007a064c);
+                                                  if (!bVar5) {
+                                                    FUN_00404f9c(*(undefined4 *)
+                                                                  (*(int *)PTR_DAT_008de520 + 0x888)
+                                                                 ,"Libya");
+                                                    if (!bVar5) {
+                                                      iVar3 = FUN_00405194("Arabic",*(undefined4 *)
+                                                                                     (local_8 +
+                                                                                     0x698));
+                                                      if (iVar3 != 0) {
+                                                        FUN_0061d800(*(undefined4 *)PTR_DAT_008deba8
+                                                                     ,*(undefined1 *)
+                                                                       (local_8 + 0x6c5));
+                                                        goto LAB_007a00e9;
+                                                      }
+                                                      iVar3 = FUN_00405194("Mongol",*(undefined4 *)
+                                                                                     (local_8 +
+                                                                                     0x698));
+                                                      if (iVar3 == 0) {
+                                                        iVar3 = FUN_00405194("Korean",*(undefined4 *
+                                                                                       )(local_8 +
+                                                                                        0x698));
+                                                        bVar5 = iVar3 == 0;
+                                                        if (bVar5) {
+                                                          FUN_00404f9c(*(undefined4 *)
+                                                                        (*(int *)PTR_DAT_008de520 +
+                                                                        0x888),&DAT_007a069c);
+                                                          if (!bVar5) {
+                                                            iVar3 = FUN_00405194("Farsi",*(
+                                                  undefined4 *)(local_8 + 0x698));
+                                                  if (iVar3 == 0) {
+                                                    iVar3 = FUN_00405194("Pahsto",*(undefined4 *)
+                                                                                   (local_8 + 0x698)
+                                                                        );
+                                                    if (iVar3 == 0) {
+                                                      iVar3 = FUN_00405194("Vietnamese",
+                                                                           *(undefined4 *)
+                                                                            (local_8 + 0x698));
+                                                      if (iVar3 != 0) {
+                                                        FUN_0062e378(*(undefined4 *)PTR_DAT_008deba8
+                                                                     ,*(undefined1 *)
+                                                                       (local_8 + 0x6c5));
+                                                        goto LAB_007a00e9;
+                                                      }
+                                                      iVar3 = FUN_00405194("Polish",*(undefined4 *)
+                                                                                     (local_8 +
+                                                                                     0x698));
+                                                      if (iVar3 == 0) {
+                                                        iVar3 = FUN_00405194("Chinese",
+                                                                             *(undefined4 *)
+                                                                              (local_8 + 0x698));
+                                                        if (iVar3 < 1) {
+                                                          iVar3 = FUN_00405194("Mandarin",
+                                                                               *(undefined4 *)
+                                                                                (local_8 + 0x698));
+                                                          if (iVar3 == 0) {
+                                                            iVar3 = FUN_00405194("Cantonese",
+                                                                                 *(undefined4 *)
+                                                                                  (local_8 + 0x698))
+                                                            ;
+                                                            if (iVar3 == 0) {
+                                                              iVar3 = FUN_00405194("Taiwanese (Min)"
+                                                                                   ,*(undefined4 *)
+                                                                                     (local_8 +
+                                                                                     0x698));
+                                                              bVar5 = iVar3 == 0;
+                                                              if (bVar5) {
+                                                                FUN_00404f9c(*(undefined4 *)
+                                                                              (*(int *)
+                                                  PTR_DAT_008de520 + 0x888),"China");
+                                                  if (!bVar5) {
+                                                    FUN_00404f9c(*(undefined4 *)
+                                                                  (*(int *)PTR_DAT_008de520 + 0x888)
+                                                                 ,"Nigeria");
+                                                    if (bVar5) {
+                                                      FUN_006357e0(*(undefined4 *)PTR_DAT_008deba8,
+                                                                   *(undefined1 *)(local_8 + 0x6c5))
+                                                      ;
+                                                      goto LAB_007a00e9;
+                                                    }
+                                                    iVar3 = FUN_00405194("Swahili",
+                                                                         *(undefined4 *)
+                                                                          (local_8 + 0x698));
+                                                    if (iVar3 < 1) {
+                                                      iVar3 = FUN_00405194("Kikuyu",*(undefined4 *)
+                                                                                     (local_8 +
+                                                                                     0x698));
+                                                      uVar6 = iVar3 == 0;
+                                                      if (iVar3 < 1) {
+                                                        piVar4 = (int *)FUN_004b9984(*(undefined4 *)
+                                                                                      (*(int *)
+                                                  PTR_DAT_008de520 + 0x530),"Region");
+                                                  (**(code **)(*piVar4 + 0x60))(piVar4,&local_18);
+                                                  FUN_00404f9c(local_18,"Sub-Saharan Africa");
+                                                  if ((bool)uVar6) {
+                                                    FUN_00404f9c(*(undefined4 *)
+                                                                  (*(int *)PTR_DAT_008de520 + 0x888)
+                                                                 ,"South Africa");
+                                                    if (!(bool)uVar6) {
+                                                      FUN_00404f9c(*(undefined4 *)
+                                                                    (*(int *)PTR_DAT_008de520 +
+                                                                    0x888),"Lesotho");
+                                                      if (!(bool)uVar6) {
+                                                        FUN_00404f9c(*(undefined4 *)
+                                                                      (*(int *)PTR_DAT_008de520 +
+                                                                      0x888),"Swaziland");
+                                                        if (!(bool)uVar6) {
+                                                          FUN_00404f9c(*(undefined4 *)
+                                                                        (*(int *)PTR_DAT_008de520 +
+                                                                        0x888),"Zimbabwe");
+                                                          if (!(bool)uVar6) {
+                                                            FUN_00404f9c(*(undefined4 *)
+                                                                          (*(int *)PTR_DAT_008de520
+                                                                          + 0x888),"Zambia");
+                                                            if (!(bool)uVar6) {
+                                                              FUN_00404f9c(*(undefined4 *)
+                                                                            (*(int *)
+                                                  PTR_DAT_008de520 + 0x888),"Angola");
+                                                  if (!(bool)uVar6) {
+                                                    FUN_00404f9c(*(undefined4 *)
+                                                                  (*(int *)PTR_DAT_008de520 + 0x888)
+                                                                 ,"Malawi");
+                                                    if (!(bool)uVar6) {
+                                                      FUN_00404f9c(*(undefined4 *)
+                                                                    (*(int *)PTR_DAT_008de520 +
+                                                                    0x888),"Mozambique");
+                                                      if (!(bool)uVar6) {
+                                                        FUN_00404f9c(*(undefined4 *)
+                                                                      (*(int *)PTR_DAT_008de520 +
+                                                                      0x888),"Namibia");
+                                                        if (!(bool)uVar6) {
+                                                          FUN_00404f9c(*(undefined4 *)
+                                                                        (*(int *)PTR_DAT_008de520 +
+                                                                        0x888),"Botswana");
+                                                          if (!(bool)uVar6) {
+                                                            FUN_00404f9c(*(undefined4 *)
+                                                                          (*(int *)PTR_DAT_008de520
+                                                                          + 0x888),&DAT_007a064c);
+                                                            if (!(bool)uVar6) {
+                                                              FUN_00404f9c(*(undefined4 *)
+                                                                            (*(int *)
+                                                  PTR_DAT_008de520 + 0x888),
+                                                  "Central African Republic");
+                                                  if (!(bool)uVar6) {
+                                                    FUN_00404f9c(*(undefined4 *)
+                                                                  (*(int *)PTR_DAT_008de520 + 0x888)
+                                                                 ,"the Congo Democratic Republic");
+                                                    if (!(bool)uVar6) {
+                                                      FUN_00404f9c(*(undefined4 *)
+                                                                    (*(int *)PTR_DAT_008de520 +
+                                                                    0x888),"Equatorial Guinea");
+                                                      if (!(bool)uVar6) {
+                                                        FUN_00404f9c(*(undefined4 *)
+                                                                      (*(int *)PTR_DAT_008de520 +
+                                                                      0x888),"Cameroon");
+                                                        if (!(bool)uVar6) {
+                                                          FUN_00404f9c(*(undefined4 *)
+                                                                        (*(int *)PTR_DAT_008de520 +
+                                                                        0x888),"Congo");
+                                                          if (!(bool)uVar6) {
+                                                            FUN_00404f9c(*(undefined4 *)
+                                                                          (*(int *)PTR_DAT_008de520
+                                                                          + 0x888),"Gabon");
+                                                            if (!(bool)uVar6) {
+                                                              FUN_006325b0(*(undefined4 *)
+                                                                            PTR_DAT_008deba8,
+                                                                           *(undefined1 *)
+                                                                            (local_8 + 0x6c5));
+                                                              goto LAB_007a00e9;
+                                                            }
+                                                          }
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                  }
+                                                  FUN_00636958(*(undefined4 *)PTR_DAT_008deba8,
+                                                               *(undefined1 *)(local_8 + 0x6c5));
+                                                  iVar3 = FUN_00405194("English",
+                                                                       *(undefined4 *)
+                                                                        (local_8 + 0x698));
+                                                  if (iVar3 < 1) {
+                                                    iVar3 = FUN_00405194("French",*(undefined4 *)
+                                                                                   (local_8 + 0x698)
+                                                                        );
+                                                    if (0 < iVar3) {
+                                                      FUN_00404c0c(&local_10,
+                                                                   *(undefined4 *)(local_8 + 0x69c))
+                                                      ;
+                                                      FUN_006019e4(*(undefined4 *)PTR_DAT_008deba8,
+                                                                   *(undefined1 *)(local_8 + 0x6c5))
+                                                      ;
+                                                      FUN_00404bc8(local_8 + 0x69c,local_10);
+                                                    }
+                                                  }
+                                                  else {
+                                                    FUN_00404c0c(&local_10,
+                                                                 *(undefined4 *)(local_8 + 0x69c));
+                                                    FUN_005fe8dc(*(undefined4 *)PTR_DAT_008deba8,
+                                                                 *(undefined1 *)(local_8 + 0x6c5));
+                                                    FUN_00404bc8(local_8 + 0x69c,local_10);
+                                                  }
+                                                  goto LAB_007a00e9;
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  FUN_00638600(*(undefined4 *)PTR_DAT_008deba8,
+                                                               *(undefined1 *)(local_8 + 0x6c5));
+                                                  iVar3 = FUN_00405194("English",
+                                                                       *(undefined4 *)
+                                                                        (local_8 + 0x698));
+                                                  if (0 < iVar3) {
+                                                    FUN_00404c0c(&local_10,
+                                                                 *(undefined4 *)(local_8 + 0x69c));
+                                                    FUN_005fe8dc(*(undefined4 *)PTR_DAT_008deba8,
+                                                                 *(undefined1 *)(local_8 + 0x6c5));
+                                                    FUN_00404bc8(local_8 + 0x69c,local_10);
+                                                  }
+                                                  goto LAB_007a00e9;
+                                                  }
+                                                  iVar3 = FUN_00405194("Japanese",
+                                                                       *(undefined4 *)
+                                                                        (local_8 + 0x698));
+                                                  if (iVar3 == 0) {
+                                                    iVar3 = FUN_00405194(&DAT_007a0934,
+                                                                         *(undefined4 *)
+                                                                          (local_8 + 0x698));
+                                                    if (iVar3 == 0) {
+                                                      iVar3 = FUN_00405194("Burmese",
+                                                                           *(undefined4 *)
+                                                                            (local_8 + 0x698));
+                                                      if (iVar3 == 0) {
+                                                        iVar3 = FUN_00405194(&DAT_007a0954,
+                                                                             *(undefined4 *)
+                                                                              (local_8 + 0x698));
+                                                        bVar5 = iVar3 == 0;
+                                                        if (bVar5) {
+                                                          FUN_00404f9c(*(undefined4 *)
+                                                                        (*(int *)PTR_DAT_008de520 +
+                                                                        0x888),"Burma");
+                                                          if (!bVar5) {
+                                                            FUN_00404f9c(*(undefined4 *)
+                                                                          (*(int *)PTR_DAT_008de520
+                                                                          + 0x888),"Indonesia");
+                                                            if (!bVar5) {
+                                                              iVar3 = FUN_00405194("Sundanese",
+                                                                                   *(undefined4 *)
+                                                                                    (local_8 + 0x698
+                                                                                    ));
+                                                              if (iVar3 == 0) {
+                                                                iVar3 = FUN_00405194("Javanese",
+                                                                                     *(undefined4 *)
+                                                                                      (local_8 +
+                                                                                      0x698));
+                                                                if (iVar3 == 0) {
+                                                                  iVar3 = FUN_00405194("Malay",*(
+                                                  undefined4 *)(local_8 + 0x698));
+                                                  if (iVar3 == 0) {
+                                                    iVar3 = FUN_00405194("Danish",*(undefined4 *)
+                                                                                   (local_8 + 0x698)
+                                                                        );
+                                                    if (iVar3 == 0) {
+                                                      iVar3 = FUN_00405194("Icelandic",
+                                                                           *(undefined4 *)
+                                                                            (local_8 + 0x698));
+                                                      if (iVar3 == 0) {
+                                                        iVar3 = FUN_00405194("Norwegian",
+                                                                             *(undefined4 *)
+                                                                              (local_8 + 0x698));
+                                                        if (iVar3 == 0) {
+                                                          iVar3 = FUN_00405194("Swedish",
+                                                                               *(undefined4 *)
+                                                                                (local_8 + 0x698));
+                                                          if (iVar3 != 0) {
+                                                            FUN_006251c4(*(undefined4 *)
+                                                                          PTR_DAT_008deba8,
+                                                                         *(undefined1 *)
+                                                                          (local_8 + 0x6c5));
+                                                            goto LAB_007a00e9;
+                                                          }
+                                                          iVar3 = FUN_00405194("Latvian",
+                                                                               *(undefined4 *)
+                                                                                (local_8 + 0x698));
+                                                          if (iVar3 == 0) {
+                                                            iVar3 = FUN_00405194("Lithuanian",
+                                                                                 *(undefined4 *)
+                                                                                  (local_8 + 0x698))
+                                                            ;
+                                                            if (iVar3 == 0) {
+                                                              iVar3 = FUN_00405194("Amharic",
+                                                                                   *(undefined4 *)
+                                                                                    (local_8 + 0x698
+                                                                                    ));
+                                                              if (iVar3 < 1) {
+                                                                iVar3 = FUN_00405194("Oromo",*(
+                                                  undefined4 *)(local_8 + 0x698));
+                                                  if (iVar3 == 0) {
+                                                    iVar3 = FUN_00405194(&DAT_007a0a48,
+                                                                         *(undefined4 *)
+                                                                          (local_8 + 0x698));
+                                                    bVar5 = iVar3 == 0;
+                                                    if (bVar5) {
+                                                      FUN_00404f9c(*(undefined4 *)
+                                                                    (*(int *)PTR_DAT_008de520 +
+                                                                    0x888),"Ethiopia");
+                                                      if (!bVar5) {
+                                                        iVar3 = FUN_00405194("English",
+                                                                             *(undefined4 *)
+                                                                              (local_8 + 0x698));
+                                                        if (iVar3 == 0) {
+                                                          iVar3 = FUN_00405194("Trinidad English",
+                                                                               *(undefined4 *)
+                                                                                (local_8 + 0x698));
+                                                          if (iVar3 == 0) {
+                                                            iVar3 = FUN_00405194(
+                                                  "English and Creole",
+                                                  *(undefined4 *)(local_8 + 0x698));
+                                                  if (iVar3 == 0) {
+                                                    iVar3 = FUN_00405194("English Creole",
+                                                                         *(undefined4 *)
+                                                                          (local_8 + 0x698));
+                                                    if (iVar3 == 0) {
+                                                      iVar3 = FUN_00405194("French",*(undefined4 *)
+                                                                                     (local_8 +
+                                                                                     0x698));
+                                                      if (iVar3 < 1) {
+                                                        iVar3 = FUN_00405194("Seselwa",
+                                                                             *(undefined4 *)
+                                                                              (local_8 + 0x698));
+                                                        if (iVar3 < 1) {
+                                                          iVar3 = FUN_00405194("Creole",*(undefined4
+                                                                                          *)(local_8
+                                                                                            + 0x698)
+                                                                              );
+                                                          if (iVar3 < 1) {
+                                                            iVar3 = FUN_00405194("Luxembourgois",
+                                                                                 *(undefined4 *)
+                                                                                  (local_8 + 0x698))
+                                                            ;
+                                                            uVar6 = iVar3 == 0;
+                                                            if (!(bool)uVar6) {
+                                                              piVar4 = (int *)FUN_004b9984(*(
+                                                  undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),
+                                                  "Region");
+                                                  (**(code **)(*piVar4 + 0x60))(piVar4,&local_1c);
+                                                  FUN_00404f9c(local_1c,"Sub-Saharan Africa");
+                                                  if (!(bool)uVar6) goto LAB_0079fd08;
+                                                  }
+                                                  iVar3 = FUN_00405194("Finnish",
+                                                                       *(undefined4 *)
+                                                                        (local_8 + 0x698));
+                                                  if (iVar3 == 0) {
+                                                    iVar3 = FUN_00405194("Estonian",
+                                                                         *(undefined4 *)
+                                                                          (local_8 + 0x698));
+                                                    bVar5 = iVar3 == 0;
+                                                    if (bVar5) {
+                                                      FUN_00404f9c(*(undefined4 *)
+                                                                    (*(int *)PTR_DAT_008de520 +
+                                                                    0x888),"Papua New Guinea");
+                                                      if (!bVar5) {
+                                                        FUN_00404f9c(*(undefined4 *)
+                                                                      (*(int *)PTR_DAT_008de520 +
+                                                                      0x888),"Vanuatu");
+                                                        if (!bVar5) {
+                                                          FUN_00404f9c(*(undefined4 *)
+                                                                        (*(int *)PTR_DAT_008de520 +
+                                                                        0x888),"the Solomon Islands"
+                                                                      );
+                                                          if (!bVar5) {
+                                                            FUN_00404f9c(*(undefined4 *)
+                                                                          (*(int *)PTR_DAT_008de520
+                                                                          + 0x888),"Tuvalu");
+                                                            if (!bVar5) {
+                                                              FUN_00404f9c(*(undefined4 *)
+                                                                            (*(int *)
+                                                  PTR_DAT_008de520 + 0x888),"Madagascar");
+                                                  if (bVar5) {
+                                                    FUN_005f0164(*(undefined4 *)PTR_DAT_008deba8,
+                                                                 *(undefined1 *)(local_8 + 0x6c5));
+                                                    goto LAB_007a00e9;
+                                                  }
+                                                  iVar3 = FUN_00405194("Czech",*(undefined4 *)
+                                                                                (local_8 + 0x698));
+                                                  if (iVar3 == 0) {
+                                                    iVar3 = FUN_00405194("Slovak",*(undefined4 *)
+                                                                                   (local_8 + 0x698)
+                                                                        );
+                                                    if (iVar3 == 0) {
+                                                      iVar3 = FUN_00405194("Moravian",
+                                                                           *(undefined4 *)
+                                                                            (local_8 + 0x698));
+                                                      if (iVar3 == 0) {
+                                                        iVar3 = FUN_00405194("Romanian",
+                                                                             *(undefined4 *)
+                                                                              (local_8 + 0x698));
+                                                        if (iVar3 == 0) {
+                                                          iVar3 = FUN_00405194("Moldovan",
+                                                                               *(undefined4 *)
+                                                                                (local_8 + 0x698));
+                                                          bVar5 = iVar3 == 0;
+                                                          if (bVar5) {
+                                                            FUN_00404f9c(*(undefined4 *)
+                                                                          (local_8 + 0x71c),"Muslim"
+                                                                        );
+                                                            if (!bVar5) {
+                                                              FUN_00404f9c(*(undefined4 *)
+                                                                            (local_8 + 0x71c),
+                                                                           "Shi\'a Muslim");
+                                                              if (!bVar5) {
+                                                                FUN_00404f9c(*(undefined4 *)
+                                                                              (local_8 + 0x71c),
+                                                                             "Sunni Muslim");
+                                                                if (bVar5) {
+                                                                  FUN_00404f9c(*(undefined4 *)
+                                                                                (local_8 + 0x698),
+                                                                               "Arabic");
+                                                                  if (!bVar5) goto LAB_0079ff16;
+                                                                }
+                                                                iVar3 = FUN_00405194("Hindi",*(
+                                                  undefined4 *)(local_8 + 0x698));
+                                                  bVar5 = iVar3 == 0;
+                                                  if (iVar3 == 0) {
+                                                    iVar3 = FUN_00405194("Bengali",
+                                                                         *(undefined4 *)
+                                                                          (local_8 + 0x698));
+                                                    bVar5 = iVar3 == 0;
+                                                    if (iVar3 != 0) goto LAB_007a0013;
+                                                    iVar3 = FUN_00405194("Nepali",*(undefined4 *)
+                                                                                   (local_8 + 0x698)
+                                                                        );
+                                                    bVar7 = iVar3 == 0;
+                                                    bVar5 = bVar7;
+                                                    if (!bVar7) goto LAB_007a0013;
+                                                    FUN_00404f9c(*(undefined4 *)
+                                                                  (*(int *)PTR_DAT_008de520 + 0x888)
+                                                                 ,"Bhutan");
+                                                    bVar5 = true;
+                                                    if (bVar7) goto LAB_007a0013;
+                                                    iVar3 = FUN_00405194("Gujarati",
+                                                                         *(undefined4 *)
+                                                                          (local_8 + 0x698));
+                                                    bVar5 = iVar3 == 0;
+                                                    if (iVar3 != 0) goto LAB_007a0013;
+                                                    iVar3 = FUN_00405194("Assamese",
+                                                                         *(undefined4 *)
+                                                                          (local_8 + 0x698));
+                                                    bVar7 = iVar3 == 0;
+                                                    bVar5 = bVar7;
+                                                    if (!bVar7) goto LAB_007a0013;
+                                                    FUN_00404f9c(*(undefined4 *)
+                                                                  (*(int *)PTR_DAT_008de520 + 0x888)
+                                                                 ,"India");
+                                                    bVar5 = true;
+                                                    if (bVar7) goto LAB_007a0013;
+                                                    FUN_00404f9c(*(undefined4 *)
+                                                                  (*(int *)PTR_DAT_008de520 + 0x888)
+                                                                 ,"Nepal");
+                                                    bVar5 = true;
+                                                    if (bVar7) goto LAB_007a0013;
+                                                    FUN_00404f9c(*(undefined4 *)
+                                                                  (*(int *)PTR_DAT_008de520 + 0x888)
+                                                                 ,"Sri Lanka");
+                                                    bVar5 = true;
+                                                    if (bVar7) goto LAB_007a0013;
+                                                  }
+                                                  else {
+LAB_007a0013:
+                                                    FUN_00404f9c(*(undefined4 *)(local_8 + 0x71c),
+                                                                 "Muslim");
+                                                    if (!bVar5) {
+                                                      FUN_0061603c(*(undefined4 *)PTR_DAT_008deba8,
+                                                                   *(undefined1 *)(local_8 + 0x6c5))
+                                                      ;
+                                                      goto LAB_007a00e9;
+                                                    }
+                                                  }
+                                                  iVar3 = FUN_00405194("Khmer",*(undefined4 *)
+                                                                                (local_8 + 0x698));
+                                                  if (0 < iVar3) {
+                                                    FUN_00631bd4(*(undefined4 *)PTR_DAT_008deba8,
+                                                                 *(undefined1 *)(local_8 + 0x6c5));
+                                                    goto LAB_007a00e9;
+                                                  }
+                                                  piVar4 = (int *)FUN_004b9984(*(undefined4 *)
+                                                                                (*(int *)
+                                                  PTR_DAT_008de520 + 0x530),"FirstLanguage");
+                                                  (**(code **)(*piVar4 + 0x60))(piVar4,&local_20);
+                                                  FUN_00404bc8(local_8 + 0x698,local_20);
+                                                  bVar5 = SCARRY4(local_14,1);
+                                                  local_14 = local_14 + 1;
+                                                  if (bVar5) {
+                                                    thunk_FUN_00402974();
+                                                  }
+                                                  if (1 < local_14) {
+                                                    FUN_00404e9c(&local_24,
+                                                                                                                                  
+                                                  "Error: Name not found for language: ",
+                                                  *(undefined4 *)(local_8 + 0x698));
+                                                  FUN_0044071c(local_24);
+                                                  FUN_00404bc8(local_8 + 0x698,"French");
+                                                  }
+                                                  goto LAB_0079eb98;
+                                                  }
+                                                  }
+LAB_0079ff16:
+                                                  FUN_00614168(*(undefined4 *)PTR_DAT_008deba8,
+                                                               *(undefined1 *)(local_8 + 0x6c5));
+                                                  goto LAB_007a00e9;
+                                                  }
+                                                  }
+                                                  FUN_00608968(*(undefined4 *)PTR_DAT_008deba8,
+                                                               *(undefined1 *)(local_8 + 0x6c5));
+                                                  goto LAB_007a00e9;
+                                                  }
+                                                  }
+                                                  }
+                                                  FUN_006070a0(*(undefined4 *)PTR_DAT_008deba8,
+                                                               *(undefined1 *)(local_8 + 0x6c5));
+                                                  goto LAB_007a00e9;
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  FUN_006313e0(*(undefined4 *)PTR_DAT_008deba8,
+                                                               *(undefined1 *)(local_8 + 0x6c5));
+                                                  goto LAB_007a00e9;
+                                                  }
+                                                  }
+                                                  FUN_00610e90(*(undefined4 *)PTR_DAT_008deba8,
+                                                               *(undefined1 *)(local_8 + 0x6c5));
+                                                  goto LAB_007a00e9;
+                                                  }
+                                                  }
+                                                  }
+LAB_0079fd08:
+                                                  FUN_006019e4(*(undefined4 *)PTR_DAT_008deba8,
+                                                               *(undefined1 *)(local_8 + 0x6c5));
+                                                  goto LAB_007a00e9;
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  uVar6 = 0;
+                                                  FUN_005fe8dc(*(undefined4 *)PTR_DAT_008deba8,
+                                                               *(undefined1 *)(local_8 + 0x6c5));
+                                                  FUN_00404f9c(*(undefined4 *)
+                                                                (*(int *)PTR_DAT_008de520 + 0x888),
+                                                               "the United States");
+                                                  if ((bool)uVar6) {
+                                                    FUN_00404c0c(&local_10,
+                                                                 *(undefined4 *)PTR_DAT_008deaac);
+                                                    FUN_00403384();
+                                                    if (_DAT_007a0ad0 <= in_ST0) {
+                                                      in_ST0 = in_ST4;
+                                                      fVar9 = in_ST6;
+                                                      FUN_00403384();
+                                                      if (_DAT_007a0adc <= in_ST1) {
+                                                        in_ST4 = fVar9;
+                                                        FUN_00403384();
+                                                        if (_DAT_007a0ad0 <= in_ST2) {
+                                                          in_ST1 = in_ST5;
+                                                          in_ST2 = in_ST6;
+                                                          in_ST5 = in_ST4;
+                                                          FUN_00403384();
+                                                          bVar5 = in_ST3 < _DAT_007a0ad0;
+                                                          in_ST3 = fVar9;
+                                                          in_ST6 = in_ST5;
+                                                          if (bVar5) {
+                                                            FUN_006019e4(*(undefined4 *)
+                                                                          PTR_DAT_008deba8,
+                                                                         *(undefined1 *)
+                                                                          (local_8 + 0x6c5));
+                                                            in_ST3 = fVar9;
+                                                          }
+                                                        }
+                                                        else {
+                                                          in_ST1 = in_ST0;
+                                                          fVar8 = in_ST4;
+                                                          fVar10 = in_ST4;
+                                                          FUN_0060a8b8(*(undefined4 *)
+                                                                        PTR_DAT_008deba8,
+                                                                       *(undefined1 *)
+                                                                        (local_8 + 0x6c5));
+                                                          in_ST0 = in_ST3;
+                                                          in_ST2 = in_ST5;
+                                                          in_ST3 = in_ST6;
+                                                          in_ST4 = fVar9;
+                                                          in_ST5 = fVar8;
+                                                          in_ST6 = fVar10;
+                                                        }
+                                                      }
+                                                      else {
+                                                        fVar8 = in_ST0;
+                                                        fVar10 = fVar9;
+                                                        FUN_0060d0c0(*(undefined4 *)PTR_DAT_008deba8
+                                                                     ,*(undefined1 *)
+                                                                       (local_8 + 0x6c5));
+                                                        in_ST0 = in_ST2;
+                                                        in_ST1 = in_ST3;
+                                                        in_ST2 = fVar8;
+                                                        in_ST3 = in_ST5;
+                                                        in_ST4 = in_ST6;
+                                                        in_ST5 = fVar9;
+                                                        in_ST6 = fVar10;
+                                                      }
+                                                    }
+                                                    else {
+                                                      fVar9 = in_ST6;
+                                                      FUN_005f7128(*(undefined4 *)PTR_DAT_008deba8,
+                                                                   *(undefined1 *)(local_8 + 0x6c5))
+                                                      ;
+                                                      in_ST0 = in_ST1;
+                                                      in_ST1 = in_ST2;
+                                                      in_ST2 = in_ST3;
+                                                      in_ST3 = in_ST4;
+                                                      in_ST4 = in_ST5;
+                                                      in_ST5 = in_ST6;
+                                                      in_ST6 = fVar9;
+                                                    }
+                                                    FUN_00404bc8(PTR_DAT_008deaac,local_10);
+                                                  }
+                                                  goto LAB_007a00e9;
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  FUN_0062f638(*(undefined4 *)PTR_DAT_008deba8,
+                                                               *(undefined1 *)(local_8 + 0x6c5));
+                                                  goto LAB_007a00e9;
+                                                  }
+                                                  }
+                                                  FUN_00626980(*(undefined4 *)PTR_DAT_008deba8,
+                                                               *(undefined1 *)(local_8 + 0x6c5));
+                                                  goto LAB_007a00e9;
+                                                  }
+                                                  }
+                                                  }
+                                                  FUN_00623bfc(*(undefined4 *)PTR_DAT_008deba8,
+                                                               *(undefined1 *)(local_8 + 0x6c5));
+                                                  goto LAB_007a00e9;
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  FUN_0062944c(*(undefined4 *)PTR_DAT_008deba8,
+                                                               *(undefined1 *)(local_8 + 0x6c5));
+                                                  goto LAB_007a00e9;
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  FUN_0061c238(*(undefined4 *)PTR_DAT_008deba8,
+                                                               *(undefined1 *)(local_8 + 0x6c5));
+                                                  }
+                                                  else {
+                                                    FUN_00627ddc(*(undefined4 *)PTR_DAT_008deba8,
+                                                                 *(undefined1 *)(local_8 + 0x6c5));
+                                                  }
+                                                  goto LAB_007a00e9;
+                                                  }
+                                                  }
+                                                  FUN_006305e4(*(undefined4 *)PTR_DAT_008deba8,
+                                                               *(undefined1 *)(local_8 + 0x6c5));
+                                                  goto LAB_007a00e9;
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  FUN_0062aa60(*(undefined4 *)PTR_DAT_008deba8,
+                                                               *(undefined1 *)(local_8 + 0x6c5));
+                                                  }
+                                                  else {
+                                                    FUN_00621f00(*(undefined4 *)PTR_DAT_008deba8,
+                                                                 *(undefined1 *)(local_8 + 0x6c5));
+                                                  }
+                                                  goto LAB_007a00e9;
+                                                  }
+                                                  }
+                                                  }
+                                                  FUN_00619a50(*(undefined4 *)PTR_DAT_008deba8,
+                                                               *(undefined1 *)(local_8 + 0x6c5));
+                                                  }
+                                                  else {
+                                                    FUN_0062cd0c(*(undefined4 *)PTR_DAT_008deba8,
+                                                                 *(undefined1 *)(local_8 + 0x6c5));
+                                                  }
+                                                  }
+                                                  else {
+                                                    FUN_0061b5ac(*(undefined4 *)PTR_DAT_008deba8,
+                                                                 *(undefined1 *)(local_8 + 0x6c5));
+                                                  }
+                                                  goto LAB_007a00e9;
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  FUN_00604e7c(*(undefined4 *)PTR_DAT_008deba8,
+                                                               *(undefined1 *)(local_8 + 0x6c5));
+                                                  goto LAB_007a00e9;
+                                                  }
+                                                  }
+                                                  FUN_005facec(*(undefined4 *)PTR_DAT_008deba8,
+                                                               *(undefined1 *)(local_8 + 0x6c5));
+                                                  goto LAB_007a00e9;
+                                                  }
+                                                  }
+                                                  FUN_005f9438(*(undefined4 *)PTR_DAT_008deba8,
+                                                               *(undefined1 *)(local_8 + 0x6c5));
+                                                  goto LAB_007a00e9;
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  }
+                                                  FUN_005f7128(*(undefined4 *)PTR_DAT_008deba8,
+                                                               *(undefined1 *)(local_8 + 0x6c5));
+                                                  goto LAB_007a00e9;
+                                                  }
+                                                  }
+                                                  FUN_0061251c(*(undefined4 *)PTR_DAT_008deba8,
+                                                               *(undefined1 *)(local_8 + 0x6c5));
+                                                  goto LAB_007a00e9;
+                                                  }
+                                                  }
+                                                  }
+                                                  FUN_0060d0c0(*(undefined4 *)PTR_DAT_008deba8,
+                                                               *(undefined1 *)(local_8 + 0x6c5));
+                                                  goto LAB_007a00e9;
+                                                  }
+                                                  }
+                                                }
+                                                FUN_005f58b0(*(undefined4 *)PTR_DAT_008deba8,
+                                                             *(undefined1 *)(local_8 + 0x6c5));
+                                              }
+                                              else {
+                                                FUN_0063aa48(*(undefined4 *)PTR_DAT_008deba8,
+                                                             *(undefined1 *)(local_8 + 0x6c5));
+                                              }
+                                            }
+                                            else {
+                                              FUN_00639d34(*(undefined4 *)PTR_DAT_008deba8,
+                                                           *(undefined1 *)(local_8 + 0x6c5));
+                                            }
+                                            goto LAB_007a00e9;
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                            FUN_0061ffc0(*(undefined4 *)PTR_DAT_008deba8,
+                                         *(undefined1 *)(local_8 + 0x6c5));
+                            goto LAB_007a00e9;
+                          }
+                        }
+                      }
+                    }
+                  }
+                  if (*(char *)(local_8 + 0x6c5) == '\0') {
+                    FUN_0061251c(*(undefined4 *)PTR_DAT_008deba8,*(undefined1 *)(local_8 + 0x6c5));
+                    FUN_00404c0c(&local_10,*(undefined4 *)(local_8 + 0xe0));
+                    FUN_0063be70(*(undefined4 *)PTR_DAT_008deba8,*(undefined1 *)(local_8 + 0x6c5));
+                    FUN_00404bc8(local_8 + 0xe0,local_10);
+                  }
+                  else {
+                    FUN_0063be70(*(undefined4 *)PTR_DAT_008deba8,*(undefined1 *)(local_8 + 0x6c5));
+                  }
+                  goto LAB_007a00e9;
+                }
+              }
+            }
+          }
+        }
+        FUN_005f3050(*(undefined4 *)PTR_DAT_008deba8,*(undefined1 *)(local_8 + 0x6c5));
+      }
+      else {
+        FUN_005f0164(*(undefined4 *)PTR_DAT_008deba8,*(undefined1 *)(DAT_008e0e74 + 0x6c5));
+      }
+    }
+    else {
+      FUN_005f1904(*(undefined4 *)PTR_DAT_008deba8,*(undefined1 *)(local_8 + 0x6c5));
+    }
+LAB_007a00e9:
+    if (*(int *)PTR_DAT_008deaac != 0) goto code_r0x007a00f7;
+    goto LAB_0079eb98;
+  }
+  goto LAB_007a021d;
+code_r0x007a00f7:
+  FUN_00404bc8(local_8 + 0xe0,*(undefined4 *)PTR_DAT_008deaac);
+  FUN_00404bc8(local_8 + 0x69c,*(undefined4 *)PTR_DAT_008de2d4);
+  FUN_00403d60(*(undefined4 *)PTR_DAT_008deba8);
+  iVar3 = FUN_00405194("Mandarin",*(undefined4 *)(local_8 + 0x698));
+  if (iVar3 == 0) {
+    iVar3 = FUN_00405194("Cantonese",*(undefined4 *)(local_8 + 0x698));
+    if (iVar3 != 0) goto LAB_007a01a0;
+    iVar3 = FUN_00405194("Taiwanese(Min)",*(undefined4 *)(local_8 + 0x698));
+    if (iVar3 != 0) goto LAB_007a01a0;
+    iVar3 = FUN_00405194("Korean",*(undefined4 *)(local_8 + 0x698));
+    if (iVar3 != 0) goto LAB_007a01a0;
+    iVar3 = FUN_00405194("Chinese",*(undefined4 *)(local_8 + 0x698));
+    if (iVar3 != 0) goto LAB_007a01a0;
+    FUN_00404f10(local_8 + 0x278,3);
+  }
+  else {
+LAB_007a01a0:
+    FUN_00404f10(local_8 + 0x278,3);
+  }
+  FUN_00404bc8(local_8 + 0x6e4,*(undefined4 *)(local_8 + 0x278));
+  FUN_00404bc8(local_8 + 0x6e8,*(undefined4 *)(local_8 + 0x54));
+  puVar1 = puStack_28;
+LAB_007a021d:
+  puStack_28 = puVar1;
+  puVar1 = puStack_28;
+  *in_FS_OFFSET = uStack_30;
+  puStack_28 = &LAB_007a0247;
+  puStack_2c = (undefined1 *)0x7a0237;
+  FUN_00404b98(&local_24,4,puVar1);
+  puStack_2c = (undefined1 *)0x7a023f;
+  FUN_00404b74(&local_10);
+  return;
+}
+

@@ -1,0 +1,11 @@
+
+void FUN_005e11b0(int param_1)
+
+{
+  *(int *)(param_1 + 0x54) = *(int *)(param_1 + 0x54) + -1;
+  if (*(int *)(param_1 + 0x54) == 0) {
+    FUN_00567ae8(DAT_008dff60);
+  }
+  return;
+}
+

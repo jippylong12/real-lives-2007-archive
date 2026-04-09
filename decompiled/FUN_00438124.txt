@@ -1,0 +1,25 @@
+
+BYTE FUN_00438124(void)
+
+{
+  HGDIOBJ pvVar1;
+  BOOL BVar2;
+  tagTEXTMETRICA local_44;
+  HDC local_c;
+  BYTE local_5;
+  
+  local_5 = '\x01';
+  local_c = GetDC((HWND)0x0);
+  if (local_c != (HDC)0x0) {
+    pvVar1 = SelectObject(local_c,DAT_008df8a8);
+    if (pvVar1 != (HGDIOBJ)0x0) {
+      BVar2 = GetTextMetricsA(local_c,&local_44);
+      if (BVar2 != 0) {
+        local_5 = local_44.tmCharSet;
+      }
+    }
+    ReleaseDC((HWND)0x0,local_c);
+  }
+  return local_5;
+}
+

@@ -1,0 +1,83 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_0043c53c(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined1 *puVar1;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_14;
+  undefined1 *puStack_10;
+  undefined1 *puStack_c;
+  undefined4 uStack_8;
+  
+  puStack_c = (undefined1 *)0x43c54a;
+  uStack_8 = param_3;
+  FUN_0043c31c(DAT_008dfa50);
+  puStack_10 = &LAB_0043c985;
+  uStack_14 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_14;
+  DAT_008dfa4c = DAT_008dfa4c + 1;
+  puStack_c = &stack0xfffffffc;
+  if (DAT_008dfa48 == (HMODULE)0x0) {
+    puStack_c = &stack0xfffffffc;
+    DAT_008dfa48 = LoadLibraryA("uxtheme.dll");
+    if (DAT_008dfa48 != (HMODULE)0x0) {
+      DAT_008df988 = GetProcAddress(DAT_008dfa48,"OpenThemeData");
+      DAT_008df98c = GetProcAddress(DAT_008dfa48,"CloseThemeData");
+      DAT_008df990 = GetProcAddress(DAT_008dfa48,"DrawThemeBackground");
+      DAT_008df994 = GetProcAddress(DAT_008dfa48,"DrawThemeText");
+      DAT_008df998 = GetProcAddress(DAT_008dfa48,"GetThemeBackgroundContentRect");
+      _DAT_008df99c = GetProcAddress(DAT_008dfa48,"GetThemeBackgroundContentRect");
+      _DAT_008df9a0 = GetProcAddress(DAT_008dfa48,"GetThemePartSize");
+      _DAT_008df9a4 = GetProcAddress(DAT_008dfa48,"GetThemeTextExtent");
+      _DAT_008df9a8 = GetProcAddress(DAT_008dfa48,"GetThemeTextMetrics");
+      _DAT_008df9ac = GetProcAddress(DAT_008dfa48,"GetThemeBackgroundRegion");
+      _DAT_008df9b0 = GetProcAddress(DAT_008dfa48,"HitTestThemeBackground");
+      DAT_008df9b4 = GetProcAddress(DAT_008dfa48,"DrawThemeEdge");
+      DAT_008df9b8 = GetProcAddress(DAT_008dfa48,"DrawThemeIcon");
+      _DAT_008df9bc = GetProcAddress(DAT_008dfa48,"IsThemePartDefined");
+      DAT_008df9c0 = GetProcAddress(DAT_008dfa48,"IsThemeBackgroundPartiallyTransparent");
+      _DAT_008df9c4 = GetProcAddress(DAT_008dfa48,"GetThemeColor");
+      _DAT_008df9c8 = GetProcAddress(DAT_008dfa48,"GetThemeMetric");
+      _DAT_008df9cc = GetProcAddress(DAT_008dfa48,"GetThemeString");
+      _DAT_008df9d0 = GetProcAddress(DAT_008dfa48,"GetThemeBool");
+      _DAT_008df9d4 = GetProcAddress(DAT_008dfa48,"GetThemeInt");
+      _DAT_008df9d8 = GetProcAddress(DAT_008dfa48,"GetThemeEnumValue");
+      _DAT_008df9dc = GetProcAddress(DAT_008dfa48,"GetThemePosition");
+      _DAT_008df9e0 = GetProcAddress(DAT_008dfa48,"GetThemeFont");
+      _DAT_008df9e4 = GetProcAddress(DAT_008dfa48,"GetThemeRect");
+      _DAT_008df9e8 = GetProcAddress(DAT_008dfa48,"GetThemeMargins");
+      _DAT_008df9ec = GetProcAddress(DAT_008dfa48,"GetThemeIntList");
+      _DAT_008df9f0 = GetProcAddress(DAT_008dfa48,"GetThemePropertyOrigin");
+      _DAT_008df9f4 = GetProcAddress(DAT_008dfa48,"SetWindowTheme");
+      _DAT_008df9f8 = GetProcAddress(DAT_008dfa48,"GetThemeFilename");
+      _DAT_008df9fc = GetProcAddress(DAT_008dfa48,"GetThemeSysColor");
+      _DAT_008dfa00 = GetProcAddress(DAT_008dfa48,"GetThemeSysColorBrush");
+      _DAT_008dfa04 = GetProcAddress(DAT_008dfa48,"GetThemeSysBool");
+      _DAT_008dfa08 = GetProcAddress(DAT_008dfa48,"GetThemeSysSize");
+      _DAT_008dfa0c = GetProcAddress(DAT_008dfa48,"GetThemeSysFont");
+      _DAT_008dfa10 = GetProcAddress(DAT_008dfa48,"GetThemeSysString");
+      _DAT_008dfa14 = GetProcAddress(DAT_008dfa48,"GetThemeSysInt");
+      DAT_008dfa18 = GetProcAddress(DAT_008dfa48,"IsThemeActive");
+      DAT_008dfa1c = GetProcAddress(DAT_008dfa48,"IsAppThemed");
+      _DAT_008dfa20 = GetProcAddress(DAT_008dfa48,"GetWindowTheme");
+      _DAT_008dfa24 = GetProcAddress(DAT_008dfa48,"EnableThemeDialogTexture");
+      _DAT_008dfa28 = GetProcAddress(DAT_008dfa48,"IsThemeDialogTextureEnabled");
+      _DAT_008dfa2c = GetProcAddress(DAT_008dfa48,"GetThemeAppProperties");
+      _DAT_008dfa30 = GetProcAddress(DAT_008dfa48,"SetThemeAppProperties");
+      _DAT_008dfa34 = GetProcAddress(DAT_008dfa48,"GetCurrentThemeName");
+      _DAT_008dfa38 = GetProcAddress(DAT_008dfa48,"GetThemeDocumentationProperty");
+      DAT_008dfa3c = GetProcAddress(DAT_008dfa48,"DrawThemeParentBackground");
+      _DAT_008dfa40 = GetProcAddress(DAT_008dfa48,"EnableTheming");
+    }
+  }
+  puVar1 = puStack_c;
+  uStack_8 = CONCAT13(DAT_008dfa48 != (HMODULE)0x0,(undefined3)uStack_8);
+  *in_FS_OFFSET = uStack_14;
+  puStack_c = &LAB_0043c98c;
+  puStack_10 = (undefined1 *)0x43c984;
+  FUN_0043c330(DAT_008dfa50,uStack_14,puVar1);
+  return;
+}
+

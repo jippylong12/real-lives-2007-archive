@@ -1,0 +1,46 @@
+
+void FUN_0046c394(int param_1)
+
+{
+  undefined1 *puVar1;
+  DWORD DVar2;
+  LPCSTR lpszHelp;
+  HWND hWndMain;
+  undefined4 *in_FS_OFFSET;
+  UINT uCommand;
+  ULONG_PTR dwData;
+  undefined4 uStack_1c;
+  undefined1 *puStack_18;
+  undefined1 *puStack_14;
+  int local_10;
+  DWORD local_c;
+  int local_8;
+  
+  puStack_14 = &stack0xfffffffc;
+  local_10 = 0;
+  puStack_18 = &LAB_0046c41d;
+  uStack_1c = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_1c;
+  local_8 = param_1;
+  FUN_0046bd18(param_1);
+  local_c = GetTickCount();
+  do {
+    Sleep(0);
+    DVar2 = GetTickCount();
+  } while (DVar2 - local_c < 0x3e9);
+  FUN_0046b888(local_8,0,&local_10);
+  if (local_10 != 0) {
+    dwData = 0;
+    uCommand = 9;
+    lpszHelp = (LPCSTR)FUN_00405050(local_10);
+    hWndMain = (HWND)(**(code **)(**(int **)(local_8 + 0x1c) + 0xc))();
+    WinHelpA(hWndMain,lpszHelp,uCommand,dwData);
+  }
+  puVar1 = puStack_14;
+  *in_FS_OFFSET = uStack_1c;
+  puStack_14 = &LAB_0046c424;
+  puStack_18 = (undefined1 *)0x46c41c;
+  FUN_00404b74(&local_10,uStack_1c,puVar1);
+  return;
+}
+

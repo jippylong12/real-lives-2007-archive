@@ -1,0 +1,25 @@
+
+LONG FUN_004e21bc(int param_1,undefined4 param_2)
+
+{
+  int *piVar1;
+  int c;
+  LPCSTR lpString;
+  HDC hdc;
+  BOOL BVar2;
+  tagSIZE *psizl;
+  tagSIZE tStack_10;
+  
+  piVar1 = *(int **)(*(int *)(param_1 + 4) + 0xc);
+  psizl = &tStack_10;
+  (**(code **)(*piVar1 + 8))(piVar1,*(undefined4 *)(param_1 + 8));
+  c = FUN_00404e50(param_2);
+  lpString = (LPCSTR)FUN_00405050(param_2);
+  hdc = (HDC)FUN_00430358(*(undefined4 *)(param_1 + 4));
+  BVar2 = GetTextExtentPoint32A(hdc,lpString,c,psizl);
+  if (BVar2 == 0) {
+    tStack_10.cx = 0;
+  }
+  return tStack_10.cx;
+}
+

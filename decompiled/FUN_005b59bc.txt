@@ -1,0 +1,374 @@
+
+void FUN_005b59bc(undefined4 param_1,char param_2,undefined4 param_3,char param_4,undefined4 param_5
+                 ,int param_6)
+
+{
+  undefined1 *puVar1;
+  short sVar2;
+  short sVar3;
+  int iVar4;
+  undefined4 uVar5;
+  int iVar6;
+  uint uVar7;
+  int unaff_EBX;
+  int iVar8;
+  undefined4 *in_FS_OFFSET;
+  undefined1 *local_18c;
+  undefined4 local_188;
+  undefined4 local_184;
+  undefined4 local_180;
+  undefined1 *local_17c;
+  undefined4 local_178;
+  undefined4 local_174;
+  undefined4 local_170;
+  undefined1 *local_16c;
+  undefined4 local_168;
+  undefined4 local_164;
+  undefined4 local_160;
+  undefined1 *local_15c;
+  undefined4 local_158;
+  undefined4 local_154;
+  undefined4 local_150;
+  undefined1 *local_14c;
+  undefined4 local_148;
+  undefined4 local_144;
+  undefined4 local_140;
+  undefined1 *local_13c;
+  undefined4 local_138;
+  undefined4 local_134;
+  undefined4 local_130;
+  undefined1 *local_12c;
+  undefined4 local_128;
+  undefined4 local_124;
+  undefined4 local_120;
+  undefined1 local_11c [212];
+  undefined4 uStack_48;
+  char *pcStack_44;
+  int *piStack_40;
+  char *pcStack_3c;
+  undefined4 uStack_38;
+  int *piStack_34;
+  undefined1 *puStack_30;
+  undefined4 uStack_2c;
+  undefined1 *puStack_28;
+  undefined1 *puStack_24;
+  int local_14;
+  undefined1 local_d;
+  undefined4 *local_c;
+  undefined4 local_8;
+  
+  puStack_24 = &stack0xfffffffc;
+  local_14 = 0x30;
+  do {
+    local_14 = local_14 + -1;
+  } while (local_14 != 0);
+  LOCK();
+  UNLOCK();
+  local_c = (undefined4 *)0x0;
+  puStack_28 = &LAB_005b609f;
+  uStack_2c = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_2c;
+  local_d = 1;
+  puVar1 = &stack0xfffffffc;
+  local_8 = param_1;
+  if (iRam00000000 == 0) {
+LAB_005b6081:
+    puStack_24 = puVar1;
+    puVar1 = puStack_24;
+    *in_FS_OFFSET = uStack_2c;
+    puStack_24 = &LAB_005b60a6;
+    puStack_28 = (undefined1 *)0x5b609e;
+    FUN_00404b98(&local_18c,0x1c,puVar1);
+    return;
+  }
+  puStack_30 = (undefined1 *)0x1;
+  piStack_34 = &local_14;
+  uStack_38 = 0x5b5a0e;
+  FUN_005ad27c(param_1,iRam00000000,0);
+  piStack_34 = (int *)&LAB_005b607a;
+  uStack_38 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_38;
+  pcStack_3c = (char *)0x5b5a24;
+  puStack_30 = &stack0xfffffffc;
+  iVar4 = FUN_005d94e4(local_14);
+  if (iVar4 != param_6) {
+    if (param_4 == '\0') {
+      if (param_2 == '\0') {
+        pcStack_3c = "Invalid BLOB offset in BLOB file for physical record # ";
+        piStack_40 = (int *)0x5b5aa4;
+        FUN_0040a09c(param_5,&local_12c);
+        piStack_40 = (int *)local_12c;
+        pcStack_44 = ", error fixed";
+        uStack_48 = 0x5b5abf;
+        FUN_00404f10(&local_128,3);
+        pcStack_3c = (char *)0x5b5ad5;
+        FUN_00404e2c(local_11c,local_128,0xff);
+        pcStack_3c = (char *)0x5b5ae3;
+        FUN_005b656c(local_8,local_11c);
+        *local_c = 0;
+      }
+      else {
+        pcStack_3c = (char *)0x5b5a55;
+        FUN_0040a09c(param_5,&local_124);
+        pcStack_3c = (char *)0x5b5a6b;
+        FUN_00404e9c(&local_120,"Invalid BLOB offset in BLOB file for physical record # ",local_124)
+        ;
+        pcStack_3c = (char *)0x5b5a81;
+        FUN_00404e2c(local_11c,local_120,0xff);
+        pcStack_3c = (char *)0x5b5a8f;
+        FUN_005b656c(local_8,local_11c);
+      }
+      local_d = 0;
+      pcStack_3c = (char *)0x5b5af3;
+      FUN_004045d8();
+      puVar1 = puStack_24;
+      goto LAB_005b6081;
+    }
+    pcStack_3c = (char *)0x5b5a3e;
+    FUN_005d94e8(local_14,param_6);
+  }
+  pcStack_3c = (char *)0x5b5b00;
+  iVar4 = FUN_005d94d0(local_14);
+  iVar8 = 0;
+  if (param_2 == '\0') {
+    pcStack_3c = (char *)0x5b5b12;
+    FUN_005d94f8(local_14,0);
+  }
+  if (iVar4 < 1) {
+    if (param_2 == '\0') {
+      pcStack_3c = "BLOB size mismatch in BLOB file for physical record # ";
+      piStack_40 = (int *)0x5b6017;
+      FUN_0040a09c(param_5,&local_18c);
+      piStack_40 = (int *)local_18c;
+      pcStack_44 = ", error fixed";
+      uStack_48 = 0x5b6032;
+      FUN_00404f10(&local_188,3);
+      pcStack_3c = (char *)0x5b6048;
+      FUN_00404e2c(local_11c,local_188,0xff);
+      pcStack_3c = (char *)0x5b6056;
+      FUN_005b656c(local_8,local_11c);
+      *local_c = 0;
+    }
+    else {
+      pcStack_3c = (char *)0x5b5fc8;
+      FUN_0040a09c(param_5,&local_184);
+      pcStack_3c = (char *)0x5b5fde;
+      FUN_00404e9c(&local_180,"BLOB size mismatch in BLOB file for physical record # ",local_184);
+      pcStack_3c = (char *)0x5b5ff4;
+      FUN_00404e2c(local_11c,local_180,0xff);
+      pcStack_3c = (char *)0x5b6002;
+      FUN_005b656c(local_8,local_11c);
+    }
+    local_d = 0;
+  }
+  else {
+    while( true ) {
+      pcStack_3c = (char *)0x5b5ec6;
+      iVar6 = FUN_005d9508(local_14);
+      if (iVar6 == 0) break;
+      pcStack_3c = (char *)0x5b5b27;
+      uVar5 = FUN_005ad2ec(local_8);
+      pcStack_3c = (char *)0x5b5b30;
+      sVar2 = FUN_00567898(uVar5,iVar4 - iVar8);
+      pcStack_3c = (char *)0x5b5b3c;
+      sVar3 = FUN_005d94ac(local_14);
+      if (sVar3 != sVar2) {
+        if (param_2 == '\0') {
+          pcStack_3c = "Invalid block size in BLOB file for physical record # ";
+          piStack_40 = (int *)0x5b5ba7;
+          FUN_0040a09c(param_5,&local_13c);
+          piStack_40 = (int *)local_13c;
+          pcStack_44 = ", error fixed";
+          uStack_48 = 0x5b5bc2;
+          FUN_00404f10(&local_138,3);
+          pcStack_3c = (char *)0x5b5bd8;
+          FUN_00404e2c(local_11c,local_138,0xff);
+          pcStack_3c = (char *)0x5b5be6;
+          FUN_005b656c(local_8,local_11c);
+          pcStack_3c = (char *)0x5b5bf0;
+          FUN_005d950c(local_14,0);
+        }
+        else {
+          pcStack_3c = (char *)0x5b5b58;
+          FUN_0040a09c(param_5,&local_134);
+          pcStack_3c = (char *)0x5b5b6e;
+          FUN_00404e9c(&local_130,"Invalid block size in BLOB file for physical record # ",local_134
+                      );
+          pcStack_3c = (char *)0x5b5b84;
+          FUN_00404e2c(local_11c,local_130,0xff);
+          pcStack_3c = (char *)0x5b5b92;
+          FUN_005b656c(local_8,local_11c);
+        }
+        local_d = 0;
+        break;
+      }
+      pcStack_3c = (char *)0x5b5c01;
+      pcStack_3c = (char *)FUN_005d9508(local_14);
+      piStack_40 = (int *)0x5b5c0a;
+      iVar6 = FUN_005cd790(local_8);
+      if (iVar6 < (int)pcStack_3c) {
+LAB_005b5c1e:
+        if (param_2 == '\0') {
+          pcStack_3c = "Invalid intra-block pointer in BLOB file for physical record # ";
+          piStack_40 = (int *)0x5b5c7f;
+          FUN_0040a09c(param_5,&local_14c);
+          piStack_40 = (int *)local_14c;
+          pcStack_44 = ", error fixed";
+          uStack_48 = 0x5b5c9a;
+          FUN_00404f10(&local_148,3);
+          pcStack_3c = (char *)0x5b5cb0;
+          FUN_00404e2c(local_11c,local_148,0xff);
+          pcStack_3c = (char *)0x5b5cbe;
+          FUN_005b656c(local_8,local_11c);
+          pcStack_3c = (char *)0x5b5cc8;
+          FUN_005d950c(local_14,0);
+        }
+        else {
+          pcStack_3c = (char *)0x5b5c30;
+          FUN_0040a09c(param_5,&local_144);
+          pcStack_3c = (char *)0x5b5c46;
+          FUN_00404e9c(&local_140,"Invalid intra-block pointer in BLOB file for physical record # ",
+                       local_144);
+          pcStack_3c = (char *)0x5b5c5c;
+          FUN_00404e2c(local_11c,local_140,0xff);
+          pcStack_3c = (char *)0x5b5c6a;
+          FUN_005b656c(local_8,local_11c);
+        }
+        local_d = 0;
+        break;
+      }
+      pcStack_3c = (char *)0x5b5c17;
+      iVar6 = FUN_005d9508(local_14);
+      if (iVar6 < 1) goto LAB_005b5c1e;
+      pcStack_3c = (char *)0x5b5cdd;
+      pcStack_3c = (char *)FUN_005bffec(local_8,iVar4 - iVar8);
+      piStack_40 = (int *)&stack0xffffffe8;
+      pcStack_44 = (char *)0x5b5cea;
+      uVar5 = FUN_005d9508(local_14);
+      pcStack_44 = (char *)0x5b5cf6;
+      FUN_005ad27c(local_8,uVar5,1);
+      if (1 < *(ushort *)(unaff_EBX + 10)) {
+        if (param_2 == '\0') {
+          pcStack_3c = "Recursive intra-block pointer in BLOB file for physical record # ";
+          piStack_40 = (int *)0x5b5d65;
+          FUN_0040a09c(param_5,&local_15c);
+          piStack_40 = (int *)local_15c;
+          pcStack_44 = ", error fixed";
+          uStack_48 = 0x5b5d80;
+          FUN_00404f10(&local_158,3);
+          pcStack_3c = (char *)0x5b5d96;
+          FUN_00404e2c(local_11c,local_158,0xff);
+          pcStack_3c = (char *)0x5b5da4;
+          FUN_005b656c(local_8,local_11c);
+          pcStack_3c = (char *)0x5b5dae;
+          FUN_005d950c(local_14,0);
+        }
+        else {
+          pcStack_3c = (char *)0x5b5d16;
+          FUN_0040a09c(param_5,&local_154);
+          pcStack_3c = (char *)0x5b5d2c;
+          FUN_00404e9c(&local_150,
+                       "Recursive intra-block pointer in BLOB file for physical record # ",local_154
+                      );
+          pcStack_3c = (char *)0x5b5d42;
+          FUN_00404e2c(local_11c,local_150,0xff);
+          pcStack_3c = (char *)0x5b5d50;
+          FUN_005b656c(local_8,local_11c);
+        }
+        local_d = 0;
+        break;
+      }
+      pcStack_3c = (char *)0x5b5dbf;
+      iVar6 = FUN_005d94e4(unaff_EBX);
+      if (iVar6 != param_6) {
+        if (param_4 == '\0') {
+          if (param_2 == '\0') {
+            pcStack_3c = "Invalid intra-block pointer in BLOB file for physical record # ";
+            piStack_40 = (int *)0x5b5e3f;
+            FUN_0040a09c(param_5,&local_16c);
+            piStack_40 = (int *)local_16c;
+            pcStack_44 = ", error fixed";
+            uStack_48 = 0x5b5e5a;
+            FUN_00404f10(&local_168,3);
+            pcStack_3c = (char *)0x5b5e70;
+            FUN_00404e2c(local_11c,local_168,0xff);
+            pcStack_3c = (char *)0x5b5e7e;
+            FUN_005b656c(local_8,local_11c);
+            pcStack_3c = (char *)0x5b5e88;
+            FUN_005d950c(local_14,0);
+          }
+          else {
+            pcStack_3c = (char *)0x5b5df0;
+            FUN_0040a09c(param_5,&local_164);
+            pcStack_3c = (char *)0x5b5e06;
+            FUN_00404e9c(&local_160,
+                         "Invalid intra-block pointer in BLOB file for physical record # ",local_164
+                        );
+            pcStack_3c = (char *)0x5b5e1c;
+            FUN_00404e2c(local_11c,local_160,0xff);
+            pcStack_3c = (char *)0x5b5e2a;
+            FUN_005b656c(local_8,local_11c);
+          }
+          local_d = 0;
+          break;
+        }
+        pcStack_3c = (char *)0x5b5dd9;
+        FUN_005d94e8(unaff_EBX,param_6);
+      }
+      pcStack_3c = (char *)0x5b5e96;
+      uVar7 = FUN_005d94ac(local_14);
+      iVar8 = iVar8 + (uVar7 & 0xffff);
+      if (param_2 == '\0') {
+        pcStack_3c = (char *)0x5b5ead;
+        FUN_005d94f8(unaff_EBX,*(undefined4 *)(local_14 + 0xc));
+      }
+      pcStack_3c = (char *)0x5b5eb8;
+      FUN_005ad2a4(local_8,local_14);
+      local_14 = unaff_EBX;
+    }
+    pcStack_3c = (char *)0x5b5ed6;
+    uVar7 = FUN_005d94ac(local_14);
+    iVar8 = iVar8 + (uVar7 & 0xffff);
+    if (iVar4 != iVar8) {
+      pcStack_3c = (char *)0x5b5eee;
+      FUN_005ad2a4(local_8,local_14);
+      if (param_2 == '\0') {
+        pcStack_3c = (char *)0x1;
+        piStack_40 = &local_14;
+        pcStack_44 = (char *)0x5b5f51;
+        FUN_005ad27c(local_8,*local_c,0);
+        pcStack_3c = (char *)0x5b5f5b;
+        FUN_005d94d4(local_14,iVar8);
+        pcStack_3c = "BLOB size mismatch in BLOB file for physical record # ";
+        piStack_40 = (int *)0x5b5f6e;
+        FUN_0040a09c(param_5,&local_17c);
+        piStack_40 = (int *)local_17c;
+        pcStack_44 = ", error fixed";
+        uStack_48 = 0x5b5f89;
+        FUN_00404f10(&local_178,3);
+        pcStack_3c = (char *)0x5b5f9f;
+        FUN_00404e2c(local_11c,local_178,0xff);
+        pcStack_3c = (char *)0x5b5fad;
+        FUN_005b656c(local_8,local_11c);
+      }
+      else {
+        pcStack_3c = (char *)0x5b5f00;
+        FUN_0040a09c(param_5,&local_174);
+        pcStack_3c = (char *)0x5b5f16;
+        FUN_00404e9c(&local_170,"BLOB size mismatch in BLOB file for physical record # ",local_174);
+        pcStack_3c = (char *)0x5b5f2c;
+        FUN_00404e2c(local_11c,local_170,0xff);
+        pcStack_3c = (char *)0x5b5f3a;
+        FUN_005b656c(local_8,local_11c);
+      }
+      local_d = 0;
+    }
+  }
+  puVar1 = puStack_30;
+  *in_FS_OFFSET = uStack_38;
+  puStack_30 = (undefined1 *)0x5b6081;
+  piStack_34 = (int *)0x5b6079;
+  FUN_005ad2a4(local_8,local_14,puVar1);
+  return;
+}
+

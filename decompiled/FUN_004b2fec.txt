@@ -1,0 +1,15 @@
+
+void FUN_004b2fec(int *param_1,undefined4 param_2)
+
+{
+  undefined1 local_14 [8];
+  undefined4 local_c;
+  int *local_8;
+  
+  local_c = param_2;
+  local_8 = param_1;
+  FUN_004a3484(param_2,local_14);
+  (**(code **)(*local_8 + 0x9c))();
+  return;
+}
+

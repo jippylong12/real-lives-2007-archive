@@ -1,0 +1,19 @@
+
+void FUN_004c8500(void)
+
+{
+  int iVar1;
+  byte extraout_DL;
+  
+  iVar1 = FUN_0040412c();
+  FUN_004c85c4(iVar1);
+  DeleteCriticalSection((LPCRITICAL_SECTION)&DAT_008dfcb4);
+  FUN_00403d60(*(undefined4 *)(iVar1 + 8));
+  FUN_00403d60(*(undefined4 *)(iVar1 + 4));
+  FUN_00403d50(iVar1,extraout_DL & 0xfc);
+  if ('\0' < (char)extraout_DL) {
+    FUN_00404114(iVar1);
+  }
+  return;
+}
+

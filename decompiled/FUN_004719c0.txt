@@ -1,0 +1,10 @@
+
+bool FUN_004719c0(int param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = FUN_0047193c(param_1,0,0);
+  return iVar1 < *(int *)(param_1 + 0x10);
+}
+

@@ -1,0 +1,16 @@
+
+void FUN_004bc5f4(int *param_1)
+
+{
+  char cVar1;
+  
+  if (*(short *)((int)param_1 + 0xba) != 0) {
+    (*(code *)param_1[0x2e])(param_1[0x2f],param_1);
+  }
+  cVar1 = FUN_004bb110(param_1);
+  if (cVar1 == '\0') {
+    (**(code **)(*param_1 + 0xd8))();
+  }
+  return;
+}
+

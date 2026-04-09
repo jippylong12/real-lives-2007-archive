@@ -1,0 +1,15 @@
+
+LRESULT FUN_0048a2fc(UINT param_1,WPARAM param_2,LPARAM param_3)
+
+{
+  undefined4 local_14;
+  
+  if (*(int *)(*(int *)PTR_DAT_008de9dc + 0x30) == 0) {
+    local_14 = 0;
+  }
+  else {
+    local_14 = SendMessageA(*(HWND *)(*(int *)PTR_DAT_008de9dc + 0x30),param_1,param_2,param_3);
+  }
+  return local_14;
+}
+

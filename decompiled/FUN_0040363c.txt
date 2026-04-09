@@ -1,0 +1,17 @@
+
+bool FUN_0040363c(undefined *param_1)
+
+{
+  short sVar1;
+  
+  if ((param_1 == &DAT_008df21c) || (param_1 == &DAT_008df3e8)) {
+    *(ushort *)(param_1 + 6) = (ushort)DAT_008c5038;
+    FUN_00402e6c(param_1);
+  }
+  sVar1 = *(short *)(param_1 + 4);
+  if (sVar1 != -0x284e) {
+    FUN_004029a0(0x69);
+  }
+  return sVar1 == -0x284e;
+}
+

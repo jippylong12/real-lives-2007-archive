@@ -1,0 +1,13 @@
+
+void FUN_00410770(void)
+
+{
+  undefined4 *puVar1;
+  
+  while (puVar1 = DAT_008c531c, DAT_008c531c != (undefined4 *)0x0) {
+    DAT_008c531c = (undefined4 *)*DAT_008c531c;
+    FUN_00402838(puVar1,8);
+  }
+  return;
+}
+

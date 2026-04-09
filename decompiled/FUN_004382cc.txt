@@ -1,0 +1,8 @@
+
+void FUN_004382cc(int param_1)
+
+{
+  EnterCriticalSection((LPCRITICAL_SECTION)(param_1 + 8));
+  return;
+}
+

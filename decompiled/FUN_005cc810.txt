@@ -1,0 +1,39 @@
+
+uint FUN_005cc810(undefined4 param_1,short param_2,undefined3 param_3,char param_4)
+
+{
+  char cVar1;
+  int iVar2;
+  undefined2 extraout_var;
+  uint unaff_EBX;
+  uint uVar3;
+  undefined4 uStack_8;
+  
+  cVar1 = FUN_005bdce4(param_1);
+  uStack_8 = (uint)(CONCAT21((short)(CONCAT13((char)param_3,param_3) >> 0x10),cVar1 + '\x01') &
+                   0xff00ff) << 8;
+  uVar3 = unaff_EBX & 0xffffff00;
+  do {
+    if (param_4 == '\0') {
+      iVar2 = FUN_005c4fec(param_1,uVar3);
+      if (*(char *)(iVar2 + 0x7f) == uStack_8._3_1_) goto LAB_005cc86a;
+      iVar2 = FUN_005c4fec(param_1,uVar3);
+      iVar2 = FUN_005c4b2c(param_1,CONCAT22(extraout_var,*(undefined2 *)(iVar2 + 0x103)));
+      if (*(char *)(iVar2 + 0xa4) != '\x01') goto LAB_005cc86a;
+    }
+    else {
+LAB_005cc86a:
+      iVar2 = FUN_005c4fec(param_1,uVar3);
+      if (param_2 == *(short *)(iVar2 + 0x103)) {
+        FUN_005bdcfc(param_1,uVar3);
+        uStack_8 = 0x10000;
+        break;
+      }
+    }
+    uVar3 = uVar3 + 1;
+    cVar1 = uStack_8._1_1_ + -1;
+    uStack_8 = (uint)CONCAT21(uStack_8._2_2_,cVar1) << 8;
+  } while (cVar1 != '\0');
+  return uStack_8 >> 0x10 & 0xff;
+}
+

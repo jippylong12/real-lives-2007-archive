@@ -1,0 +1,17 @@
+
+undefined4 FUN_004baad0(int param_1,int param_2)
+
+{
+  int iVar1;
+  undefined4 local_10;
+  
+  iVar1 = FUN_00406060(*(undefined4 *)(param_1 + 0x5c));
+  if (iVar1 < param_2) {
+    local_10 = 0;
+  }
+  else {
+    local_10 = *(undefined4 *)(*(int *)(param_1 + 0x5c) + param_2 * 4);
+  }
+  return local_10;
+}
+

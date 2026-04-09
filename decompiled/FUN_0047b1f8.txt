@@ -1,0 +1,52 @@
+
+void FUN_0047b1f8(int param_1,undefined1 param_2)
+
+{
+  uint uVar1;
+  HWND hWnd;
+  HWND hWndInsertAfter;
+  int X;
+  int Y;
+  int cx;
+  int cy;
+  UINT uFlags;
+  HWND local_18;
+  undefined1 local_14;
+  int local_10;
+  undefined1 local_9;
+  int local_8;
+  
+  if (*(int *)(DAT_008dfb74 + 0x30) != 0) {
+    local_8 = param_1;
+    if (*(int *)(param_1 + 0x94) == 0) {
+      local_18 = *(HWND *)(param_1 + 0x30);
+      local_14 = param_2;
+      local_9 = param_2;
+      EnumWindows((WNDENUMPROC)&LAB_0047b178,(LPARAM)&local_18);
+      if (*(int *)(*(int *)(local_8 + 0x90) + 8) != 0) {
+        local_18 = GetWindow(local_18,3);
+        uVar1 = GetWindowLongA(local_18,-0x14);
+        if ((uVar1 & 8) != 0) {
+          local_18 = (HWND)0xfffffffe;
+        }
+        local_10 = *(int *)(*(int *)(local_8 + 0x90) + 8) + -1;
+        if (-1 < local_10) {
+          do {
+            uFlags = 0x213;
+            cy = 0;
+            cx = 0;
+            Y = 0;
+            X = 0;
+            hWndInsertAfter = local_18;
+            hWnd = (HWND)FUN_00420bf8(*(undefined4 *)(local_8 + 0x90),local_10);
+            SetWindowPos(hWnd,hWndInsertAfter,X,Y,cx,cy,uFlags);
+            local_10 = local_10 + -1;
+          } while (local_10 != -1);
+        }
+      }
+    }
+    *(int *)(local_8 + 0x94) = *(int *)(local_8 + 0x94) + 1;
+  }
+  return;
+}
+

@@ -1,0 +1,12 @@
+
+int __stdcall SetAbortProc(HDC hdc,ABORTPROC proc)
+
+{
+  int iVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x00407b14. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  iVar1 = SetAbortProc(hdc,proc);
+  return iVar1;
+}
+

@@ -1,0 +1,313 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_00876108(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  longlong lVar1;
+  int iVar2;
+  int iVar3;
+  uint uVar4;
+  uint extraout_EDX;
+  int extraout_EDX_00;
+  uint extraout_EDX_01;
+  int extraout_EDX_02;
+  uint extraout_EDX_03;
+  int extraout_EDX_04;
+  uint extraout_EDX_05;
+  int extraout_EDX_06;
+  float10 in_ST0;
+  
+  FUN_00404bc8(&DAT_008e0e80,"Simferopol",param_3,param_1);
+  FUN_00404bc8(&DAT_008e0e84,"Crimea (Krym)");
+  DAT_008e0e88 = 0;
+  DAT_008e0e8c = 0x40468000;
+  DAT_008e0e90 = 0xcccccccd;
+  DAT_008e0e94 = 0x40410ccc;
+  DAT_008e0e98 = 1;
+  DAT_008e0e99 = 0;
+  FUN_00404bc8(&DAT_008e0ea8,"Cherkasy");
+  FUN_00404bc8(&DAT_008e0eac,"Cherkasy");
+  _DAT_008e0eb0 = 0;
+  _DAT_008e0eb4 = 0x4048c000;
+  _DAT_008e0eb8 = 0;
+  _DAT_008e0ebc = 0x40400000;
+  DAT_008e0ec0 = 0;
+  DAT_008e0ec1 = 0;
+  FUN_00404bc8(&DAT_008e0ed0,"Chernigiv");
+  FUN_00404bc8(&DAT_008e0ed4,"Chernigiv");
+  _DAT_008e0ed8 = 0;
+  _DAT_008e0edc = 0x4049c000;
+  _DAT_008e0ee0 = 0x33333333;
+  _DAT_008e0ee4 = 0x403f3333;
+  DAT_008e0ee8 = 0;
+  DAT_008e0ee9 = 0;
+  FUN_00404bc8(&DAT_008e0ef8,"Chernivtsi");
+  FUN_00404bc8(&DAT_008e0efc,"Chernivtsi");
+  _DAT_008e0f00 = 0x66666666;
+  _DAT_008e0f04 = 0x40482666;
+  _DAT_008e0f08 = 0x66666666;
+  _DAT_008e0f0c = 0x4039e666;
+  DAT_008e0f10 = 0;
+  DAT_008e0f11 = 0;
+  FUN_00404bc8(&DAT_008e0f20,"Dnipropetrovsk");
+  FUN_00404bc8(&DAT_008e0f24,"Dnipropetrovsk");
+  _DAT_008e0f28 = 0;
+  _DAT_008e0f2c = 0x40484000;
+  _DAT_008e0f30 = 0;
+  _DAT_008e0f34 = 0x40418000;
+  DAT_008e0f38 = 0;
+  DAT_008e0f39 = 0;
+  FUN_00404bc8(&DAT_008e0f48,"Donetsk");
+  FUN_00404bc8(&DAT_008e0f4c,"Donetsk");
+  _DAT_008e0f50 = 0x33333333;
+  _DAT_008e0f54 = 0x4047f333;
+  _DAT_008e0f58 = 0x9999999a;
+  _DAT_008e0f5c = 0x4042d999;
+  DAT_008e0f60 = 0;
+  DAT_008e0f61 = 0;
+  FUN_00404bc8(&DAT_008e0f70,"Ivano-Frankivsk");
+  FUN_00404bc8(&DAT_008e0f74,"Ivano-Frankivsk");
+  _DAT_008e0f78 = 0x33333333;
+  _DAT_008e0f7c = 0x40487333;
+  _DAT_008e0f80 = 0x33333333;
+  _DAT_008e0f84 = 0x4038b333;
+  DAT_008e0f88 = 0;
+  DAT_008e0f89 = 0;
+  FUN_00404bc8(&DAT_008e0f98,"Kharkiv");
+  FUN_00404bc8(&DAT_008e0f9c,"Kharkiv");
+  _DAT_008e0fa0 = 0xcccccccd;
+  _DAT_008e0fa4 = 0x40490ccc;
+  _DAT_008e0fa8 = 0x9999999a;
+  _DAT_008e0fac = 0x40421999;
+  DAT_008e0fb0 = 0;
+  DAT_008e0fb1 = 0;
+  FUN_00404bc8(&DAT_008e0fc0,"Kherson");
+  FUN_00404bc8(&DAT_008e0fc4,"Kherson");
+  _DAT_008e0fc8 = 0x9999999a;
+  _DAT_008e0fcc = 0x40475999;
+  _DAT_008e0fd0 = 0xcccccccd;
+  _DAT_008e0fd4 = 0x40404ccc;
+  DAT_008e0fd8 = 0;
+  DAT_008e0fd9 = 0;
+  FUN_00404bc8(&DAT_008e0fe8,"Khmelnytsky");
+  FUN_00404bc8(&DAT_008e0fec,"Khmelnytsky");
+  _DAT_008e0ff0 = 0x33333333;
+  _DAT_008e0ff4 = 0x4048b333;
+  _DAT_008e0ff8 = 0;
+  _DAT_008e0ffc = 0x403b0000;
+  DAT_008e1000 = 0;
+  DAT_008e1001 = 0;
+  FUN_00404bc8(&DAT_008e1010,"Kirovohrad");
+  FUN_00404bc8(&DAT_008e1014,"Kirovohrad");
+  _DAT_008e1018 = 0;
+  _DAT_008e101c = 0x40484000;
+  _DAT_008e1020 = 0x9999999a;
+  _DAT_008e1024 = 0x40401999;
+  DAT_008e1028 = 0;
+  DAT_008e1029 = 0;
+  FUN_00404bc8(&DAT_008e1038,&DAT_00876c04);
+  FUN_00404bc8(&DAT_008e103c,&DAT_00876c04);
+  _DAT_008e1040 = 0xcccccccd;
+  _DAT_008e1044 = 0x40494ccc;
+  _DAT_008e1048 = 0;
+  _DAT_008e104c = 0x403e8000;
+  DAT_008e1050 = 0;
+  DAT_008e1051 = 0;
+  FUN_00404bc8(&DAT_008e1060,"Luhansk");
+  FUN_00404bc8(&DAT_008e1064,"Luhansk");
+  _DAT_008e1068 = 0x66666666;
+  _DAT_008e106c = 0x40486666;
+  _DAT_008e1070 = 0;
+  _DAT_008e1074 = 0x4043c000;
+  DAT_008e1078 = 0;
+  DAT_008e1079 = 0;
+  FUN_00404bc8(&DAT_008e1088,&DAT_00876c24);
+  FUN_00404bc8(&DAT_008e108c,&DAT_00876c24);
+  _DAT_008e1090 = 0x66666666;
+  _DAT_008e1094 = 0x40486666;
+  _DAT_008e1098 = 0x66666666;
+  _DAT_008e109c = 0x4037e666;
+  DAT_008e10a0 = 0;
+  DAT_008e10a1 = 0;
+  FUN_00404bc8(&DAT_008e10b0,"Mykolayiv");
+  FUN_00404bc8(&DAT_008e10b4,"Mykolayiv");
+  _DAT_008e10b8 = 0x33333333;
+  _DAT_008e10bc = 0x40477333;
+  _DAT_008e10c0 = 0;
+  _DAT_008e10c4 = 0x40400000;
+  DAT_008e10c8 = 1;
+  DAT_008e10c9 = 0;
+  FUN_00404bc8(&DAT_008e10d8,"Odessa");
+  FUN_00404bc8(&DAT_008e10dc,"Odessa");
+  _DAT_008e10e0 = 0;
+  _DAT_008e10e4 = 0x40474000;
+  _DAT_008e10e8 = 0xcccccccd;
+  _DAT_008e10ec = 0x403ecccc;
+  DAT_008e10f0 = 1;
+  DAT_008e10f1 = 0;
+  FUN_00404bc8(&DAT_008e1100,"Poltava");
+  FUN_00404bc8(&DAT_008e1104,"Poltava");
+  _DAT_008e1108 = 0xcccccccd;
+  _DAT_008e110c = 0x4048cccc;
+  _DAT_008e1110 = 0xcccccccd;
+  _DAT_008e1114 = 0x40414ccc;
+  DAT_008e1118 = 0;
+  DAT_008e1119 = 0;
+  FUN_00404bc8(&DAT_008e1128,"Rivne");
+  FUN_00404bc8(&DAT_008e112c,"Rivne");
+  _DAT_008e1130 = 0x9999999a;
+  _DAT_008e1134 = 0x40495999;
+  _DAT_008e1138 = 0xcccccccd;
+  _DAT_008e113c = 0x403a4ccc;
+  DAT_008e1140 = 0;
+  DAT_008e1141 = 0;
+  FUN_00404bc8(&DAT_008e1150,&DAT_00876c78);
+  FUN_00404bc8(&DAT_008e1154,&DAT_00876c78);
+  _DAT_008e1158 = 0;
+  _DAT_008e115c = 0x40498000;
+  _DAT_008e1160 = 0x66666666;
+  _DAT_008e1164 = 0x40416666;
+  DAT_008e1168 = 0;
+  DAT_008e1169 = 0;
+  FUN_00404bc8(&DAT_008e1178,"Ternopil");
+  FUN_00404bc8(&DAT_008e117c,"Ternopil");
+  _DAT_008e1180 = 0xcccccccd;
+  _DAT_008e1184 = 0x4048cccc;
+  _DAT_008e1188 = 0x9999999a;
+  _DAT_008e118c = 0x403d9999;
+  DAT_008e1190 = 0;
+  DAT_008e1191 = 0;
+  FUN_00404bc8(&DAT_008e11a0,"Vinnytsya");
+  FUN_00404bc8(&DAT_008e11a4,"Vinnytsya");
+  _DAT_008e11a8 = 0x9999999a;
+  _DAT_008e11ac = 0x40489999;
+  _DAT_008e11b0 = 0x66666666;
+  _DAT_008e11b4 = 0x403c6666;
+  DAT_008e11b8 = 0;
+  DAT_008e11b9 = 0;
+  FUN_00404bc8(&DAT_008e11c8,"Volodymyr-Volynsky");
+  FUN_00404bc8(&DAT_008e11cc,"Volyn");
+  _DAT_008e11d0 = 0x9999999a;
+  _DAT_008e11d4 = 0x40495999;
+  _DAT_008e11d8 = 0x9999999a;
+  _DAT_008e11dc = 0x403b9999;
+  DAT_008e11e0 = 0;
+  DAT_008e11e1 = 0;
+  FUN_00404bc8(&DAT_008e11f0,"Uzhhorod");
+  FUN_00404bc8(&DAT_008e11f4,"Zakarpatska");
+  _DAT_008e11f8 = 0xcccccccd;
+  _DAT_008e11fc = 0x40484ccc;
+  _DAT_008e1200 = 0x66666666;
+  _DAT_008e1204 = 0x40366666;
+  DAT_008e1208 = 0;
+  DAT_008e1209 = 0;
+  FUN_00404bc8(&DAT_008e1218,"Zaporizhzhya");
+  FUN_00404bc8(&DAT_008e121c,"Zaporizhzhya");
+  _DAT_008e1220 = 0x66666666;
+  _DAT_008e1224 = 0x4047e666;
+  _DAT_008e1228 = 0x9999999a;
+  _DAT_008e122c = 0x40419999;
+  DAT_008e1230 = 0;
+  DAT_008e1231 = 0;
+  FUN_00404bc8(&DAT_008e1240,"Zhytomyr");
+  FUN_00404bc8(&DAT_008e1244,"Zhytomyr");
+  _DAT_008e1248 = 0x66666666;
+  _DAT_008e124c = 0x40492666;
+  _DAT_008e1250 = 0x33333333;
+  _DAT_008e1254 = 0x403cb333;
+  DAT_008e1258 = 0;
+  DAT_008e1259 = 0;
+  FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x708,"Province");
+  DAT_008e3d60 = 0x19;
+  iVar2 = FUN_00403368(0x19);
+  iVar3 = iVar2 + 1;
+  if (SCARRY4(iVar2,1)) {
+    iVar3 = thunk_FUN_00402974();
+  }
+  iVar2 = *(int *)PTR_DAT_008de32c + 0x54;
+  uVar4 = iVar3 - 1;
+  DAT_008e3d64 = iVar3;
+  if (299 < uVar4) {
+    iVar2 = thunk_FUN_00402974(iVar2);
+    uVar4 = extraout_EDX;
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar3 = (int)lVar1;
+  if (iVar3 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+    iVar3 = extraout_EDX_00;
+  }
+  FUN_00404bc8(iVar2,*(undefined4 *)(&DAT_008e0e58 + iVar3 * 8));
+  iVar2 = *(int *)PTR_DAT_008de32c + 0x718;
+  uVar4 = DAT_008e3d64 - 1;
+  if (299 < uVar4) {
+    iVar2 = thunk_FUN_00402974(iVar2);
+    uVar4 = extraout_EDX_01;
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar3 = (int)lVar1;
+  if (iVar3 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+    iVar3 = extraout_EDX_02;
+  }
+  FUN_00404bc8(iVar2,(&DAT_008e0e5c)[iVar3 * 2]);
+  iVar2 = *(int *)PTR_DAT_008de32c;
+  uVar4 = DAT_008e3d64 - 1;
+  if (299 < uVar4) {
+    iVar2 = thunk_FUN_00402974();
+    uVar4 = extraout_EDX_03;
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar3 = (int)lVar1;
+  if (iVar3 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+    iVar3 = extraout_EDX_04;
+  }
+  *(undefined4 *)(iVar2 + 0x6a0) = *(undefined4 *)(&DAT_008e0e60 + iVar3 * 8);
+  *(undefined4 *)(iVar2 + 0x6a4) = (&DAT_008e0e64)[iVar3 * 2];
+  iVar2 = *(int *)PTR_DAT_008de32c;
+  uVar4 = DAT_008e3d64 - 1;
+  if (299 < uVar4) {
+    iVar2 = thunk_FUN_00402974();
+    uVar4 = extraout_EDX_05;
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar3 = (int)lVar1;
+  if (iVar3 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+    iVar3 = extraout_EDX_06;
+  }
+  *(undefined4 *)(iVar2 + 0x6b8) = *(undefined4 *)(&DAT_008e0e68 + iVar3 * 8);
+  *(undefined4 *)(iVar2 + 0x6bc) = (&DAT_008e0e6c)[iVar3 * 2];
+  uVar4 = DAT_008e3d64 - 1;
+  if (299 < uVar4) {
+    uVar4 = thunk_FUN_00402974();
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar2 = (int)lVar1;
+  if (iVar2 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+  }
+  *(undefined *)(*(int *)PTR_DAT_008de32c + 0x738) = (&DAT_008e0e70)[iVar2 * 8];
+  uVar4 = DAT_008e3d64 - 1;
+  if (299 < uVar4) {
+    uVar4 = thunk_FUN_00402974();
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar2 = (int)lVar1;
+  if (iVar2 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+  }
+  *(undefined *)(*(int *)PTR_DAT_008de32c + 0xe4) = (&DAT_008e0e71)[iVar2 * 8];
+  FUN_0079bcdc(*(undefined4 *)PTR_DAT_008de32c);
+  FUN_007a0d64(*(undefined4 *)PTR_DAT_008de32c);
+  FUN_00403384();
+  if (in_ST0 < (float10)_DAT_00876d3c) {
+    FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x698,"Russian");
+    return;
+  }
+  FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x698,"Ukrainian");
+  return;
+}
+

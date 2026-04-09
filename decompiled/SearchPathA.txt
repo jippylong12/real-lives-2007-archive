@@ -1,0 +1,14 @@
+
+DWORD __stdcall
+SearchPathA(LPCSTR lpPath,LPCSTR lpFileName,LPCSTR lpExtension,DWORD nBufferLength,LPSTR lpBuffer,
+           LPSTR *lpFilePart)
+
+{
+  DWORD DVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x004077ec. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  DVar1 = SearchPathA(lpPath,lpFileName,lpExtension,nBufferLength,lpBuffer,lpFilePart);
+  return DVar1;
+}
+

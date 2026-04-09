@@ -1,0 +1,66 @@
+
+undefined4 FUN_005e551c(void)
+
+{
+  char *pcVar1;
+  char *pcVar2;
+  int iVar3;
+  char cVar4;
+  undefined4 uVar5;
+  char *pcVar6;
+  undefined1 *puVar7;
+  int in_stack_00000fec;
+  char *pcStack_102c;
+  undefined1 auStack_1026 [4106];
+  char acStack_1c [8];
+  int local_14;
+  
+  iVar3 = 2;
+  do {
+    local_14 = iVar3;
+    iVar3 = local_14 + -1;
+  } while (local_14 + -1 != 0);
+  uVar5 = 0;
+  if ((*(int *)(in_stack_00000fec + 0x178) != 0) &&
+     ((cVar4 = FUN_004ab924(*(undefined4 *)(in_stack_00000fec + 0x294),
+                            *(undefined4 *)(in_stack_00000fec + 0x29c),
+                            *(ushort *)(in_stack_00000fec + 0x2b0) + 8), cVar4 == '\0' ||
+      (cVar4 = FUN_004ab924(*(undefined4 *)(in_stack_00000fec + 0x298),
+                            *(undefined4 *)(in_stack_00000fec + 0x2a0),
+                            *(ushort *)(in_stack_00000fec + 0x2b0) + 8), cVar4 == '\0')))) {
+    pcVar1 = *(char **)(in_stack_00000fec + 0x294);
+    if (*pcVar1 == '\0') {
+      pcVar6 = (char *)0x0;
+    }
+    else {
+      pcVar6 = pcVar1 + 8;
+      FUN_005be150(*(undefined4 *)(in_stack_00000fec + 0x178),pcVar6,auStack_1026);
+    }
+    pcVar2 = *(char **)(in_stack_00000fec + 0x298);
+    if (*pcVar2 == '\0') {
+      pcStack_102c = (char *)0x0;
+    }
+    else {
+      pcStack_102c = pcVar2 + 8;
+      FUN_005be150(*(undefined4 *)(in_stack_00000fec + 0x178),pcStack_102c,acStack_1c);
+    }
+    puVar7 = (undefined1 *)0x0;
+    if (pcVar6 != (char *)0x0) {
+      puVar7 = auStack_1026;
+    }
+    if (pcStack_102c != (char *)0x0) {
+      pcStack_102c = acStack_1c;
+    }
+    FUN_005b75ac(*(undefined4 *)(in_stack_00000fec + 0x178),1,puVar7,*(undefined4 *)(pcVar2 + 4),
+                 pcStack_102c,*(undefined4 *)(pcVar1 + 4));
+    FUN_00402b24(*(undefined4 *)(in_stack_00000fec + 0x294),
+                 *(undefined4 *)(in_stack_00000fec + 0x29c),
+                 *(ushort *)(in_stack_00000fec + 0x2b0) + 8);
+    FUN_00402b24(*(undefined4 *)(in_stack_00000fec + 0x298),
+                 *(undefined4 *)(in_stack_00000fec + 0x2a0),
+                 *(ushort *)(in_stack_00000fec + 0x2b0) + 8);
+    uVar5 = CONCAT31((int3)((uint)pcVar1 >> 8),1);
+  }
+  return uVar5;
+}
+

@@ -1,0 +1,19 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_004e8254(void)
+
+{
+  double in_stack_00000004;
+  
+  if (in_stack_00000004 < (double)_DAT_004e8308) {
+    if (in_stack_00000004 < (double)_DAT_004e8318) {
+      FUN_004e8254();
+    }
+  }
+  else {
+    FUN_004e8254();
+  }
+  return;
+}
+

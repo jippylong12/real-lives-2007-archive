@@ -1,0 +1,17 @@
+
+void FUN_004d6db4(undefined4 param_1)
+
+{
+  HWND hWnd;
+  UINT Msg;
+  WPARAM wParam;
+  LPARAM lParam;
+  
+  lParam = -1;
+  wParam = 0x7fffffff;
+  Msg = 0xb1;
+  hWnd = (HWND)FUN_00496bd0(param_1);
+  SendMessageA(hWnd,Msg,wParam,lParam);
+  return;
+}
+

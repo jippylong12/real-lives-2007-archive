@@ -1,0 +1,125 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_004e3fd4(int param_1,int param_2,int param_3,undefined4 param_4,int param_5,int param_6)
+
+{
+  char cVar1;
+  int iVar2;
+  int iVar3;
+  HDC pHVar4;
+  int right;
+  int iVar5;
+  undefined4 *puVar6;
+  undefined4 uVar7;
+  POINT *apt;
+  undefined2 uVar8;
+  undefined2 uVar9;
+  POINT local_15c;
+  LONG local_154;
+  LONG local_150;
+  undefined4 local_14c;
+  undefined4 local_148;
+  POINT local_144;
+  undefined4 local_13c;
+  undefined4 local_138;
+  undefined4 local_134 [60];
+  HDC local_44;
+  undefined1 local_3d;
+  undefined1 local_3c [16];
+  undefined1 local_2c [16];
+  int local_1c;
+  int local_18;
+  int local_14;
+  int local_10;
+  int local_c;
+  int local_8;
+  
+  local_c = param_3;
+  local_8 = param_2;
+  local_44 = (HDC)FUN_00430358(*(undefined4 *)(param_1 + 4));
+  if (*(char *)(param_1 + 0x1c) == '\0') {
+    if (*(char *)(param_1 + 0x91) == '\0') {
+      iVar3 = param_5 + 1;
+      right = param_6 + 1;
+      iVar5 = local_8;
+      iVar2 = local_c;
+      pHVar4 = (HDC)FUN_00430358(*(undefined4 *)(param_1 + 4));
+      Ellipse(pHVar4,iVar5,iVar2,right,iVar3);
+    }
+    else {
+      local_14 = param_6 + local_8 >> 1;
+      if (local_14 < 0) {
+        local_14 = local_14 + (uint)((param_6 + local_8 & 1U) != 0);
+      }
+      local_10 = param_5 + local_c >> 1;
+      if (local_10 < 0) {
+        local_10 = local_10 + (uint)((param_5 + local_c & 1U) != 0);
+      }
+      local_18 = param_6 - local_8 >> 1;
+      if (local_18 < 0) {
+        local_18 = local_18 + (uint)((param_6 - local_8 & 1U) != 0);
+      }
+      local_1c = param_5 - local_c >> 1;
+      if (local_1c < 0) {
+        local_1c = local_1c + (uint)((param_5 - local_c & 1U) != 0);
+      }
+      FUN_004e25e8(param_1,&local_144,local_14,param_4,(short)param_5);
+      iVar5 = 1;
+      puVar6 = &local_13c;
+      do {
+        FUN_004e1c8c(local_2c,local_3c);
+        iVar2 = FUN_00402dc8();
+        iVar2 = iVar2 + local_10;
+        uVar7 = param_4;
+        iVar3 = FUN_00402dc8();
+        FUN_004e25e8(param_1,puVar6,iVar3 + local_14,uVar7,(short)iVar2);
+        iVar5 = iVar5 + 1;
+        puVar6 = puVar6 + 2;
+      } while (iVar5 != 0x20);
+      cVar1 = FUN_0042f86c(*(undefined4 *)(param_1 + 0x10));
+      if (cVar1 != '\x01') {
+        local_3d = FUN_0042f488(*(undefined4 *)(param_1 + 0xc));
+        FUN_0042f4a4(*(undefined4 *)(param_1 + 0xc),5);
+        local_44 = (HDC)FUN_00430358(*(undefined4 *)(param_1 + 4));
+        FUN_004e2594(param_1,&local_14,param_4);
+        local_15c.x = local_14;
+        local_15c.y = local_10;
+        local_154 = local_144.x;
+        local_150 = local_144.y;
+        local_14c = local_13c;
+        local_148 = local_138;
+        Polygon(local_44,&local_15c,3);
+        local_154 = local_13c;
+        local_150 = local_138;
+        iVar5 = 0x1e;
+        puVar6 = local_134;
+        do {
+          local_14c = *puVar6;
+          local_148 = puVar6[1];
+          Polygon(local_44,&local_15c,3);
+          local_154 = *puVar6;
+          local_150 = puVar6[1];
+          puVar6 = puVar6 + 2;
+          iVar5 = iVar5 + -1;
+        } while (iVar5 != 0);
+        FUN_0042f4a4(*(undefined4 *)(param_1 + 0xc),local_3d);
+      }
+      cVar1 = FUN_0042f488(*(undefined4 *)(param_1 + 0xc));
+      if (cVar1 != '\x05') {
+        uVar8 = 0x20;
+        uVar9 = 0;
+        apt = &local_144;
+        pHVar4 = (HDC)FUN_00430358(*(undefined4 *)(param_1 + 4));
+        Polyline(pHVar4,apt,CONCAT22(uVar9,uVar8));
+      }
+    }
+  }
+  else {
+    FUN_004e2740(param_1,&local_8,&local_c,(short)param_4);
+    FUN_004e2740(param_1,&param_6,&param_5,(short)param_4);
+    Ellipse(local_44,local_8,local_c,param_6,param_5);
+  }
+  return;
+}
+

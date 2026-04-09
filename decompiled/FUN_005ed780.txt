@@ -1,0 +1,10 @@
+
+void FUN_005ed780(int param_1)
+
+{
+  if (*(int *)(param_1 + 0x1c) != 0) {
+    (**(code **)(**(int **)(param_1 + 0x1c) + 0xec))();
+  }
+  return;
+}
+

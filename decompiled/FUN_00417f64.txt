@@ -1,0 +1,16 @@
+
+uint FUN_00417f64(uint param_1)
+
+{
+  param_1 = param_1 & 0xffff0fff;
+  if (0x14 < (ushort)param_1) {
+    if ((ushort)param_1 == 0x100) {
+      param_1 = CONCAT22((short)(param_1 >> 0x10),8);
+    }
+    else {
+      FUN_00412a54();
+    }
+  }
+  return param_1;
+}
+

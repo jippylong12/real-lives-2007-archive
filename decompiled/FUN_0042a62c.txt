@@ -1,0 +1,9 @@
+
+void FUN_0042a62c(void)
+
+{
+  DeleteCriticalSection((LPCRITICAL_SECTION)&DAT_008df86c);
+  CloseHandle(DAT_008df854);
+  return;
+}
+

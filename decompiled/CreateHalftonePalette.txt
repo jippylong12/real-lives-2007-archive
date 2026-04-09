@@ -1,0 +1,12 @@
+
+HPALETTE __stdcall CreateHalftonePalette(HDC hdc)
+
+{
+  HPALETTE pHVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x0040790c. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  pHVar1 = CreateHalftonePalette(hdc);
+  return pHVar1;
+}
+

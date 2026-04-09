@@ -1,0 +1,23 @@
+
+void FUN_0047d050(undefined4 param_1,undefined2 param_2)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  undefined4 local_14;
+  undefined4 local_10;
+  
+  local_14 = FUN_00479820(DAT_008dfb78);
+  if (-1 < local_14 + -1) {
+    local_10 = 0;
+    do {
+      uVar2 = 0;
+      uVar1 = FUN_004797fc(DAT_008dfb78,local_10);
+      FUN_0048fb38(uVar1,param_2,0,uVar2);
+      local_10 = local_10 + 1;
+      local_14 = local_14 + -1;
+    } while (local_14 != 0);
+  }
+  return;
+}
+

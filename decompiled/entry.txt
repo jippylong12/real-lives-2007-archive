@@ -1,0 +1,150 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void entry(void)
+
+{
+  undefined1 *puVar1;
+  char cVar2;
+  HDC hdc;
+  int *piVar3;
+  undefined2 extraout_var;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStackY_40;
+  int iVar4;
+  undefined4 uStack_34;
+  undefined1 *puStack_30;
+  undefined1 *puStack_2c;
+  undefined4 local_1c;
+  undefined4 local_18 [5];
+  
+  local_1c = 0;
+  local_18[0] = 0;
+  puStack_2c = (undefined1 *)0x8c41c7;
+  FUN_00407198(&DAT_008c3d0c);
+  puStack_30 = &LAB_008c4834;
+  uStack_34 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_34;
+  *PTR_DAT_008ded18 = 1;
+  puStack_2c = &stack0xfffffffc;
+  FUN_0047c594(*(undefined4 *)PTR_DAT_008de9dc);
+  FUN_0047c038(*(undefined4 *)PTR_DAT_008de9dc,"Real Lives");
+  FUN_00404bc8(*(int *)PTR_DAT_008de9dc + 0x50,"Life.hlp");
+  FUN_0047c5b4(*(undefined4 *)PTR_DAT_008de9dc,PTR_PTR_0089e6d8,PTR_DAT_008de520);
+  FUN_0047c5b4(*(undefined4 *)PTR_DAT_008de9dc,PTR_PTR_006e1b5c,PTR_DAT_008dec3c);
+  FUN_0047c5b4(*(undefined4 *)PTR_DAT_008de9dc,PTR_PTR_006e3938,PTR_DAT_008de438);
+  FUN_0047c5b4(*(undefined4 *)PTR_DAT_008de9dc,PTR_PTR_0089d570,PTR_DAT_008de594);
+  FUN_0047c5b4(*(undefined4 *)PTR_DAT_008de9dc,PTR_PTR_0089d838,PTR_DAT_008de4ac);
+  FUN_0047c5b4(*(undefined4 *)PTR_DAT_008de9dc,PTR_PTR_0089da48,PTR_DAT_008de704);
+  FUN_0047c5b4(*(undefined4 *)PTR_DAT_008de9dc,PTR_PTR_0089df98,PTR_DAT_008deb48);
+  FUN_0047c5b4(*(undefined4 *)PTR_DAT_008de9dc,PTR_PTR_0089e2bc,PTR_DAT_008dedac);
+  FUN_0047c5b4(*(undefined4 *)PTR_DAT_008de9dc,PTR_PTR_0089e4c8,PTR_DAT_008de87c);
+  uStackY_40 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStackY_40;
+  FUN_004b8728(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530));
+  FUN_004bb2e8(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530));
+  *in_FS_OFFSET = uStackY_40;
+  FUN_0047c5b4(*(undefined4 *)PTR_DAT_008de9dc,PTR_PTR_006dd050,PTR_DAT_008dedb0);
+  FUN_0047c5b4(*(undefined4 *)PTR_DAT_008de9dc,PTR_PTR_006dd29c,PTR_DAT_008deb14);
+  FUN_0047c5b4(*(undefined4 *)PTR_DAT_008de9dc,PTR_PTR_006e2c98,PTR_DAT_008de8d0);
+  FUN_0047c5b4(*(undefined4 *)PTR_DAT_008de9dc,PTR_PTR_006ea14c,PTR_DAT_008deab4);
+  FUN_0047c5b4(*(undefined4 *)PTR_DAT_008de9dc,PTR_PTR_006dbe18,PTR_DAT_008de48c);
+  FUN_0047c5b4(*(undefined4 *)PTR_DAT_008de9dc,PTR_PTR_0064babc,PTR_DAT_008de43c);
+  FUN_0047c5b4(*(undefined4 *)PTR_DAT_008de9dc,PTR_PTR_0088c270,PTR_DAT_008de248);
+  FUN_0047c5b4(*(undefined4 *)PTR_DAT_008de9dc,PTR_PTR_0063f080,PTR_DAT_008de58c);
+  FUN_0047c5b4(*(undefined4 *)PTR_DAT_008de9dc,PTR_PTR_0065b36c,PTR_DAT_008de688);
+  FUN_0047c5b4(*(undefined4 *)PTR_DAT_008de9dc,PTR_PTR_0089d354,PTR_DAT_008ded2c);
+  FUN_0047c5b4(*(undefined4 *)PTR_DAT_008de9dc,PTR_PTR_005ebfec,PTR_DAT_008de534);
+  FUN_0047c5b4(*(undefined4 *)PTR_DAT_008de9dc,PTR_PTR_00658e7c,PTR_DAT_008decb0);
+  FUN_0047c5b4(*(undefined4 *)PTR_DAT_008de9dc,PTR_PTR_006dcbb8,PTR_DAT_008de44c);
+  FUN_0047c5b4(*(undefined4 *)PTR_DAT_008de9dc,PTR_PTR_006dcdfc,PTR_DAT_008de45c);
+  FUN_0047c5b4(*(undefined4 *)PTR_DAT_008de9dc,PTR_PTR_0064f970,PTR_DAT_008de350);
+  FUN_0047c5b4(*(undefined4 *)PTR_DAT_008de9dc,PTR_PTR_006dd468,PTR_DAT_008dea04);
+  FUN_0047c5b4(*(undefined4 *)PTR_DAT_008de9dc,PTR_PTR_0064d34c,PTR_DAT_008de6e4);
+  FUN_0047c5b4(*(undefined4 *)PTR_DAT_008de9dc,PTR_PTR_006e3b70,PTR_DAT_008de3fc);
+  DAT_008e3dcc = '\0';
+  DAT_008e3dc4 = FUN_004796e0(*(undefined4 *)PTR_DAT_008ded74);
+  DAT_008e3dc0 = FUN_00479700(*(undefined4 *)PTR_DAT_008ded74);
+  iVar4 = 0x74;
+  FUN_00474f24(*(undefined4 *)PTR_DAT_008de520);
+  hdc = (HDC)FUN_00430358();
+  uStackY_40 = 0x8c4532;
+  DAT_008e3dc8 = GetDeviceCaps(hdc,iVar4);
+  FUN_0040acb8(local_18);
+  FUN_00404bc8(*(int *)PTR_DAT_008de520 + 0xe0c,local_18[0]);
+  FUN_0048d6f0(*(undefined4 *)PTR_DAT_008de58c,0x13c);
+  FUN_00479f4c(*(undefined4 *)PTR_DAT_008ded74,CONCAT22(extraout_var,0xfff5));
+  FUN_00479f4c(*(undefined4 *)PTR_DAT_008ded74,0);
+  FUN_00471e68(*(undefined4 *)(*(int *)PTR_DAT_008decb0 + 0x20c),0);
+  *(undefined4 *)(*(int *)PTR_DAT_008de9dc + 0x74) = 0x445c;
+  (**(code **)(**(int **)PTR_DAT_008de704 + 0xec))();
+  FUN_0047408c(*(undefined4 *)PTR_DAT_008deb14,1);
+  FUN_00402cf4();
+  FUN_008a1f9c(*(undefined4 *)PTR_DAT_008de520);
+  FUN_008a1ac4(*(undefined4 *)PTR_DAT_008de520);
+  FUN_00402cf4();
+  piVar3 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"Population");
+  _DAT_008e3dbc = (**(code **)(*piVar3 + 0x58))();
+  iVar4 = FUN_00402c50();
+  if (0 < iVar4) {
+    FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,
+                 "Automatic opening of saved life (.lif) files not supported in this version.  Use Open from the Life manu.  Beginning a new life."
+                 ,"Use Life-Open from the main menu to open a saved life (.lif) file.");
+  }
+  FUN_008a31a8(*(undefined4 *)PTR_DAT_008de520,0);
+  FUN_00403d60(*(undefined4 *)PTR_DAT_008de704);
+  FUN_0064bd38(*(undefined4 *)PTR_DAT_008de43c);
+  FUN_00404e9c(&local_1c,"Real Lives - ",*(undefined4 *)(*(int *)PTR_DAT_008de32c + 0x278));
+  FUN_0048e2e0(*(undefined4 *)PTR_DAT_008de520,local_1c);
+  FUN_008a1370(*(undefined4 *)PTR_DAT_008de520);
+  FUN_008b6064(*(undefined4 *)PTR_DAT_008de520);
+  FUN_0047408c(*(undefined4 *)PTR_DAT_008de688,1);
+  iVar4 = *(int *)(*(int *)PTR_DAT_008de688 + 0x4c);
+  if (SCARRY4(iVar4,1)) {
+    thunk_FUN_00402974(*(int *)PTR_DAT_008de688,iVar4 + 1);
+  }
+  FUN_0048d730(*(undefined4 *)PTR_DAT_008de688);
+  iVar4 = *(int *)(*(int *)PTR_DAT_008de688 + 0x4c);
+  if (SBORROW4(iVar4,1)) {
+    thunk_FUN_00402974(*(int *)PTR_DAT_008de688,iVar4 + -1);
+  }
+  FUN_0048d730(*(undefined4 *)PTR_DAT_008de688);
+  FUN_0047408c(*(undefined4 *)PTR_DAT_008decb0,1);
+  FUN_0047408c(*(undefined4 *)PTR_DAT_008de58c,1);
+  FUN_0047408c(*(undefined4 *)PTR_DAT_008de43c,1);
+  (**(code **)(**(int **)(*(int *)PTR_DAT_008dea04 + 0x368) + 400))
+            (*(int **)(*(int *)PTR_DAT_008dea04 + 0x368),1);
+  (**(code **)(**(int **)(*(int *)PTR_DAT_008dea04 + 0x360) + 400))
+            (*(int **)(*(int *)PTR_DAT_008dea04 + 0x360),1);
+  FUN_0065bffc(*(undefined4 *)PTR_DAT_008de688);
+  FUN_0065a384(*(undefined4 *)PTR_DAT_008decb0);
+  FUN_006e17e0(*(undefined4 *)PTR_DAT_008dea04);
+  cVar2 = FUN_0040a6c8("Tilemaps\\4kmd1.bmp");
+  if (cVar2 == '\0') {
+    (**(code **)(**(int **)(*(int *)PTR_DAT_008de520 + 0x378) + 100))
+              (*(int **)(*(int *)PTR_DAT_008de520 + 0x378),0);
+    (**(code **)(**(int **)(*(int *)PTR_DAT_008de520 + 0x37c) + 100))
+              (*(int **)(*(int *)PTR_DAT_008de520 + 0x37c),0);
+    FUN_00404bc8(*(int *)(*(int *)PTR_DAT_008de520 + 0x378) + 0x80,
+                 "Zoom in feature only available in retail versions");
+    FUN_00404bc8(*(int *)(*(int *)PTR_DAT_008de520 + 0x37c) + 0x80,
+                 "Zoom out feature only available in retail versions");
+  }
+  else {
+    (**(code **)(**(int **)(*(int *)PTR_DAT_008de520 + 0x378) + 100))
+              (*(int **)(*(int *)PTR_DAT_008de520 + 0x378),1);
+    (**(code **)(**(int **)(*(int *)PTR_DAT_008de520 + 0x37c) + 100))
+              (*(int **)(*(int *)PTR_DAT_008de520 + 0x37c),0);
+  }
+  FUN_0047c648(*(undefined4 *)PTR_DAT_008de9dc);
+  if (DAT_008e3dcc != '\0') {
+    FUN_00640e1c(DAT_008e3dc0,DAT_008e3dc4,DAT_008e3dc8);
+  }
+  puVar1 = puStack_2c;
+  *in_FS_OFFSET = uStack_34;
+  puStack_2c = &DAT_008c483b;
+  puStack_30 = (undefined1 *)0x8c4833;
+  FUN_00404b98(&local_1c,2,puVar1);
+  return;
+}
+

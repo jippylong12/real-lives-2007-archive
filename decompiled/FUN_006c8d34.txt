@@ -1,0 +1,639 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_006c8d34(undefined4 param_1,int param_2)
+
+{
+  int *piVar1;
+  int iVar2;
+  float fVar3;
+  float fVar4;
+  int iVar5;
+  uint uVar6;
+  int extraout_EDX;
+  int extraout_EDX_00;
+  uint uVar7;
+  int extraout_EDX_01;
+  int extraout_EDX_02;
+  int extraout_EDX_03;
+  int extraout_EDX_04;
+  float *in_FS_OFFSET;
+  float10 in_ST0;
+  float10 in_ST1;
+  float10 fVar8;
+  float10 fVar9;
+  float10 in_ST2;
+  float10 in_ST3;
+  undefined4 uVar10;
+  char *pcVar11;
+  undefined4 uVar12;
+  char *pcVar13;
+  char *pcVar14;
+  undefined *puVar15;
+  undefined *puVar16;
+  char *pcVar17;
+  undefined4 uVar18;
+  char *pcVar19;
+  undefined4 uVar20;
+  char *pcVar21;
+  undefined2 uVar22;
+  char *pcVar23;
+  char *pcVar24;
+  undefined4 uVar25;
+  undefined4 uVar26;
+  undefined4 uVar27;
+  undefined4 uVar28;
+  undefined4 uVar29;
+  undefined4 uVar30;
+  undefined4 uVar31;
+  undefined4 uVar32;
+  undefined4 uVar33;
+  undefined4 uVar34;
+  undefined4 uVar35;
+  undefined4 uVar36;
+  undefined4 uVar37;
+  undefined4 uVar38;
+  undefined4 uVar39;
+  undefined4 uVar40;
+  undefined4 uVar41;
+  undefined4 uVar42;
+  undefined4 uVar43;
+  undefined4 uVar44;
+  undefined4 uVar45;
+  undefined4 uVar46;
+  undefined4 uVar47;
+  undefined4 uVar48;
+  undefined4 uVar49;
+  undefined4 uVar50;
+  undefined4 uVar51;
+  undefined4 uVar52;
+  undefined4 uVar53;
+  undefined4 uVar54;
+  undefined4 uVar55;
+  undefined4 uVar56;
+  undefined4 uVar57;
+  undefined4 uVar58;
+  undefined4 uVar59;
+  undefined4 uVar60;
+  undefined4 uVar61;
+  undefined4 uVar62;
+  undefined4 uVar63;
+  undefined4 uVar64;
+  undefined4 uVar65;
+  undefined4 uVar66;
+  undefined4 uVar67;
+  undefined4 uVar68;
+  undefined4 uVar69;
+  undefined4 uVar70;
+  undefined4 uVar71;
+  undefined4 uVar72;
+  undefined4 uVar73;
+  undefined4 uVar74;
+  undefined4 uVar75;
+  undefined4 uVar76;
+  undefined4 uVar77;
+  undefined4 uVar78;
+  undefined4 uVar79;
+  undefined4 uVar80;
+  undefined4 uVar81;
+  undefined4 uVar82;
+  undefined4 uVar83;
+  undefined4 uVar84;
+  undefined4 uVar85;
+  undefined4 uVar86;
+  undefined4 uVar87;
+  undefined4 uVar88;
+  undefined4 uVar89;
+  undefined4 uVar90;
+  undefined4 uVar91;
+  undefined4 uVar92;
+  undefined4 uVar93;
+  undefined4 uVar94;
+  undefined4 uVar95;
+  undefined4 uVar96;
+  undefined4 uVar97;
+  undefined4 uVar98;
+  undefined4 uVar99;
+  undefined4 uVar100;
+  undefined4 uVar101;
+  undefined4 uVar102;
+  undefined4 uVar103;
+  undefined4 uVar104;
+  undefined4 uVar105;
+  undefined4 uVar106;
+  undefined4 uVar107;
+  undefined4 uVar108;
+  undefined4 uVar109;
+  undefined4 uVar110;
+  undefined4 local_88;
+  undefined4 local_84;
+  undefined4 local_80;
+  undefined4 local_7c;
+  undefined4 local_78;
+  undefined4 local_74;
+  undefined4 local_70;
+  undefined4 local_6c;
+  undefined4 local_68;
+  undefined4 local_64;
+  undefined4 local_60;
+  undefined4 local_5c;
+  undefined4 local_58;
+  undefined4 local_54;
+  undefined4 local_50;
+  undefined4 local_4c;
+  undefined4 local_48;
+  undefined4 local_44;
+  undefined4 local_40;
+  undefined4 local_3c;
+  undefined4 local_38;
+  undefined4 local_34;
+  undefined4 local_30;
+  undefined4 local_2c;
+  undefined4 uStack_28;
+  float local_24;
+  float local_20;
+  float local_1c;
+  undefined1 *local_18;
+  undefined1 *local_14;
+  int local_10;
+  int local_c;
+  undefined4 local_8;
+  
+  local_14 = &stack0xfffffffc;
+  local_10 = 0x10;
+  do {
+    local_10 = local_10 + -1;
+  } while (local_10 != 0);
+  local_18 = &LAB_006c9b5c;
+  local_1c = *in_FS_OFFSET;
+  *in_FS_OFFSET = (float)&local_1c;
+  local_20 = (float)DAT_008db824;
+  local_24 = (float)DAT_008db828;
+  uStack_28 = DAT_008db82c;
+  local_2c = DAT_008db830;
+  local_30 = DAT_008db834;
+  local_34 = DAT_008db838;
+  local_38 = DAT_008db83c;
+  local_3c = DAT_008db840;
+  local_40 = DAT_008db844;
+  local_44 = DAT_008db848;
+  local_48 = DAT_008db878;
+  local_4c = DAT_008db87c;
+  local_50 = DAT_008db880;
+  local_54 = DAT_008db884;
+  local_58 = DAT_008db888;
+  local_5c = DAT_008db88c;
+  local_60 = DAT_008db890;
+  local_64 = DAT_008db894;
+  local_68 = DAT_008db898;
+  local_6c = DAT_008db89c;
+  local_70 = DAT_008db8cc;
+  local_74 = DAT_008db8d0;
+  local_78 = DAT_008db8d4;
+  local_7c = DAT_008db8d8;
+  local_80 = DAT_008db8dc;
+  local_84 = DAT_008db8e0;
+  local_88 = DAT_008db8e4;
+  local_c = param_2;
+  local_8 = param_1;
+  FUN_0065ee84(param_1,param_2,0,DAT_008dba94,DAT_008dba90,DAT_008dba8c,DAT_008dba88,DAT_008dba84,
+               DAT_008dba80,DAT_008dba7c,DAT_008dba78,DAT_008dba74,DAT_008dba70,DAT_008dba40,
+               DAT_008dba3c,DAT_008dba38,DAT_008dba34,DAT_008dba30,DAT_008dba2c,DAT_008dba28,
+               DAT_008dba24,DAT_008dba20,DAT_008dba1c,DAT_008db9ec,DAT_008db9e8,DAT_008db9e4,
+               DAT_008db9e0,DAT_008db9dc,DAT_008db9d8,DAT_008db9d4,DAT_008db9d0,DAT_008db9cc,
+               DAT_008db9c8,DAT_008db998,DAT_008db994,DAT_008db990,DAT_008db98c,DAT_008db988,
+               DAT_008db984,DAT_008db980,DAT_008db97c,DAT_008db978,DAT_008db974,DAT_008db944,
+               DAT_008db940,DAT_008db93c,DAT_008db938,DAT_008db934,DAT_008db930,DAT_008db92c,
+               DAT_008db928,DAT_008db924,DAT_008db920,DAT_008db8f0,DAT_008db8ec,DAT_008db8e8);
+  local_20 = (float)in_ST0;
+  uVar31 = DAT_008dbabc;
+  uVar32 = DAT_008dbab8;
+  uVar33 = DAT_008dbab4;
+  uVar34 = DAT_008dbab0;
+  uVar35 = DAT_008dbaac;
+  uVar36 = DAT_008dbaa8;
+  uVar37 = DAT_008dbaa4;
+  uVar38 = DAT_008dbaa0;
+  uVar39 = DAT_008dba9c;
+  uVar40 = DAT_008dba98;
+  uVar41 = DAT_008dba68;
+  uVar42 = DAT_008dba64;
+  uVar43 = DAT_008dba60;
+  uVar44 = DAT_008dba5c;
+  uVar45 = DAT_008dba58;
+  uVar46 = DAT_008dba54;
+  uVar47 = DAT_008dba50;
+  uVar48 = DAT_008dba4c;
+  uVar49 = DAT_008dba48;
+  uVar50 = DAT_008dba44;
+  uVar51 = DAT_008dba14;
+  uVar52 = DAT_008dba10;
+  uVar53 = DAT_008dba0c;
+  uVar54 = DAT_008dba08;
+  uVar55 = DAT_008dba04;
+  uVar56 = DAT_008dba00;
+  uVar57 = DAT_008db9fc;
+  uVar58 = DAT_008db9f8;
+  uVar59 = DAT_008db9f4;
+  uVar60 = DAT_008db9f0;
+  uVar61 = DAT_008db9c0;
+  uVar62 = DAT_008db9bc;
+  uVar63 = DAT_008db9b8;
+  uVar64 = DAT_008db9b4;
+  uVar65 = DAT_008db9b0;
+  uVar66 = DAT_008db9ac;
+  uVar67 = DAT_008db9a8;
+  uVar68 = DAT_008db9a4;
+  uVar69 = DAT_008db9a0;
+  uVar70 = DAT_008db99c;
+  uVar71 = DAT_008db96c;
+  uVar72 = DAT_008db968;
+  uVar73 = DAT_008db964;
+  uVar74 = DAT_008db960;
+  uVar75 = DAT_008db95c;
+  uVar76 = DAT_008db958;
+  uVar77 = DAT_008db954;
+  uVar78 = DAT_008db950;
+  uVar79 = DAT_008db94c;
+  uVar80 = DAT_008db948;
+  uVar81 = DAT_008db918;
+  uVar82 = DAT_008db914;
+  uVar83 = DAT_008db910;
+  uVar84 = DAT_008db90c;
+  uVar85 = DAT_008db908;
+  uVar86 = DAT_008db904;
+  uVar87 = DAT_008db900;
+  uVar88 = DAT_008db8fc;
+  uVar89 = DAT_008db8f8;
+  uVar90 = DAT_008db8f4;
+  uVar91 = DAT_008db8c4;
+  uVar92 = DAT_008db8c0;
+  uVar93 = DAT_008db8bc;
+  uVar94 = DAT_008db8b8;
+  uVar95 = DAT_008db8b4;
+  uVar96 = DAT_008db8b0;
+  uVar97 = DAT_008db8ac;
+  uVar98 = DAT_008db8a8;
+  uVar99 = DAT_008db8a4;
+  uVar100 = DAT_008db8a0;
+  uVar101 = DAT_008db870;
+  uVar102 = DAT_008db86c;
+  uVar103 = DAT_008db868;
+  uVar104 = DAT_008db864;
+  uVar105 = DAT_008db860;
+  uVar106 = DAT_008db85c;
+  uVar107 = DAT_008db858;
+  uVar108 = DAT_008db854;
+  uVar109 = DAT_008db850;
+  uVar110 = DAT_008db84c;
+  FUN_0065f990(local_8,local_c);
+  fVar4 = DAT_008dbac0;
+  local_24 = (float)in_ST1;
+  uVar25 = DAT_008dba18;
+  uVar26 = DAT_008db9c4;
+  uVar27 = DAT_008db970;
+  uVar28 = DAT_008db91c;
+  uVar29 = DAT_008db8c8;
+  uVar30 = DAT_008db874;
+  FUN_00660284(local_8,local_c);
+  local_18 = (undefined1 *)(float)in_ST2;
+  if (*(int *)(local_c + 8) == 0) {
+    local_20 = 0.0;
+  }
+  local_1c = (float)((float10)_DAT_006c9b74 /
+                    SQRT(_DAT_006c9b68 + (float10)*(int *)(local_c + 0x72c)));
+  local_20 = (local_20 * local_1c) / _DAT_008db820;
+  local_24 = local_24 * local_1c;
+  if ((local_20 != _DAT_006c9b78) || (*(char *)(local_c + 0x608) != '\0')) {
+    if (*(int *)PTR_DAT_008de32c == local_c) {
+      FUN_00404c0c(&local_10,"You have ");
+      FUN_00404c0c(&local_14,"I have ");
+    }
+    else {
+      FUN_00404f10(&local_10,3);
+      FUN_00404f10(&local_14,3);
+    }
+    if (*(char *)(local_c + 0x620) == '\0') {
+      local_18 = (undefined1 *)((float)local_18 * _DAT_006c9bcc);
+    }
+    else {
+      local_18 = (undefined1 *)((float)local_18 / _DAT_006c9bcc);
+    }
+    fVar3 = _DAT_006c9bcc;
+    if (*(char *)(local_c + 0x7d5) != '\0') {
+      local_24 = local_24 / _DAT_006c9bcc;
+      fVar3 = _DAT_006c9b74;
+    }
+    local_20 = local_20 / fVar3;
+    local_24 = local_24 * _DAT_006c9bcc;
+    if (*(char *)(local_c + 0x608) == '\0') {
+      FUN_00403384();
+      if (in_ST3 < (float10)local_20 / (float10)_DAT_006c9cd8) {
+        DAT_008e0e04 = *(int *)(local_c + 0x618);
+        DAT_008e0e08 = *(int *)(local_c + 0x72c);
+        iVar5 = FUN_00402dbc();
+        if (iVar5 >> 0x1f != extraout_EDX_03) {
+          iVar5 = thunk_FUN_00402974();
+        }
+        *(int *)(local_c + 0x618) = iVar5;
+        fVar8 = (float10)*(int *)(local_c + 0x72c) / _DAT_006c9bd0;
+        iVar5 = FUN_00402dbc();
+        if (iVar5 >> 0x1f != extraout_EDX_04) {
+          iVar5 = thunk_FUN_00402974();
+        }
+        *(int *)(local_c + 0x72c) = iVar5;
+        uVar6 = DAT_008e0e04 - *(int *)(*(int *)PTR_DAT_008de32c + 0x618);
+        if (SBORROW4(DAT_008e0e04,*(int *)(*(int *)PTR_DAT_008de32c + 0x618))) {
+          uVar6 = thunk_FUN_00402974();
+        }
+        uVar7 = (int)uVar6 >> 0x1f;
+        iVar5 = (uVar6 ^ uVar7) - uVar7;
+        if (SBORROW4(uVar6 ^ uVar7,uVar7)) {
+          iVar5 = thunk_FUN_00402974();
+        }
+        piVar1 = (int *)(local_c + 0xac);
+        iVar2 = *piVar1;
+        *piVar1 = *piVar1 + iVar5;
+        if (SCARRY4(iVar2,iVar5)) {
+          thunk_FUN_00402974();
+        }
+        uVar6 = DAT_008e0e08 - *(int *)(*(int *)PTR_DAT_008de32c + 0x72c);
+        if (SBORROW4(DAT_008e0e08,*(int *)(*(int *)PTR_DAT_008de32c + 0x72c))) {
+          uVar6 = thunk_FUN_00402974();
+        }
+        uVar7 = (int)uVar6 >> 0x1f;
+        iVar5 = (uVar6 ^ uVar7) - uVar7;
+        if (SBORROW4(uVar6 ^ uVar7,uVar7)) {
+          iVar5 = thunk_FUN_00402974();
+        }
+        piVar1 = (int *)(local_c + 0xb0);
+        iVar2 = *piVar1;
+        *piVar1 = *piVar1 + iVar5;
+        if (SCARRY4(iVar2,iVar5)) {
+          thunk_FUN_00402974();
+        }
+        FUN_00403384();
+        if ((float10)local_24 / (_DAT_006c9b68 + (float10)local_20 * (float10)_DAT_008db820) <=
+            fVar8) {
+          if (*(char *)(local_c + 0xc) == '\0') {
+            FUN_0040c0a0("###,###,##0",&local_80);
+            FUN_00404f10(&local_7c,0xb);
+            uVar20 = local_7c;
+            FUN_00404e9c(&local_84,local_10,"developed rheumatic heart disease.");
+            FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_84,uVar20);
+            if (*(int *)PTR_DAT_008de32c == local_c) {
+              FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"I have rheumatic heart disease.");
+            }
+            else {
+              FUN_00404e9c(&local_88,local_14,"rheumatic heart disease.");
+              FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_88);
+            }
+          }
+          *(undefined1 *)(local_c + 0x608) = 1;
+        }
+        else {
+          *(undefined4 *)(local_c + 0x618) = 0;
+          if (*(char *)(local_c + 0xc) == '\0') {
+            pcVar24 = "www.luhs.org/health/topics/cardiac/rheumat.htm";
+            pcVar23 = 
+            "Rheumatic heart disease is damage to the heart valves caused by rheumatic fever. Rheumatic fever is a complication of untreated strep throat.\r\rAbout 1 in every "
+            ;
+            FUN_0040c0a0("###,###,##0",&local_60);
+            uVar22 = (undefined2)local_60;
+            pcVar21 = " people in your ";
+            uVar20 = *(undefined4 *)(local_c + 0x660);
+            pcVar19 = "\'s age group, sex, and socio-economic class in ";
+            pcVar17 = " develops rheumatic heart disease each year.";
+            puVar16 = &DAT_006c9d84;
+            puVar15 = &DAT_006c9d84;
+            pcVar14 = 
+            "Calculated estimate based on sources: Global Health Statistics by Christopher J. L. Murray and Alan D. Lopez, (c) 1996 World Health Organization "
+            ;
+            pcVar13 = "and Loyola University Health System, ";
+            uVar18 = DAT_008e0e0c;
+            FUN_00404f10(&local_5c,0xb);
+            pcVar11 = "died at age ";
+            iVar5 = local_10;
+            uVar12 = local_5c;
+            FUN_0040a09c(*(undefined4 *)(local_c + 8),&local_68);
+            uVar10 = local_68;
+            FUN_00404f10(&local_64,4);
+            FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_64,
+                         " from heart attack caused by rheumatic heart disease.",uVar10,pcVar11,
+                         iVar5,uVar12,pcVar13,pcVar14,puVar15,puVar16,pcVar17,uVar18,pcVar19,uVar20,
+                         pcVar21,uVar22,pcVar23,pcVar24);
+            if (*(int *)PTR_DAT_008de32c == local_c) {
+              FUN_0040a09c(*(undefined4 *)(local_c + 8),&local_70);
+              FUN_00404f10(&local_6c,3);
+              FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_6c);
+            }
+            else {
+              FUN_0040a09c(*(undefined4 *)(local_c + 8),&local_78);
+              FUN_00404f10(&local_74,4);
+              FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_74);
+            }
+          }
+          FUN_00793c54(local_c);
+        }
+      }
+    }
+    else {
+      if (*(char *)(local_c + 0x620) == '\0') {
+        DAT_008e0e04 = *(int *)(local_c + 0x618);
+        DAT_008e0e08 = *(int *)(local_c + 0x72c);
+        fVar8 = (float10)*(int *)(local_c + 0x618) / _DAT_006c9be8;
+        iVar5 = FUN_00402dbc();
+        if (iVar5 >> 0x1f != extraout_EDX_01) {
+          iVar5 = thunk_FUN_00402974();
+        }
+        *(int *)(local_c + 0x618) = iVar5;
+        fVar9 = (float10)*(int *)(local_c + 0x72c) / _DAT_006c9bd0;
+        iVar5 = FUN_00402dbc();
+        if (iVar5 >> 0x1f != extraout_EDX_02) {
+          iVar5 = thunk_FUN_00402974();
+        }
+        *(int *)(local_c + 0x72c) = iVar5;
+        uVar6 = DAT_008e0e04 - *(int *)(*(int *)PTR_DAT_008de32c + 0x618);
+        if (SBORROW4(DAT_008e0e04,*(int *)(*(int *)PTR_DAT_008de32c + 0x618))) {
+          uVar6 = thunk_FUN_00402974();
+        }
+        uVar7 = (int)uVar6 >> 0x1f;
+        iVar5 = (uVar6 ^ uVar7) - uVar7;
+        if (SBORROW4(uVar6 ^ uVar7,uVar7)) {
+          iVar5 = thunk_FUN_00402974();
+        }
+        piVar1 = (int *)(local_c + 0xac);
+        iVar2 = *piVar1;
+        *piVar1 = *piVar1 + iVar5;
+        if (SCARRY4(iVar2,iVar5)) {
+          thunk_FUN_00402974();
+        }
+        uVar6 = DAT_008e0e08 - *(int *)(*(int *)PTR_DAT_008de32c + 0x72c);
+        if (SBORROW4(DAT_008e0e08,*(int *)(*(int *)PTR_DAT_008de32c + 0x72c))) {
+          uVar6 = thunk_FUN_00402974();
+        }
+        uVar7 = (int)uVar6 >> 0x1f;
+        iVar5 = (uVar6 ^ uVar7) - uVar7;
+        if (SBORROW4(uVar6 ^ uVar7,uVar7)) {
+          iVar5 = thunk_FUN_00402974();
+        }
+        piVar1 = (int *)(local_c + 0xb0);
+        iVar2 = *piVar1;
+        *piVar1 = *piVar1 + iVar5;
+        if (SCARRY4(iVar2,iVar5)) {
+          thunk_FUN_00402974();
+        }
+      }
+      else {
+        DAT_008e0e04 = *(int *)(local_c + 0x618);
+        DAT_008e0e08 = *(int *)(local_c + 0x72c);
+        fVar8 = (float10)*(int *)(local_c + 0x618) / _DAT_006c9bd0;
+        iVar5 = FUN_00402dbc();
+        if (iVar5 >> 0x1f != extraout_EDX) {
+          iVar5 = thunk_FUN_00402974();
+        }
+        *(int *)(local_c + 0x618) = iVar5;
+        fVar9 = (float10)*(int *)(local_c + 0x72c) / _DAT_006c9bdc;
+        iVar5 = FUN_00402dbc();
+        if (iVar5 >> 0x1f != extraout_EDX_00) {
+          iVar5 = thunk_FUN_00402974();
+        }
+        *(int *)(local_c + 0x72c) = iVar5;
+        uVar6 = DAT_008e0e04 - *(int *)(*(int *)PTR_DAT_008de32c + 0x618);
+        if (SBORROW4(DAT_008e0e04,*(int *)(*(int *)PTR_DAT_008de32c + 0x618))) {
+          uVar6 = thunk_FUN_00402974();
+        }
+        uVar7 = (int)uVar6 >> 0x1f;
+        iVar5 = (uVar6 ^ uVar7) - uVar7;
+        if (SBORROW4(uVar6 ^ uVar7,uVar7)) {
+          iVar5 = thunk_FUN_00402974();
+        }
+        piVar1 = (int *)(local_c + 0xac);
+        iVar2 = *piVar1;
+        *piVar1 = *piVar1 + iVar5;
+        if (SCARRY4(iVar2,iVar5)) {
+          thunk_FUN_00402974();
+        }
+        uVar6 = DAT_008e0e08 - *(int *)(*(int *)PTR_DAT_008de32c + 0x72c);
+        if (SBORROW4(DAT_008e0e08,*(int *)(*(int *)PTR_DAT_008de32c + 0x72c))) {
+          uVar6 = thunk_FUN_00402974();
+        }
+        uVar7 = (int)uVar6 >> 0x1f;
+        iVar5 = (uVar6 ^ uVar7) - uVar7;
+        if (SBORROW4(uVar6 ^ uVar7,uVar7)) {
+          iVar5 = thunk_FUN_00402974();
+        }
+        piVar1 = (int *)(local_c + 0xb0);
+        iVar2 = *piVar1;
+        *piVar1 = *piVar1 + iVar5;
+        if (SCARRY4(iVar2,iVar5)) {
+          thunk_FUN_00402974();
+        }
+      }
+      FUN_00403384();
+      if ((float10)local_24 / (_DAT_006c9b68 + (float10)local_20 * (float10)_DAT_008db820) <= fVar9)
+      {
+        FUN_00403384();
+        if ((((float10)(float)local_18 < fVar8) && ((float)local_18 < _DAT_006c9f0c)) ||
+           ((FUN_00403384(), in_ST3 < (float10)_DAT_006c9f0c / (float10)(float)local_18 &&
+            (_DAT_006c9f0c < (float)local_18)))) {
+          *(undefined1 *)(local_c + 0x608) = 0;
+          piVar1 = (int *)(local_c + 0x618);
+          iVar5 = *piVar1;
+          *piVar1 = *piVar1 + *(int *)(local_c + 0xac);
+          if (SCARRY4(iVar5,*(int *)(local_c + 0xac))) {
+            thunk_FUN_00402974();
+          }
+          *(undefined4 *)(local_c + 0xac) = 0;
+          piVar1 = (int *)(local_c + 0x72c);
+          iVar5 = *piVar1;
+          *piVar1 = *piVar1 + *(int *)(local_c + 0xb0);
+          if (SCARRY4(iVar5,*(int *)(local_c + 0xb0))) {
+            thunk_FUN_00402974();
+          }
+          *(undefined4 *)(local_c + 0xb0) = 0;
+          if (100 < *(int *)(local_c + 0x618)) {
+            *(undefined4 *)(local_c + 0x618) = 100;
+          }
+          if (*(char *)(local_c + 0xc) == '\0') {
+            FUN_0040c0a0("###,###,##0",&local_50);
+            FUN_00404f10(&local_4c,0xb);
+            uVar20 = local_4c;
+            FUN_00404e9c(&local_54,local_10,"been cured of rheumatic heart disease.");
+            FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_54,uVar20);
+            FUN_00404e9c(&local_58,local_14,"been cured of rheumatic heart disease.");
+            FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_58);
+          }
+        }
+      }
+      else {
+        *(undefined4 *)(local_c + 0x618) = 0;
+        if (*(char *)(local_c + 0xc) == '\0') {
+          pcVar24 = "www.luhs.org/health/topics/cardiac/rheumat.htm";
+          pcVar23 = 
+          "Rheumatic heart disease is damage to the heart valves caused by rheumatic fever. Rheumatic fever is a complication of untreated strep throat.\r\rAbout 1 in every "
+          ;
+          FUN_0040c0a0("###,###,##0",&local_30);
+          uVar22 = (undefined2)local_30;
+          pcVar21 = " people in your ";
+          uVar20 = *(undefined4 *)(local_c + 0x660);
+          pcVar19 = "\'s age group, sex, and socio-economic class in ";
+          pcVar17 = " develops rheumatic heart disease each year.";
+          puVar16 = &DAT_006c9d84;
+          puVar15 = &DAT_006c9d84;
+          pcVar14 = 
+          "Calculated estimate based on sources: Global Health Statistics by Christopher J. L. Murray and Alan D. Lopez, (c) 1996 World Health Organization "
+          ;
+          pcVar13 = "and Loyola University Health System, ";
+          uVar18 = DAT_008e0e0c;
+          FUN_00404f10(&local_2c,0xb);
+          pcVar11 = "died at age ";
+          iVar5 = local_10;
+          uVar12 = local_2c;
+          FUN_0040a09c(*(undefined4 *)(local_c + 8),&local_38);
+          uVar10 = local_38;
+          FUN_00404f10(&local_34,4);
+          FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,local_34,
+                       " from a heart attack caused by rheumatic heart disease.",uVar10,pcVar11,
+                       iVar5,uVar12,pcVar13,pcVar14,puVar15,puVar16,pcVar17,uVar18,pcVar19,uVar20,
+                       pcVar21,uVar22,pcVar23,pcVar24);
+          if (*(int *)PTR_DAT_008de32c == local_c) {
+            FUN_0040a09c(*(undefined4 *)(local_c + 8),&local_40);
+            FUN_00404f10(&local_3c,3);
+            FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_3c);
+          }
+          else {
+            FUN_0040a09c(*(undefined4 *)(local_c + 8),&local_48);
+            FUN_00404f10(&local_44,4);
+            FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,local_44);
+          }
+        }
+        FUN_00793c54(local_c);
+      }
+    }
+    if (100 < *(int *)(local_c + 0x618)) {
+      *(undefined4 *)(local_c + 0x618) = 100;
+    }
+    if (*(int *)(local_c + 0x618) < 0) {
+      *(undefined4 *)(local_c + 0x618) = 0;
+    }
+    if (100 < *(int *)(local_c + 0x72c)) {
+      *(undefined4 *)(local_c + 0x72c) = 100;
+    }
+    if (*(int *)(local_c + 0x72c) < 0) {
+      *(undefined4 *)(local_c + 0x72c) = 0;
+    }
+  }
+  *in_FS_OFFSET = fVar4;
+  FUN_00404b98(&local_88,0x18,uVar25,&LAB_006c9b63,uVar26,uVar27,uVar28,uVar29,uVar30,uVar31,uVar32,
+               uVar33,uVar34,uVar35,uVar36,uVar37,uVar38,uVar39,uVar40,uVar41,uVar42,uVar43,uVar44,
+               uVar45,uVar46,uVar47,uVar48,uVar49,uVar50,uVar51,uVar52,uVar53,uVar54,uVar55,uVar56,
+               uVar57,uVar58,uVar59,uVar60,uVar61,uVar62,uVar63,uVar64,uVar65,uVar66,uVar67,uVar68,
+               uVar69,uVar70,uVar71,uVar72,uVar73,uVar74,uVar75,uVar76,uVar77,uVar78,uVar79,uVar80,
+               uVar81,uVar82,uVar83,uVar84,uVar85,uVar86,uVar87,uVar88,uVar89,uVar90,uVar91,uVar92,
+               uVar93,uVar94,uVar95,uVar96,uVar97,uVar98,uVar99,uVar100,uVar101,uVar102,uVar103,
+               uVar104,uVar105,uVar106,uVar107,uVar108,uVar109,uVar110);
+  FUN_00404b98(&local_14,2);
+  return;
+}
+

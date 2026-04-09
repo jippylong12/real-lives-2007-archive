@@ -1,0 +1,284 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_00837ccc(void)
+
+{
+  float fVar1;
+  longlong lVar2;
+  int iVar3;
+  int iVar4;
+  uint uVar5;
+  uint extraout_EDX;
+  int extraout_EDX_00;
+  uint extraout_EDX_01;
+  int extraout_EDX_02;
+  uint extraout_EDX_03;
+  int extraout_EDX_04;
+  uint extraout_EDX_05;
+  int extraout_EDX_06;
+  float10 in_ST0;
+  
+  FUN_00404bc8(&DAT_008e0e80,"Almaty (Alma-Ata)");
+  FUN_00404bc8(&DAT_008e0e84,"Almaty (Alma-Ata)");
+  DAT_008e0e88 = 0x66666666;
+  DAT_008e0e8c = 0x4045a666;
+  DAT_008e0e90 = 0;
+  DAT_008e0e94 = 0x40534000;
+  DAT_008e0e98 = 0;
+  DAT_008e0e99 = 0;
+  FUN_00404bc8(&DAT_008e0ea8,"Aqmola");
+  FUN_00404bc8(&DAT_008e0eac,"Aqmola");
+  _DAT_008e0eb0 = 0x9999999a;
+  _DAT_008e0eb4 = 0x40499999;
+  _DAT_008e0eb8 = 0x66666666;
+  _DAT_008e0ebc = 0x4051c666;
+  DAT_008e0ec0 = 0;
+  DAT_008e0ec1 = 0;
+  FUN_00404bc8(&DAT_008e0ed0,&DAT_008385cc);
+  FUN_00404bc8(&DAT_008e0ed4,&DAT_008385cc);
+  _DAT_008e0ed8 = 0;
+  _DAT_008e0edc = 0x40490000;
+  _DAT_008e0ee0 = 0;
+  _DAT_008e0ee4 = 0x404c8000;
+  DAT_008e0ee8 = 0;
+  DAT_008e0ee9 = 0;
+  FUN_00404bc8(&DAT_008e0ef8,"Atyrau");
+  FUN_00404bc8(&DAT_008e0efc,"Atyrau");
+  _DAT_008e0f00 = 0xcccccccd;
+  _DAT_008e0f04 = 0x40478ccc;
+  _DAT_008e0f08 = 0x33333333;
+  _DAT_008e0f0c = 0x4049f333;
+  DAT_008e0f10 = 0;
+  DAT_008e0f11 = 0;
+  FUN_00404bc8(&DAT_008e0f20,&DAT_008385ec);
+  FUN_00404bc8(&DAT_008e0f24,"Batys Qazaqstan");
+  _DAT_008e0f28 = 0x9999999a;
+  _DAT_008e0f2c = 0x40499999;
+  _DAT_008e0f30 = 0x66666666;
+  _DAT_008e0f34 = 0x4049a666;
+  DAT_008e0f38 = 0;
+  DAT_008e0f39 = 0;
+  FUN_00404bc8(&DAT_008e0f48,&DAT_00838614);
+  FUN_00404bc8(&DAT_008e0f4c,&DAT_00838614);
+  _DAT_008e0f50 = 0x33333333;
+  _DAT_008e0f54 = 0x404ab333;
+  _DAT_008e0f58 = 0;
+  _DAT_008e0f5c = 0x4051a000;
+  DAT_008e0f60 = 0;
+  DAT_008e0f61 = 0;
+  FUN_00404bc8(&DAT_008e0f70,"Aqtau");
+  FUN_00404bc8(&DAT_008e0f74,"Mangghystau");
+  _DAT_008e0f78 = 0x9999999a;
+  _DAT_008e0f7c = 0x4045d999;
+  _DAT_008e0f80 = 0xcccccccd;
+  _DAT_008e0f84 = 0x40498ccc;
+  DAT_008e0f88 = 0;
+  DAT_008e0f89 = 0;
+  FUN_00404bc8(&DAT_008e0f98,"Shymkent");
+  FUN_00404bc8(&DAT_008e0f9c,&DAT_00838660);
+  _DAT_008e0fa0 = 0x33333333;
+  _DAT_008e0fa4 = 0x40453333;
+  _DAT_008e0fa8 = 0;
+  _DAT_008e0fac = 0x40516000;
+  DAT_008e0fb0 = 0;
+  DAT_008e0fb1 = 0;
+  FUN_00404bc8(&DAT_008e0fc0,"Pavlodar");
+  FUN_00404bc8(&DAT_008e0fc4,"Pavlodar");
+  _DAT_008e0fc8 = 0x9999999a;
+  _DAT_008e0fcc = 0x404a1999;
+  _DAT_008e0fd0 = 0;
+  _DAT_008e0fd4 = 0x40534000;
+  DAT_008e0fd8 = 0;
+  DAT_008e0fd9 = 0;
+  FUN_00404bc8(&DAT_008e0fe8,"Qaraghandy");
+  FUN_00404bc8(&DAT_008e0fec,"Qaraghandy");
+  _DAT_008e0ff0 = 0;
+  _DAT_008e0ff4 = 0x40498000;
+  _DAT_008e0ff8 = 0;
+  _DAT_008e0ffc = 0x40524000;
+  DAT_008e1000 = 0;
+  DAT_008e1001 = 0;
+  FUN_00404bc8(&DAT_008e1010,"Qostanay");
+  FUN_00404bc8(&DAT_008e1014,"Qostanay");
+  _DAT_008e1018 = 0x9999999a;
+  _DAT_008e101c = 0x404a9999;
+  _DAT_008e1020 = 0x9999999a;
+  _DAT_008e1024 = 0x404f9999;
+  DAT_008e1028 = 0;
+  DAT_008e1029 = 0;
+  FUN_00404bc8(&DAT_008e1038,"Qyzylorda");
+  FUN_00404bc8(&DAT_008e103c,"Qyzylorda");
+  _DAT_008e1040 = 0x66666666;
+  _DAT_008e1044 = 0x40466666;
+  _DAT_008e1048 = 0x66666666;
+  _DAT_008e104c = 0x40506666;
+  DAT_008e1050 = 0;
+  DAT_008e1051 = 0;
+  FUN_00404bc8(&DAT_008e1060,"Semey");
+  FUN_00404bc8(&DAT_008e1064,"Semey");
+  _DAT_008e1068 = 0;
+  _DAT_008e106c = 0x40494000;
+  _DAT_008e1070 = 0x66666666;
+  _DAT_008e1074 = 0x40540666;
+  DAT_008e1078 = 0;
+  DAT_008e10a1 = 0;
+  FUN_00404bc8(&DAT_008e1088,"Almaty (Alma-Ata)");
+  FUN_00404bc8(&DAT_008e108c,"Almaty (Alma-Ata)");
+  _DAT_008e1090 = 0x66666666;
+  _DAT_008e1094 = 0x4045a666;
+  _DAT_008e1098 = 0;
+  _DAT_008e109c = 0x40534000;
+  DAT_008e10a0 = 0;
+  DAT_008e10a1 = 0;
+  FUN_00404bc8(&DAT_008e10b0,"Petropavl");
+  FUN_00404bc8(&DAT_008e10b4,&DAT_008386f0);
+  _DAT_008e10b8 = 0;
+  _DAT_008e10bc = 0x404b8000;
+  _DAT_008e10c0 = 0;
+  _DAT_008e10c4 = 0x40514000;
+  DAT_008e10c8 = 0;
+  DAT_008e10c9 = 0;
+  FUN_00404bc8(&DAT_008e10d8,"Taldyqorghan");
+  FUN_00404bc8(&DAT_008e10dc,"Taldyqorghan");
+  _DAT_008e10e0 = 0;
+  _DAT_008e10e4 = 0x40468000;
+  _DAT_008e10e8 = 0x33333333;
+  _DAT_008e10ec = 0x40539333;
+  DAT_008e10f0 = 0;
+  DAT_008e10f1 = 0;
+  FUN_00404bc8(&DAT_008e1100,"Arqalyq");
+  FUN_00404bc8(&DAT_008e1104,"Torghay");
+  _DAT_008e1108 = 0x66666666;
+  _DAT_008e110c = 0x40492666;
+  _DAT_008e1110 = 0x33333333;
+  _DAT_008e1114 = 0x4050b333;
+  DAT_008e1118 = 0;
+  DAT_008e1119 = 0;
+  FUN_00404bc8(&DAT_008e1128,"Zhambyl (Aullye-Alta)");
+  FUN_00404bc8(&DAT_008e112c,"Zhambyl");
+  _DAT_008e1130 = 0x66666666;
+  _DAT_008e1134 = 0x40456666;
+  _DAT_008e1138 = 0xcccccccd;
+  _DAT_008e113c = 0x4051cccc;
+  DAT_008e1140 = 0;
+  DAT_008e1141 = 0;
+  FUN_00404bc8(&DAT_008e1150,"Zhezkazghan");
+  FUN_00404bc8(&DAT_008e1154,"Zhezkazghan");
+  _DAT_008e1158 = 0x33333333;
+  _DAT_008e115c = 0x4047f333;
+  _DAT_008e1160 = 0x66666666;
+  _DAT_008e1164 = 0x4050e666;
+  DAT_008e1168 = 0;
+  DAT_008e1169 = 0;
+  FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x708,"Province");
+  DAT_008e3d60 = 0x13;
+  iVar3 = FUN_00403368(0x13);
+  iVar4 = iVar3 + 1;
+  if (SCARRY4(iVar3,1)) {
+    iVar4 = thunk_FUN_00402974();
+  }
+  iVar3 = *(int *)PTR_DAT_008de32c + 0x54;
+  uVar5 = iVar4 - 1;
+  DAT_008e3d64 = iVar4;
+  if (299 < uVar5) {
+    iVar3 = thunk_FUN_00402974(iVar3);
+    uVar5 = extraout_EDX;
+  }
+  lVar2 = (longlong)(int)(uVar5 + 1) * 5;
+  iVar4 = (int)lVar2;
+  if (iVar4 != lVar2) {
+    iVar3 = thunk_FUN_00402974();
+    iVar4 = extraout_EDX_00;
+  }
+  FUN_00404bc8(iVar3,*(undefined4 *)(&DAT_008e0e58 + iVar4 * 8));
+  iVar3 = *(int *)PTR_DAT_008de32c + 0x718;
+  uVar5 = DAT_008e3d64 - 1;
+  if (299 < uVar5) {
+    iVar3 = thunk_FUN_00402974(iVar3);
+    uVar5 = extraout_EDX_01;
+  }
+  lVar2 = (longlong)(int)(uVar5 + 1) * 5;
+  iVar4 = (int)lVar2;
+  if (iVar4 != lVar2) {
+    iVar3 = thunk_FUN_00402974();
+    iVar4 = extraout_EDX_02;
+  }
+  FUN_00404bc8(iVar3,(&DAT_008e0e5c)[iVar4 * 2]);
+  iVar3 = *(int *)PTR_DAT_008de32c;
+  uVar5 = DAT_008e3d64 - 1;
+  if (299 < uVar5) {
+    iVar3 = thunk_FUN_00402974();
+    uVar5 = extraout_EDX_03;
+  }
+  lVar2 = (longlong)(int)(uVar5 + 1) * 5;
+  iVar4 = (int)lVar2;
+  if (iVar4 != lVar2) {
+    iVar3 = thunk_FUN_00402974();
+    iVar4 = extraout_EDX_04;
+  }
+  *(undefined4 *)(iVar3 + 0x6a0) = *(undefined4 *)(&DAT_008e0e60 + iVar4 * 8);
+  *(undefined4 *)(iVar3 + 0x6a4) = (&DAT_008e0e64)[iVar4 * 2];
+  iVar3 = *(int *)PTR_DAT_008de32c;
+  uVar5 = DAT_008e3d64 - 1;
+  if (299 < uVar5) {
+    iVar3 = thunk_FUN_00402974();
+    uVar5 = extraout_EDX_05;
+  }
+  lVar2 = (longlong)(int)(uVar5 + 1) * 5;
+  iVar4 = (int)lVar2;
+  if (iVar4 != lVar2) {
+    iVar3 = thunk_FUN_00402974();
+    iVar4 = extraout_EDX_06;
+  }
+  *(undefined4 *)(iVar3 + 0x6b8) = *(undefined4 *)(&DAT_008e0e68 + iVar4 * 8);
+  *(undefined4 *)(iVar3 + 0x6bc) = (&DAT_008e0e6c)[iVar4 * 2];
+  uVar5 = DAT_008e3d64 - 1;
+  if (299 < uVar5) {
+    uVar5 = thunk_FUN_00402974();
+  }
+  lVar2 = (longlong)(int)(uVar5 + 1) * 5;
+  iVar3 = (int)lVar2;
+  if (iVar3 != lVar2) {
+    iVar3 = thunk_FUN_00402974();
+  }
+  *(undefined *)(*(int *)PTR_DAT_008de32c + 0x738) = (&DAT_008e0e70)[iVar3 * 8];
+  uVar5 = DAT_008e3d64 - 1;
+  if (299 < uVar5) {
+    uVar5 = thunk_FUN_00402974();
+  }
+  lVar2 = (longlong)(int)(uVar5 + 1) * 5;
+  iVar3 = (int)lVar2;
+  if (iVar3 != lVar2) {
+    iVar3 = thunk_FUN_00402974();
+  }
+  *(undefined *)(*(int *)PTR_DAT_008de32c + 0xe4) = (&DAT_008e0e71)[iVar3 * 8];
+  FUN_0079bcdc(*(undefined4 *)PTR_DAT_008de32c);
+  FUN_007a0d64(*(undefined4 *)PTR_DAT_008de32c);
+  FUN_00403384();
+  fVar1 = (float)in_ST0;
+  if (_DAT_00838794 <= (float10)fVar1) {
+    if (_DAT_008387cc <= fVar1) {
+      if (_DAT_008387f8 <= (float10)fVar1) {
+        if ((float10)fVar1 < _DAT_00838828) {
+          FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x698,"Ukrainian");
+          FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x71c,"Russian Orthodox");
+        }
+      }
+      else {
+        FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x698,"German");
+        FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x71c,"Christian");
+      }
+    }
+    else {
+      FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x698,"Kazakh");
+      FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x71c,"Sunni Muslim");
+    }
+  }
+  else {
+    FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x698,"Russian");
+    FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x71c,"Russian Orthodox");
+  }
+  return;
+}
+

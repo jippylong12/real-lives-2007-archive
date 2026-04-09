@@ -1,0 +1,32 @@
+
+void FUN_004cf354(int *param_1,char param_2)
+
+{
+  int iVar1;
+  char cVar2;
+  char local_9;
+  
+  cVar2 = FUN_004b88b0(param_1);
+  if (cVar2 == '\0') {
+    FUN_004bc200(param_1,param_2);
+  }
+  else {
+    FUN_004bc324(param_1);
+    if ((char)param_1[0x2a] != param_2) {
+      (**(code **)(*param_1 + 0x264))();
+      iVar1 = param_1[0x5e];
+      thunk_FUN_004c2a00();
+      local_9 = (char)((uint)iVar1 >> 0x18);
+      if (local_9 == '\0') {
+        FUN_004ceeb0(param_1);
+      }
+      else {
+        FUN_004ceda4(param_1);
+      }
+      FUN_004bc200(param_1,local_9);
+    }
+    FUN_004bb2e8(param_1);
+  }
+  return;
+}
+

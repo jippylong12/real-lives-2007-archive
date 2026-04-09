@@ -1,0 +1,64 @@
+
+void FUN_0049483c(int *param_1,int param_2)
+
+{
+  HCURSOR hCursor;
+  HWND pHVar1;
+  HWND pHVar2;
+  undefined4 uVar3;
+  undefined1 local_24 [8];
+  tagPOINT local_1c;
+  int local_14;
+  short local_e;
+  int local_c;
+  int *local_8;
+  
+  local_c = param_2;
+  local_8 = param_1;
+  if (*(int *)(param_2 + 4) == param_1[0x60]) {
+    if (*(short *)(param_2 + 8) == -2) {
+      if ((*(short *)(param_2 + 10) == 0x201) && (*(int *)(*(int *)PTR_DAT_008de9dc + 0x30) != 0)) {
+        pHVar1 = GetLastActivePopup(*(HWND *)(*(int *)PTR_DAT_008de9dc + 0x30));
+        pHVar2 = GetForegroundWindow();
+        if (pHVar1 != pHVar2) {
+          FUN_0047bf80(*(undefined4 *)PTR_DAT_008de9dc);
+          return;
+        }
+      }
+    }
+    else if (*(short *)(param_2 + 8) == 1) {
+      local_e = *(short *)(*(int *)PTR_DAT_008ded74 + 0x44);
+      if (local_e == 0) {
+        GetCursorPos(&local_1c);
+        uVar3 = 0;
+        FUN_0048dc00(local_8,&local_1c,local_24,0);
+        local_14 = FUN_00493728(local_8,local_24,0,uVar3);
+        if (local_14 != 0) {
+          if ((*(byte *)(local_14 + 0x1c) & 0x10) == 0) {
+            local_e = *(short *)(local_14 + 0x78);
+          }
+          else {
+            local_e = -2;
+          }
+        }
+        if (local_e == 0) {
+          if ((*(byte *)(local_8 + 7) & 0x10) == 0) {
+            local_e = (short)local_8[0x1e];
+          }
+          else {
+            local_e = -2;
+          }
+        }
+      }
+      if (local_e != 0) {
+        hCursor = (HCURSOR)FUN_00479ef0(*(undefined4 *)PTR_DAT_008ded74,(int)local_e);
+        SetCursor(hCursor);
+        *(undefined4 *)(local_c + 0xc) = 1;
+        return;
+      }
+    }
+  }
+  (**(code **)(*local_8 + -0x10))(local_8,local_c);
+  return;
+}
+

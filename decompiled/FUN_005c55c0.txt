@@ -1,0 +1,22 @@
+
+void FUN_005c55c0(int param_1)
+
+{
+  char cVar1;
+  undefined1 local_1010 [12];
+  int iStack_1004;
+  
+  if ((*(char *)(param_1 + 0x21d) == '\0') && (*(char *)(param_1 + 0x21f) == '\0')) {
+    iStack_1004 = param_1;
+    FUN_005c483c(param_1,local_1010);
+    cVar1 = FUN_005a7c4c(*(undefined4 *)(param_1 + 0x108));
+    if ((cVar1 == '\0') && (cVar1 = FUN_005ac9bc(param_1), cVar1 == '\0')) {
+      return;
+    }
+    FUN_005ac918(param_1);
+    FUN_005be2b0(param_1);
+    FUN_005c4910(param_1,local_1010,1,1);
+  }
+  return;
+}
+

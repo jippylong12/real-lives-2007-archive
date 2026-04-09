@@ -1,0 +1,11 @@
+
+void FUN_005820d8(int param_1,int param_2,undefined4 param_3)
+
+{
+  if (*(int *)(*(int *)(param_1 + 0x250) + 8) <= param_2) {
+    FUN_00420f5c(*(int *)(param_1 + 0x250),param_2 + 1);
+  }
+  FUN_00420e3c(*(undefined4 *)(param_1 + 0x250),param_2,param_3);
+  return;
+}
+

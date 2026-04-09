@@ -1,0 +1,21 @@
+
+LRESULT FUN_004d68c0(void)
+
+{
+  LPARAM lParam;
+  HWND hWnd;
+  LRESULT LVar1;
+  int in_stack_00000004;
+  UINT Msg;
+  WPARAM wParam;
+  tagPOINT local_10;
+  
+  GetCaretPos(&local_10);
+  lParam = FUN_004081a4((undefined2)local_10.x,(undefined2)local_10.y);
+  wParam = 0;
+  Msg = 0xd7;
+  hWnd = (HWND)FUN_00496bd0(*(undefined4 *)(in_stack_00000004 + -4));
+  LVar1 = SendMessageA(hWnd,Msg,wParam,lParam);
+  return LVar1;
+}
+

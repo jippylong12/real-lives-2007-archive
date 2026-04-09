@@ -1,0 +1,188 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_007bed0c(int param_1)
+
+{
+  char *pcVar1;
+  int *piVar2;
+  uint uVar3;
+  undefined4 *in_FS_OFFSET;
+  undefined1 uVar4;
+  bool bVar5;
+  float10 in_ST0;
+  float10 fVar6;
+  float10 fVar7;
+  float10 in_ST1;
+  undefined2 local_38;
+  undefined2 uStack_36;
+  char *local_34;
+  char *local_30;
+  undefined *local_2c;
+  undefined2 local_28;
+  undefined2 uStack_26;
+  char *local_24;
+  char *local_20;
+  undefined4 uStack_1c;
+  undefined1 *puStack_18;
+  char *local_14;
+  undefined4 uStack_10;
+  char *local_c;
+  int local_8;
+  
+  local_14 = &stack0xfffffffc;
+  uStack_10 = 6;
+  do {
+    uStack_10 = uStack_10 + -1;
+  } while (uStack_10 != 0);
+  uVar4 = 1;
+  puStack_18 = &LAB_007bf0fc;
+  uStack_1c = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_1c;
+  local_20 = (char *)0x7bed44;
+  local_8 = param_1;
+  piVar2 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"CurrencyPlural");
+  local_20 = (char *)0x7bed4c;
+  (**(code **)(*piVar2 + 0x60))(piVar2,&local_14);
+  local_20 = (char *)0x7bed5e;
+  FUN_004b8728(*(undefined4 *)(*(int *)PTR_DAT_008de6e4 + 0x304));
+  local_20 = (char *)0x7bed70;
+  FUN_004bb2e8(*(undefined4 *)(*(int *)PTR_DAT_008de6e4 + 0x304));
+  local_20 = (char *)0x7bed87;
+  piVar2 = (int *)FUN_004b9984(*(undefined4 *)(*(int *)PTR_DAT_008de520 + 0x530),"Unemployment");
+  local_20 = (char *)0x7bed8f;
+  (**(code **)(*piVar2 + 0x60))(piVar2,&local_c);
+  local_20 = (char *)0x7bed9c;
+  FUN_00404e58(&local_c,&DAT_007bf140);
+  local_20 = (char *)0x7beda9;
+  FUN_00404f9c(local_c,&DAT_007bf14c);
+  if ((bool)uVar4) {
+    local_20 = (char *)0x7bedb8;
+    FUN_00404c0c(&local_c,"An unknown percentage");
+  }
+  if (((((*(char *)(local_8 + 0x68d) == '\0') && (*(char *)(local_8 + 0x683) == '\0')) &&
+       (*(char *)(local_8 + 0x68e) == '\0')) &&
+      ((*(char *)(local_8 + 0x689) == '\0' && (0xf < *(int *)(local_8 + 0x618))))) &&
+     ((*(char *)(local_8 + 0x68b) == '\0' &&
+      ((0xd < *(int *)(local_8 + 8) &&
+       (bVar5 = *(int *)(local_8 + 8) == 0x1e, *(int *)(local_8 + 8) < 0x1e)))))) {
+    local_20 = (char *)0x7bee45;
+    FUN_00404f9c(*(undefined4 *)(local_8 + 0x690),"unemployed");
+    if ((!bVar5) && (bVar5 = *(int *)(local_8 + 0x690) == 0, !bVar5)) {
+      local_20 = (char *)0x7bee66;
+      FUN_00404f9c(*(undefined4 *)(local_8 + 0x690),"domestic chores");
+      if (!bVar5) goto LAB_007beeda;
+    }
+    local_20 = "www.unicef.org/sowc07/statistics/tables.php";
+    local_24 = local_c;
+    local_28 = 0xf1d8;
+    uStack_26 = 0x7b;
+    local_2c = *(undefined **)(*(int *)PTR_DAT_008de520 + 0x888);
+    local_30 = "\'s economically active population is unemployed.";
+    local_34 = "\r";
+    local_38 = 0xf224;
+    uStack_36 = 0x7b;
+    FUN_00404f10(&local_20,7);
+    pcVar1 = local_20;
+    local_20 = (char *)0x7beeb7;
+    FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,
+                 "It is time for you to earn some money. Please look for a job.",pcVar1);
+    local_20 = (char *)0x7beec8;
+    FUN_0063f250(*(undefined4 *)PTR_DAT_008de58c,"Need to look for a job.");
+    uStack_10._0_2_ = (ushort)(byte)uStack_10;
+    local_20 = (char *)0x7beeda;
+    FUN_008acaac(*(undefined4 *)PTR_DAT_008de520,0);
+  }
+LAB_007beeda:
+  fVar7 = in_ST0;
+  if (*(char *)(local_8 + 0x617) != '\0') {
+    local_20 = (char *)0x7beeef;
+    fVar7 = in_ST1;
+    FUN_00403384();
+    if ((in_ST0 < _DAT_007bf2cc) &&
+       (_DAT_007bf2d8 * *(float *)(local_8 + 0x628) < *(float *)(local_8 + 0x64c))) {
+      local_20 = (char *)0x0;
+      local_24 = "You currently have ";
+      fVar6 = (float10)*(float *)(local_8 + 0x64c);
+      local_30 = SUB104(fVar6,0);
+      local_2c = (undefined *)((unkuint10)fVar6 >> 0x20);
+      local_28 = (undefined2)((unkuint10)fVar6 >> 0x40);
+      local_34 = (char *)0x7bef45;
+      FUN_0040c0a0("###,###,###,##0",&local_28);
+      local_2c = &DAT_007bf318;
+      local_30 = local_14;
+      local_34 = " in cash and ";
+      local_38 = (undefined2)
+                 ((unkuint10)
+                  ((float10)*(float *)(local_8 + 0x644) - (float10)*(float *)(local_8 + 0x64c)) >>
+                 0x40);
+      FUN_0040c0a0("###,###,###,##0",&local_2c);
+      local_38 = SUB42(local_2c,0);
+      uStack_36 = (undefined2)((uint)local_2c >> 0x10);
+      FUN_00404f10(&local_24,9);
+      local_20 = (char *)0x7befac;
+      uVar3 = FUN_006dc398(*(undefined4 *)PTR_DAT_008de48c,
+                           "You have a good deal of cash. Would like to consider investing some of it?"
+                           ,local_24);
+      if (0xffff < uVar3) {
+        local_20 = (char *)0x7befb8;
+        uVar3 = thunk_FUN_00402974();
+      }
+      uStack_10 = CONCAT22((short)uVar3,(ushort)uStack_10);
+      if ((short)uVar3 == 6) {
+        local_20 = (char *)0x7befd4;
+        FUN_008b54e8(*(undefined4 *)PTR_DAT_008de520,0);
+      }
+    }
+  }
+  if (*(char *)(local_8 + 0x617) != '\0') {
+    local_20 = (char *)0x7befe9;
+    FUN_00403384();
+    if ((fVar7 < _DAT_007bf3a4) &&
+       ((float10)*(float *)(local_8 + 0x62c) < _DAT_007bf3b0 * (float10)*(float *)(local_8 + 0x628))
+       ) {
+      local_20 = (char *)0x0;
+      local_24 = "You currently are making ";
+      fVar7 = (float10)*(float *)(local_8 + 0x628);
+      local_30 = SUB104(fVar7,0);
+      local_2c = (undefined *)((unkuint10)fVar7 >> 0x20);
+      local_28 = (undefined2)((unkuint10)fVar7 >> 0x40);
+      local_34 = (char *)0x7bf03f;
+      FUN_0040c0a0("###,###,###,##0",&local_34);
+      local_28 = SUB42(local_34,0);
+      uStack_26 = (undefined2)((uint)local_34 >> 0x10);
+      local_2c = &DAT_007bf318;
+      local_30 = local_14;
+      local_34 = " per month and spending ";
+      local_38 = (undefined2)((unkuint10)(float10)*(float *)(local_8 + 0x62c) >> 0x40);
+      FUN_0040c0a0("###,###,###,##0",&local_38);
+      FUN_00404f10(&local_30,9);
+      local_20 = (char *)0x7bf09d;
+      uVar3 = FUN_006dc398(*(undefined4 *)PTR_DAT_008de48c,
+                           "You are spending very little compared to others of similar means.  Would you like to reconsider your monthly expenditures (your food, housing, charitable donations, and consumer spending)?"
+                           ,local_30);
+      if (0xffff < uVar3) {
+        local_20 = (char *)0x7bf0a9;
+        uVar3 = thunk_FUN_00402974();
+      }
+      uStack_10 = CONCAT22((short)uVar3,(ushort)uStack_10);
+      if ((short)uVar3 == 6) {
+        local_20 = (char *)0x7bf0c5;
+        FUN_008a79ec(*(undefined4 *)PTR_DAT_008de520,0);
+      }
+    }
+  }
+  local_20 = (char *)0x7bf0d1;
+  FUN_008c01f8(*(undefined4 *)PTR_DAT_008de520);
+  pcVar1 = local_14;
+  *in_FS_OFFSET = uStack_1c;
+  local_14 = &LAB_007bf103;
+  puStack_18 = (undefined1 *)0x7bf0eb;
+  FUN_00404b98(&local_38,7,pcVar1);
+  puStack_18 = (undefined1 *)0x7bf0f3;
+  FUN_00404b74(&local_14);
+  puStack_18 = (undefined1 *)0x7bf0fb;
+  FUN_00404b74(&local_c);
+  return;
+}
+

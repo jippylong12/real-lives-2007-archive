@@ -1,0 +1,35 @@
+
+void FUN_004cf280(int param_1,int param_2,char param_3)
+
+{
+  char cVar1;
+  undefined1 uVar2;
+  undefined4 uVar3;
+  undefined4 local_14;
+  
+  cVar1 = FUN_004b88b0(param_1);
+  uVar2 = cVar1 == '\0';
+  if (!(bool)uVar2) {
+    FUN_004bc324(param_1);
+    uVar3 = 0x4cf2b1;
+    FUN_00404f9c(*(undefined4 *)(param_1 + 0x78),param_2);
+    if ((!(bool)uVar2) || (param_3 != *(char *)(param_1 + 0x9c))) {
+      if (param_2 == 0) {
+        local_14 = 0;
+      }
+      else {
+        uVar3 = 0;
+        local_14 = FUN_004cef10(param_1,param_2,param_3,0);
+      }
+      FUN_004cf1d4(param_1,param_1 + 0x194,local_14,uVar3);
+    }
+  }
+  FUN_004bc250(param_1,param_2);
+  FUN_004bc22c(param_1,param_3);
+  cVar1 = FUN_004b88b0(param_1);
+  if ((cVar1 != '\0') && (*(char *)(param_1 + 0xa8) != '\0')) {
+    FUN_004bb2e8(param_1);
+  }
+  return;
+}
+

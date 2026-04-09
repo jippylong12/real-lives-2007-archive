@@ -1,0 +1,65 @@
+
+undefined1
+FUN_005b73d4(undefined4 param_1,undefined1 param_2,undefined4 *param_3,undefined1 *param_4,
+            undefined1 param_5)
+
+{
+  char cVar1;
+  uint uVar2;
+  undefined4 uVar3;
+  int iVar4;
+  undefined4 *puVar5;
+  undefined4 *puVar6;
+  int iVar7;
+  byte bVar8;
+  undefined4 uVar9;
+  undefined4 uVar10;
+  undefined1 local_406 [126];
+  undefined1 local_388;
+  undefined1 local_387;
+  undefined1 local_386;
+  undefined1 local_384;
+  undefined1 local_383 [128];
+  undefined4 local_303 [127];
+  undefined4 local_106 [64];
+  undefined1 local_5;
+  
+  bVar8 = 0;
+  puVar5 = local_106;
+  for (iVar4 = 0x40; iVar4 != 0; iVar4 = iVar4 + -1) {
+    *puVar5 = *param_3;
+    param_3 = param_3 + 1;
+    puVar5 = puVar5 + 1;
+  }
+  local_5 = 0;
+  FUN_00403348(local_406,0x300,0);
+  local_386 = 0;
+  local_388 = 0;
+  FUN_00403348(local_383,0x80,0);
+  local_387 = param_5;
+  puVar5 = local_106;
+  puVar6 = local_303;
+  for (iVar4 = 0x40; iVar4 != 0; iVar4 = iVar4 + -1) {
+    *puVar6 = *puVar5;
+    puVar5 = puVar5 + (uint)bVar8 * -2 + 1;
+    puVar6 = puVar6 + (uint)bVar8 * -2 + 1;
+  }
+  local_384 = param_2;
+  uVar2 = FUN_005bdce4(param_1);
+  iVar7 = (uVar2 & 0xff) + 1;
+  iVar4 = 0;
+  do {
+    uVar10 = 1;
+    uVar9 = 0;
+    uVar3 = FUN_005c4fec(param_1,iVar4);
+    cVar1 = FUN_005b74a0(param_1,local_406,uVar3,uVar9,uVar10);
+    if (cVar1 != '\0') {
+      *param_4 = (char)iVar4;
+      return 1;
+    }
+    iVar4 = iVar4 + 1;
+    iVar7 = iVar7 + -1;
+  } while (iVar7 != 0);
+  return local_5;
+}
+

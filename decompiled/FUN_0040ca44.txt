@@ -1,0 +1,15 @@
+
+void FUN_0040ca44(void)
+
+{
+  int iVar1;
+  int in_stack_00000004;
+  
+  iVar1 = *(int *)(in_stack_00000004 + -4);
+  while (**(char **)(in_stack_00000004 + -4) == *(char *)(in_stack_00000004 + -5)) {
+    *(int *)(in_stack_00000004 + -4) = *(int *)(in_stack_00000004 + -4) + 1;
+  }
+  *(int *)(in_stack_00000004 + -0xc) = (*(int *)(in_stack_00000004 + -4) - iVar1) + 1;
+  return;
+}
+

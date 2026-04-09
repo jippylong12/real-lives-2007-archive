@@ -1,0 +1,20 @@
+
+void FUN_004cfc90(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  
+  iVar1 = FUN_004b7198(*(undefined4 *)(*(int *)(param_4 + 8) + 0x80),
+                       **(ushort **)(param_4 + 0x10) - 1,param_3,param_3);
+  uVar2 = FUN_004cfb1c(*(undefined4 *)(iVar1 + 0xc));
+  FUN_0040ad78(*(int *)(param_4 + 0x10) + 0x167,uVar2,param_4);
+  uVar2 = FUN_004cfb1c(*(undefined4 *)(iVar1 + 0x10));
+  FUN_0040ad78(*(int *)(param_4 + 0x10) + 0x2168,uVar2,param_4);
+  uVar2 = FUN_004cfb1c(*(undefined4 *)(iVar1 + 0x14));
+  FUN_0040ad78(*(int *)(param_4 + 0x10) + 0x41e9,uVar2,param_4);
+  uVar2 = FUN_004cfb1c(*(undefined4 *)(iVar1 + 0x14));
+  FUN_0040ad78(*(int *)(param_4 + 0x10) + 0x4169,uVar2,param_4);
+  return;
+}
+

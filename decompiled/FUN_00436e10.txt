@@ -1,0 +1,28 @@
+
+void FUN_00436e10(undefined4 param_1,undefined4 param_2,int param_3)
+
+{
+  undefined1 local_72 [84];
+  short local_1e [7];
+  int local_10;
+  undefined4 local_c;
+  undefined4 local_8;
+  
+  local_10 = param_3;
+  local_c = param_2;
+  local_8 = param_1;
+  FUN_00436348(param_1);
+  if (local_10 == 0) {
+    FUN_00403348(local_72,0x54,0);
+    FUN_00436708(local_8,0,0,0,0,local_72);
+  }
+  else {
+    FUN_004240e4(local_c,local_1e,0xe);
+    if (local_1e[0] != 0x4d42) {
+      FUN_00430768();
+    }
+    FUN_00436844(local_8,local_c,local_10 + -0xe,local_1e);
+  }
+  return;
+}
+

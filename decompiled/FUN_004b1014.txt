@@ -1,0 +1,16 @@
+
+undefined4 FUN_004b1014(undefined4 param_1)
+
+{
+  char cVar1;
+  undefined4 local_14 [3];
+  undefined4 local_8;
+  
+  local_8 = param_1;
+  cVar1 = FUN_004b11f8(param_1,local_14);
+  if (cVar1 == '\0') {
+    local_14[0] = 0;
+  }
+  return local_14[0];
+}
+

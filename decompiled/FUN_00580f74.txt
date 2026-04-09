@@ -1,0 +1,24 @@
+
+void FUN_00580f74(int param_1,int param_2)
+
+{
+  byte *pbVar1;
+  uint uVar2;
+  uint uVar3;
+  
+  uVar3 = param_2 - 1;
+  uVar2 = uVar3;
+  if ((int)uVar3 < 0) {
+    uVar2 = param_2 + 0x1e;
+  }
+  uVar3 = uVar3 & 0x8000001f;
+  if ((int)uVar3 < 0) {
+    uVar3 = (uVar3 - 1 | 0xffffffe0) + 1;
+  }
+  if (uVar3 < 0x20) {
+    pbVar1 = (byte *)(*(int *)(param_1 + 4) + ((int)uVar2 >> 5) * 4 + ((int)uVar3 >> 3));
+    *pbVar1 = *pbVar1 & ~('\x01' << (uVar3 & 7));
+  }
+  return;
+}
+

@@ -1,0 +1,16 @@
+
+undefined4 FUN_005325ec(int param_1,int param_2)
+
+{
+  if (((*(int *)(param_1 + 0x30) < 0) || (param_2 + 1 < *(int *)(param_1 + 0x30))) &&
+     ((((*(int *)(param_1 + 0x8d4) == -1 ||
+        (((*(int *)(*(int *)(param_1 + 0x10) + 8) != 0 || (*(char *)(param_1 + 0x54) != '\0')) ||
+         (*(char *)(param_1 + 0x49) != '\0')))) || (*(char *)(param_1 + 0x34) != '\0')) ||
+      (((*(char *)(param_1 + 0x3f) != '\0' &&
+        ((*(char *)(param_1 + 0x3f) == '\0' || (*(char *)(param_1 + 0x40) == '\0')))) ||
+       (param_2 != *(int *)(param_1 + 0x8d4))))))) {
+    return 0;
+  }
+  return 1;
+}
+

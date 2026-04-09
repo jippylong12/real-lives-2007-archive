@@ -1,0 +1,42 @@
+
+void FUN_0048ece0(int param_1,undefined1 param_2,int param_3)
+
+{
+  char cVar1;
+  undefined4 uVar2;
+  LONG local_20;
+  LONG local_1c;
+  tagPOINT local_18;
+  int local_10;
+  undefined1 local_9;
+  int local_8;
+  
+  local_10 = param_3;
+  local_9 = param_2;
+  local_8 = param_1;
+  cVar1 = FUN_00403eec(param_1,PTR_PTR_0046f998);
+  if ((cVar1 != '\0') && (*(char *)(local_8 + 0x9b) != '\x01')) {
+    FUN_0040eb98(PTR_DAT_0041dd3c,1,PTR_PTR_008dea9c);
+    FUN_0040452c();
+  }
+  FUN_0048fb84(local_8);
+  if ((DAT_008dfbcc == 0) || (DAT_008dfbcc == -1)) {
+    DAT_008dfbcc = 0;
+    if ((*(byte *)(local_8 + 0x54) & 1) != 0) {
+      GetCursorPos(&local_18);
+      FUN_0048dc00(local_8,&local_18,&local_20);
+      local_18.x = local_20;
+      local_18.y = local_1c;
+      uVar2 = FUN_00408340(&local_18);
+      FUN_0048fb38(local_8,0x202,0,uVar2);
+    }
+    if (local_10 < 0) {
+      local_10 = *(int *)(DAT_008dfbb0 + 8);
+    }
+    if (DAT_008dfbcc != -1) {
+      FUN_0048bcb4(local_8,local_9,local_10);
+    }
+  }
+  return;
+}
+

@@ -1,0 +1,40 @@
+
+void FUN_004e3974(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined3 uVar1;
+  byte bVar2;
+  undefined4 uVar3;
+  uint uVar4;
+  byte bVar5;
+  undefined4 uVar6;
+  byte bVar7;
+  char cVar8;
+  
+  uVar3 = FUN_0042e774(param_1,param_2,param_3,param_3);
+  uVar1 = (undefined3)((uint)uVar3 >> 8);
+  bVar5 = (byte)((uint)uVar3 >> 0x10);
+  bVar7 = (byte)param_2;
+  if (bVar7 < (byte)uVar3) {
+    uVar6 = CONCAT31(uVar1,(byte)uVar3 - bVar7);
+  }
+  else {
+    uVar6 = 0;
+  }
+  bVar2 = (byte)((uint)uVar3 >> 8);
+  if (bVar7 < bVar2) {
+    uVar4 = CONCAT31(uVar1,bVar2 - bVar7) & 0xffff00ff;
+  }
+  else {
+    uVar4 = 0;
+  }
+  if (bVar7 < bVar5) {
+    cVar8 = bVar5 - bVar7;
+  }
+  else {
+    cVar8 = '\0';
+  }
+  FUN_00408298(uVar6,uVar4,cVar8);
+  return;
+}
+

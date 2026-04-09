@@ -1,0 +1,30 @@
+
+/* WARNING: Type propagation algorithm not settling */
+
+void FUN_0049e9fc(int param_1,undefined4 param_2)
+
+{
+  undefined4 *puVar1;
+  undefined4 *puVar2;
+  byte bVar3;
+  int aiStack_17f8 [1525];
+  undefined4 local_1c;
+  undefined4 local_c;
+  int local_8;
+  
+  bVar3 = 0;
+  local_c = param_2;
+  local_8 = param_1;
+  FUN_0049f2c8(param_2,&stack0xffffffe4);
+  puVar1 = (undefined4 *)(local_8 + 8 + (uint)bVar3 * -8);
+  *(undefined4 *)(local_8 + 4) = local_1c;
+  puVar2 = puVar1 + (uint)bVar3 * -2 + 1;
+  *puVar1 = *(undefined4 *)((int)&stack0xffffffe8 + (uint)bVar3 * 0xfffffffe * 4);
+  *puVar2 = *(undefined4 *)(&stack0xffffffec + (uint)bVar3 * -8 + (uint)bVar3 * -8);
+  puVar2[(uint)bVar3 * -2 + 1] =
+       *(undefined4 *)
+        ((int)(&stack0xffffffec + (uint)bVar3 * -8 + (uint)bVar3 * -8) + ((uint)bVar3 * -2 + 1) * 4)
+  ;
+  return;
+}
+

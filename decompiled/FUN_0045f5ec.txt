@@ -1,0 +1,12 @@
+
+void FUN_0045f5ec(void)
+
+{
+  if (DAT_008dfb48 != (HHOOK)0x0) {
+    UnhookWindowsHookEx(DAT_008dfb48);
+  }
+  DAT_008dfb48 = (HHOOK)0x0;
+  DAT_008dfb30 = 0;
+  return;
+}
+

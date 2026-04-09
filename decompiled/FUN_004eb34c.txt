@@ -1,0 +1,13 @@
+
+void FUN_004eb34c(int param_1)
+
+{
+  FUN_004eb2f4(param_1,param_1 + 0x18,param_1 + 0x10);
+  *(undefined4 *)(param_1 + 0xb0) = *(undefined4 *)(param_1 + 0x10);
+  *(undefined4 *)(param_1 + 0xb4) = *(undefined4 *)(param_1 + 0x14);
+  *(undefined4 *)(param_1 + 0xb8) = *(undefined4 *)(param_1 + 0x18);
+  *(undefined4 *)(param_1 + 0xbc) = *(undefined4 *)(param_1 + 0x1c);
+  *(double *)(param_1 + 0xc0) = *(double *)(param_1 + 0xb0) - *(double *)(param_1 + 0xb8);
+  return;
+}
+

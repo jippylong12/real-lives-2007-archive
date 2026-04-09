@@ -1,0 +1,41 @@
+
+void FUN_004ecc54(void)
+
+{
+  int *piVar1;
+  int iVar2;
+  int iVar3;
+  int *piVar4;
+  int in_stack_00000004;
+  
+  piVar4 = (int *)(*(int *)(in_stack_00000004 + 8) + -4);
+  iVar2 = *(int *)(*piVar4 + 0x90);
+  piVar1 = *(int **)(iVar2 + 0x288);
+  FUN_0042f888(piVar1[4],1);
+  (**(code **)(*piVar1 + 0x1c))(piVar1,1);
+  FUN_004e2144(piVar1,*(undefined4 *)(*piVar4 + 0x3c));
+  FUN_004e7214(iVar2,piVar1[3]);
+  iVar2 = FUN_0042f334(piVar1[3]);
+  if (iVar2 == 0x20000000) {
+    FUN_0042f350(piVar1[3],0x808080);
+  }
+  iVar2 = *(int *)(*(int *)(in_stack_00000004 + 8) + -8);
+  if (-1 < iVar2 + -1) {
+    iVar3 = 0;
+    do {
+      if (*(char *)(*piVar4 + 0x40) == '\0') {
+        FUN_004eca58(*(undefined4 *)(*(int *)(*(int *)(in_stack_00000004 + 8) + -0xc) + iVar3 * 4));
+      }
+      else if (0 < iVar3) {
+        FUN_00402dbc();
+        FUN_004eca58();
+      }
+      iVar3 = iVar3 + 1;
+      iVar2 = iVar2 + -1;
+    } while (iVar2 != 0);
+  }
+  piVar1 = *(int **)(*(int *)(*piVar4 + 0x90) + 0x288);
+  (**(code **)(*piVar1 + 0x1c))(piVar1,2);
+  return;
+}
+

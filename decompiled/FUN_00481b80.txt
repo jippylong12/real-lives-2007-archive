@@ -1,0 +1,132 @@
+
+void FUN_00481b80(int param_1,HMENU param_2,byte param_3)
+
+{
+  undefined1 *puVar1;
+  char cVar2;
+  ushort uVar3;
+  int iVar4;
+  DWORD DVar5;
+  LPCSTR pCVar6;
+  UINT_PTR uIDNewItem;
+  undefined4 *in_FS_OFFSET;
+  byte bVar7;
+  undefined4 uStack_64;
+  undefined1 *puStack_60;
+  undefined1 *puStack_5c;
+  undefined4 local_54;
+  MENUITEMINFOA local_50;
+  int local_20;
+  byte local_19;
+  uint local_18;
+  undefined4 local_14;
+  byte local_d;
+  HMENU local_c;
+  int local_8;
+  
+  puStack_5c = &stack0xfffffffc;
+  local_54 = 0;
+  local_14 = 0;
+  puStack_60 = &LAB_00481e39;
+  uStack_64 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_64;
+  puVar1 = &stack0xfffffffc;
+  local_d = param_3;
+  local_c = param_2;
+  local_8 = param_1;
+  if (*(char *)(param_1 + 0x3e) == '\0') goto LAB_00481e1b;
+  FUN_00404c0c(&local_14,*(undefined4 *)(param_1 + 0x30));
+  iVar4 = FUN_00483e14(local_8);
+  if (iVar4 < 1) {
+    if (*(short *)(local_8 + 0x60) != 0) {
+      if ((*(int *)(local_8 + 100) != 0) && (*(int *)(*(int *)(local_8 + 100) + 100) == 0)) {
+        cVar2 = FUN_00403eec(*(undefined4 *)(*(int *)(local_8 + 100) + 4),PTR_PTR_004807f0);
+        if (cVar2 != '\0') goto LAB_00481c38;
+      }
+      FUN_00480fa4(*(undefined2 *)(local_8 + 0x60),&local_54);
+      FUN_00404f10(&local_14,3);
+    }
+  }
+  else {
+    local_50.hSubMenu = (HMENU)FUN_004821a8(local_8);
+  }
+LAB_00481c38:
+  DVar5 = GetVersion();
+  uVar3 = (ushort)DVar5 & 0xff;
+  bVar7 = uVar3 == 4;
+  if (uVar3 < 4) {
+    FUN_00404f9c(*(undefined4 *)(local_8 + 0x30),&DAT_00481e5c);
+    local_18 = *(uint *)(&DAT_008c615c + (bVar7 & 0x7f) * 4) |
+               *(uint *)(&DAT_008c6150 + (uint)*(byte *)(local_8 + 0x48) * 4) |
+               *(uint *)(&DAT_008c6140 + (uint)*(byte *)(local_8 + 0x38) * 4) |
+               *(uint *)(&DAT_008c6148 + (uint)*(byte *)(local_8 + 0x39) * 4) | 0x400;
+    iVar4 = FUN_00483e14(local_8);
+    if (iVar4 < 1) {
+      pCVar6 = (LPCSTR)FUN_00405050(local_14);
+      InsertMenuA(local_c,0xffffffff,local_18,(uint)*(ushort *)(local_8 + 0x50),pCVar6);
+      puVar1 = puStack_5c;
+    }
+    else {
+      pCVar6 = (LPCSTR)FUN_00405050(*(undefined4 *)(local_8 + 0x30));
+      uIDNewItem = FUN_004821a8(local_8);
+      InsertMenuA(local_c,0xffffffff,local_18 | 0x10,uIDNewItem,pCVar6);
+      puVar1 = puStack_5c;
+    }
+    goto LAB_00481e1b;
+  }
+  local_50.cbSize = 0x2c;
+  local_50.fMask = 0x3f;
+  local_20 = FUN_004846b0(local_8);
+  if (local_20 == 0) {
+LAB_00481c80:
+    if (*(int *)(local_8 + 0x4c) != 0) {
+      cVar2 = (**(code **)(**(int **)(local_8 + 0x4c) + 0x1c))();
+      bVar7 = 1;
+      if (cVar2 == '\0') goto LAB_00481c9c;
+    }
+    local_19 = 0;
+    bVar7 = 1;
+  }
+  else {
+    bVar7 = 0;
+    if (*(char *)(local_20 + 0x40) == '\0') {
+      iVar4 = FUN_0048385c(local_8);
+      bVar7 = 0;
+      if (iVar4 == 0) goto LAB_00481c80;
+    }
+LAB_00481c9c:
+    local_19 = 1;
+  }
+  FUN_00404f9c(*(undefined4 *)(local_8 + 0x30),&DAT_00481e5c);
+  local_50.fType =
+       *(uint *)(&DAT_008c6190 + (bVar7 & 0x7f) * 4) |
+       *(uint *)(&DAT_008c6188 + (uint)*(byte *)(local_8 + 0x3d) * 4) |
+       *(uint *)(&DAT_008c6164 + (uint)*(byte *)(local_8 + 0x48) * 4) |
+       *(uint *)(&DAT_008c6198 + (uint)local_d * 4) | *(uint *)(&DAT_008c61a0 + (uint)local_19 * 4);
+  local_50.fState =
+       *(uint *)(&DAT_008c6170 + (uint)*(byte *)(local_8 + 0x38) * 4) |
+       *(uint *)(&DAT_008c6180 + (uint)*(byte *)(local_8 + 0x39) * 4) |
+       *(uint *)(&DAT_008c6178 + (uint)*(byte *)(local_8 + 0x3a) * 4);
+  local_50.wID = (UINT)*(ushort *)(local_8 + 0x50);
+  local_50.hSubMenu = (HMENU)0x0;
+  local_50.hbmpChecked = (HBITMAP)0x0;
+  local_50.hbmpUnchecked = (HBITMAP)0x0;
+  local_50.dwTypeData = (LPSTR)FUN_00405050(local_14);
+  iVar4 = FUN_00483e14(local_8);
+  if (0 < iVar4) {
+    local_50.hSubMenu = (HMENU)FUN_004821a8(local_8);
+  }
+  InsertMenuItemA(local_c,0xffffffff,-1,&local_50);
+  puVar1 = puStack_5c;
+LAB_00481e1b:
+  puStack_5c = puVar1;
+  puVar1 = puStack_5c;
+  *in_FS_OFFSET = uStack_64;
+  puStack_5c = &LAB_00481e40;
+  puStack_60 = (undefined1 *)0x481e30;
+  FUN_00404b74(&local_54,uStack_64,puVar1);
+  puStack_60 = (undefined1 *)0x481e38;
+  FUN_00404b74(&local_14);
+  return;
+}
+

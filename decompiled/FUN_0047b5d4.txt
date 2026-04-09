@@ -1,0 +1,291 @@
+
+void FUN_0047b5d4(int param_1,int *param_2)
+
+{
+  char cVar1;
+  undefined4 *puVar2;
+  int iVar3;
+  uint uVar4;
+  LRESULT LVar5;
+  undefined4 uVar6;
+  FARPROC pFVar7;
+  DWORD DVar8;
+  HWND pHVar9;
+  BOOL BVar10;
+  HWND hWnd;
+  undefined4 *in_FS_OFFSET;
+  undefined1 *puVar11;
+  undefined4 uStack_3c;
+  undefined1 *puStack_38;
+  undefined1 *puStack_34;
+  int local_20;
+  int local_10;
+  
+  puStack_34 = &stack0xfffffffc;
+  puVar11 = &stack0xfffffffc;
+  puStack_38 = &LAB_0047bcd0;
+  uStack_3c = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_3c;
+  param_2[3] = 0;
+  local_20 = *(int *)(*(int *)(param_1 + 0xa8) + 8);
+  if (-1 < local_20 + -1) {
+    local_10 = 0;
+    puStack_34 = &stack0xfffffffc;
+    do {
+      puVar2 = (undefined4 *)FUN_00420bf8(*(undefined4 *)(param_1 + 0xa8),local_10);
+      cVar1 = (*(code *)*puVar2)(puVar2[1],param_2);
+      if (cVar1 != '\0') {
+        *in_FS_OFFSET = uStack_3c;
+        return;
+      }
+      local_10 = local_10 + 1;
+      local_20 = local_20 + -1;
+    } while (local_20 != 0);
+  }
+  FUN_0047b45c(param_1,param_2);
+  iVar3 = *param_2;
+  if (iVar3 < 0x54) {
+    if (iVar3 == 0x53) {
+LAB_0047bbe5:
+      FUN_0047ca44(param_1,(short)param_2[1],param_2[2]);
+      goto LAB_0047bcc6;
+    }
+    if (iVar3 < 0x17) {
+      if (iVar3 == 0x16) {
+        if (param_2[1] != 0) {
+          *(undefined1 *)(param_1 + 0x9c) = 1;
+        }
+        goto LAB_0047bcc6;
+      }
+      switch(iVar3) {
+      case 0:
+        FUN_0042a6ac(0);
+        break;
+      default:
+        goto switchD_0047b67c_caseD_1;
+      case 7:
+        PostMessageA(*(HWND *)(param_1 + 0x30),0xb01a,0,0);
+        FUN_0047b54c();
+        break;
+      case 10:
+        if (param_2[1] == 0) {
+          FUN_0047b54c();
+          if (*(int *)(param_1 + 0xac) == 0) {
+            uVar6 = FUN_00470f6c(*(undefined4 *)(param_1 + 0x30));
+            *(undefined4 *)(param_1 + 0xac) = uVar6;
+          }
+          FUN_0047b35c(param_1);
+        }
+        else {
+          FUN_0047b370(param_1);
+          if (*(int *)(param_1 + 0xac) != 0) {
+            FUN_00471024(*(undefined4 *)(param_1 + 0xac));
+            *(undefined4 *)(param_1 + 0xac) = 0;
+          }
+          FUN_0047b54c();
+        }
+        break;
+      case 0xf:
+        BVar10 = IsIconic(*(HWND *)(param_1 + 0x30));
+        if (BVar10 == 0) {
+          FUN_0047b54c();
+        }
+        else {
+          FUN_0047b588();
+        }
+        break;
+      case 0x10:
+        if (*(int *)(param_1 + 0x44) != 0) {
+          FUN_00478094(*(undefined4 *)(param_1 + 0x44));
+        }
+        break;
+      case 0x14:
+        *param_2 = 0x27;
+        FUN_0047b54c();
+      }
+      goto LAB_0047bcc6;
+    }
+    if (iVar3 < 0x1e) {
+      if (iVar3 == 0x1d) {
+        FUN_0047a7cc(DAT_008dfb78);
+        FUN_0047b54c();
+        goto LAB_0047bcc6;
+      }
+      if (iVar3 == 0x1a) {
+        FUN_0049c9a8(*(undefined4 *)PTR_DAT_008ded00,param_2[1]);
+        FUN_0047b4cc(param_1,param_2);
+        FUN_0047b54c();
+        goto LAB_0047bcc6;
+      }
+      iVar3 = iVar3 + -0x1c;
+      if (iVar3 == 0) {
+        FUN_0047b54c();
+        *(char *)(param_1 + 0x9d) = '\x01' - (param_2[1] == 0);
+        if (param_2[1] == 0) {
+          FUN_0047b348(param_1,param_1,puVar11);
+          PostMessageA(*(HWND *)(param_1 + 0x30),0xb001,0,0);
+        }
+        else {
+          FUN_0047b370(param_1);
+          PostMessageA(*(HWND *)(param_1 + 0x30),0xb000,0,0);
+        }
+        goto LAB_0047bcc6;
+      }
+    }
+    else {
+      if (iVar3 == 0x37) {
+        iVar3 = FUN_0047bd18(param_1);
+        param_2[3] = iVar3;
+        goto LAB_0047bcc6;
+      }
+      iVar3 = iVar3 + -0x4a;
+      if (iVar3 == 0) {
+        if ((*(int *)param_2[2] == -0x21acbbac) && (*(char *)(param_1 + 0x9e) != '\0')) {
+          if (*(int *)(param_1 + 0xa0) == 0) {
+            uVar6 = FUN_004113a8("vcltest3.dll",0x8000);
+            *(undefined4 *)(param_1 + 0xa0) = uVar6;
+            if (*(int *)(param_1 + 0xa0) == 0) {
+              DVar8 = GetLastError();
+              param_2[3] = DVar8;
+              *(undefined4 *)(param_1 + 0xa0) = 0;
+            }
+            else {
+              param_2[3] = 0;
+              pFVar7 = GetProcAddress(*(HMODULE *)(param_1 + 0xa0),"RegisterAutomation");
+              if (pFVar7 != (FARPROC)0x0) {
+                (*pFVar7)();
+              }
+            }
+          }
+          else {
+            param_2[3] = 0;
+          }
+        }
+        goto LAB_0047bcc6;
+      }
+    }
+  }
+  else if (iVar3 < 0xb018) {
+    if (iVar3 == 0xb017) {
+      if (*(int *)(param_1 + 0x44) != 0) {
+        uVar6 = *(undefined4 *)(param_1 + 0x44);
+        iVar3 = FUN_00496bd0(uVar6);
+        if (iVar3 != 0) {
+          pHVar9 = (HWND)FUN_00496bd0(uVar6);
+          BVar10 = IsWindowEnabled(pHVar9);
+          if (BVar10 != 0) {
+            pHVar9 = (HWND)FUN_00496bd0(uVar6);
+            BVar10 = IsWindowVisible(pHVar9);
+            if (BVar10 != 0) {
+              DAT_008c5f9c = 0;
+              pHVar9 = GetFocus();
+              hWnd = (HWND)FUN_00496bd0(uVar6);
+              SetFocus(hWnd);
+              FUN_0048fb38(uVar6,0x112,param_2[1],param_2[2]);
+              SetFocus(pHVar9);
+              DAT_008c5f9c = 1;
+              param_2[3] = 1;
+            }
+          }
+        }
+      }
+      goto LAB_0047bcc6;
+    }
+    if (iVar3 < 0xb001) {
+      if (iVar3 == 0xb000) {
+        if (*(short *)(param_1 + 0x112) != 0) {
+          (**(code **)(param_1 + 0x110))(*(undefined4 *)(param_1 + 0x114),param_1);
+        }
+        goto LAB_0047bcc6;
+      }
+      if (iVar3 == 0x112) {
+        if ((param_2[1] & 0xfff0U) == 0xf020) {
+          FUN_0047bd50(param_1);
+        }
+        else if ((param_2[1] & 0xfff0U) == 0xf120) {
+          FUN_0047be3c(param_1);
+        }
+        else {
+          FUN_0047b54c();
+        }
+        goto LAB_0047bcc6;
+      }
+      if (iVar3 - 0x132U < 7) {
+        LVar5 = SendMessageA((HWND)param_2[2],*param_2 + 0xbc00,param_2[1],param_2[2]);
+        param_2[3] = LVar5;
+        goto LAB_0047bcc6;
+      }
+      iVar3 = iVar3 + -0x31a;
+      if (iVar3 == 0) {
+        FUN_00460524();
+        cVar1 = FUN_00460650();
+        if (cVar1 != '\0') {
+          FUN_00460524();
+          FUN_004606f8();
+        }
+        goto LAB_0047bcc6;
+      }
+    }
+    else {
+      if (iVar3 == 0xb001) {
+        if (*(short *)(param_1 + 0x10a) != 0) {
+          (**(code **)(param_1 + 0x108))(*(undefined4 *)(param_1 + 0x10c),param_1);
+        }
+        goto LAB_0047bcc6;
+      }
+      iVar3 = iVar3 + -0xb016;
+      if (iVar3 == 0) {
+        cVar1 = FUN_0047c2e0(param_1,param_2);
+        if (cVar1 != '\0') {
+          param_2[3] = 1;
+        }
+        goto LAB_0047bcc6;
+      }
+    }
+  }
+  else if (iVar3 < 0xb021) {
+    if (iVar3 == 0xb020) {
+      if (param_2[1] == 0) {
+        FUN_0047c46c(param_1);
+      }
+      else {
+        FUN_0047c4e4(param_1);
+      }
+      goto LAB_0047bcc6;
+    }
+    if (iVar3 == 0xb01a) {
+      BVar10 = IsIconic(*(HWND *)(param_1 + 0x30));
+      if (((BVar10 == 0) && (pHVar9 = GetFocus(), pHVar9 == *(HWND *)(param_1 + 0x30))) &&
+         (pHVar9 = (HWND)FUN_004710f0(0), pHVar9 != (HWND)0x0)) {
+        SetFocus(pHVar9);
+      }
+      goto LAB_0047bcc6;
+    }
+    iVar3 = iVar3 + -0xb01f;
+    if (iVar3 == 0) goto LAB_0047bbe5;
+  }
+  else {
+    if (iVar3 == 0xb031) {
+      if (param_2[1] == 1) {
+        param_2[3] = *(int *)(param_1 + 0xb0);
+      }
+      else {
+        *(int *)(param_1 + 0xb0) = param_2[2];
+      }
+      goto LAB_0047bcc6;
+    }
+    uVar4 = iVar3 - 0xb03f;
+    iVar3 = iVar3 + -0xb041;
+    if (uVar4 < 2) {
+      uVar4 = FUN_0047dc9c(param_1,*param_2,param_2[2]);
+      param_2[3] = uVar4 & 0x7f;
+      goto LAB_0047bcc6;
+    }
+  }
+switchD_0047b67c_caseD_1:
+  FUN_0047b54c(iVar3);
+LAB_0047bcc6:
+  *in_FS_OFFSET = uStack_3c;
+  return;
+}
+

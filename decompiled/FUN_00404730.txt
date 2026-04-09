@@ -1,0 +1,17 @@
+
+void FUN_00404730(void)
+
+{
+  int iVar1;
+  int unaff_EBP;
+  int *in_FS_OFFSET;
+  
+  DAT_008df63c = (int *)(unaff_EBP + -0xc);
+  iVar1 = *in_FS_OFFSET;
+  *in_FS_OFFSET = (int)DAT_008df63c;
+  *DAT_008df63c = iVar1;
+  *(undefined1 **)(unaff_EBP + -8) = &LAB_00404690;
+  *(int *)(unaff_EBP + -4) = unaff_EBP;
+  return;
+}
+

@@ -1,0 +1,28 @@
+
+void FUN_004e0e58(int param_1,undefined4 param_2)
+
+{
+  char cVar1;
+  HCURSOR hCursor;
+  LONG local_1c;
+  LONG local_18;
+  tagPOINT local_14;
+  undefined4 local_c;
+  int local_8;
+  
+  local_c = param_2;
+  local_8 = param_1;
+  GetCursorPos(&local_14);
+  FUN_0048dc00(local_8,&local_14,&local_1c);
+  local_14.x = local_1c;
+  local_14.y = local_18;
+  if ((*(char *)(local_8 + 0x254) != '\0') &&
+     (cVar1 = FUN_004e0db8(local_8,&local_14), cVar1 != '\0')) {
+    hCursor = LoadCursorA((HINSTANCE)0x0,&DAT_00007f00);
+    SetCursor(hCursor);
+    return;
+  }
+  FUN_0049483c(local_8,local_c);
+  return;
+}
+

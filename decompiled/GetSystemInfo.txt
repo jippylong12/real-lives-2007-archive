@@ -1,0 +1,10 @@
+
+void __stdcall GetSystemInfo(LPSYSTEM_INFO lpSystemInfo)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x004076cc. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  GetSystemInfo(lpSystemInfo);
+  return;
+}
+

@@ -1,0 +1,17 @@
+
+undefined1 FUN_004b7a90(int param_1)
+
+{
+  char cVar1;
+  undefined1 local_9;
+  
+  cVar1 = FUN_004b7358(param_1);
+  if (cVar1 == '\0') {
+    local_9 = FUN_00415228(param_1 + 0x18);
+  }
+  else {
+    local_9 = 0;
+  }
+  return local_9;
+}
+

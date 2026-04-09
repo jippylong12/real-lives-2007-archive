@@ -1,0 +1,68 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_005bd4c4(int param_1)
+
+{
+  undefined1 uVar1;
+  undefined1 *puVar2;
+  undefined4 *puVar3;
+  undefined4 *in_FS_OFFSET;
+  byte bVar4;
+  undefined4 uStack_30;
+  undefined1 *puStack_2c;
+  undefined1 *puStack_28;
+  undefined4 uStack_24;
+  undefined1 *puStack_20;
+  undefined1 *puStack_1c;
+  
+  bVar4 = 0;
+  puStack_1c = (undefined1 *)0x5bd4d8;
+  FUN_005c55c0(param_1);
+  puStack_20 = &LAB_005bd628;
+  uStack_24 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_24;
+  uVar1 = *(undefined1 *)(param_1 + 0x564);
+  puStack_2c = &LAB_005bd60b;
+  uStack_30 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_30;
+  puStack_28 = &stack0xfffffffc;
+  puStack_1c = &stack0xfffffffc;
+  puVar2 = (undefined1 *)FUN_005c4fec(param_1,0);
+  *puVar2 = 0;
+  puVar2[0x80] = 1;
+  puVar2[0x7e] = 0;
+  puVar2[0x7f] = 0;
+  puVar2[0x82] = 1;
+  FUN_00403348(puVar2 + 0x103,0x100,0);
+  *(undefined2 *)(puVar2 + 0x103) = 0xffff;
+  *(undefined2 *)(puVar2 + 0x3d) = 5;
+  FUN_00403348(puVar2 + 0x83,0x80,0);
+  puVar2[0x203] = 0;
+  puVar2[0x81] = 0;
+  FUN_005bd644(param_1);
+  puVar3 = (undefined4 *)FUN_005c4fec(param_1,0x1f);
+  *puVar3 = _DAT_005bd638;
+  puVar3[(uint)bVar4 * -2 + 1] = *(undefined4 *)("Sys Text" + (uint)bVar4 * -8 + 3);
+  *(char *)(puVar3 + (uint)bVar4 * -2 + 1 + (uint)bVar4 * -2 + 1) =
+       "Sys Text"[(uint)bVar4 * -8 + (uint)bVar4 * -8 + 7];
+  *(undefined2 *)((int)puVar3 + 0x3d) = 0x44;
+  *(undefined1 *)((int)puVar3 + 0x7e) = 0;
+  *(undefined1 *)((int)puVar3 + 0x7f) = 0;
+  *(undefined1 *)(puVar3 + 0x20) = 0;
+  *(undefined1 *)((int)puVar3 + 0x81) = 3;
+  *(undefined1 *)((int)puVar3 + 0x82) = 0;
+  FUN_00403348((int)puVar3 + 0x83,0x80,0);
+  FUN_00403348((int)puVar3 + 0x103,0x100,0);
+  *(undefined1 *)((int)puVar3 + 0x203) = 1;
+  *(undefined1 *)(puVar3 + 0x81) = 0;
+  *(undefined1 *)((int)puVar3 + 0x205) = 0;
+  *in_FS_OFFSET = uStack_30;
+  puStack_28 = &LAB_005bd612;
+  puStack_2c = (undefined1 *)0x0;
+  uStack_30 = 1;
+  FUN_005c5010(param_1,1,0,0);
+  FUN_005bdcfc(param_1,uVar1);
+  return;
+}
+

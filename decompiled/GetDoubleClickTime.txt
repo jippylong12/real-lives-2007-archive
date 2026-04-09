@@ -1,0 +1,12 @@
+
+UINT __stdcall GetDoubleClickTime(void)
+
+{
+  UINT UVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x00407dcc. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  UVar1 = GetDoubleClickTime();
+  return UVar1;
+}
+

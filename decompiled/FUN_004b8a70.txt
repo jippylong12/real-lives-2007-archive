@@ -1,0 +1,15 @@
+
+void FUN_004b8a70(int *param_1,char param_2)
+
+{
+  if (param_2 == '\0') {
+    if (*(char *)((int)param_1 + 0x9d) != '\f') {
+      FUN_004b89ac(param_1);
+    }
+  }
+  else {
+    (**(code **)(*param_1 + 0x1fc))();
+  }
+  return;
+}
+

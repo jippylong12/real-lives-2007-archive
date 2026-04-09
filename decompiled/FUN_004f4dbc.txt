@@ -1,0 +1,51 @@
+
+void FUN_004f4dbc(undefined4 param_1,int param_2,int param_3)
+
+{
+  double dVar1;
+  undefined4 uVar2;
+  int *piVar3;
+  int iVar4;
+  int iVar5;
+  int iVar6;
+  float10 in_ST0;
+  float10 fVar7;
+  float10 in_ST1;
+  float10 in_ST2;
+  float10 in_ST3;
+  float10 in_ST4;
+  float10 in_ST5;
+  float10 in_ST6;
+  float10 in_ST7;
+  
+  dVar1 = 0.0;
+  iVar6 = *(int *)(param_2 + 8);
+  if (-1 < iVar6 + -1) {
+    iVar5 = 0;
+    do {
+      uVar2 = FUN_00420bf8(param_2,iVar5);
+      piVar3 = (int *)FUN_004ef4ac(param_1,uVar2);
+      iVar4 = (**(code **)(*piVar3 + 0x24))();
+      fVar7 = in_ST0;
+      if (param_3 < iVar4) {
+        fVar7 = in_ST1;
+        in_ST1 = in_ST2;
+        in_ST2 = in_ST3;
+        in_ST3 = in_ST4;
+        in_ST4 = in_ST5;
+        in_ST5 = in_ST6;
+        in_ST6 = in_ST7;
+        (**(code **)(*piVar3 + 0xc))(piVar3,param_3);
+        in_ST7 = in_ST6;
+        if ((iVar5 == 0) || (dVar1 < (double)in_ST0)) {
+          dVar1 = (double)in_ST0;
+        }
+      }
+      iVar5 = iVar5 + 1;
+      iVar6 = iVar6 + -1;
+      in_ST0 = fVar7;
+    } while (iVar6 != 0);
+  }
+  return;
+}
+

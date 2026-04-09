@@ -1,0 +1,48 @@
+
+void FUN_0042abc8(undefined4 param_1,undefined4 *param_2)
+
+{
+  DWORD DVar1;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_3c;
+  undefined4 uStack_30;
+  undefined1 *puStack_2c;
+  undefined4 *local_14;
+  HANDLE local_10;
+  undefined4 *local_c;
+  undefined4 local_8;
+  
+  local_c = param_2;
+  local_8 = param_1;
+  DVar1 = GetCurrentThreadId();
+  if (DVar1 == *(DWORD *)PTR_DAT_008dedd4) {
+    (*(code *)local_c[2])(local_c[3]);
+    return;
+  }
+  puStack_2c = (undefined1 *)0x42abff;
+  local_10 = CreateEventA((LPSECURITY_ATTRIBUTES)0x0,-1,0,(LPCSTR)0x0);
+  *in_FS_OFFSET = &stack0xffffffdc;
+  puStack_2c = (undefined1 *)0x42ac1a;
+  EnterCriticalSection((LPCRITICAL_SECTION)&DAT_008df86c);
+  puStack_2c = &LAB_0042accf;
+  uStack_30 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_30;
+  if (DAT_008c5658 == 0) {
+    DAT_008c5658 = FUN_00403d30(PTR_PTR_0041dd9c,1);
+  }
+  local_14 = local_c;
+  FUN_00420964(DAT_008c5658,&local_14);
+  FUN_0042a67c();
+  if (DAT_008c5644._2_2_ != 0) {
+    (*DAT_008c5644)(DAT_008c5648,*local_14);
+  }
+  LeaveCriticalSection((LPCRITICAL_SECTION)&DAT_008df86c);
+  uStack_3c = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_3c;
+  WaitForSingleObject(local_10,0xffffffff);
+  *in_FS_OFFSET = uStack_3c;
+  uStack_3c = 0x42acaf;
+  EnterCriticalSection((LPCRITICAL_SECTION)&DAT_008df86c);
+  return;
+}
+

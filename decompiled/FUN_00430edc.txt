@@ -1,0 +1,38 @@
+
+void FUN_00430edc(undefined4 param_1,undefined4 param_2)
+
+{
+  undefined4 *in_FS_OFFSET;
+  undefined4 uVar1;
+  tagPALETTEENTRY local_418 [7];
+  tagPALETTEENTRY local_3fc;
+  tagPALETTEENTRY local_3f8;
+  tagPALETTEENTRY local_3f4 [247];
+  undefined4 local_18;
+  int local_14;
+  HDC local_10;
+  undefined4 local_8;
+  
+  local_18 = param_2;
+  local_8 = param_1;
+  FUN_00402b24(param_1,local_418,0x40);
+  local_10 = GetDC((HWND)0x0);
+  uVar1 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &stack0xfffffbd8;
+  local_14 = GetDeviceCaps(local_10,0x68);
+  if (0xf < local_14) {
+    GetSystemPaletteEntries(local_10,0,8,local_418);
+    if (local_3fc == (tagPALETTEENTRY)0xc0c0c0) {
+      GetSystemPaletteEntries(local_10,local_14 - 8,1,&local_3fc);
+      GetSystemPaletteEntries(local_10,local_14 - 7,7,local_3f4);
+      GetSystemPaletteEntries(local_10,7,1,&local_3f8);
+    }
+    else {
+      GetSystemPaletteEntries(local_10,local_14 - 8,8,&local_3f8);
+    }
+  }
+  *in_FS_OFFSET = uVar1;
+  ReleaseDC((HWND)0x0,local_10);
+  return;
+}
+

@@ -1,0 +1,18 @@
+
+void FUN_005cd79c(int param_1,undefined4 param_2)
+
+{
+  undefined1 local_308 [67];
+  undefined1 local_2c5 [445];
+  undefined1 local_108 [256];
+  
+  if (*(char *)(param_1 + 0x21c) == '\0') {
+    FUN_005b5214(param_1,local_308,local_108,0xff);
+    FUN_0040322c(param_2,local_2c5);
+  }
+  else {
+    FUN_005a837c(*(undefined4 *)(param_1 + 0x108),param_2);
+  }
+  return;
+}
+

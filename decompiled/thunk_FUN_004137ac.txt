@@ -1,0 +1,13 @@
+
+void thunk_FUN_004137ac(undefined2 *param_1,int param_2)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = FUN_00405b68(*(undefined4 *)(param_2 + 8));
+  FUN_004131f0(param_1);
+  *param_1 = 8;
+  *(undefined4 *)(param_1 + 4) = uVar1;
+  return;
+}
+

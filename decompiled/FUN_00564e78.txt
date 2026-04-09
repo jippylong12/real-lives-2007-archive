@@ -1,0 +1,25 @@
+
+int FUN_00564e78(void)
+
+{
+  undefined2 extraout_var;
+  int iVar1;
+  int iVar2;
+  undefined2 extraout_var_00;
+  undefined2 extraout_var_01;
+  undefined4 in_stack_00000004;
+  undefined4 in_stack_00000008;
+  undefined2 local_a;
+  undefined2 local_8;
+  undefined2 local_6;
+  
+  FUN_0040c7b8(&local_6,&local_8,&local_a,in_stack_00000004,in_stack_00000008);
+  local_8 = 1;
+  local_a = 1;
+  FUN_0040c600(CONCAT22(extraout_var,local_6),CONCAT22(extraout_var_01,1),
+               CONCAT22(extraout_var_00,1));
+  iVar1 = FUN_00402dc8();
+  iVar2 = FUN_00402dc8();
+  return (iVar1 - iVar2) + 1;
+}
+

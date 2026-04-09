@@ -1,0 +1,72 @@
+
+void FUN_0064b85c(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  int iVar5;
+  int iVar6;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_28;
+  undefined1 *puStack_24;
+  undefined1 *puStack_20;
+  
+  puStack_20 = &stack0xfffffffc;
+  if ((((((*(byte *)(param_1 + 0x1c) & 2) == 0) && ((*(byte *)(param_1 + 0x1c) & 1) == 0)) &&
+       (*(char *)(param_1 + 0x322) == '\0')) &&
+      ((*(char *)(param_1 + 0x321) != '\0' && (*(char *)(param_1 + 800) != '\0')))) &&
+     ((*(char *)(param_1 + 0x2b0) == '\0' && (*(char *)(param_1 + 0x2b1) == '\0')))) {
+    *(undefined1 *)(param_1 + 0x322) = 1;
+    puStack_24 = &LAB_0064b9f4;
+    uStack_28 = *in_FS_OFFSET;
+    *in_FS_OFFSET = &uStack_28;
+    iVar4 = *(int *)(param_1 + 0x21c);
+    if (iVar4 != 0) {
+      iVar5 = 0;
+      iVar1 = FUN_0048da78(param_1);
+      if (-1 < iVar4 + -1) {
+        iVar3 = 0;
+        iVar6 = iVar4;
+        do {
+          iVar2 = FUN_004dc644(param_1,iVar3);
+          iVar5 = iVar5 + iVar2 + *(int *)(param_1 + 0x244);
+          iVar3 = iVar3 + 1;
+          iVar6 = iVar6 + -1;
+        } while (iVar6 != 0);
+      }
+      if ((iVar5 != iVar1) && (iVar4 = iVar4 + -1, -1 < iVar4)) {
+        do {
+          if (iVar5 == iVar1) break;
+          if (iVar1 < iVar5) {
+            iVar6 = FUN_004dc644(param_1,iVar4);
+            if (iVar6 < iVar5 - iVar1) {
+              iVar6 = FUN_004dc644(param_1,iVar4);
+              FUN_004dc888(param_1,iVar4,0);
+              iVar5 = iVar5 - iVar6;
+            }
+            else {
+              iVar6 = FUN_004dc644(param_1,iVar4);
+              FUN_004dc888(param_1,iVar4,iVar6 - (iVar5 - iVar1));
+              iVar5 = iVar1;
+            }
+          }
+          else {
+            iVar6 = FUN_004dc644(param_1,iVar4);
+            FUN_004dc888(param_1,iVar4,iVar6 + (iVar1 - iVar5));
+            iVar5 = iVar1;
+          }
+          iVar4 = iVar4 + -1;
+        } while (iVar4 != -1);
+      }
+      *in_FS_OFFSET = uStack_28;
+      *(undefined1 *)(param_1 + 0x322) = 0;
+      return;
+    }
+    puStack_20 = &stack0xfffffffc;
+    FUN_004045d8();
+  }
+  return;
+}
+

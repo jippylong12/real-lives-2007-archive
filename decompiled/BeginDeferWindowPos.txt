@@ -1,0 +1,12 @@
+
+HDWP __stdcall BeginDeferWindowPos(int nNumWindows)
+
+{
+  HDWP pvVar1;
+  
+                    /* WARNING: Could not recover jumptable at 0x00407bdc. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  pvVar1 = BeginDeferWindowPos(nNumWindows);
+  return pvVar1;
+}
+

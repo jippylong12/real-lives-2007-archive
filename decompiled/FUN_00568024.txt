@@ -1,0 +1,29 @@
+
+void FUN_00568024(undefined4 param_1)
+
+{
+  undefined1 *puVar1;
+  LPCSTR lpFileName;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uStack_120;
+  undefined1 *puStack_11c;
+  undefined1 *puStack_118;
+  undefined4 local_110;
+  undefined1 local_109 [261];
+  
+  puStack_118 = &stack0xfffffffc;
+  local_110 = 0;
+  puStack_11c = &LAB_0056808b;
+  uStack_120 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_120;
+  FUN_00404dd8(&local_110,param_1);
+  lpFileName = (LPCSTR)FUN_0040ae00(local_109,local_110);
+  DeleteFileA(lpFileName);
+  puVar1 = puStack_118;
+  *in_FS_OFFSET = uStack_120;
+  puStack_118 = &LAB_00568092;
+  puStack_11c = (undefined1 *)0x56808a;
+  FUN_00404b74(&local_110,uStack_120,puVar1);
+  return;
+}
+

@@ -1,0 +1,48 @@
+
+void FUN_005ef928(int param_1)
+
+{
+  int iVar1;
+  HWND pHVar2;
+  BOOL BVar3;
+  tagSCROLLINFO *ptVar4;
+  tagSCROLLINFO local_2c;
+  int local_10;
+  int local_c;
+  int local_8;
+  
+  local_c = 0;
+  local_10 = 0;
+  local_8 = param_1;
+  if (*(int *)(param_1 + 0x264) == *(int *)(param_1 + 0x268)) {
+    local_10 = 4;
+    iVar1 = FUN_004b62ac(*(undefined4 *)(param_1 + 0x218));
+    if (*(char *)(iVar1 + 0xa0) == '\0') {
+      iVar1 = FUN_004b62ac(*(undefined4 *)(local_8 + 0x218));
+      if (*(char *)(iVar1 + 0xa1) == '\0') {
+        local_c = 2;
+      }
+      else {
+        local_c = 4;
+      }
+    }
+  }
+  local_2c.cbSize = 0x1c;
+  local_2c.fMask = 5;
+  ptVar4 = &local_2c;
+  iVar1 = 1;
+  pHVar2 = (HWND)FUN_00496bd0(local_8);
+  BVar3 = GetScrollInfo(pHVar2,iVar1,ptVar4);
+  if (((BVar3 == 0) || (local_2c.nPos != local_c)) || (local_2c.nMax != local_10)) {
+    local_2c.nMin = 0;
+    local_2c.nMax = local_10;
+    local_2c.nPos = local_c;
+    BVar3 = -1;
+    ptVar4 = &local_2c;
+    iVar1 = 1;
+    pHVar2 = (HWND)FUN_00496bd0(local_8);
+    SetScrollInfo(pHVar2,iVar1,ptVar4,BVar3);
+  }
+  return;
+}
+

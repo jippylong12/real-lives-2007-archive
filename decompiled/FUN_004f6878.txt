@@ -1,0 +1,13 @@
+
+void FUN_004f6878(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  if (param_2 == 0) {
+    FUN_00404b74(param_4);
+  }
+  else {
+    FUN_004f91dc(*(undefined4 *)(param_1 + 0x364),param_2,param_3,param_4);
+  }
+  return;
+}
+

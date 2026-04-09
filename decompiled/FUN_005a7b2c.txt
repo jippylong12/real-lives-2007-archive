@@ -1,0 +1,34 @@
+
+undefined1 FUN_005a7b2c(int param_1,uint param_2)
+
+{
+  int iVar1;
+  undefined1 uVar2;
+  char cVar3;
+  byte bVar4;
+  
+  uVar2 = 0;
+  bVar4 = 0;
+  if (0 < (int)param_2) {
+    if ((int)param_2 >> 0x1f == *(int *)(DAT_008cc4d4 + 0x9b4)) {
+      if (*(uint *)(DAT_008cc4d4 + 0x9b0) < param_2) {
+        return 0;
+      }
+    }
+    else if (*(int *)(DAT_008cc4d4 + 0x9b4) < (int)param_2 >> 0x1f) {
+      return 0;
+    }
+    while (cVar3 = FUN_005d1de8(*(undefined4 *)(param_1 + 0x128),param_2), cVar3 == '\0') {
+      bVar4 = bVar4 + 1;
+      iVar1 = *(int *)(*(int *)(param_1 + 4) + 0x104);
+      if (*(byte *)(iVar1 + 0x116) < bVar4) {
+        return 0;
+      }
+      Sleep((uint)*(ushort *)(iVar1 + 0x118));
+    }
+    FUN_00580f3c(*(undefined4 *)(param_1 + 0x124),param_2);
+    uVar2 = 1;
+  }
+  return uVar2;
+}
+

@@ -1,0 +1,18 @@
+
+int FUN_00564e50(void)
+
+{
+  short sVar1;
+  int iVar2;
+  
+  sVar1 = FUN_0040c87c();
+  if (sVar1 == 1) {
+    iVar2 = 7;
+  }
+  else {
+    iVar2 = FUN_0040c87c();
+    iVar2 = iVar2 + -1;
+  }
+  return iVar2;
+}
+

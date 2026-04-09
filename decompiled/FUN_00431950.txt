@@ -1,0 +1,35 @@
+
+void FUN_00431950(undefined4 param_1,int *param_2,undefined4 *param_3,undefined4 param_4)
+
+{
+  undefined1 local_38 [14];
+  ushort local_2a;
+  byte local_28;
+  undefined4 local_24;
+  int local_18;
+  undefined4 *local_10;
+  int *local_c;
+  undefined4 local_8;
+  
+  local_10 = param_3;
+  local_c = param_2;
+  local_8 = param_1;
+  FUN_0043181c(param_1,local_38,param_4);
+  if (local_2a < 9) {
+    if (local_18 == 0) {
+      *local_c = (1 << ((byte)local_2a & 0x1f)) * 4 + 0x28;
+    }
+    else {
+      *local_c = local_18 * 4 + 0x28;
+    }
+  }
+  else {
+    *local_c = 0x28;
+    if ((local_28 & 3) != 0) {
+      *local_c = *local_c + 0xc;
+    }
+  }
+  *local_10 = local_24;
+  return;
+}
+

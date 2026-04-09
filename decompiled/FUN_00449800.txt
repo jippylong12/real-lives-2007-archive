@@ -1,0 +1,38 @@
+
+void FUN_00449800(int *param_1,int *param_2)
+
+{
+  undefined1 *puVar1;
+  int *in_FS_OFFSET;
+  int iStack_28;
+  undefined1 *puStack_24;
+  undefined1 *puStack_20;
+  HANDLE local_18;
+  ushort local_12;
+  HANDLE local_10;
+  int *local_c;
+  int *local_8;
+  
+  puStack_20 = (undefined1 *)0x449815;
+  local_c = param_2;
+  local_8 = param_1;
+  (**(code **)(*param_1 + 0x18))();
+  puStack_24 = &LAB_00449877;
+  iStack_28 = *in_FS_OFFSET;
+  *in_FS_OFFSET = (int)&iStack_28;
+  puStack_20 = &stack0xfffffffc;
+  FUN_004493c4(local_8);
+  local_18 = (HANDLE)0x0;
+  (**(code **)(*local_c + 0x60))(local_c,&local_12,&local_10);
+  SetClipboardData((uint)local_12,local_10);
+  if (local_18 != (HANDLE)0x0) {
+    SetClipboardData(9,local_18);
+  }
+  puVar1 = puStack_24;
+  *in_FS_OFFSET = (int)&local_18;
+  puStack_24 = &LAB_0044987e;
+  iStack_28 = 0x449876;
+  (**(code **)(*local_8 + 0x14))(local_8,*local_8,puVar1);
+  return;
+}
+

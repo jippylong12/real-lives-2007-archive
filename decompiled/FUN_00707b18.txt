@@ -1,0 +1,292 @@
+
+void FUN_00707b18(undefined4 param_1)
+
+{
+  undefined1 *puVar1;
+  undefined4 *in_FS_OFFSET;
+  char *pcStack_21c;
+  undefined4 uStack_218;
+  undefined1 *puStack_214;
+  undefined1 *puStack_210;
+  undefined1 local_20c [4];
+  undefined1 local_208 [8];
+  undefined1 local_200 [4];
+  undefined1 local_1fc [8];
+  undefined1 local_1f4 [4];
+  undefined1 local_1f0 [8];
+  undefined1 local_1e8 [4];
+  undefined1 local_1e4 [8];
+  undefined1 local_1dc [4];
+  undefined1 local_1d8 [8];
+  undefined1 local_1d0 [4];
+  undefined1 local_1cc [8];
+  undefined1 local_1c4 [12];
+  undefined1 local_1b8 [4];
+  undefined1 local_1b4 [8];
+  undefined1 local_1ac [4];
+  undefined1 local_1a8 [8];
+  undefined1 local_1a0 [4];
+  undefined1 local_19c [8];
+  undefined1 local_194 [4];
+  undefined1 local_190 [8];
+  undefined1 local_188 [4];
+  undefined1 local_184 [8];
+  undefined1 local_17c [4];
+  undefined1 local_178 [8];
+  undefined1 local_170 [4];
+  undefined1 local_16c [8];
+  undefined1 local_164 [4];
+  undefined1 local_160 [8];
+  undefined1 local_158 [4];
+  undefined1 local_154 [8];
+  undefined1 local_14c [4];
+  undefined1 local_148 [8];
+  undefined1 local_140 [4];
+  undefined1 local_13c [8];
+  undefined1 local_134 [4];
+  undefined1 local_130 [8];
+  undefined1 local_128 [4];
+  undefined1 local_124 [4];
+  undefined1 local_120 [4];
+  undefined1 local_11c [4];
+  undefined1 local_118 [8];
+  undefined1 local_110 [4];
+  undefined1 local_10c [8];
+  undefined1 local_104 [4];
+  undefined1 local_100 [8];
+  undefined1 local_f8 [4];
+  undefined1 local_f4 [8];
+  undefined1 local_ec [4];
+  undefined1 local_e8 [8];
+  undefined1 local_e0 [4];
+  undefined1 local_dc [4];
+  undefined1 local_d8 [4];
+  undefined1 local_d4 [4];
+  undefined1 local_d0 [8];
+  undefined1 local_c8 [4];
+  undefined1 local_c4 [8];
+  undefined1 local_bc [4];
+  undefined1 local_b8 [8];
+  undefined1 local_b0 [4];
+  undefined1 local_ac [8];
+  undefined1 local_a4 [4];
+  undefined1 local_a0 [8];
+  undefined1 local_98 [4];
+  undefined1 local_94 [8];
+  undefined1 local_8c [4];
+  undefined1 local_88 [8];
+  undefined1 local_80 [4];
+  undefined1 local_7c [8];
+  undefined1 local_74 [4];
+  undefined1 local_70 [8];
+  undefined1 local_68 [4];
+  undefined1 local_64 [4];
+  undefined1 local_60 [4];
+  undefined1 local_5c [4];
+  undefined1 local_58 [8];
+  undefined1 local_50 [4];
+  undefined1 local_4c [8];
+  undefined1 local_44 [4];
+  undefined1 local_40 [8];
+  undefined1 local_38 [4];
+  undefined1 local_34 [8];
+  undefined1 local_2c [4];
+  undefined1 local_28 [8];
+  undefined1 local_20 [4];
+  undefined1 local_1c [8];
+  undefined1 local_14 [4];
+  undefined1 local_10 [8];
+  undefined4 local_8;
+  
+  puStack_210 = (undefined1 *)0x707b35;
+  local_8 = param_1;
+  FUN_004055d0(local_20c,PTR_DAT_006eadd8);
+  puStack_214 = &LAB_00708057;
+  uStack_218 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_218;
+  puStack_210 = &stack0xfffffffc;
+  FUN_00404b74(local_20c);
+  FUN_00404b74(local_208);
+  FUN_00404b74(local_200);
+  FUN_00404b74(local_1fc);
+  FUN_00404b74(local_1f4);
+  FUN_00404b74(local_1f0);
+  FUN_00404b74(local_1e8);
+  FUN_00404b74(local_1e4);
+  FUN_00404b74(local_1dc);
+  FUN_00404b74(local_1d8);
+  FUN_00404b74(local_1d0);
+  FUN_00404b74(local_1cc);
+  FUN_00404b74(local_1c4);
+  FUN_00404b74(local_1b8);
+  FUN_00404b74(local_1b4);
+  FUN_00404b74(local_1ac);
+  FUN_00404b74(local_1a8);
+  FUN_00404b74(local_1a0);
+  FUN_00404b74(local_19c);
+  FUN_00404b74(local_194);
+  FUN_00404b74(local_190);
+  FUN_00404b74(local_188);
+  FUN_00404b74(local_184);
+  FUN_00404b74(local_17c);
+  FUN_00404b74(local_178);
+  FUN_00404b74(local_170);
+  FUN_00404b74(local_16c);
+  FUN_00404b74(local_164);
+  FUN_00404b74(local_160);
+  FUN_00404c0c(local_158,
+               "Women in Chinese cities are frequently kidnapped and send to rural areas to provide brides in areas where there are fewer women than men."
+              );
+  FUN_00404c0c(local_154,
+               "According to the New York Times, June 25, 2001: \"In rural China, there are nearly 120 boys for every 100 girls because rural couples, who favor sons, abort fetuses and abandon newborns that are female. In much of rural China, it is considered culturally and economically essential that 100 percent of the men find brides and produce heirs. Net sum: For every 100 rural men who marry, 20 others must resort to extraordinary measures to find brides, like buying women kidnapped from urban areas.\""
+              );
+  FUN_00404c0c(local_14c,
+               "China has the world\'s largest population and only 13% of its land is suitable for agriculture. Yet China manages to feed its population with little help from other countries."
+              );
+  FUN_00404c0c(local_148,
+               "China is able to feed its population primarily because of the very long growing season in southern China. Two or more crops can be grown on the same land in a given year. China\'s ability to feed its population is jeopardized, however, by continued population increase, drops in soil fertility, and an increase in the expectations of Chinese exposed to Western standards of living and lifestyle.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_140,"In China the surname comes first and the given name second.");
+  FUN_00404c0c(local_13c,
+               "For example, in the name Mao Zedong, Mao is the family name and Zedong is the given name.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_134,
+               "Infanticide and abortion of female babies is common in rural China. As many as 15-20% of female babies born to rural couples are aborted or killed each year because they are female."
+              );
+  FUN_00404c0c(local_130,
+               "According to the New York Times, June 25, 2001: \"In rural China, there are nearly 120 boys for every 100 girls because rural couples, who favor sons, abort fetuses and abandon newborns that are female. In much of rural China, it is considered culturally and economically essential that 100 percent of the men find brides and produce heirs. Net sum: For every 100 rural men who marry, 20 others must resort to extraordinary measures to find brides, like buying women kidnapped from urban areas.\""
+              );
+  FUN_00404c0c(local_128,
+               "China has a shameful human rights record. While fewer people are arbitrarily incarcerated or executed than during previous decades, China still shows little regard for the rights of its citizens."
+              );
+  FUN_00404c0c(local_124,
+               "According to Amnesty International, China continues to: \r\r - arbitrarily detain thousands of people for \"peacefully exercising their rights to freedom of expression, association or religion\";\r - sentence people to \"long prison terms under draconian national security legislation and after unfair trials\";\r - assign \"without trial to up to three years\' detention in \"re-education through labour\" camps;\r - practice widespread ill-treatment and torture of prisoners;\r - sentence to death and execute thousands of people;\r - subject to \"particularly harsh repression\" those suspected of Tibetan or Xinjiang nationalist sympathies.\r\rSource: Amnesty International, "
+              );
+  FUN_00404c0c(local_120,"web.amnesty.org/report2006");
+  FUN_00404c0c(local_11c,
+               "The Chinese usually make their own clothing and the emphasis is on functionality rather than fashion."
+              );
+  FUN_00404c0c(local_118,
+               "Loose fitting clothes are the norm in China. Women usually where trousers, though skirts and dresses are becoming more common in the cities. Coloring is generally fairly drab, though women and children might wear brightly colored or patterned clothing."
+              );
+  FUN_00404c0c(local_110,"Chinese call their country \"Zhongguo\" (middle country).");
+  FUN_00404c0c(local_10c,
+               "The name Zhongguo might have come about because early Chinese believed they were the only civilized people in the world and the world\'s geographical center. The name China came from foreigners and is perhaps derived from the name of one of China\'s dynasties.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_104,
+               "Though China\'s is ruled by the Communist Party, only a small percentage of Chinese are party members."
+              );
+  FUN_00404c0c(local_100,
+               "Only about 5% of Chinese belong to the Communist Party. Other minority parties exist but have no power.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_f8,
+               "Overpopulation is a huge problem in China and the government has taken drastic steps to lower the number of children a family has."
+              );
+  FUN_00404c0c(local_f4,
+               "By law, Chinese men may not marry until they are 22 years of age and women may not marry until they are 20. People are encouraged to wait until their late 20s to marry. Having more than 1 or 2 children is actively discouraged.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_ec,"Bicycles greatly outnumber automobiles in China.");
+  FUN_00404c0c(local_e8,
+               "China is the world\'s largest producer or bicycles and more bicycles are in regular use in China than anywhere else in the world. This makes good sense for the Chinese. Not only can few Chinese afford automobiles, but if more had them it is likely that China\'s roads would be impassibly crowded and China\'s air pollution problem, already dire in many areas, even more overwhelming.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_e0,
+               "Chinese generally show great respect for elders and elders are expected to show little respect for those younger than they."
+              );
+  FUN_00404c0c(local_dc,
+               "If a young man or woman dies without children, he or she is not brought home but is left at the funeral parlor. The parents are not to offer prayers or to openly mourn, as this would be showing respect to a younger person.\r\rSource: Chinatown Online.- Chinese Customs, "
+              );
+  FUN_00404c0c(local_d8,"www.chinatown-online.co.uk/pages/culture/customs/funerals.html");
+  FUN_00404c0c(local_d4,
+               "Even though pictures of Chinese deities or heroes with beards are common, wearing a beard or moustache is considered bad luck by the Chinese."
+              );
+  FUN_00404c0c(local_d0,
+               "Not shaving is associated with the lower classes who are thought not to have enough time to shave.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_c8);
+  FUN_00404b74(local_c4);
+  FUN_00404b74(local_bc);
+  FUN_00404b74(local_b8);
+  FUN_00404b74(local_b0);
+  FUN_00404b74(local_ac);
+  FUN_00404c0c(local_a4,
+               "Because of its great size and varied landforms, China\'s climate is extremely diverse."
+              );
+  FUN_00404c0c(local_a0,
+               "China\'s northeast tends to have hot, dry summers and severe winters. The north and central regions have rainfall throughout the year, with hot summers and cold winters. The southeast region has substantial rainfall, with hot, wet summers and mild winters. Tibet has bitterly cold winters with mild summers. Monsoons greatly affect all of China\'s regions.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_98,
+               "In rural areas, older houses are typically made of mud brick, with tile or straw roofs. Most rural houses nowadays are made from clay bricks or stone with tile roofs. In older sections of cities, houses might resemble those from the countryside. Most city dwellers in China now live in large apartment blocks."
+              );
+  FUN_00404c0c(local_94,
+               "Apartment blocks in China are often built by large factories, and apartments allocated to the factories workers. Most Chinese have electricity. A small minority of Chinese buy their own homes or condominiums. Neighborhoods and apartment blocks have resident committees that supervises facilities and activities.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_8c,
+               "Chinese food is famous the world over. Fancy Chinese cooking varies greatly by region, with Cantonese, Mandarin, and Szechuan best known outside of China. Everyday Chinese cooking is more mundane."
+              );
+  FUN_00404c0c(local_88,
+               "Rice is the primary staple for most southern Chinese. Wheat, in the form bread or noodles, is more common in the north. Vegetables such as various forms of cabbage are every-day fare as is tofu (soy bean curd). Pork and poultry are more common than beef, and fish is a regular part of the diet in coastal areas. Chopsticks and soupspoons are the usual utensils. Tea is the most common drink, though soft drinks are becoming more popular in urban areas.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_80);
+  FUN_00404b74(local_7c);
+  FUN_00404c0c(local_74,"Basketball, football (soccer), and table tennis are all popular in China.")
+  ;
+  FUN_00404c0c(local_70,
+               "Local recreation centers in China often offer television or movies. Some neighborhoods or villages have local theater or musical groups.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404c0c(local_68,
+               "For centuries China has stood as a leading civilization, outpacing the rest of the world in the arts and sciences."
+              );
+  FUN_00404c0c(local_64,
+               "But in the first half of the 20th century, China was beset by major famines, civil unrest, military defeats, and foreign occupation. After World War II, the Communists under Mao Zedong established a dictatorship that, while ensuring China\'s sovereignty, imposed strict controls over everyday life and cost the lives of tens of millions of people. After 1978, his successor Deng Xiaoping decentralized economic decision making. Output quadrupled in the next 20 years and China now has the world\'s second largest GDP. Political controls remain tight even while economic controls continue to weaken.\r\rQuote from: World Factbook 2007, "
+              );
+  FUN_00404c0c(local_60,"education.yahoo.com/reference/factbook/ch/");
+  FUN_00404c0c(local_5c,
+               "China\'s geography is diverse. Much of the country is mountainous or desert and only about 13% of the land is suitable for agriculture. The vast majority of Chinese live in the eastern third of the country, where the land is gentler and watered by the great Huang Ho and Yangtse river systems."
+              );
+  FUN_00404c0c(local_58,
+               "China shares borders with Russia, Mongolia, India, Pakistan, Afghanistan, Tajikistan, Kyrgyzstan, Kazakhstan, Vietnam, Laos, Burma, Bhutan, and Nepal. Its great mountain ranges include the Himalayas and the Tien Shan. The Northeast of China has historically been known as Manchuria. The Northwest is known as Xinjiang, a region of high mountains, depressions, and desert. Tibet, in the Southwest, is a high (13,000 ft) plateau bordered on the south by some of the world\'s highest mountains, including Mt. Everest. Inner Mongolia is an arid region south of Mongolia. To the south of Manchuria and Inner Mongolia, is China \"Proper\", where most Chinese reside.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_50);
+  FUN_00404b74(local_4c);
+  FUN_00404b74(local_44);
+  FUN_00404b74(local_40);
+  FUN_00404b74(local_38);
+  FUN_00404b74(local_34);
+  FUN_00404b74(local_2c);
+  FUN_00404b74(local_28);
+  FUN_00404c0c(local_20,
+               "Although China\'s communist government discourages religion, many Chinese believe in elements of all three of China\'s great religions: Confucianism, Buddhism, and Taoism."
+              );
+  FUN_00404c0c(local_1c,
+               "Confucianism is based on the ideas of Confucius, who live in China about 2500 years ago. He taught a set of moral and societal standards that would foster order. Confucianism stresses education and respect for elders, ancestors, and the past. Taoism is based largely on the Tao Te Ching of Lao Tsu, who might have been a contemporary of Confucius. Taoism teaches that one should ignore the dictates of society and become in tune with the underlying oneness of nature. Buddhism stresses realization of the \"Four Noble Truths\": 1) that life is suffering, 2) that suffering is caused by ignorance of the nature of reality, 3) that overcoming ignorance and attachment can end suffering, and 4) the path to ending ignorance and attachment can be achieved by following the noble eightfold path: right views, intention, speech, action, livelihood, effort, contemplation and right-mindedness.\r\rSources: Encarta 2007 and Worldbook Online."
+              );
+  FUN_00404b74(local_14);
+  FUN_00404b74(local_10);
+  pcStack_21c = (char *)0x707fa7;
+  FUN_006eb200(local_8,local_20c);
+  if ((*(int *)(*(int *)PTR_DAT_008de32c + 0x24) != 0) &&
+     (*(int *)(*(int *)(*(int *)PTR_DAT_008de32c + 0x24) + 8) == 0)) {
+    pcStack_21c = "www.chinatown-online.co.uk/pages/culture/customs/babyhood.html";
+    FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,
+                 "Chinese observe many interesting traditions with newborn babies.",
+                 "When a Chinese baby is born, it is already considered a year old. One should never praise a newborn Chinese baby as this might attract demons or ghosts. After birth the mother is expected to observe a 40-day period of confinement during which she is kept warm and made to avoid cold. Much time and consideration is given to naming the baby and certain traditions are observed, such as paying attention to the number of brush strokes in the characters of the baby\'s name.\r\rSource: Chinatown Online.- Chinese Customs, "
+                );
+  }
+  if (((*(char *)(*(int *)PTR_DAT_008de32c + 0xbc) != '\0') &&
+      (*(char *)(*(int *)PTR_DAT_008de32c + 0x6c6) == '\0')) &&
+     (*(char *)(*(int *)PTR_DAT_008de32c + 0x9d) == '\0')) {
+    FUN_006ea6a0(*(undefined4 *)PTR_DAT_008deab4,
+                 "Traditional Chinese wedding preparations are very elaborate, time-consuming, and often expensive"
+                 ,
+                 "The initial proposal is traditionally handled by a go-between after careful consultation with an astrology expert. Later, the two families would meet to evaluate each other. If that meeting proved successful, the future bride and groom were officially betrothed. Nowadays this would be simplified and the bride and groom\'s feelings for each other might be considered. Betrothal gifts would next be exchanged between the two families. Then a carefully inventoried dowry would be sent from the bride\'s to the groom\'s families (dowries are now illegal in China, but are still fairly common. The betrothal would often last for a year or two. As the wedding day approached, a bridal bed would be purchased and prepared. Children would be invited onto the bed as an omen of fertility and various fruits and nuts tossed onto the bed. On the wedding day, the bride\'s hair would be elaborately prepared, and the groom would be crowned with cypress leaves. A procession would then proceed to the bride\'s house to obtain the bride. The marriage ceremony itself was quite simple, and usually concluded with the bride and groom bowing to each other. Various post-wedding rituals and celebrations would then take place.\r\rSource: Chinese Wedding Traditions, "
+                 ,"www.chcp.org/Vwedding.html");
+    *(undefined1 *)(*(int *)PTR_DAT_008de32c + 0x9d) = 1;
+  }
+  puVar1 = puStack_214;
+  *in_FS_OFFSET = pcStack_21c;
+  puStack_214 = &LAB_0070805e;
+  uStack_218 = 0x708056;
+  FUN_004056a0(local_20c,PTR_DAT_006eadd8,puVar1);
+  return;
+}
+

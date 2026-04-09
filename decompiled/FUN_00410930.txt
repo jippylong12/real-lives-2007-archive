@@ -1,0 +1,13 @@
+
+void FUN_00410930(void)
+
+{
+  int iVar1;
+  
+  iVar1 = FUN_00410880();
+  if ((iVar1 != DAT_008c5324) && (iVar1 != DAT_008c5328)) {
+    FUN_004107cc();
+  }
+  return;
+}
+

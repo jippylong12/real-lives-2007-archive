@@ -1,0 +1,11 @@
+
+undefined4 FUN_00581d88(int param_1,int param_2,undefined4 param_3)
+
+{
+  undefined4 local_4;
+  
+  local_4 = param_3;
+  FUN_00402b24(param_2 + *(int *)(param_1 + 0x268),&local_4,4);
+  return local_4;
+}
+

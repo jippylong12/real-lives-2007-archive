@@ -1,0 +1,353 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_0084f51c(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  longlong lVar1;
+  int iVar2;
+  int iVar3;
+  uint uVar4;
+  uint extraout_EDX;
+  int extraout_EDX_00;
+  uint extraout_EDX_01;
+  int extraout_EDX_02;
+  uint extraout_EDX_03;
+  int extraout_EDX_04;
+  uint extraout_EDX_05;
+  int extraout_EDX_06;
+  
+  FUN_00404bc8(&DAT_008e0e80,"Arequipa",param_3,param_1);
+  FUN_00404bc8(&DAT_008e0e84,"Arequipa");
+  DAT_008e0e88 = 0x66666666;
+  DAT_008e0e8c = 0xc0306666;
+  DAT_008e0e90 = 0x66666666;
+  DAT_008e0e94 = 0xc051e666;
+  DAT_008e0e98 = 0;
+  DAT_008e0e99 = 0;
+  FUN_00404bc8(&DAT_008e0ea8,"Chachapoyas");
+  FUN_00404bc8(&DAT_008e0eac,"Amazonas");
+  _DAT_008e0eb0 = 0xcccccccd;
+  _DAT_008e0eb4 = 0xc018cccc;
+  _DAT_008e0eb8 = 0x33333333;
+  _DAT_008e0ebc = 0xc0537333;
+  DAT_008e0ec0 = 0;
+  DAT_008e0ec1 = 0;
+  FUN_00404bc8(&DAT_008e0ed0,&DAT_0085012c);
+  FUN_00404bc8(&DAT_008e0ed4,"Ankash");
+  _DAT_008e0ed8 = 0;
+  _DAT_008e0edc = 0xc0230000;
+  _DAT_008e0ee0 = 0;
+  _DAT_008e0ee4 = 0xc0536000;
+  DAT_008e0ee8 = 0;
+  DAT_008e0ee9 = 0;
+  FUN_00404bc8(&DAT_008e0ef8,"Chimbote");
+  FUN_00404bc8(&DAT_008e0efc,"Ankash");
+  _DAT_008e0f00 = 0x33333333;
+  _DAT_008e0f04 = 0xc0223333;
+  _DAT_008e0f08 = 0x66666666;
+  _DAT_008e0f0c = 0xc053a666;
+  DAT_008e0f10 = 1;
+  DAT_008e0f11 = 0;
+  FUN_00404bc8(&DAT_008e0f20,"Abancay");
+  FUN_00404bc8(&DAT_008e0f24,"Apurimac");
+  _DAT_008e0f28 = 0x33333333;
+  _DAT_008e0f2c = 0xc02b3333;
+  _DAT_008e0f30 = 0x9999999a;
+  _DAT_008e0f34 = 0xc0523999;
+  DAT_008e0f38 = 0;
+  DAT_008e0f39 = 0;
+  FUN_00404bc8(&DAT_008e0f48,"Ayacucho");
+  FUN_00404bc8(&DAT_008e0f4c,"Ayacucho");
+  _DAT_008e0f50 = 0x33333333;
+  _DAT_008e0f54 = 0xc02a3333;
+  _DAT_008e0f58 = 0xcccccccd;
+  _DAT_008e0f5c = 0xc0528ccc;
+  DAT_008e0f60 = 0;
+  DAT_008e0f61 = 0;
+  FUN_00404bc8(&DAT_008e0f70,"Cajamarca");
+  FUN_00404bc8(&DAT_008e0f74,"Cajamarca");
+  _DAT_008e0f78 = 0xcccccccd;
+  _DAT_008e0f7c = 0xc01ccccc;
+  _DAT_008e0f80 = 0;
+  _DAT_008e0f84 = 0xc053a000;
+  DAT_008e0f88 = 0;
+  DAT_008e0f89 = 0;
+  FUN_00404bc8(&DAT_008e0f98,"Cusco");
+  FUN_00404bc8(&DAT_008e0f9c,"Cusco");
+  _DAT_008e0fa0 = 0;
+  _DAT_008e0fa4 = 0xc02b0000;
+  _DAT_008e0fa8 = 0;
+  _DAT_008e0fac = 0xc0520000;
+  DAT_008e0fb0 = 0;
+  DAT_008e0fb1 = 0;
+  FUN_00404bc8(&DAT_008e0fc0,"Huancavelica");
+  FUN_00404bc8(&DAT_008e0fc4,"Huancavelica");
+  _DAT_008e0fc8 = 0x9999999a;
+  _DAT_008e0fcc = 0xc0299999;
+  _DAT_008e0fd0 = 0;
+  _DAT_008e0fd4 = 0xc052c000;
+  DAT_008e0fd8 = 0;
+  DAT_008e0fd9 = 0;
+  FUN_00404bc8(&DAT_008e0fe8,&DAT_008501d4);
+  FUN_00404bc8(&DAT_008e0fec,&DAT_008501d4);
+  _DAT_008e0ff0 = 0xcccccccd;
+  _DAT_008e0ff4 = 0xc023cccc;
+  _DAT_008e0ff8 = 0xcccccccd;
+  _DAT_008e0ffc = 0xc0530ccc;
+  DAT_008e1000 = 0;
+  DAT_008e1001 = 0;
+  FUN_00404bc8(&DAT_008e1010,&DAT_008501e4);
+  FUN_00404bc8(&DAT_008e1014,&DAT_008501e4);
+  _DAT_008e1018 = 0x33333333;
+  _DAT_008e101c = 0xc02c3333;
+  _DAT_008e1020 = 0xcccccccd;
+  _DAT_008e1024 = 0xc052eccc;
+  DAT_008e1028 = 0;
+  DAT_008e1029 = 0;
+  FUN_00404bc8(&DAT_008e1038,"Nazca");
+  FUN_00404bc8(&DAT_008e103c,&DAT_008501e4);
+  _DAT_008e1040 = 0x9999999a;
+  _DAT_008e1044 = 0xc02d9999;
+  _DAT_008e1048 = 0x9999999a;
+  _DAT_008e104c = 0xc052b999;
+  DAT_008e1050 = 0;
+  DAT_008e1051 = 0;
+  FUN_00404bc8(&DAT_008e1060,"Huancayo");
+  FUN_00404bc8(&DAT_008e1064,"Junin");
+  _DAT_008e1068 = 0x33333333;
+  _DAT_008e106c = 0xc0283333;
+  _DAT_008e1070 = 0xcccccccd;
+  _DAT_008e1074 = 0xc052cccc;
+  DAT_008e1078 = 0;
+  DAT_008e1079 = 0;
+  FUN_00404bc8(&DAT_008e1088,"Trujillo");
+  FUN_00404bc8(&DAT_008e108c,"La Libertad");
+  _DAT_008e1090 = 0x66666666;
+  _DAT_008e1094 = 0xc0206666;
+  _DAT_008e1098 = 0;
+  _DAT_008e109c = 0xc053c000;
+  DAT_008e10a0 = 1;
+  DAT_008e10a1 = 0;
+  FUN_00404bc8(&DAT_008e10b0,"San Pedro de Lloc");
+  FUN_00404bc8(&DAT_008e10b4,"La Libertad");
+  _DAT_008e10b8 = 0x9999999a;
+  _DAT_008e10bc = 0xc01d9999;
+  _DAT_008e10c0 = 0;
+  _DAT_008e10c4 = 0xc053e000;
+  DAT_008e10c8 = 0;
+  DAT_008e10c9 = 0;
+  FUN_00404bc8(&DAT_008e10d8,"Chiclayo");
+  FUN_00404bc8(&DAT_008e10dc,"Lambayeque");
+  _DAT_008e10e0 = 0x33333333;
+  _DAT_008e10e4 = 0xc01b3333;
+  _DAT_008e10e8 = 0x33333333;
+  _DAT_008e10ec = 0xc053f333;
+  DAT_008e10f0 = 1;
+  DAT_008e10f1 = 0;
+  FUN_00404bc8(&DAT_008e1100,&DAT_00850290);
+  FUN_00404bc8(&DAT_008e1104,&DAT_00850290);
+  _DAT_008e1108 = 0x33333333;
+  _DAT_008e110c = 0xc0283333;
+  _DAT_008e1110 = 0x66666666;
+  _DAT_008e1114 = 0xc0534666;
+  DAT_008e1118 = 1;
+  DAT_008e1119 = 0;
+  FUN_00404bc8(&DAT_008e1128,"Callao");
+  FUN_00404bc8(&DAT_008e112c,&DAT_00850290);
+  _DAT_008e1130 = 0;
+  _DAT_008e1134 = 0xc0280000;
+  _DAT_008e1138 = 0x66666666;
+  _DAT_008e113c = 0xc0534666;
+  DAT_008e1140 = 1;
+  DAT_008e1141 = 0;
+  FUN_00404bc8(&DAT_008e1150,"Iquitos");
+  FUN_00404bc8(&DAT_008e1154,"Loreto");
+  _DAT_008e1158 = 0x66666666;
+  _DAT_008e115c = 0xc00e6666;
+  _DAT_008e1160 = 0x33333333;
+  _DAT_008e1164 = 0xc0525333;
+  DAT_008e1168 = 0;
+  DAT_008e1169 = 0;
+  FUN_00404bc8(&DAT_008e1178,"Pucalipa");
+  FUN_00404bc8(&DAT_008e117c,"Loreto");
+  _DAT_008e1180 = 0x66666666;
+  _DAT_008e1184 = 0xc01c6666;
+  _DAT_008e1188 = 0;
+  _DAT_008e118c = 0xc052c000;
+  DAT_008e1190 = 0;
+  DAT_008e1191 = 0;
+  FUN_00404bc8(&DAT_008e11a0,"Moquegua");
+  FUN_00404bc8(&DAT_008e11a4,"Moquegua");
+  _DAT_008e11a8 = 0x33333333;
+  _DAT_008e11ac = 0xc0313333;
+  _DAT_008e11b0 = 0x9999999a;
+  _DAT_008e11b4 = 0xc051b999;
+  DAT_008e11b8 = 0;
+  DAT_008e11b9 = 0;
+  FUN_00404bc8(&DAT_008e11c8,"Cerro de Pasco");
+  FUN_00404bc8(&DAT_008e11cc,"Pasco");
+  _DAT_008e11d0 = 0x66666666;
+  _DAT_008e11d4 = 0xc0256666;
+  _DAT_008e11d8 = 0x33333333;
+  _DAT_008e11dc = 0xc0531333;
+  DAT_008e11e0 = 0;
+  DAT_008e11e1 = 0;
+  FUN_00404bc8(&DAT_008e11f0,"Piura");
+  FUN_00404bc8(&DAT_008e11f4,"Piura");
+  _DAT_008e11f8 = 0xcccccccd;
+  _DAT_008e11fc = 0xc014cccc;
+  _DAT_008e1200 = 0x66666666;
+  _DAT_008e1204 = 0xc0542666;
+  DAT_008e1208 = 0;
+  DAT_008e1209 = 0;
+  FUN_00404bc8(&DAT_008e1218,"Sullana");
+  FUN_00404bc8(&DAT_008e121c,"Piura");
+  _DAT_008e1220 = 0x9999999a;
+  _DAT_008e1224 = 0xc0139999;
+  _DAT_008e1228 = 0xcccccccd;
+  _DAT_008e122c = 0xc0542ccc;
+  DAT_008e1230 = 0;
+  DAT_008e1231 = 0;
+  FUN_00404bc8(&DAT_008e1240,"Talara");
+  FUN_00404bc8(&DAT_008e1244,"Piura");
+  _DAT_008e1248 = 0x66666666;
+  _DAT_008e124c = 0xc0126666;
+  _DAT_008e1250 = 0x9999999a;
+  _DAT_008e1254 = 0xc0545999;
+  DAT_008e1258 = 0;
+  DAT_008e1259 = 0;
+  FUN_00404bc8(&DAT_008e1268,&DAT_00850350);
+  FUN_00404bc8(&DAT_008e126c,&DAT_00850350);
+  _DAT_008e1270 = 0x9999999a;
+  _DAT_008e1274 = 0xc02f9999;
+  _DAT_008e1278 = 0;
+  _DAT_008e127c = 0xc0518000;
+  DAT_008e1280 = 0;
+  DAT_008e1281 = 0;
+  FUN_00404bc8(&DAT_008e1290,"Moyobamba");
+  FUN_00404bc8(&DAT_008e1294,"San Martin");
+  _DAT_008e1298 = 0;
+  _DAT_008e129c = 0xc0180000;
+  _DAT_008e12a0 = 0;
+  _DAT_008e12a4 = 0xc0534000;
+  DAT_008e12a8 = 0;
+  DAT_008e12a9 = 0;
+  FUN_00404bc8(&DAT_008e12b8,"Tacna");
+  FUN_00404bc8(&DAT_008e12bc,"Tacna");
+  _DAT_008e12c0 = 0;
+  _DAT_008e12c4 = 0xc0320000;
+  _DAT_008e12c8 = 0x33333333;
+  _DAT_008e12cc = 0xc0519333;
+  DAT_008e12d0 = 0;
+  DAT_008e12d1 = 0;
+  FUN_00404bc8(&DAT_008e12e0,"Tumbes");
+  FUN_00404bc8(&DAT_008e12e4,"Tumbes");
+  _DAT_008e12e8 = 0x66666666;
+  _DAT_008e12ec = 0xc0106666;
+  _DAT_008e12f0 = 0x66666666;
+  _DAT_008e12f4 = 0xc0542666;
+  DAT_008e12f8 = 0;
+  DAT_008e12f9 = 0;
+  FUN_00404bc8(&DAT_008e1308,"Pucallpa");
+  FUN_00404bc8(&DAT_008e130c,"Ucayali");
+  _DAT_008e1310 = 0x66666666;
+  _DAT_008e1314 = 0xc0206666;
+  _DAT_008e1318 = 0;
+  _DAT_008e131c = 0xc052a000;
+  DAT_008e1320 = 0;
+  DAT_008e1321 = 0;
+  FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x708,"Region");
+  DAT_008e3d60 = 0x1e;
+  iVar2 = FUN_00403368(0x1e);
+  iVar3 = iVar2 + 1;
+  if (SCARRY4(iVar2,1)) {
+    iVar3 = thunk_FUN_00402974();
+  }
+  iVar2 = *(int *)PTR_DAT_008de32c + 0x54;
+  uVar4 = iVar3 - 1;
+  DAT_008e3d64 = iVar3;
+  if (299 < uVar4) {
+    iVar2 = thunk_FUN_00402974(iVar2);
+    uVar4 = extraout_EDX;
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar3 = (int)lVar1;
+  if (iVar3 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+    iVar3 = extraout_EDX_00;
+  }
+  FUN_00404bc8(iVar2,*(undefined4 *)(&DAT_008e0e58 + iVar3 * 8));
+  iVar2 = *(int *)PTR_DAT_008de32c + 0x718;
+  uVar4 = DAT_008e3d64 - 1;
+  if (299 < uVar4) {
+    iVar2 = thunk_FUN_00402974(iVar2);
+    uVar4 = extraout_EDX_01;
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar3 = (int)lVar1;
+  if (iVar3 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+    iVar3 = extraout_EDX_02;
+  }
+  FUN_00404bc8(iVar2,(&DAT_008e0e5c)[iVar3 * 2]);
+  iVar2 = *(int *)PTR_DAT_008de32c;
+  uVar4 = DAT_008e3d64 - 1;
+  if (299 < uVar4) {
+    iVar2 = thunk_FUN_00402974();
+    uVar4 = extraout_EDX_03;
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar3 = (int)lVar1;
+  if (iVar3 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+    iVar3 = extraout_EDX_04;
+  }
+  *(undefined4 *)(iVar2 + 0x6a0) = *(undefined4 *)(&DAT_008e0e60 + iVar3 * 8);
+  *(undefined4 *)(iVar2 + 0x6a4) = (&DAT_008e0e64)[iVar3 * 2];
+  iVar2 = *(int *)PTR_DAT_008de32c;
+  uVar4 = DAT_008e3d64 - 1;
+  if (299 < uVar4) {
+    iVar2 = thunk_FUN_00402974();
+    uVar4 = extraout_EDX_05;
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar3 = (int)lVar1;
+  if (iVar3 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+    iVar3 = extraout_EDX_06;
+  }
+  *(undefined4 *)(iVar2 + 0x6b8) = *(undefined4 *)(&DAT_008e0e68 + iVar3 * 8);
+  *(undefined4 *)(iVar2 + 0x6bc) = (&DAT_008e0e6c)[iVar3 * 2];
+  uVar4 = DAT_008e3d64 - 1;
+  if (299 < uVar4) {
+    uVar4 = thunk_FUN_00402974();
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar2 = (int)lVar1;
+  if (iVar2 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+  }
+  *(undefined *)(*(int *)PTR_DAT_008de32c + 0x738) = (&DAT_008e0e70)[iVar2 * 8];
+  uVar4 = DAT_008e3d64 - 1;
+  if (299 < uVar4) {
+    uVar4 = thunk_FUN_00402974();
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar2 = (int)lVar1;
+  if (iVar2 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+  }
+  *(undefined *)(*(int *)PTR_DAT_008de32c + 0xe4) = (&DAT_008e0e71)[iVar2 * 8];
+  FUN_0079bcdc(*(undefined4 *)PTR_DAT_008de32c);
+  FUN_007a0d64(*(undefined4 *)PTR_DAT_008de32c);
+  if ((*(char *)(*(int *)PTR_DAT_008de32c + 0x7d5) == '\0') &&
+     (*(char *)(*(int *)PTR_DAT_008de32c + 0x738) == '\0')) {
+    FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x698,"Quechua");
+    return;
+  }
+  FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x698,"Spanish");
+  FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x71c,"Roman Catholic");
+  return;
+}
+

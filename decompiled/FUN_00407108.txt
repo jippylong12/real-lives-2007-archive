@@ -1,0 +1,23 @@
+
+void FUN_00407108(void)
+
+{
+  int iVar1;
+  LPVOID lpTlsValue;
+  
+  iVar1 = FUN_00407100();
+  if (iVar1 != 0) {
+    if (_tls_index == 0xffffffff) {
+      FUN_00404ae4(0xe2);
+    }
+    lpTlsValue = (LPVOID)FUN_004070f4(iVar1);
+    if (lpTlsValue == (LPVOID)0x0) {
+      FUN_00404ae4(0xe2);
+    }
+    else {
+      TlsSetValue(_tls_index,lpTlsValue);
+    }
+  }
+  return;
+}
+

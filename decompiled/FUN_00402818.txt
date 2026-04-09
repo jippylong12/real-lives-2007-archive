@@ -1,0 +1,18 @@
+
+int FUN_00402818(int param_1)
+
+{
+  int iVar1;
+  
+  if (param_1 < 1) {
+    iVar1 = 0;
+  }
+  else {
+    iVar1 = (*(code *)PTR_FUN_008c5044)();
+    if (iVar1 == 0) {
+      FUN_00402974(1);
+    }
+  }
+  return iVar1;
+}
+

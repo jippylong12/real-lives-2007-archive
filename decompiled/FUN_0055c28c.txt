@@ -1,0 +1,44 @@
+
+void FUN_0055c28c(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 *puVar3;
+  undefined4 *puVar4;
+  byte bVar5;
+  undefined1 auStack_10c [256];
+  
+  bVar5 = 0;
+  (**(code **)(**(int **)(param_1 + 0x140) + 0x38))(*(int **)(param_1 + 0x140),&DAT_0055c360);
+  *(undefined1 *)(param_1 + 0x148) = 0;
+  *(undefined2 *)(param_1 + 0x14a) = 5;
+  *(undefined2 *)(param_1 + 0x14c) = 300;
+  *(undefined2 *)(param_1 + 0x14e) = 0x1e;
+  *(undefined2 *)(param_1 + 0x150) = 0xa8c0;
+  *(undefined2 *)(param_1 + 0x152) = 0x40;
+  FUN_00567c20(auStack_10c);
+  FUN_0040322c(param_1 + 0x154,auStack_10c);
+  iVar1 = FUN_0055b0f8(PTR_DAT_00544554,1,param_1);
+  puVar3 = (undefined4 *)&DAT_0055c364;
+  puVar4 = (undefined4 *)(iVar1 + 8);
+  for (iVar2 = 5; iVar2 != 0; iVar2 = iVar2 + -1) {
+    *puVar4 = *puVar3;
+    puVar3 = puVar3 + (uint)bVar5 * -2 + 1;
+    puVar4 = puVar4 + (uint)bVar5 * -2 + 1;
+  }
+  *(undefined1 *)puVar4 = *(undefined1 *)puVar3;
+  *(undefined4 *)(iVar1 + 0x108) = DAT_0055c37c;
+  *(undefined4 *)(iVar1 + 0x10c + (uint)bVar5 * -8) = (&DAT_0055c380)[(uint)bVar5 * -2];
+  puVar3 = &DAT_0055c384;
+  puVar4 = (undefined4 *)(iVar1 + 0x208);
+  for (iVar2 = 0x1c; iVar2 != 0; iVar2 = iVar2 + -1) {
+    *puVar4 = *puVar3;
+    puVar3 = puVar3 + (uint)bVar5 * -2 + 1;
+    puVar4 = puVar4 + (uint)bVar5 * -2 + 1;
+  }
+  *(undefined1 *)(iVar1 + 0x308) = 1;
+  (**(code **)(**(int **)(param_1 + 0x254) + 0x3c))(*(int **)(param_1 + 0x254),"Admin",iVar1);
+  return;
+}
+

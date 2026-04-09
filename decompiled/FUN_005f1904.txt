@@ -1,0 +1,229 @@
+
+void FUN_005f1904(undefined4 param_1,char param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  uint uVar3;
+  
+  DAT_008e0d90 = 0x42;
+  DAT_008e0d94 = 0x30;
+  DAT_008e0d8c = 0x44;
+  FUN_00404bc8(&DAT_008e042c,&DAT_005f2478);
+  FUN_00404bc8(&DAT_008e0430,"Akhmad");
+  FUN_00404bc8(&DAT_008e0434,"Aligulu");
+  FUN_00404bc8(&DAT_008e0438,"Alihusein");
+  FUN_00404bc8(&DAT_008e043c,"Allahverdi");
+  FUN_00404bc8(&DAT_008e0440,"Anvar");
+  FUN_00404bc8(&DAT_008e0444,&DAT_005f24e0);
+  FUN_00404bc8(&DAT_008e0448,"Aydin");
+  FUN_00404bc8(&DAT_008e044c,&DAT_005f2500);
+  FUN_00404bc8(&DAT_008e0450,"Bakhtiar");
+  FUN_00404bc8(&DAT_008e0458,"Donmaz");
+  FUN_00404bc8(&DAT_008e045c,"Elkhan");
+  FUN_00404bc8(&DAT_008e0460,&DAT_005f2544);
+  FUN_00404bc8(&DAT_008e0464,"Etibar");
+  FUN_00404bc8(&DAT_008e0468,&DAT_005f2564);
+  FUN_00404bc8(&DAT_008e046c,"Farid");
+  FUN_00404bc8(&DAT_008e0470,"Fazail");
+  FUN_00404bc8(&DAT_008e0474,"Firuz");
+  FUN_00404bc8(&DAT_008e0478,"Gamar");
+  FUN_00404bc8(&DAT_008e047c,"Gudrat");
+  FUN_00404bc8(&DAT_008e0480,&DAT_005f25c4);
+  FUN_00404bc8(&DAT_008e0484,"Heydar");
+  FUN_00404bc8(&DAT_008e0488,"Ilkin");
+  FUN_00404bc8(&DAT_008e048c,"Iskander");
+  FUN_00404bc8(&DAT_008e0490,"Jafar");
+  FUN_00404bc8(&DAT_008e0494,"Kerrar");
+  FUN_00404bc8(&DAT_008e0498,"Khadzhi");
+  FUN_00404bc8(&DAT_008e049c,"Khuraman");
+  FUN_00404bc8(&DAT_008e04a0,"Majid");
+  FUN_00404bc8(&DAT_008e04a4,"Makhmud");
+  FUN_00404bc8(&DAT_008e04a8,"Malik");
+  FUN_00404bc8(&DAT_008e04ac,"Malumat");
+  FUN_00404bc8(&DAT_008e04b0,"Mubarak");
+  FUN_00404bc8(&DAT_008e04b4,"Mubariz");
+  FUN_00404bc8(&DAT_008e04b8,"Namik");
+  FUN_00404bc8(&DAT_008e04bc,"Natig");
+  FUN_00404bc8(&DAT_008e04c0,"Negar");
+  FUN_00404bc8(&DAT_008e04c4,"Oqtay");
+  FUN_00404bc8(&DAT_008e04c8,"Osman");
+  FUN_00404bc8(&DAT_008e04cc,"Panak");
+  FUN_00404bc8(&DAT_008e04d0,"Rafik");
+  FUN_00404bc8(&DAT_008e04d4,"Rashid");
+  FUN_00404bc8(&DAT_008e04d8,"Saadat");
+  FUN_00404bc8(&DAT_008e04dc,"Sabir");
+  FUN_00404bc8(&DAT_008e04e0,"Sabutai");
+  FUN_00404bc8(&DAT_008e04e4,"Samad");
+  FUN_00404bc8(&DAT_008e04e8,"Samir");
+  FUN_00404bc8(&DAT_008e04ec,"Sardar");
+  FUN_00404bc8(&DAT_008e04f0,"Seljan");
+  FUN_00404bc8(&DAT_008e04f4,"Shaik");
+  FUN_00404bc8(&DAT_008e04f8,"Slavik");
+  FUN_00404bc8(&DAT_008e04fc,"Sultan");
+  FUN_00404bc8(&DAT_008e0500,"Tabrik");
+  FUN_00404bc8(&DAT_008e0504,"Tariyel");
+  FUN_00404bc8(&DAT_008e0508,"Tashkilat");
+  FUN_00404bc8(&DAT_008e050c,"Telman");
+  FUN_00404bc8(&DAT_008e0510,"Tofik");
+  FUN_00404bc8(&DAT_008e0514,"Tural");
+  FUN_00404bc8(&DAT_008e0518,"Turan");
+  FUN_00404bc8(&DAT_008e051c,"Vladik");
+  FUN_00404bc8(&DAT_008e0520,"Vugar");
+  FUN_00404bc8(&DAT_008e0524,"Yashar");
+  FUN_00404bc8(&DAT_008e0528,"Yazel");
+  FUN_00404bc8(&DAT_008e052c,"Yunus");
+  FUN_00404bc8(&DAT_008e0530,"Zakir");
+  FUN_00404bc8(&DAT_008dff7c,"Adila");
+  FUN_00404bc8(&DAT_008dff80,&DAT_005f28b0);
+  FUN_00404bc8(&DAT_008dff84,"Almas");
+  FUN_00404bc8(&DAT_008dff88,"Anabaji");
+  FUN_00404bc8(&DAT_008dff8c,"Aybeniz");
+  FUN_00404bc8(&DAT_008dff90,"Aydan");
+  FUN_00404bc8(&DAT_008dff94,"Aygyun");
+  FUN_00404bc8(&DAT_008dff98,"Ayshan");
+  FUN_00404bc8(&DAT_008dff9c,"Aytaj");
+  FUN_00404bc8(&DAT_008dffa0,&DAT_005f2930);
+  FUN_00404bc8(&DAT_008dffa4,"Beyim");
+  FUN_00404bc8(&DAT_008dffa8,"Dinara");
+  FUN_00404bc8(&DAT_008dffac,"Elina");
+  FUN_00404bc8(&DAT_008dffb0,"Elmira");
+  FUN_00404bc8(&DAT_008dffb4,&DAT_005f2980);
+  FUN_00404bc8(&DAT_008dffb8,"Farida");
+  FUN_00404bc8(&DAT_008dffbc,"Fidan");
+  FUN_00404bc8(&DAT_008dffc0,"Guizyetar");
+  FUN_00404bc8(&DAT_008dffc4,"Gulnar");
+  FUN_00404bc8(&DAT_008dffc8,"Gyuli");
+  FUN_00404bc8(&DAT_008dffcc,"Gyultakin");
+  FUN_00404bc8(&DAT_008dffd0,"Gyunay");
+  FUN_00404bc8(&DAT_008dffd4,"Gyunel");
+  FUN_00404bc8(&DAT_008dffd8,"Ilhama");
+  FUN_00404bc8(&DAT_008dffdc,&DAT_005f2a28);
+  FUN_00404bc8(&DAT_008dffe0,"Kamilla");
+  FUN_00404bc8(&DAT_008dffe4,"Khavar");
+  FUN_00404bc8(&DAT_008dffe8,"Kifayat");
+  FUN_00404bc8(&DAT_008dffec,"Kurshid");
+  FUN_00404bc8(&DAT_008dfff0,"Laman");
+  FUN_00404bc8(&DAT_008dfff4,"Leyla");
+  FUN_00404bc8(&DAT_008dfff8,"Matanat");
+  FUN_00404bc8(&DAT_008dfffc,&DAT_005f2aa8);
+  FUN_00404bc8(&DAT_008e0000,"Mirvari");
+  FUN_00404bc8(&DAT_008e0004,&DAT_005f2ac8);
+  FUN_00404bc8(&DAT_008e0008,"Narmin");
+  FUN_00404bc8(&DAT_008e000c,"Nazrin");
+  FUN_00404bc8(&DAT_008e0010,"Rafiga");
+  FUN_00404bc8(&DAT_008e0014,&DAT_005f2b08);
+  FUN_00404bc8(&DAT_008e0018,"Sabina");
+  FUN_00404bc8(&DAT_008e001c,"Selma");
+  FUN_00404bc8(&DAT_008e0020,"Sevda");
+  FUN_00404bc8(&DAT_008e0024,"Sevil");
+  FUN_00404bc8(&DAT_008e0028,"Solmaz");
+  FUN_00404bc8(&DAT_008e002c,"Tamara");
+  FUN_00404bc8(&DAT_008e0030,"Tinatin");
+  FUN_00404bc8(&DAT_008e0034,"Yetar");
+  FUN_00404bc8(&DAT_008e0038,"Zemfira");
+  FUN_00404bc8(&DAT_008e08dc,"Abbasova");
+  FUN_00404bc8(&DAT_008e08e0,"Abilov");
+  FUN_00404bc8(&DAT_008e08e4,"Agamaliyev");
+  FUN_00404bc8(&DAT_008e08e8,"Ahundov");
+  FUN_00404bc8(&DAT_008e08ec,"Akhmedov");
+  FUN_00404bc8(&DAT_008e08f0,"Aliyev");
+  FUN_00404bc8(&DAT_008e08f4,"Alizade");
+  FUN_00404bc8(&DAT_008e08f8,"Amirov");
+  FUN_00404bc8(&DAT_008e08fc,"Asadov");
+  FUN_00404bc8(&DAT_008e0900,"Ashurbeyli");
+  FUN_00404bc8(&DAT_008e0904,"Askerzade");
+  FUN_00404bc8(&DAT_008e0908,"Attar");
+  FUN_00404bc8(&DAT_008e090c,"Aydayev");
+  FUN_00404bc8(&DAT_008e0910,&DAT_005f2500);
+  FUN_00404bc8(&DAT_008e0914,"Babaev");
+  FUN_00404bc8(&DAT_008e0918,"Bagabzade");
+  FUN_00404bc8(&DAT_008e091c,&DAT_005f2cb0);
+  FUN_00404bc8(&DAT_008e0920,"Belenki");
+  FUN_00404bc8(&DAT_008e0924,"Beybukov");
+  FUN_00404bc8(&DAT_008e0928,"Chorakchi");
+  FUN_00404bc8(&DAT_008e092c,"Damirchi");
+  FUN_00404bc8(&DAT_008e0930,"Dzhafarov");
+  FUN_00404bc8(&DAT_008e0934,"Efendiyev");
+  FUN_00404bc8(&DAT_008e0938,"Elchibey");
+  FUN_00404bc8(&DAT_008e093c,"Faturachi");
+  FUN_00404bc8(&DAT_008e0940,"Gambar");
+  FUN_00404bc8(&DAT_008e0944,"Garibov");
+  FUN_00404bc8(&DAT_008e0948,"Guliyev");
+  FUN_00404bc8(&DAT_008e094c,"Hajibeyov");
+  FUN_00404bc8(&DAT_008e0950,"Hajiev");
+  FUN_00404bc8(&DAT_008e0954,"Hamidov");
+  FUN_00404bc8(&DAT_008e0958,"Huseinov");
+  FUN_00404bc8(&DAT_008e095c,"Huseynli");
+  FUN_00404bc8(&DAT_008e0960,"Ipakchi");
+  FUN_00404bc8(&DAT_008e0964,"Isfahani");
+  FUN_00404bc8(&DAT_008e0968,"Izmailov");
+  FUN_00404bc8(&DAT_008e096c,"Jabbarli");
+  FUN_00404bc8(&DAT_008e0970,"Jalaloglu");
+  FUN_00404bc8(&DAT_008e0974,"Kaffash");
+  FUN_00404bc8(&DAT_008e0978,"Khanli");
+  FUN_00404bc8(&DAT_008e097c,"Khassanov");
+  FUN_00404bc8(&DAT_008e0980,"Koprulu");
+  FUN_00404bc8(&DAT_008e0984,"Mamedov");
+  FUN_00404bc8(&DAT_008e0988,"Mammadov");
+  FUN_00404bc8(&DAT_008e098c,"Melifov");
+  FUN_00404bc8(&DAT_008e0990,"Meshadi");
+  FUN_00404bc8(&DAT_008e0994,"Mustafayev");
+  FUN_00404bc8(&DAT_008e0998,"Mutalibov");
+  FUN_00404bc8(&DAT_008e099c,"Natavan");
+  FUN_00404bc8(&DAT_008e09a0,"Niyazi");
+  FUN_00404bc8(&DAT_008e09a4,"Nizami");
+  FUN_00404bc8(&DAT_008e09a8,&DAT_005f2f28);
+  FUN_00404bc8(&DAT_008e09ac,&DAT_005f2f38);
+  FUN_00404bc8(&DAT_008e09b0,"Pashazade");
+  FUN_00404bc8(&DAT_008e09b4,"Pashkevitch");
+  FUN_00404bc8(&DAT_008e09b8,"Roshan");
+  FUN_00404bc8(&DAT_008e09bc,"Rustamhanli");
+  FUN_00404bc8(&DAT_008e09c0,"Rustaveli");
+  FUN_00404bc8(&DAT_008e09c4,"Sayadov");
+  FUN_00404bc8(&DAT_008e09c8,"Shakhsevev");
+  FUN_00404bc8(&DAT_008e09cc,"Sharifov");
+  FUN_00404bc8(&DAT_008e09d0,"Shirazi");
+  FUN_00404bc8(&DAT_008e09d4,"Suleymanov");
+  FUN_00404bc8(&DAT_008e09d8,"Tabrizi");
+  FUN_00404bc8(&DAT_008e09dc,"Taghiyev");
+  FUN_00404bc8(&DAT_008e09e0,"Tehrani");
+  FUN_00404bc8(&DAT_008e09e4,"Vurgun");
+  FUN_00404bc8(&DAT_008e09e8,"Yunosov");
+  if (param_2 == '\0') {
+    iVar1 = FUN_00403368(DAT_008e0d94);
+    iVar2 = iVar1 + 1;
+    if (SCARRY4(iVar1,1)) {
+      iVar2 = thunk_FUN_00402974();
+    }
+    uVar3 = iVar2 - 1;
+    if (299 < uVar3) {
+      uVar3 = thunk_FUN_00402974();
+    }
+    FUN_00404bc8(&DAT_008e0d98,(&DAT_008dff78)[uVar3 + 1]);
+  }
+  else {
+    iVar1 = FUN_00403368(DAT_008e0d90);
+    iVar2 = iVar1 + 1;
+    if (SCARRY4(iVar1,1)) {
+      iVar2 = thunk_FUN_00402974();
+    }
+    uVar3 = iVar2 - 1;
+    if (299 < uVar3) {
+      uVar3 = thunk_FUN_00402974();
+    }
+    FUN_00404bc8(&DAT_008e0d98,*(undefined4 *)(&DAT_008e0428 + (uVar3 + 1) * 4));
+  }
+  iVar1 = FUN_00403368(DAT_008e0d8c);
+  iVar2 = iVar1 + 1;
+  if (SCARRY4(iVar1,1)) {
+    iVar2 = thunk_FUN_00402974();
+  }
+  uVar3 = iVar2 - 1;
+  if (299 < uVar3) {
+    uVar3 = thunk_FUN_00402974();
+  }
+  FUN_00404bc8(&DAT_008e0d9c,*(undefined4 *)(&DAT_008e08d8 + (uVar3 + 1) * 4));
+  return;
+}
+

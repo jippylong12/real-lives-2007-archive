@@ -1,0 +1,49 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_005001a0(int param_1,int param_2)
+
+{
+  undefined1 *puVar1;
+  int extraout_ECX;
+  undefined4 *in_FS_OFFSET;
+  undefined4 uVar2;
+  undefined4 *puVar3;
+  undefined4 uStack_24;
+  undefined1 *puStack_20;
+  undefined1 *puStack_1c;
+  undefined4 local_14;
+  undefined4 local_10;
+  undefined4 local_c;
+  undefined1 local_8;
+  
+  puStack_1c = &stack0xfffffffc;
+  local_10 = 0;
+  local_14 = 0;
+  puStack_20 = &LAB_0050024a;
+  uStack_24 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_24;
+  puVar1 = &stack0xfffffffc;
+  if (param_2 < 0) {
+    FUN_00406ee0(PTR_PTR_008dead0,&local_10);
+    local_c = local_10;
+    local_8 = 0xb;
+    puVar3 = &local_c;
+    uVar2 = 0;
+    FUN_00406ee0(PTR_PTR_008de9bc,&local_14);
+    FUN_0040eb08(PTR_DAT_004fb178,1,local_14,uVar2,puVar3);
+    FUN_0040452c();
+    param_2 = extraout_ECX;
+    puVar1 = puStack_1c;
+  }
+  puStack_1c = puVar1;
+  FUN_004f1430(param_1,param_1 + 0x10c,param_2 % 0x168);
+  puVar1 = puStack_1c;
+  *(double *)(param_1 + 0x128) = (double)*(int *)(param_1 + 0x10c) * _DAT_008c7530;
+  *in_FS_OFFSET = uStack_24;
+  puStack_1c = &LAB_00500251;
+  puStack_20 = (undefined1 *)0x500249;
+  FUN_00404b98(&local_14,2,puVar1);
+  return;
+}
+

@@ -1,0 +1,61 @@
+
+void FUN_004e4358(undefined4 param_1,undefined4 param_2,undefined4 *param_3,undefined4 *param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  HDC hdc;
+  undefined4 *puVar5;
+  undefined4 *puVar6;
+  POINT *apt;
+  
+  if (*(char *)(param_4 + 3) != '\0') {
+    param_3 = param_4;
+    FUN_004e4300(0x20);
+  }
+  if ((param_4[-0x83] == 1) && (param_4[-0x84] == param_4[-0x85])) {
+    iVar3 = param_4[-0x85];
+    puVar5 = param_4;
+    if (0 < iVar3) {
+      puVar5 = param_4 + -0xc5;
+      puVar6 = param_4 + -0x82;
+      do {
+        *puVar6 = *puVar5;
+        param_3 = (undefined4 *)puVar5[1];
+        puVar6[1] = param_3;
+        puVar6 = puVar6 + 2;
+        puVar5 = puVar5 + 2;
+        iVar3 = iVar3 + -1;
+      } while (iVar3 != 0);
+    }
+    iVar3 = param_4[-0x85];
+  }
+  else {
+    iVar3 = 0;
+    puVar5 = (undefined4 *)param_4[-0x83];
+    if ((int)puVar5 <= (int)param_4[-0x84]) {
+      iVar4 = (param_4[-0x84] - (int)puVar5) + 1;
+      puVar5 = param_4 + (int)puVar5 * 2 + -199;
+      do {
+        iVar3 = iVar3 + 1;
+        param_4[iVar3 * 2 + -0x84] = *puVar5;
+        param_4[iVar3 * 2 + -0x83] = puVar5[1];
+        param_3 = param_4 + ((param_4[-0x84] - param_4[-0x83]) + 1 + iVar3) * 2 + -0x84;
+        iVar1 = param_4[-0x85];
+        iVar2 = param_4[-0x84];
+        *param_3 = param_4[((iVar1 * 2 - iVar2) + iVar3) * 2 + -0x84];
+        param_3[1] = (param_4 + ((iVar1 * 2 - iVar2) + iVar3) * 2 + -0x84)[1];
+        puVar5 = puVar5 + 2;
+        iVar4 = iVar4 + -1;
+      } while (iVar4 != 0);
+    }
+  }
+  iVar3 = iVar3 * 2;
+  apt = (POINT *)(param_4 + -0x82);
+  hdc = (HDC)FUN_00430358(*(undefined4 *)(param_4[-1] + 4),puVar5,param_3);
+  Polygon(hdc,apt,iVar3);
+  return;
+}
+

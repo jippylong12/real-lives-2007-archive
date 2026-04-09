@@ -1,0 +1,11 @@
+
+void FUN_005e5410(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  int *piVar1;
+  
+  piVar1 = (int *)FUN_005e52c4(param_1,param_2);
+  (**(code **)(*piVar1 + 8))(piVar1,param_3);
+  return;
+}
+

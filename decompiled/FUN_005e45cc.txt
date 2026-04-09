@@ -1,0 +1,45 @@
+
+bool FUN_005e45cc(int param_1,int *param_2)
+
+{
+  char cVar1;
+  int iVar2;
+  
+  switch(*(undefined1 *)(param_1 + 0x9d)) {
+  default:
+    *param_2 = 0;
+    break;
+  case 1:
+    cVar1 = FUN_004bb110(param_1);
+    if (cVar1 == '\0') {
+      iVar2 = FUN_004baf4c(param_1);
+      *param_2 = iVar2;
+    }
+    else {
+      *param_2 = 0;
+    }
+    break;
+  case 2:
+  case 3:
+    iVar2 = FUN_004baf4c(param_1);
+    *param_2 = iVar2;
+    break;
+  case 4:
+    *param_2 = *(int *)(param_1 + 0x2a8) + 8;
+    break;
+  case 5:
+    *param_2 = *(int *)(param_1 + 0x60);
+    break;
+  case 6:
+    *param_2 = *(int *)(param_1 + 0x184);
+    break;
+  case 7:
+    iVar2 = FUN_004baf4c(param_1);
+    *param_2 = iVar2;
+    break;
+  case 8:
+    *param_2 = *(int *)(param_1 + 0x28c);
+  }
+  return *param_2 != 0;
+}
+

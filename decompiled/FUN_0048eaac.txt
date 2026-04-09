@@ -1,0 +1,10 @@
+
+void FUN_0048eaac(int param_1)
+
+{
+  if (*(int *)(param_1 + 0x30) != 0) {
+    (**(code **)(**(int **)(param_1 + 0x30) + 0x88))();
+  }
+  return;
+}
+

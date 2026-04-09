@@ -1,0 +1,220 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_0085cf84(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  longlong lVar1;
+  int iVar2;
+  int iVar3;
+  uint uVar4;
+  uint extraout_EDX;
+  int extraout_EDX_00;
+  uint extraout_EDX_01;
+  int extraout_EDX_02;
+  uint extraout_EDX_03;
+  int extraout_EDX_04;
+  uint extraout_EDX_05;
+  int extraout_EDX_06;
+  
+  FUN_00404bc8(&DAT_008e0e80,"Cheju",param_3,param_1);
+  FUN_00404bc8(&DAT_008e0e84,"Cheju-do");
+  DAT_008e0e88 = 0;
+  DAT_008e0e8c = 0x4040c000;
+  DAT_008e0e90 = 0;
+  DAT_008e0e94 = 0x405fa000;
+  DAT_008e0e98 = 0;
+  DAT_008e0e99 = 1;
+  FUN_00404bc8(&DAT_008e0ea8,"Kwangju");
+  FUN_00404bc8(&DAT_008e0eac,"Cholla-namdo");
+  _DAT_008e0eb0 = 0x9999999a;
+  _DAT_008e0eb4 = 0x40419999;
+  _DAT_008e0eb8 = 0x9999999a;
+  _DAT_008e0ebc = 0x405fb999;
+  DAT_008e0ec0 = 0;
+  DAT_008e0ec1 = 1;
+  FUN_00404bc8(&DAT_008e0ed0,"Chonju");
+  FUN_00404bc8(&DAT_008e0ed4,"Cholla-pukto");
+  _DAT_008e0ed8 = 0x66666666;
+  _DAT_008e0edc = 0x4041e666;
+  _DAT_008e0ee0 = 0xcccccccd;
+  _DAT_008e0ee4 = 0x405fcccc;
+  DAT_008e0ee8 = 0;
+  DAT_008e0ee9 = 1;
+  FUN_00404bc8(&DAT_008e0ef8,"Taejon");
+  FUN_00404bc8(&DAT_008e0efc,"Ch\'ungch\'ong-namdo");
+  _DAT_008e0f00 = 0x66666666;
+  _DAT_008e0f04 = 0x40422666;
+  _DAT_008e0f08 = 0x9999999a;
+  _DAT_008e0f0c = 0x405fd999;
+  DAT_008e0f10 = 0;
+  DAT_008e0f11 = 1;
+  FUN_00404bc8(&DAT_008e0f20,"Ch\'ongju");
+  FUN_00404bc8(&DAT_008e0f24,"Ch\'ungch\'ong-pukto");
+  _DAT_008e0f28 = 0xcccccccd;
+  _DAT_008e0f2c = 0x40424ccc;
+  _DAT_008e0f30 = 0;
+  _DAT_008e0f34 = 0x405fe000;
+  DAT_008e0f38 = 0;
+  DAT_008e0f39 = 1;
+  FUN_00404bc8(&DAT_008e0f48,"Ch\'unch\'on\'");
+  FUN_00404bc8(&DAT_008e0f4c,"Kangwon-do");
+  _DAT_008e0f50 = 0x33333333;
+  _DAT_008e0f54 = 0x4042f333;
+  _DAT_008e0f58 = 0xcccccccd;
+  _DAT_008e0f5c = 0x405feccc;
+  DAT_008e0f60 = 0;
+  DAT_008e0f61 = 1;
+  FUN_00404bc8(&DAT_008e0f70,"Suwon");
+  FUN_00404bc8(&DAT_008e0f74,"Kyonggi-do");
+  _DAT_008e0f78 = 0x66666666;
+  _DAT_008e0f7c = 0x4042a666;
+  _DAT_008e0f80 = 0;
+  _DAT_008e0f84 = 0x405fc000;
+  DAT_008e0f88 = 0;
+  DAT_008e0f89 = 1;
+  FUN_00404bc8(&DAT_008e0f98,"Masan");
+  FUN_00404bc8(&DAT_008e0f9c,"Kyongsang-namdo");
+  _DAT_008e0fa0 = 0x9999999a;
+  _DAT_008e0fa4 = 0x40419999;
+  _DAT_008e0fa8 = 0xcccccccd;
+  _DAT_008e0fac = 0x40600ccc;
+  DAT_008e0fb0 = 0;
+  DAT_008e0fb1 = 1;
+  FUN_00404bc8(&DAT_008e0fc0,"Taegu");
+  FUN_00404bc8(&DAT_008e0fc4,"Kyongsang-pukto");
+  _DAT_008e0fc8 = 0x33333333;
+  _DAT_008e0fcc = 0x4041f333;
+  _DAT_008e0fd0 = 0x33333333;
+  _DAT_008e0fd4 = 0x40601333;
+  DAT_008e0fd8 = 0;
+  DAT_008e0fd9 = 1;
+  FUN_00404bc8(&DAT_008e0fe8,"Inch\'on");
+  FUN_00404bc8(&DAT_008e0fec,"Inch\'on-si");
+  _DAT_008e0ff0 = 0;
+  _DAT_008e0ff4 = 0x4042c000;
+  _DAT_008e0ff8 = 0x66666666;
+  _DAT_008e0ffc = 0x405fa666;
+  DAT_008e1000 = 1;
+  DAT_008e1001 = 1;
+  FUN_00404bc8(&DAT_008e1010,"Kwangju");
+  FUN_00404bc8(&DAT_008e1014,"Kwangju-si");
+  _DAT_008e1018 = 0x9999999a;
+  _DAT_008e101c = 0x40419999;
+  _DAT_008e1020 = 0x9999999a;
+  _DAT_008e1024 = 0x405fb999;
+  DAT_008e1028 = 0;
+  DAT_008e1029 = 1;
+  FUN_00404bc8(&DAT_008e1038,"Pusan");
+  FUN_00404bc8(&DAT_008e103c,"Pusan-si");
+  _DAT_008e1040 = 0xcccccccd;
+  _DAT_008e1044 = 0x40418ccc;
+  _DAT_008e1048 = 0x33333333;
+  _DAT_008e104c = 0x40602333;
+  DAT_008e1050 = 1;
+  DAT_008e1051 = 1;
+  FUN_00404bc8(&DAT_008e1060,"Seoul");
+  FUN_00404bc8(&DAT_008e1064,"Soult-t\'ukpyolsi");
+  _DAT_008e1068 = 0xcccccccd;
+  _DAT_008e106c = 0x4042cccc;
+  _DAT_008e1070 = 0;
+  _DAT_008e1074 = 0x405fc000;
+  DAT_008e1078 = 0;
+  DAT_008e1079 = 1;
+  FUN_00404bc8(&DAT_008e1088,"Taejon");
+  FUN_00404bc8(&DAT_008e108c,"Taejon-si");
+  _DAT_008e1090 = 0x66666666;
+  _DAT_008e1094 = 0x40422666;
+  _DAT_008e1098 = 0x9999999a;
+  _DAT_008e109c = 0x405fd999;
+  DAT_008e10a0 = 0;
+  DAT_008e10a1 = 1;
+  FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x708,"Province");
+  DAT_008e3d60 = 0xe;
+  iVar2 = FUN_00403368(0xe);
+  iVar3 = iVar2 + 1;
+  if (SCARRY4(iVar2,1)) {
+    iVar3 = thunk_FUN_00402974();
+  }
+  iVar2 = *(int *)PTR_DAT_008de32c + 0x54;
+  uVar4 = iVar3 - 1;
+  DAT_008e3d64 = iVar3;
+  if (299 < uVar4) {
+    iVar2 = thunk_FUN_00402974(iVar2);
+    uVar4 = extraout_EDX;
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar3 = (int)lVar1;
+  if (iVar3 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+    iVar3 = extraout_EDX_00;
+  }
+  FUN_00404bc8(iVar2,*(undefined4 *)(&DAT_008e0e58 + iVar3 * 8));
+  iVar2 = *(int *)PTR_DAT_008de32c + 0x718;
+  uVar4 = DAT_008e3d64 - 1;
+  if (299 < uVar4) {
+    iVar2 = thunk_FUN_00402974(iVar2);
+    uVar4 = extraout_EDX_01;
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar3 = (int)lVar1;
+  if (iVar3 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+    iVar3 = extraout_EDX_02;
+  }
+  FUN_00404bc8(iVar2,(&DAT_008e0e5c)[iVar3 * 2]);
+  iVar2 = *(int *)PTR_DAT_008de32c;
+  uVar4 = DAT_008e3d64 - 1;
+  if (299 < uVar4) {
+    iVar2 = thunk_FUN_00402974();
+    uVar4 = extraout_EDX_03;
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar3 = (int)lVar1;
+  if (iVar3 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+    iVar3 = extraout_EDX_04;
+  }
+  *(undefined4 *)(iVar2 + 0x6a0) = *(undefined4 *)(&DAT_008e0e60 + iVar3 * 8);
+  *(undefined4 *)(iVar2 + 0x6a4) = (&DAT_008e0e64)[iVar3 * 2];
+  iVar2 = *(int *)PTR_DAT_008de32c;
+  uVar4 = DAT_008e3d64 - 1;
+  if (299 < uVar4) {
+    iVar2 = thunk_FUN_00402974();
+    uVar4 = extraout_EDX_05;
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar3 = (int)lVar1;
+  if (iVar3 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+    iVar3 = extraout_EDX_06;
+  }
+  *(undefined4 *)(iVar2 + 0x6b8) = *(undefined4 *)(&DAT_008e0e68 + iVar3 * 8);
+  *(undefined4 *)(iVar2 + 0x6bc) = (&DAT_008e0e6c)[iVar3 * 2];
+  uVar4 = DAT_008e3d64 - 1;
+  if (299 < uVar4) {
+    uVar4 = thunk_FUN_00402974();
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar2 = (int)lVar1;
+  if (iVar2 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+  }
+  *(undefined *)(*(int *)PTR_DAT_008de32c + 0x738) = (&DAT_008e0e70)[iVar2 * 8];
+  uVar4 = DAT_008e3d64 - 1;
+  if (299 < uVar4) {
+    uVar4 = thunk_FUN_00402974();
+  }
+  lVar1 = (longlong)(int)(uVar4 + 1) * 5;
+  iVar2 = (int)lVar1;
+  if (iVar2 != lVar1) {
+    iVar2 = thunk_FUN_00402974();
+  }
+  *(undefined *)(*(int *)PTR_DAT_008de32c + 0xe4) = (&DAT_008e0e71)[iVar2 * 8];
+  FUN_0079bcdc(*(undefined4 *)PTR_DAT_008de32c);
+  FUN_007a0d64(*(undefined4 *)PTR_DAT_008de32c);
+  FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x698,"Korean");
+  FUN_00404bc8(*(int *)PTR_DAT_008de32c + 0x71c,"Buddhist");
+  return;
+}
+

@@ -1,0 +1,76 @@
+
+void FUN_0064a314(int param_1)
+
+{
+  char cVar1;
+  HWND pHVar2;
+  tagSCROLLINFO *ptVar3;
+  SCROLLINFO *pSVar4;
+  byte bVar5;
+  int iVar6;
+  BOOL redraw;
+  SCROLLINFO local_44;
+  tagSCROLLINFO local_28;
+  int *local_c;
+  int local_8;
+  
+  bVar5 = 0;
+  if (*(char *)(*(int *)(param_1 + 700) + 0x15) != '\0') {
+    local_8 = param_1;
+    cVar1 = FUN_004970a0(param_1);
+    if (cVar1 != '\0') {
+      local_c = (int *)FUN_004b62ac(*(undefined4 *)(local_8 + 700));
+      local_28.cbSize = 0x1c;
+      local_28.fMask = 0x17;
+      ptVar3 = &local_28;
+      iVar6 = 1;
+      pHVar2 = (HWND)FUN_00496bd0(local_8);
+      GetScrollInfo(pHVar2,iVar6,ptVar3);
+      ptVar3 = &local_28;
+      pSVar4 = &local_44;
+      for (iVar6 = 7; iVar6 != 0; iVar6 = iVar6 + -1) {
+        pSVar4->cbSize = ptVar3->cbSize;
+        ptVar3 = (tagSCROLLINFO *)((int)ptVar3 + ((uint)bVar5 * -2 + 1) * 4);
+        pSVar4 = (SCROLLINFO *)((int)pSVar4 + ((uint)bVar5 * -2 + 1) * 4);
+      }
+      cVar1 = (**(code **)(*local_c + 0x240))();
+      if (cVar1 == '\0') {
+        local_44.nMin = 0;
+        local_44.nPage = 0;
+        local_44.nMax = 4;
+        cVar1 = (**(code **)(**(int **)(local_8 + 700) + 0x2c))();
+        if (cVar1 == '\0') {
+          cVar1 = (**(code **)(**(int **)(local_8 + 700) + 0x34))();
+          if (cVar1 == '\0') {
+            local_44.nPos = 2;
+          }
+          else {
+            local_44.nPos = 4;
+          }
+        }
+        else {
+          local_44.nPos = 0;
+        }
+      }
+      else {
+        local_44.nMin = 1;
+        local_44.nPage = FUN_004dc774(local_8);
+        iVar6 = (**(code **)(*local_c + 0x14c))();
+        local_44.nMax = iVar6 + local_44.nPage + -1;
+        if (*(byte *)((int)local_c + 0x9d) < 3) {
+          local_44.nPos = (**(code **)(*local_c + 0x150))();
+        }
+      }
+      if ((((local_44.nMin != local_28.nMin) || (local_44.nMax != local_28.nMax)) ||
+          (local_44.nPage != local_28.nPage)) || (local_44.nPos != local_28.nPos)) {
+        redraw = -1;
+        pSVar4 = &local_44;
+        iVar6 = 1;
+        pHVar2 = (HWND)FUN_00496bd0(local_8);
+        SetScrollInfo(pHVar2,iVar6,pSVar4,redraw);
+      }
+    }
+  }
+  return;
+}
+

@@ -1,0 +1,21 @@
+
+int FUN_0056241c(int param_1)
+
+{
+  byte *pbVar1;
+  int iVar2;
+  
+  FUN_00562178(param_1,param_1 + 0x88,0x23c,*(undefined4 *)(param_1 + 0xb10));
+  FUN_00562178(param_1,param_1 + 0x97c,0x3c,*(undefined4 *)(param_1 + 0xb1c));
+  FUN_00561f50(param_1,param_1 + 0xb24);
+  iVar2 = 0x12;
+  pbVar1 = &DAT_008cc3fe;
+  do {
+    if (*(short *)(param_1 + 0xa72 + (uint)*pbVar1 * 4) != 0) break;
+    iVar2 = iVar2 + -1;
+    pbVar1 = pbVar1 + -1;
+  } while (iVar2 != 2);
+  *(int *)(param_1 + 0x169c) = *(int *)(param_1 + 0x169c) + (iVar2 + 1) * 3 + 0xe;
+  return iVar2;
+}
+

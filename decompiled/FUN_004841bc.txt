@@ -1,0 +1,25 @@
+
+void FUN_004841bc(int *param_1,int param_2)
+
+{
+  int iVar1;
+  
+  if ((-1 < param_2) && (param_1[0x17] != 0)) {
+    iVar1 = FUN_00483e14(param_1);
+    if (param_2 < iVar1) goto LAB_004841ee;
+  }
+  FUN_00480ecc(PTR_PTR_008de6f8);
+LAB_004841ee:
+  iVar1 = FUN_00420bf8(param_1[0x17],param_2);
+  FUN_004209dc(param_1[0x17],param_2);
+  *(undefined4 *)(iVar1 + 100) = 0;
+  *(undefined4 *)(iVar1 + 0x80) = 0;
+  *(undefined4 *)(iVar1 + 0x84) = 0;
+  if (param_1[0xd] != 0) {
+    FUN_00482020(param_1);
+  }
+  iVar1 = FUN_00483e14(param_1);
+  (**(code **)(*param_1 + 0x3c))(param_1,iVar1 == 0);
+  return;
+}
+
